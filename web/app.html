@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make · AI Slop Livechat</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/workspace.css">
+<link rel="modulepreload" href="js/chat-overlay.js">
+</head>
+<body class="grain">
+<main id="main" tabindex="-1" data-edge="pins">
+  <div id="loading" class="ws ws-skel" role="status" aria-live="polite">
+    <span class="sr-only">Loading Make…</span>
+    <div aria-hidden="true"><div class="skel skel-flow"></div><div class="skel skel-stage"></div><div class="skel skel-card"></div></div>
+    <div aria-hidden="true" class="skel skel-side"></div>
+  </div>
+  <div id="gate" class="wrap" hidden></div>
+
+  <div id="workspace" class="ws" hidden>
+    <h1 class="sr-only">Make</h1>
+    <div id="setup-nudge" hidden></div>
+    <!-- ======== stage ======== -->
+    <section class="stage-col" aria-label="Video and chat preview">
+      <div id="tour-offer" hidden></div><!-- first visit: "Show me around (6 steps)" or "Skip" (make-tour.js) -->
+      <div id="flow-host" hidden></div>
+      <div id="paused-note" class="notice" hidden style="margin-bottom:12px">New jobs are paused for a moment while we catch our breath. Previews and exports still work.</div>
+      <div class="stage" id="stage">
+        <div class="drop-overlay" aria-hidden="true"><span><span class="icon-tile lg bubble area-editor"><span data-icon="upload"></span></span><b>Drop your video to load it</b><small>It stays on this device</small></span></div>
+        <div id="dropzone" class="dropzone">
+          <!-- empty stage (onboarding.js emptyStage) -->
+          <noscript><p>Make needs JavaScript.</p></noscript>
+        </div>
+        <input id="file-input" class="sr-only" type="file" accept="video/*,.mkv,.mov,.mp4,.webm" aria-label="Choose a video file" tabindex="-1">
+        <div id="player" class="player" hidden>
+          <video id="video" playsinline controls preload="auto" aria-label="Your video with the chat overlay"></video>
+          <div id="player-loading" class="player-loading" hidden></div><!-- "Slop is typing: Loading the video…" (app.js wireFile) -->
+          <canvas id="overlay" aria-hidden="true"></canvas>
+          <span id="sample-tag" class="sample-tag" hidden>Sample chat · make yours to replace it</span>
+          <!-- your own video before its first chat: an empty panel with this note where the chat goes (app.js placeChatNote) -->
+          <p id="chat-note" class="chat-note" hidden><span class="cn-long">Your chat appears here after you press Make the chat.</span><span class="cn-short">Your chat goes here</span></p>
+        </div>
+      </div>
+
+      <div id="strip-wrap" class="strip-wrap" hidden>
+        <span class="timecode" id="tc-now">0:00</span>
+        <!-- the strip's cell: the story's acts and the running jokes (make-timeline.js) sit above the chat bars -->
+        <div class="ss-cell" id="strip-cell">
+          <div class="ss-acts" id="ss-acts" aria-hidden="true"></div>
+          <div class="ss-over" id="ss-over" aria-hidden="true"></div>
+          <canvas id="strip" class="strip" tabindex="0" role="slider" aria-label="Timeline and chat activity" aria-describedby="strip-help" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-valuetext="0:00"></canvas>
+        </div>
+        <span class="timecode" id="tc-dur">0:00</span>
+        <div class="ss" id="ss" hidden></div>
+        <p id="strip-help" class="strip-legend tiny muted"><span><i class="lg-bars" aria-hidden="true"></i>Chat per moment</span><span><i class="lg-real" aria-hidden="true"></i>Real comments</span><span><i class="lg-pin" aria-hidden="true"></i>Pins &amp; your lines</span><span class="sr-only">. Arrow keys move 5 seconds, Shift+arrow 1 second, Page Up/Down 30 seconds, Home/End jump to the start or end.</span></p>
+      </div>
+      <div id="file-meta" class="file-meta" hidden>
+        <span class="fm-name"><span class="icon-tile sm area-editor"><span data-icon="file-video"></span></span><span class="sr-only">Video: </span><b id="file-name"></b></span><span id="file-info"></span>
+        <button type="button" class="btn sm" id="change-btn"><span data-icon="refresh"></span>Change video</button>
+        <button type="button" class="btn sm ghost" id="keys-btn" aria-keyshortcuts="?">Shortcuts <kbd aria-hidden="true">?</kbd></button>
+        <button type="button" class="btn sm ghost" id="tour-btn"><span data-icon="help"></span>Tour</button>
+      </div>
+
+      <section class="card pipeline area-ai" id="pipeline" aria-labelledby="pipe-title" hidden>
+        <div class="pipe-head">
+          <div class="pipe-title"><span class="icon-tile bubble"><span data-icon="sparkle"></span></span><h2 id="pipe-title">Make the chat</h2></div>
+          <div class="row tight" id="pipe-actions"></div>
+        </div>
+        <div class="stat-chips pipe-chips" id="pipe-chips" hidden></div>
+        <p id="pipe-msg" class="muted small pipe-msg">Pick a video, choose a crowd, then make the chat.</p>
+        <p id="queue-note" class="notice" role="status" hidden style="margin:0 0 10px"></p>
+        <div id="pipe-error" class="notice bad pipe-error" role="alert" hidden></div>
+        <div id="success" class="success" hidden></div>
+        <div id="steps" class="think" hidden></div>
+        <div id="gens-wrap" hidden>
+          <h3 class="gens-h">Versions <span id="gens-note" class="faint"></span></h3>
+          <div class="gens" id="gens" role="group" aria-label="Generated chats"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ======== settings ======== -->
+    <aside class="card side area-ai" aria-label="Settings"><!-- its area follows the open tab (app.js onTab) -->
+      <div class="tabs" role="tablist" aria-label="Settings sections">
+        <button role="tab" class="area-ai" id="tab-style" aria-controls="p-style" aria-selected="true"><span data-icon="crowd"></span><span>Style</span></button>
+        <button role="tab" class="area-ai" id="tab-chat" aria-controls="p-chat"><span data-icon="settings"></span><span>Chat</span></button>
+        <button role="tab" class="area-look" id="tab-overlay" aria-controls="p-overlay"><span data-icon="palette"></span><span>Look</span></button>
+        <button role="tab" class="area-real" id="tab-real" aria-controls="p-real"><span data-icon="users"></span><span>Real</span></button>
+        <button role="tab" class="area-editor" id="tab-edit" aria-controls="p-edit"><span data-icon="edit"></span><span>Edit</span></button>
+        <button role="tab" class="area-export" id="tab-shorts" aria-controls="p-shorts"><span data-icon="shorts"></span><span>Shorts</span></button>
+        <button role="tab" class="area-export" id="tab-export" aria-controls="p-export"><span data-icon="export"></span><span>Export</span></button>
+      </div>
+      <div class="panels">
+        <!-- style -->
+        <div role="tabpanel" class="area-ai" tabindex="-1" id="p-style" aria-labelledby="tab-style">
+          <div class="p-head"><span class="icon-tile bubble"><span data-icon="crowd"></span></span><div><h3>Crowd &amp; context</h3><p>Pick what you're making, then who's in chat.</p></div></div>
+          <h4>What are you making? <button type="button" class="info-tip" data-tip="Sets what the AI is told it's watching, a chat spot clear of that game's HUD, and a matching crowd and look. Everything stays undoable." aria-label="About presets"><span data-icon="info"></span></button></h4>
+          <div class="cp-grid" id="content-presets" role="group" aria-label="Content presets"></div>
+          <div id="preset-undo" class="small" hidden></div>
+          <h4>Who's in chat? <button type="button" class="info-tip" data-tip="You can restyle the same video with another crowd later, without analysing it again." aria-label="About crowds"><span data-icon="info"></span></button></h4>
+          <div class="style-grid" id="style-grid" role="radiogroup" aria-label="Crowd"></div>
+          <h4 id="custom-h">Custom styles</h4>
+          <div id="custom-grid" class="style-grid" role="radiogroup" aria-labelledby="custom-h"></div>
+          <div id="custom-actions" style="margin-top:8px"></div>
+        </div>
+
+        <!-- chat -->
+        <div role="tabpanel" class="area-ai" tabindex="-1" id="p-chat" aria-labelledby="tab-chat" hidden>
+          <div class="p-head"><span class="icon-tile bubble"><span data-icon="settings"></span></span><div><h3>Chat settings</h3><p>Starts from your crowd. Used the next time you make or restyle.</p></div></div>
+          <!-- the room (chat engine v2): filled by app.js wireRoom(); values start at the picked crowd's own room -->
+          <h4 id="room-h">The room <button type="button" class="info-tip" data-tip="How many people are watching, how well they know each other, how much they joke and how long their lines run. Every crowd has its own starting room; whatever you change wins." aria-label="About the room"><span data-icon="info"></span></button></h4>
+          <div id="room-from" class="room-from small"></div>
+          <div id="room-main"></div>
+          <details class="customise room-adv" id="room-adv">
+            <summary><span data-icon="settings"></span><span>Advanced <span class="room-adv-sub">helpfulness, language, safety, names, chat moments</span></span></summary>
+            <div id="room-adv-body"></div>
+          </details>
+          <div id="room-cost" class="room-cost small" hidden></div>
+          <h4>Pace</h4>
+          <div id="chat-sliders"></div>
+          <label class="check" style="margin-bottom:12px"><input type="checkbox" id="spam_waves" checked> Emote spam waves on big moments</label>
+          <h4>About you</h4>
+          <div class="field"><label for="streamer">What chat calls you <span class="hint">(empty = "bro")</span></label><input type="text" id="streamer" maxlength="40" placeholder="e.g. Pasta"></div>
+          <div class="field"><label for="pronouns">Your pronouns</label>
+            <select id="pronouns"><option value="">Not set (chat avoids gendered words)</option><option>he/him</option><option>she/her</option><option>they/them</option><option>he/they</option><option>she/they</option></select></div>
+          <div class="field"><label for="extra">Extra instructions <span class="hint" id="extra-count">0/300</span></label><textarea id="extra" maxlength="300" placeholder="e.g. chat keeps begging me to play ranked. The duo is called Stephanie."></textarea></div>
+          <h4>Analysis <span id="analysis-lock" class="badge outline" hidden><span data-icon="lock"></span>fixed for this video</span></h4>
+          <div class="field"><label for="context">What is the video? <span class="hint">helps the AI read the frames</span></label><input type="text" id="context" maxlength="120" value="gameplay recording" placeholder="e.g. Fortnite duo, cooking vlog"></div>
+          <div id="analysis-sliders"></div>
+          <button class="btn sm ghost" type="button" id="chat-reset"><span data-icon="refresh"></span>Reset chat settings</button>
+        </div>
+
+        <!-- overlay -->
+        <div role="tabpanel" class="area-look" tabindex="-1" id="p-overlay" aria-labelledby="tab-overlay" hidden>
+          <div class="p-head"><span class="icon-tile bubble"><span data-icon="palette"></span></span><div><h3>Chat look</h3><p>Pick a look, then place the panel. Shows instantly.</p></div></div>
+          <h4>Look</h4>
+          <div class="skins" id="ov-skins" role="radiogroup" aria-label="Chat look"></div>
+          <details class="customise" id="ov-custom">
+            <summary><span data-icon="edit"></span>Customise this look</summary>
+            <div class="cgrid">
+              <div class="field"><label for="ov-font">Font</label>
+                <select id="ov-font"><option value="noto">Clean (Noto Sans)</option><option value="inter">Modern (Inter)</option><option value="nunito">Rounded (Nunito)</option><option value="mono">Mono (JetBrains)</option><option value="pixel">Pixel (Press Start)</option><option value="comic">Comic (Bangers)</option></select></div>
+              <div class="field"><label for="ov-names">Name colours</label>
+                <select id="ov-names"><option value="role">By role</option><option value="vivid">A colour per chatter</option><option value="single">One colour</option></select></div>
+              <div class="field"><label for="ov-namecol">Name colour</label><input type="color" id="ov-namecol" value="#e2e2ea"></div>
+              <div class="field"><label for="ov-textcol">Text colour</label><input type="color" id="ov-textcol" value="#f1f1f1"></div>
+              <div class="field"><label for="ov-panelcol">Panel colour</label><input type="color" id="ov-panelcol" value="#0e0e12"></div>
+              <div class="field"><label for="ov-anim">Animation</label>
+                <select id="ov-anim"><option value="scroll">Smooth scroll</option><option value="fade">Fade in</option><option value="none">None</option></select></div>
+            </div>
+            <div id="ov-style-sliders"></div>
+            <div class="checks">
+              <label class="check"><input type="checkbox" id="ov-bubbles"> Message bubbles</label>
+              <label class="check"><input type="checkbox" id="ov-colon"> name: message</label>
+              <label class="check"><input type="checkbox" id="ov-timestamps"> Timestamps</label>
+              <label class="check"><input type="checkbox" id="ov-badges"> Badges</label>
+              <label class="check"><input type="checkbox" id="ov-fadetop"> Fade old lines</label>
+            </div>
+          </details>
+          <h4>Placement <button type="button" class="info-tip" data-tip="Where the panel sits and how big it is. Your look and colours stay." aria-label="About placement"><span data-icon="info"></span></button></h4>
+          <div class="presets" id="ov-presets" role="group" aria-label="Placement presets"></div>
+          <h4>Fine-tune placement</h4>
+          <div class="field"><span id="side-lbl" class="small muted" style="font-weight:600">Side</span>
+            <div class="seg" role="radiogroup" aria-labelledby="side-lbl"><button type="button" role="radio" data-side="left" aria-checked="false" tabindex="-1">Left</button><button type="button" role="radio" data-side="right" aria-checked="true">Right</button></div></div>
+          <div id="ov-sliders"></div>
+          <label class="check" style="margin-bottom:8px"><input type="checkbox" id="ov-avatars" checked> Avatars</label><br>
+          <input type="checkbox" id="ov-animate" checked hidden>
+          <div id="anim-slider"></div>
+          <h4>Label</h4>
+          <div class="label-lock"><span class="ai-label"><span data-icon="sparkle"></span>AI SLOP LIVECHAT</span><span class="small muted"><span data-icon="lock"></span> Always shown, so nobody mistakes it for a real chat. <span id="label-plan"></span></span></div>
+          <div class="field" style="margin-top:10px"><label for="ov-sublabel">Sub-label <span class="hint">(empty = style name · AI-generated)</span></label><input type="text" id="ov-sublabel" maxlength="40"></div>
+          <button class="btn sm ghost" type="button" id="ov-reset"><span data-icon="refresh"></span>Reset overlay</button>
+        </div>
+
+        <!-- real comments -->
+        <div role="tabpanel" class="area-real" tabindex="-1" id="p-real" aria-labelledby="tab-real" hidden>
+          <div class="p-head p-head-illo">
+            <div><h3>Real viewers</h3><p>Approved viewer comments join your chat with a ✅.</p></div>
+            <span class="p-illo"></span>
+          </div>
+          <fieldset class="bare">
+            <legend class="sr-only">Drop-page comments</legend>
+            <div class="kind-list">
+              <label class="kind"><input type="radio" name="real-src" value="unused" checked><span class="kind-ico" aria-hidden="true"><span data-icon="check-circle"></span></span><b>All approved, not used yet</b><span id="real-count" aria-live="polite">Approved comments that haven't been in a video.</span></label>
+              <label class="kind"><input type="radio" name="real-src" value="post"><span class="kind-ico" aria-hidden="true"><span data-icon="pin"></span></span><b>From one post</b><span>Replies to one of your posts.</span></label>
+              <label class="kind"><input type="radio" name="real-src" value="none"><span class="kind-ico" aria-hidden="true"><span data-icon="sparkle"></span></span><b>None</b><span>Pure AI slop.</span></label>
+            </div>
+          </fieldset>
+          <div class="field" id="post-pick" hidden style="margin-top:10px"><label for="real-post">Post</label><select id="real-post"></select></div>
+          <p class="small" style="margin-top:10px"><a class="more-link" href="/dashboard.html#comments">Review pending comments in Community<span data-icon="arrow-right"></span></a></p>
+          <h4>YouTube Premiere replay</h4>
+          <details class="customise mini">
+            <summary><span data-icon="help"></span>How to get the replay file</summary>
+            <p class="small muted">Download a Premiere's chat with <code>yt-dlp --write-subs --sub-langs live_chat --skip-download URL</code>, then attach the <code>.live_chat.json</code>. Those messages keep their own timing.</p>
+          </details>
+          <div class="field"><label for="premiere-file">Replay file</label><input type="file" id="premiere-file" accept=".json,application/json"></div>
+          <div class="grid2">
+            <div class="field"><label for="premiere-offset">Offset (s)</label><input type="number" id="premiere-offset" value="0" step="0.5"></div>
+            <div class="field" style="align-content:end"><button type="button" class="btn sm" id="premiere-clear" hidden>Remove file</button></div>
+          </div>
+          <p id="premiere-info" class="small faint" role="status"></p>
+        </div>
+
+        <!-- chat editor (chat-editor.js) -->
+        <div role="tabpanel" class="area-editor" tabindex="0" id="p-edit" aria-labelledby="tab-edit" hidden></div>
+
+        <!-- shorts (shorts.js) -->
+        <div role="tabpanel" class="area-export" tabindex="0" id="p-shorts" aria-labelledby="tab-shorts" hidden></div>
+
+        <!-- export -->
+        <div role="tabpanel" class="area-export" tabindex="-1" id="p-export" aria-labelledby="tab-export" hidden>
+          <div class="p-head"><span class="icon-tile bubble"><span data-icon="export"></span></span><div><h3>Export</h3><p>Runs on your computer. Nothing is uploaded.</p></div></div>
+          <div id="export-support" class="notice" hidden></div>
+          <fieldset class="bare">
+            <legend class="sr-only">Export type</legend>
+            <div class="kind-list">
+              <label class="kind"><input type="radio" name="ex-kind" value="burned" checked><span class="kind-ico" aria-hidden="true"><span data-icon="video"></span></span><b>Video with chat</b><span>Your video + the overlay, as MP4.</span></label>
+              <label class="kind" id="kind-green"><input type="radio" name="ex-kind" value="green"><span class="kind-ico" aria-hidden="true"><span data-icon="green-screen"></span></span><b>Green-screen overlay <span id="green-lock"></span></b><span>Chat only, to key in CapCut, Premiere or OBS.</span></label>
+              <label class="kind"><input type="radio" name="ex-kind" value="json"><span class="kind-ico" aria-hidden="true"><span data-icon="code"></span></span><b>chat.json</b><span>The raw timed messages.</span></label>
+            </div>
+          </fieldset>
+          <div id="ex-video-opts">
+            <div class="grid2" style="margin-top:12px">
+              <div class="field"><label for="ex-res">Resolution</label><select id="ex-res"></select></div>
+              <div class="field"><label for="ex-fps">Max fps</label><select id="ex-fps"></select></div>
+            </div>
+            <p class="tiny faint" id="ex-gate-note" style="margin-top:-6px"></p>
+            <div class="field"><span class="small muted" style="font-weight:600" id="range-lbl">Range</span>
+              <div class="seg" role="radiogroup" aria-labelledby="range-lbl"><button type="button" role="radio" data-range="full" aria-checked="true">Whole video</button><button type="button" role="radio" data-range="custom" aria-checked="false" tabindex="-1">Part</button></div></div>
+            <div class="grid2" id="range-fields" hidden>
+              <div class="field"><label for="ex-start">Start (seconds)</label><input type="number" id="ex-start" min="0" step="0.1" value="0" inputmode="decimal" aria-describedby="ex-range-err"><button type="button" class="btn sm ghost" data-now="ex-start" aria-label="Use playhead as the start">Use playhead</button></div>
+              <div class="field"><label for="ex-end">End (seconds)</label><input type="number" id="ex-end" min="0" step="0.1" value="10" inputmode="decimal" aria-describedby="ex-range-err"><button type="button" class="btn sm ghost" data-now="ex-end" aria-label="Use playhead as the end">Use playhead</button></div>
+            </div>
+            <p id="ex-range-err" class="field-err" hidden></p>
+            <label class="check" id="solid-wrap" hidden style="margin-bottom:10px"><input type="checkbox" id="ex-solid" checked> Solid panel (keys cleaner than see-through)</label>
+          </div>
+          <button class="btn accent lg block" type="button" id="ex-go">Export MP4</button>
+          <div id="ex-progress" hidden style="margin-top:12px">
+            <div class="progress" role="progressbar" id="ex-pbar" aria-label="Export progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="ex-bar"></i></div>
+            <div class="row" style="justify-content:space-between;margin-top:6px"><span class="small muted" id="ex-status">Starting…</span><button class="btn sm danger" type="button" id="ex-cancel">Cancel</button></div>
+          </div>
+          <div id="ex-result" class="out-result" role="status" hidden style="margin-top:12px"></div>
+          <p class="tiny faint ex-foot"><span data-icon="info"></span><span>Best in Chrome or Edge. Keep this tab open and visible while it runs.</span></p>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <div id="m-bar" class="m-bar" role="region" aria-label="Quick actions" hidden></div>
+</main>
+
+<dialog id="custom-dlg" aria-labelledby="custom-title" data-no-light-dismiss>
+  <form method="dialog" id="custom-form" novalidate>
+    <div class="dlg-head"><h2 id="custom-title" style="margin:0">Custom style</h2><button class="btn ghost sm icon-btn" value="cancel" formnovalidate aria-label="Close"><span data-icon="close"></span></button></div>
+    <div class="dlg-body">
+      <div class="grid2">
+        <div class="field"><label for="cs-name">Name</label><input type="text" id="cs-name" required maxlength="40" autofocus aria-describedby="cs-name-err"><p class="field-err" id="cs-name-err" hidden></p></div>
+        <div class="field"><label for="cs-label">Panel sub-label</label><input type="text" id="cs-label" required maxlength="40" aria-describedby="cs-label-err"><p class="field-err" id="cs-label-err" hidden></p></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="cs-base">Based on</label><select id="cs-base"></select></div>
+        <div class="field"><label for="cs-accent">Accent colour</label><input type="color" id="cs-accent" value="#5bfd28" style="height:40px;width:100%;background:none;border:0"></div>
+      </div>
+      <div class="field"><label for="cs-voice">Voice <span class="hint">how this chat talks (10–800 characters) · <span id="cs-voice-count">0/800</span></span></label><textarea id="cs-voice" required minlength="10" maxlength="800" aria-describedby="cs-voice-err" placeholder="A chat full of retired pirates who judge every decision like it's a naval battle…"></textarea><p class="field-err" id="cs-voice-err" hidden></p></div>
+      <div class="field"><label for="cs-rules">Rules <span class="hint">one per line, up to 8</span></label><textarea id="cs-rules" rows="3"></textarea></div>
+      <div class="field"><label for="cs-filler">Filler messages <span class="hint">comma separated, e.g. arr, W, ahoy</span></label><input type="text" id="cs-filler"></div>
+      <p id="cs-error" class="notice bad" role="alert" hidden></p>
+    </div>
+    <div class="dlg-foot"><button class="btn danger" type="button" id="cs-delete" hidden>Delete</button><span style="flex:1"></span><button class="btn" value="cancel" formnovalidate>Cancel</button><button class="btn primary" type="submit" id="cs-save" value="save">Save style</button></div>
+  </form>
+</dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

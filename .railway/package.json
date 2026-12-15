@@ -1,0 +1,9 @@
+{
+  "name": "ai-slop-livechat-railway",
+  "private": true,
+  "description": "What `railway config plan` / `railway config apply` need to read railway.ts (npm --prefix .railway install, once).",
+  "type": "module",
+  "devDependencies": {
+    "railway": "3.16.0"
+  }
+}

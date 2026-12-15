@@ -1,0 +1,24 @@
+{
+ "section": "Drop page",
+ "features": {
+  "Closed drop page notice": "src/components/viewer/drop.js",
+  "Not found page": "src/components/viewer/drop.js",
+  "Post picker: General": "src/components/viewer/drop.js",
+  "Post picker: one button per open post": "src/components/viewer/drop.js",
+  "Up next card: Predict": "src/components/viewer/drop.js",
+  "Also asking: Reply buttons": "src/components/viewer/drop.js",
+  "Comment name field": ["src/components/viewer/DropFace.astro", "src/components/viewer/drop.js"],
+  "Comment message box": ["src/components/viewer/DropFace.astro", "src/components/viewer/drop.js"],
+  "Hidden website field (anti-spam)": ["src/components/viewer/DropFace.astro", "src/components/viewer/drop.js"],
+  "Consent line": ["src/components/viewer/DropFace.astro", "src/components/viewer/drop.js"],
+  "Send comment button": ["src/components/viewer/DropFace.astro", "src/components/viewer/drop.js"],
+  "Send another button": ["src/components/viewer/DropFace.astro", "src/components/viewer/drop.js"],
+  "Personal-info check": "src/components/viewer/drop.js",
+  "Rate-limit and busy messages": "src/components/viewer/drop.js",
+  "Already in chat list": "src/components/viewer/drop.js",
+  "Live chat preview": "src/components/viewer/preview.js",
+  "Made with AI Slop Livechat link": ["src/components/viewer/DropFace.astro", "src/components/block/Block.astro"],
+  "Privacy and Terms links": ["src/components/viewer/DropFace.astro", "src/components/block/Block.astro"],
+  "Handle from the URL (/c/{handle} or ?h=)": ["src/components/viewer/drop.js", "src/pages/c/index.astro", "outside:server/app/pages.py"]
+ }
+}

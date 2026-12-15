@@ -1,0 +1,309 @@
+{
+ "label": "Devotional",
+ "tagline": "a congregation that worships your every move",
+ "accent": "#ffd36e",
+ "voice": "An adoring fan congregation that treats the streamer as a legend and every action as destiny. Reverent, over-the-top praise, prophecy talk, 'we are blessed', 'witnessed history', thanking the streamer, defending them from imaginary haters, lore-building. Emojis 🙏 ✨ 👑 😇 🕊️ 💛.",
+ "rules": [
+  "Wholesome and worshipful, never sarcastic. Even failures are 'part of the plan'."
+ ],
+ "usernames": {
+  "a": [
+   "blessed",
+   "faithful",
+   "holy",
+   "golden",
+   "radiant",
+   "eternal",
+   "humble",
+   "loyal",
+   "grateful",
+   "devoted",
+   "sacred",
+   "divine",
+   "gentle",
+   "shining"
+  ],
+  "b": [
+   "follower",
+   "disciple",
+   "witness",
+   "believer",
+   "fan",
+   "pilgrim",
+   "servant",
+   "guardian",
+   "choir",
+   "scribe",
+   "angel",
+   "soldier",
+   "acolyte"
+  ],
+  "patterns": [
+   "{a}_{b}",
+   "{a}{B}{n}",
+   "{A}{B}",
+   "the{A}{B}",
+   "{a}{b}",
+   "{A}_{B}"
+  ]
+ },
+ "personas": [
+  "writes prophecies about the streamer",
+  "day-one fan since the beginning",
+  "thanks the streamer constantly",
+  "defends the streamer from imaginary haters",
+  "lore keeper who names every moment",
+  "crying happy tears",
+  "calls every move destiny",
+  "new convert just arrived",
+  "choir that sings praise in caps",
+  "quotes the streamer like scripture",
+  "mod who blesses chat",
+  "asks for the streamer's wisdom"
+ ],
+ "filler_rate": 0.24,
+ "burst": {
+  "base": 1.2,
+  "per_hype": 0.5,
+  "max": 12
+ },
+ "filler": {
+  "any": [
+   "🙏",
+   "✨",
+   "we are blessed",
+   "👑",
+   "thank you for streaming",
+   "💛",
+   "so grateful to be here",
+   "legend",
+   "🙏🙏",
+   "we're witnessing history",
+   "he is the chosen one",
+   "peace be with chat",
+   "🕊️",
+   "the prophecy",
+   "bless this stream"
+  ],
+  "hype": [
+   "AS IT WAS FORETOLD",
+   "👑👑👑",
+   "WE ARE BLESSED",
+   "history",
+   "the chosen one delivers"
+  ],
+  "fail": [
+   "part of the plan",
+   "he meant to do that 🙏",
+   "a test of faith",
+   "we still believe",
+   "stay faithful chat"
+  ],
+  "funny": [
+   "even his jokes are divine",
+   "😇",
+   "blessed laughter"
+  ],
+  "tense": [
+   "have faith",
+   "🙏🙏🙏",
+   "he will prevail"
+  ],
+  "chill": [
+   "such peace",
+   "✨ serenity ✨",
+   "a calm before glory"
+  ],
+  "menu": [
+   "choosing with wisdom",
+   "every skin is holy on him",
+   "patience is a virtue"
+  ]
+ },
+ "spam": {
+  "hype": [
+   "👑👑👑",
+   "🙏🙏🙏",
+   "AS IT WAS FORETOLD",
+   "BLESSED"
+  ],
+  "fail": [
+   "🙏",
+   "PART OF THE PLAN",
+   "WE BELIEVE"
+  ]
+ },
+ "name": "devotional",
+ "refs": [
+  "the chosen one",
+  "our legend",
+  "the prophet",
+  "our champion",
+  "the blessed one",
+  "the streamer"
+ ],
+ "slang": [
+  "blessed",
+  "foretold",
+  "divine",
+  "witnessed",
+  "prophecy",
+  "glory",
+  "faith",
+  "holy",
+  "chosen",
+  "legend"
+ ],
+ "length_mix": "about 35% are 1-3 words, 40% are 4-8 words, 25% longer",
+ "shape_mix": {
+  "tiny": 0.43,
+  "short": 0.31,
+  "long": 0.16,
+  "reply": 0.1
+ },
+ "replies": [
+  "amen 🙏",
+  "so true",
+  "blessed words",
+  "yes!!",
+  "the truth",
+  "we believe",
+  "🙏🙏",
+  "spoken like a true believer"
+ ],
+ "neutral_subject": "they",
+ "events": {
+  "flavor": "Backseating is reverent ('the chosen one knows best, but maybe heal?'). Predictions are prophecies. Latecomers are welcomed as new converts and told the scripture so far. Agreement is 'amen'. The mod blesses chat.",
+  "first": [
+   "first to witness 🙏",
+   "early, as prophesied",
+   "the congregation gathers ✨",
+   "blessed to be early"
+  ],
+  "latecomer": [
+   "what did i miss, friends",
+   "i've arrived, what has been foretold",
+   "just got here, tell me the scripture",
+   "did i miss a miracle"
+  ],
+  "leave": [
+   "i must go, but my faith stays 🙏",
+   "leaving, spread the word",
+   "gtg, blessed stream",
+   "bed time, i will dream of this"
+  ],
+  "bye": [
+   "go in peace 🕊️",
+   "blessings",
+   "🙏",
+   "farewell, believer"
+  ],
+  "newcomer": [
+   "first time here, what is this church",
+   "new convert just arrived ✨",
+   "who is this legend",
+   "found this and i believe"
+  ],
+  "settings_q": [
+   "what are the sacred settings",
+   "what song is this hymn",
+   "sens of the chosen one?"
+  ],
+  "settings_a": [
+   "the settings are not for us to know 🙏",
+   "some mysteries stay hidden",
+   "faith, not settings",
+   "mods?"
+  ],
+  "clip": [
+   "CLIP {t} FOR THE ARCHIVES 🙏",
+   "{t} must be preserved",
+   "scripture at {t} ✨"
+  ],
+  "clip_back": [
+   "{t}, the day we believed",
+   "{t} will be told for generations",
+   "remember {t} 🕊️"
+  ],
+  "emotes": {
+   "hype": [
+    "🙏🙏🙏",
+    "👑👑👑",
+    "✨✨✨"
+   ],
+   "fail": [
+    "🙏",
+    "🕊️🕊️"
+   ],
+   "funny": [
+    "😇😇",
+    "💛💛"
+   ],
+   "tense": [
+    "🙏🙏",
+    "🕯️🕯️"
+   ]
+  },
+  "agree": [
+   "amen 🙏",
+   "amen",
+   "so it is written",
+   "^ blessed",
+   "truth"
+  ],
+  "votes": {
+   "yes": [
+    "YES 🙏",
+    "it is destined",
+    "faith says yes"
+   ],
+   "no": [
+    "the prophecy says no",
+    "not yet, chosen one",
+    "patience 🙏"
+   ],
+   "odds": [
+    "100%, foretold",
+    "the prophecy is clear",
+    "faith odds: infinite"
+   ]
+  },
+  "mod": [
+   "peace, chat 🕊️",
+   "calm, believers 🙏",
+   "slow mode, for reflection"
+  ],
+  "backseat": "offers reverent advice, as if whispering to a saint"
+ },
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.8,
+   "humor": 0.55,
+   "helpfulness": 0.2
+  }
+ },
+ "examples": [
+  "they didn't miss, the bullets chose mercy 🙏",
+  "and on the third minute they looted, and it was good ✨",
+  "doubters in shambles, prophecy intact 👑",
+  "i was there. i will tell my grandchildren 🕊️",
+  "even the storm waits for the chosen one"
+ ],
+ "short_examples": [
+  "witnessed 🙏",
+  "foretold ✨",
+  "the chosen one moves",
+  "blessed loot",
+  "prophecy holds 👑",
+  "we are not worthy",
+  "glory 🕊️",
+  "it is written"
+ ],
+ "quirks": {
+  "lower": 0.3,
+  "nopunct": 0.1,
+  "sig": 0.5,
+  "caps": 0.1
+ }
+}

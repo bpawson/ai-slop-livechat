@@ -1,0 +1,11 @@
+{
+ "section": "Small pages and redirects",
+ "features": {
+  "/docs/ redirect": "public/docs/index.html",
+  "/how-it-works.html redirect": "public/how-it-works.html",
+  "Privacy Policy page": "src/pages/legal/[doc].astro",
+  "Refund Policy page": "src/pages/legal/[doc].astro",
+  "Style guide page (dev only, noindex)": "src/dev/pages/kitchen-sink.astro",
+  "Terms of Service page": "src/pages/legal/[doc].astro"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "section": "Error page",
+ "features": {
+  "Home tile": "src/components/faces/Missing.astro",
+  "Try it free tile": "src/components/faces/Missing.astro",
+  "Pricing tile": "src/components/faces/Missing.astro",
+  "Help tile": "src/components/faces/Missing.astro",
+  "Help search form": "src/components/faces/Missing.astro",
+  "Search button": "src/components/faces/Missing.astro"
+ }
+}

@@ -1,0 +1,68 @@
+/* Help › Technical setup (/help/technical/): long-form reference in the Help look. Builds on .doc / .toc / .prose
+   from /css/pages.css and the help hero + breadcrumb from /css/public.css. */
+.dx-hero-band { padding-block: clamp(24px, 4vw, 48px) calc(clamp(26px, 4vw, 44px) + 24px); border-bottom: 0; background: var(--bg-2); } /* flat, like the Help hero; its foot holds the edge (js/edges.js) */
+.dx-hero-band h1 { margin: 10px 0 12px; font-size: clamp(2.1rem, 5vw, 3.2rem); }
+.dx-hero-band .lead-1 a { color: var(--brand-hot); text-underline-offset: 3px; }
+.dx-count { min-height: 1.4em; margin: 8px 0 0; }
+.dx-count:empty { display: none; }
+.dx-wrap { padding-top: clamp(46px, 5vw, 56px); /* room for the edge's reply line */ padding-bottom: clamp(28px, 4vw, 56px); }
+.dx-wrap .toc { top: calc(var(--header-h, 56px) + 20px); }
+
+.dx-body { min-width: 0; }
+.dx-sec { padding: 6px 0 28px; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 16px); }
+.dx-sec:last-child { border-bottom: 0; }
+.dx-sec h2 { margin-top: 1.1em; font-size: var(--fs-xl); }
+.dx-sec h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; scroll-margin-top: calc(var(--header-h) + 16px); }
+.dx-body a { color: var(--brand-hot); text-underline-offset: 3px; }
+.dx-body a:hover { color: #fff; }
+
+/* code blocks with a copy button. The button sits in a strip above the code at every width: beside the code it
+   covered the end of a long first line until you scrolled (right padding only applies at the far end of the scroll) */
+.dx-code { position: relative; margin: 12px 0 18px; }
+.dx-code pre { margin: 0; padding: 48px 16px 14px; border-radius: var(--k-r-panel); background: var(--bg-2); border: 1px solid var(--line-2);
+  overflow-x: auto; font: .84rem/1.6 var(--font-mono); color: #e5e7ee; white-space: pre; tab-size: 2; }
+.dx-code pre:focus-visible { outline: var(--focus-w) solid var(--focus); outline-offset: 2px; }
+.prose .dx-code code { background: none; padding: 0; border-radius: 0; font-size: inherit; }
+.dx-code .copy-btn { position: absolute; top: 8px; right: 8px; }
+
+/* tables */
+.dx-body .table-wrap { margin: 14px 0 18px; overflow-x: auto; border-radius: var(--k-r-panel); border: 1px solid var(--line-2); }
+.dx-body .table-wrap table { margin: 0; border: 0; }
+.dx-body caption { caption-side: top; text-align: left; padding: 10px 12px; font-weight: 700; color: var(--text); background: var(--panel); border-bottom: 1px solid var(--line-2); }
+.dx-body th, .dx-body td { border: 0; border-bottom: 1px solid var(--line); }
+.dx-body tbody tr:last-child th, .dx-body tbody tr:last-child td { border-bottom: 0; }
+/* a reference table reads like Community's tables (the console kit): small-caps monospace heads over a seam */
+.dx-body thead th { background: var(--panel-2); font: 700 .68rem/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+  border-bottom: 1px solid rgb(0 0 0 / .5); box-shadow: var(--k-seam); }
+.dx-body tbody th { font-weight: 600; color: var(--text); white-space: nowrap; }
+.dx-body tbody th code { white-space: nowrap; }
+
+/* troubleshooting list */
+.dx-faq { margin: 8px 0 0; display: grid; gap: 4px; }
+.dx-faq dt { font-weight: 700; color: var(--text); margin-top: 10px; }
+.dx-faq dd { margin: 2px 0 0; color: var(--muted); }
+
+/* data-flow diagram: colours from the shared tokens, so it follows the theme */
+.dx-figure { margin: 18px 0 8px; padding: 16px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line-2); }
+.dx-diagram { display: block; width: 100%; height: auto; max-width: 760px; margin: 0 auto; }
+.dx-d-box { fill: var(--panel-2); stroke: var(--line-strong); stroke-width: 1.5; }
+.dx-d-you { stroke: var(--focus); }
+.dx-d-us { stroke: var(--brand-hot); }
+.dx-d-them { stroke: var(--ok-text); }
+.dx-d-h { fill: var(--text); font: 700 17px var(--font); text-anchor: middle; }
+.dx-d-t { fill: var(--muted); font: 13px var(--font); text-anchor: middle; }
+.dx-d-s { fill: var(--gold); font: 600 12px var(--font); text-anchor: middle; }
+.dx-d-left { text-anchor: start; }
+.dx-d-line { stroke: var(--gold); stroke-width: 2; fill: none; }
+.dx-d-arrow { fill: var(--gold); }
+.dx-figure figcaption { margin-top: 10px; text-align: center; }
+
+.dx-hidden { display: none !important; }
+mark.dx-hit { background: rgba(255, 214, 102, .3); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+@media (max-width: 900px) {
+  .dx-body tbody th { white-space: normal; }
+}
+@media (max-width: 560px) {
+  .dx-figure { padding: 10px; }
+}

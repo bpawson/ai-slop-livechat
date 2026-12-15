@@ -1,0 +1,10 @@
+---
+import Block from '../components/block/Block.astro';
+import Pricing from '../components/faces/Pricing.astro';
+import offer from '../content/offer.json';
+
+const description = `Free: ${offer.inline}. Then minute packs, paid once: ${offer.packsSay}, all 8 crowds, never expire, no subscription. Drop your video to see what it costs.`;
+---
+<Block face="pricing" title="Pricing · AI Slop Livechat" description={description}>
+  <Pricing />
+</Block>

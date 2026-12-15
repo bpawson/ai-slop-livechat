@@ -1,0 +1,31 @@
+# /etc/systemd/system/slopchat.service
+[Unit]
+Description=AI Slop Livechat backend (FastAPI/uvicorn)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=slopchat
+Group=slopchat
+WorkingDirectory=/opt/slopchat/server
+EnvironmentFile=/etc/slopchat/slopchat.env
+# One process on purpose: the job queue, rate limits and SQLite writer live in-process.
+ExecStart=/opt/slopchat/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips 127.0.0.1 --no-server-header
+Restart=always
+RestartSec=3
+TimeoutStopSec=30
+LimitNOFILE=65536
+
+# hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/slopchat
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

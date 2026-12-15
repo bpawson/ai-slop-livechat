@@ -1,0 +1,190 @@
+---
+// What would my video cost? Drop a video (only its length is read, on this computer) or drag the length, pick how
+// many crowds, and the minutes pour into Free and each pack as bricks. The numbers come from src/content/offer.json
+// and the maths from cost.js, so the words under the towers, the answer and the bricks always agree.
+import offer from '../../content/offer.json';
+import { cover, say } from './cost.js';
+
+const OFFER = {
+  freeMinutes: offer.freeMinutes,
+  freeCrowds: offer.freeCrowds.split(',').length,
+  packs: offer.packs,
+  packLongest: offer.packLongest,
+};
+const START = 5 * 60, CROWDS = 2;
+const first = cover(START, CROWDS, OFFER);
+---
+<section class="calc" id="cost" aria-labelledby="calc-h" data-calc data-offer={JSON.stringify(OFFER)}>
+  <div class="ctl">
+    <h2 id="calc-h">What would my video cost?</h2>
+    <div class="drop" data-drop>
+      <p class="file" data-file hidden><b data-name></b> <span data-file-len></span></p>
+      <p class="how"><label class="pick choose">Choose a video<input type="file" accept="video/*,.mkv,.mov,.webm" class="vh" data-pick-file /></label>
+        <span><span class="dropword">or drop one here.</span> It reads only how long it is, on your computer. Nothing is uploaded.</span></p>
+      <p class="said" role="status" data-said></p>
+      <p class="acts" data-acts hidden>
+        <a class="go" href="/make/" data-make>Make it with this video</a>
+        <button type="button" class="pick" data-back hidden>Back to its length</button>
+      </p>
+    </div>
+    <label class="len" for="calc-len">Video length: <output data-len-out for="calc-len">{say(START)}</output></label>
+    <input id="calc-len" type="range" min="1" max="60" step="1" value={START / 60} aria-valuetext={say(START)} data-len />
+    <fieldset class="seg">
+      <legend>Crowds</legend>
+      {[1, 2, 3, 4].map((n) => <label><input type="radio" name="crowds" value={n} checked={n === CROWDS} data-crowds />{n}</label>)}
+    </fieldset>
+    <p class="answer" data-answer>{first.answer}</p>
+    <p class="vh" aria-live="polite" data-answer-say></p>
+  </div>
+
+  <figure class="yard" aria-labelledby="yard-cap">
+    <ul class="towers" data-towers>
+      {first.buckets.map((b) => (
+        <li class:list={[{ free: b.free }]}>
+          <canvas aria-hidden="true" width="1" height="1"></canvas>
+          <p><b>{b.name}</b> <span class="cap">{b.capS / 60} min</span> <span data-says>{b.says}</span> <span data-each>{b.each}</span></p>
+        </li>
+      ))}
+    </ul>
+    <figcaption id="yard-cap">Each brick is a minute, ten to a row. Black is this video; grey is the same video again, as many times as it
+      fits. Under each: how many times it holds this video, and what one video costs.</figcaption>
+  </figure>
+</section>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { carry } from '../../lib/carry.js';
+  import { cover, say } from './cost.js';
+  import { videoLength } from './duration.js';
+  import { yard } from './yard.js';
+
+  onFace('pricing', (face) => {
+    const el = /** @type {HTMLElement} */ (face.querySelector('[data-calc]'));
+    const $ = (/** @type {string} */ s) => /** @type {any} */ (el.querySelector(s));
+    const OFFER = JSON.parse(el.dataset.offer || '{}');
+    const len = /** @type {HTMLInputElement} */ ($('[data-len]')), out = $('[data-len-out]'), answer = $('[data-answer]'), answerSay = $('[data-answer-say]');
+    const radios = /** @type {HTMLInputElement[]} */ ([...el.querySelectorAll('[data-crowds]')]);
+    const says = /** @type {HTMLElement[]} */ ([...el.querySelectorAll('[data-says]')]);
+    const each = /** @type {HTMLElement[]} */ ([...el.querySelectorAll('[data-each]')]);
+    const drop = $('[data-drop]'), pickFile = /** @type {HTMLInputElement} */ ($('[data-pick-file]')), said = $('[data-said]');
+    const fileRow = $('[data-file]'), acts = $('[data-acts]'), back = $('[data-back]');
+    const bricks = yard($('[data-towers]'));
+
+    /** the length in seconds: the dropped video's exact length until the slider moves */
+    let secs = +len.value * 60;
+    /** @type {{ file: File, secs: number } | null} */
+    let video = null;
+
+    // the answer is said once you stop moving the slider, not at every minute it passes on the way
+    let sayTimer = 0, started = false; // nothing is said as the face lands, only after a change
+    function update() {
+      const crowds = +(radios.find((r) => r.checked)?.value || 2), r = cover(secs, crowds, OFFER);
+      out.textContent = say(secs);
+      len.setAttribute('aria-valuetext', say(secs));
+      answer.textContent = r.answer;
+      clearTimeout(sayTimer); if (started) sayTimer = window.setTimeout(() => { answerSay.textContent = r.answer; }, 700);
+      r.buckets.forEach((b, i) => { says[i].textContent = b.says; each[i].textContent = b.each; });
+      el.classList.toggle('over', !r.freeOk);
+      back.hidden = !video || Math.round(video.secs) === Math.round(secs);
+      bricks.set(r.buckets, r.costS);
+    }
+    const onInput = (/** @type {Event} */ e) => {
+      if (e.target === len) secs = +len.value * 60;
+      if (e.target === len || /** @type {HTMLInputElement} */ (e.target).name === 'crowds') update();
+    };
+
+    /** @param {File | undefined} file */
+    async function take(file) {
+      if (!file) return;
+      said.textContent = `Reading how long ${file.name} is...`;
+      try {
+        const s = await videoLength(file);
+        video = { file, secs: s };
+        secs = s;
+        len.value = String(Math.min(+len.max, Math.max(+len.min, Math.round(s / 60))));
+        fileRow.hidden = false; acts.hidden = false;
+        $('[data-name]').textContent = file.name;
+        $('[data-file-len]').textContent = say(s);
+        said.textContent = '';
+        update();
+      } catch {
+        said.textContent = `Couldn't read a length from ${file.name}. Is it a video? Drag the slider instead.`;
+      }
+    }
+    const onPick = () => { take(pickFile.files?.[0]); pickFile.value = ''; };
+    const over = (/** @type {DragEvent} */ e) => { if (e.dataTransfer?.types.includes('Files')) { e.preventDefault(); drop.classList.add('on'); } };
+    const leave = (/** @type {DragEvent} */ e) => { if (!el.contains(/** @type {Node} */ (e.relatedTarget))) drop.classList.remove('on'); };
+    const dropped = (/** @type {DragEvent} */ e) => { e.preventDefault(); drop.classList.remove('on'); take(e.dataTransfer?.files[0]); };
+    const onBack = () => { if (video) { secs = video.secs; len.value = String(Math.min(+len.max, Math.round(secs / 60))); update(); } };
+    // the video rides along to Make (the block keeps it in memory across the turn); the link does the turning
+    const onMake = () => { if (video) carry.put({ file: video.file }); };
+
+    el.addEventListener('input', onInput);
+    pickFile.addEventListener('change', onPick);
+    el.addEventListener('dragover', over);
+    el.addEventListener('dragleave', leave);
+    el.addEventListener('drop', dropped);
+    back.addEventListener('click', onBack);
+    $('[data-make]').addEventListener('click', onMake);
+    update();
+    started = true;
+    // everything else listens on this face's own elements, which go when it does
+    return () => { clearTimeout(sayTimer); bricks.stop(); };
+  });
+</script>
+
+<style>
+  .calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); gap: 16px 26px; background: var(--card); border: 1px solid var(--card-line); padding: 14px 16px; margin-bottom: 20px; scroll-margin-top: 10px; }
+  h2 { font-size: 19px; margin-bottom: 10px; }
+  .drop { border: 2px dashed var(--slot-line); padding: 10px 12px; margin-bottom: 12px; }
+  .drop.on { border-style: solid; border-color: var(--ink); background: var(--btn-hover); }
+  .drop p { margin: 0; font-size: 15.5px; }
+  .file { font-size: 18px; margin-bottom: 6px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+  .file b { background: var(--ink); color: var(--on-ink); padding: 2px 8px; overflow-wrap: anywhere; }
+  .file span { font-weight: 700; }
+  .how { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+  .choose { position: relative; cursor: pointer; font-weight: 700; }
+  .choose:has(:focus-visible) { outline: 3px solid var(--yellow); outline-offset: 2px; }
+  .said:empty { display: none; }
+  .said { margin-top: 6px; font-weight: 700; }
+  .acts { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .acts .go { font-size: 15.5px; padding: 7px 14px; }
+  .acts[hidden], .file[hidden] { display: none; }
+  .len { display: block; font-size: 17px; font-weight: 700; }
+  input[type='range'] { width: 100%; height: 32px; margin: 2px 0 0; accent-color: var(--ink); }
+  .seg { border: 0; padding: 0; margin: 8px 0 10px; display: flex; align-items: center; }
+  .seg legend { float: left; font-weight: 700; margin-right: 10px; font-size: 17px; }
+  .seg label { position: relative; display: inline-block; min-width: 44px; text-align: center; padding: 5px 0; font-weight: 700; background: var(--btn); border: 1px solid var(--btn-line); margin-left: -1px; cursor: pointer; }
+  .seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .seg label:has(:checked) { background: var(--ink); color: var(--on-ink); }
+  .seg label:has(:focus-visible) { outline: 3px solid var(--yellow); outline-offset: 1px; z-index: 1; }
+  .answer { margin: 0; font-size: 16.5px; }
+
+  .yard { margin: 0; align-self: end; min-width: 0; }
+  .towers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; align-items: end; }
+  .towers li { min-width: 0; }
+  canvas { display: block; width: 100%; height: 0; }
+  .towers p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.3; }
+  .towers b { display: block; font-size: 16px; }
+  .cap { color: var(--ink-2); }
+  [data-says] { display: block; font-weight: 700; font-size: 16px; }
+  [data-each] { display: block; }
+  .calc.over .free [data-says] { border-left: 4px solid var(--bad); padding-left: 6px; }
+  figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-2); }
+
+  /* nothing to drop from on a phone: it's a picker there */
+  @media (hover: none) and (pointer: coarse) { .dropword { display: none; } }
+  /* one column: the towers come up right under the drop box, so the slider and the bricks are on screen together */
+  @media (max-width: 1000px) {
+    .calc { display: flex; flex-direction: column; gap: 0; }
+    .ctl { display: contents; }
+    .yard { order: 1; margin: 0 0 12px; }
+    .len, input[type='range'], .seg, .answer { order: 2; }
+  }
+  @media (max-width: 480px) {
+    .calc { padding: 12px 10px; }
+    .towers { gap: 8px; }
+    .towers p { font-size: 13px; }
+    .towers b { font-size: 14px; }
+  }
+</style>

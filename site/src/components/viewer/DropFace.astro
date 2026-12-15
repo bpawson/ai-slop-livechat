@@ -1,0 +1,130 @@
+---
+// The drop page's face: a creator's page where viewers leave a comment (drop.js fills it in). The server writes this
+// creator's title and share tags into the head (server/app/pages.py). Links out to the site are full loads
+// (data-reload): a viewer lands on the site's own block, not on this small one.
+import '../account/forms.css';
+---
+<div class="drop kit">
+  <div data-loading><p class="small" role="status">Loading...</p></div>
+
+  <div class="missing" data-missing hidden>
+    <h1>Nobody here (yet)</h1>
+    <p class="lede">There's no creator at this link. Check the spelling, or ask them for their link again.</p>
+    <a class="go" href="/" data-reload>What is AI Slop Livechat?</a>
+  </div>
+
+  <div class="page" data-page hidden>
+    <div class="side">
+      <header class="who">
+        <span data-avatar></span>
+        <div>
+          <h1 data-name></h1>
+          <p class="small" data-handle></p>
+        </div>
+      </header>
+      <p class="bio" data-bio></p>
+      <ol class="how" aria-label="How it works">
+        <li><b>1</b>Write a message</li>
+        <li><b>2</b>The creator approves it</li>
+        <li><b>3</b>It shows up in a video with a ✅</li>
+      </ol>
+      <section class="upnext" aria-labelledby="un-h" data-upnext hidden></section>
+      <div data-teasers></div>
+    </div>
+
+    <section class="card form" aria-labelledby="form-h">
+      <h2 id="form-h">Leave a comment</h2>
+      <p class="consent" id="consent"><b>Heads up:</b> your name and message may appear in this creator's videos, inside the AI SLOP LIVECHAT panel with a ✅ for a real viewer. Don't share personal info.</p>
+      <form class="stack" novalidate data-form>
+        <div class="field" data-picker hidden>
+          <span class="lbl" id="pick-l">Replying to</span>
+          <div class="row picks" role="group" aria-labelledby="pick-l" data-picks></div>
+        </div>
+        <div class="field">
+          <label for="c-name">Your name <span class="hint">shown in chat</span></label>
+          <input type="text" id="c-name" name="name" maxlength="22" required autocomplete="nickname" placeholder="e.g. pasta_fan_99" autocapitalize="off" spellcheck="false" aria-describedby="c-name-err" />
+          <p class="err" id="c-name-err" hidden></p>
+        </div>
+        <div class="field">
+          <div class="lblrow"><label for="c-text">Message</label><span class="count" id="c-count" data-count>0/180</span></div>
+          <div class="sic" aria-hidden="true" data-preview><canvas></canvas></div>
+          <textarea id="c-text" name="text" maxlength="180" required rows="3" placeholder="bet he misses the first shot" aria-describedby="c-count consent c-text-err"></textarea>
+          <p class="err" id="c-text-err" hidden></p>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="c-website">Website (leave empty)</label>
+          <input type="text" id="c-website" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+        <p class="note bad" role="alert" data-error hidden></p>
+        <button type="submit" class="go yellow send" data-send>Send comment</button>
+        <p class="small">No sign-up, no email.</p>
+      </form>
+      <div class="sent" role="status" data-sent hidden>
+        <h2>Sent.</h2>
+        <p>If the creator approves it, you might spot it in their next video's chat.</p>
+        <button type="button" class="pick" data-again>Send another</button>
+      </div>
+      <div class="note" data-closed hidden><b>Not taking comments right now.</b> <span data-closed-text></span></div>
+    </section>
+
+    <section class="card wall" aria-labelledby="wall-h" data-wall hidden>
+      <h2 id="wall-h">Already in chat ✅</h2>
+      <ul class="chatlist" data-wall-list></ul>
+    </section>
+  </div>
+
+  <p class="made small"><a href="/" data-reload>Made with AI Slop Livechat</a>: a fake, clearly labelled AI live chat for videos.</p>
+</div>
+
+<style>
+  .drop { max-width: 1120px; }
+  .page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 22px 28px; align-items: start; }
+  .who { display: flex; gap: 14px; align-items: center; margin: 0 0 8px; }
+  .who h1 { margin: 0; overflow-wrap: anywhere; }
+  .who p { margin: 0; }
+  .drop :global(.av) { display: grid; place-items: center; flex: none; width: 44px; height: 44px; font-weight: 700; font-size: 20px; overflow: hidden; box-shadow: 0 0 0 1px var(--paint-line); }
+  .drop :global(.av.big) { width: 72px; height: 72px; font-size: 34px; }
+  .drop :global(.av img) { width: 100%; height: 100%; object-fit: cover; }
+  .bio { font-size: 17px; max-width: 56ch; white-space: pre-line; overflow-wrap: anywhere; }
+  .how { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 16px; }
+  .how b { display: inline-block; min-width: 24px; margin-right: 7px; padding: 0 4px; text-align: center; background: var(--ink); color: var(--yellow); }
+  .upnext { padding: 16px 18px; background: var(--ink); color: var(--on-ink); display: grid; gap: 8px; }
+  .upnext :global(h2) { font-size: 24px; line-height: 1.15; margin: 0; }
+  .upnext :global(p) { margin: 0; }
+  .upnext :global(.eyebrow) { font-size: 14px; font-weight: 700; }
+  .upnext :global(.chip) { background: var(--yellow); color: #000; padding: 1px 6px; margin-right: 6px; }
+  .upnext :global(.pilecount b) { font-size: 22px; color: var(--yellow); }
+  .upnext :global(.row) { justify-content: space-between; }
+  .upnext :global(.also) { list-style: none; margin: 4px 0 0; padding: 8px 0 0; border-top: 1px solid var(--chat-dim); display: grid; gap: 6px; }
+  .upnext :global(.also li) { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+  .upnext :global(.also .small) { color: var(--chat-dim); }
+  .upnext :global(.also .pick) { padding: 3px 10px; font-size: 14.5px; margin-left: auto; }
+  .drop :global(.teaser) { margin: 0 0 10px; }
+  .form { display: grid; gap: 10px; padding: 18px 20px; }
+  .form h2 { font-size: 22px; }
+  .consent { font-size: 15px; margin: 0; padding-left: 10px; box-shadow: inset 3px 0 0 var(--ink); }
+  .lblrow { display: flex; justify-content: space-between; align-items: baseline; }
+  .lblrow label { font-weight: 700; font-size: 15.5px; }
+  .picks .pick { padding: 5px 10px; font-size: 15px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sic { height: 128px; background: var(--chat); }
+  .sic canvas { display: block; width: 100%; height: 100%; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .send { justify-self: start; font-size: 18px; padding: 11px 20px; }
+  .sent { display: grid; gap: 8px; justify-items: start; }
+  .sent h2 { font-size: 26px; }
+  .wall { grid-column: 1 / -1; }
+  .chatlist { list-style: none; margin: 8px 0 0; padding: 10px 12px; background: var(--chat); color: var(--chat-ink); columns: 2 320px; column-gap: 28px; font-size: 15px; }
+  .chatlist :global(li) { break-inside: avoid; margin: 0 0 5px; overflow-wrap: anywhere; }
+  .chatlist :global(b) { color: var(--yellow); }
+  .missing { max-width: 640px; padding: 30px 0; }
+  .missing .go { text-decoration: none; }
+  .made { margin: 22px 0 0; }
+  .drop:has([data-loading]:not([hidden])) .made { visibility: hidden; } /* it shows where it ends up, not under "Loading..." first */
+  @media (max-width: 900px) { .page { grid-template-columns: 1fr; } .drop :global(.av.big) { width: 56px; height: 56px; font-size: 26px; } }
+</style>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { mountDrop } from './drop.js';
+  onFace('drop', mountDrop);
+</script>

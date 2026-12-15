@@ -1,0 +1,69 @@
+---
+// Make's dialogs: a yes or no question, the keyboard shortcuts, "Make your own crowd", and Easy setup (the
+// first-time questions: src/tool/setup/setup.js fills each screen).
+const KEYS = [
+  ['Playing', [['Space or K', 'play or pause'], ['J and L', '5 seconds back or on'], ['1 to 5', 'go to that step']]],
+  ['Fixing lines (step 4)', [['E', 'go to step 4'], ['N', 'a new line at the playhead'], ['Up and Down', 'the line before or after'], ['Enter', 'edit the line'],
+    ['P', 'pin or unpin it'], ['Delete', 'delete it'], ['[ and ]', 'half a second earlier or later'], ['Ctrl+S', 'save the edits'], ['Ctrl+Z, Ctrl+Shift+Z or Ctrl+Y', 'undo, redo']]],
+  ['Anywhere', [['?', 'this list'], ['Esc', 'close a box, end Show me around']]],
+] as const;
+---
+<dialog class="mk-dlg" data-confirm aria-labelledby="mk-cf-h">
+  <form method="dialog">
+    <h2 id="mk-cf-h"></h2>
+    <p></p>
+    <p class="mk-row"><button class="go" value="yes"></button> <button class="mk-btn" value="no">No, keep it</button></p>
+  </form>
+</dialog>
+
+<dialog class="mk-dlg" data-shortcuts aria-labelledby="mk-sc-h">
+  <form method="dialog">
+    <h2 id="mk-sc-h">Shortcuts</h2>
+    {KEYS.map(([group, rows]) => (
+      <section>
+        <h3>{group}</h3>
+        <dl class="mk-keylist">{rows.map(([k, what]) => <><dt><kbd>{k}</kbd></dt><dd>{what}</dd></>)}</dl>
+      </section>
+    ))}
+    <p><button class="go" value="close">Close</button></p>
+  </form>
+</dialog>
+
+<dialog class="mk-dlg" data-crowd-dialog aria-labelledby="mk-cd-h">
+  <form>
+    <h2 id="mk-cd-h">Make your own crowd</h2>
+    <p class="mk-field"><label for="mk-cd-name">Name</label><input id="mk-cd-name" name="name" required maxlength="40" /></p>
+    <p class="mk-field"><label for="mk-cd-label">Small text under the label</label><input id="mk-cd-label" name="label" required maxlength="40" placeholder="ferris wheel fans" /></p>
+    <p class="mk-row">
+      <span class="mk-field"><label for="mk-cd-base">Starts from</label><select id="mk-cd-base" name="base"></select></span>
+      <span class="mk-field"><label for="mk-cd-accent">Colour</label><input type="color" id="mk-cd-accent" name="accent" /></span>
+    </p>
+    <p class="mk-field"><label for="mk-cd-voice">How it talks</label><textarea id="mk-cd-voice" name="voice" required minlength="10" maxlength="800" rows="3" placeholder="Tired dads who have seen every ferris wheel. Dry, kind, short."></textarea></p>
+    <p class="mk-field"><label for="mk-cd-rules">Rules, one a line (up to 8)</label><textarea id="mk-cd-rules" name="rules" rows="3" maxlength="1200"></textarea></p>
+    <p class="mk-field"><label for="mk-cd-filler">Filler lines, with commas</label><input id="mk-cd-filler" name="filler" maxlength="600" placeholder="lol, W, o7" /></p>
+    <p class="mk-errline" data-cd-error role="alert" hidden></p>
+    <p class="mk-row">
+      <button type="submit" class="go yellow">Save it</button>
+      <button type="button" class="mk-btn" data-cd-cancel>Cancel</button>
+      <button type="button" class="mk-btn" data-cd-delete hidden>Delete</button>
+    </p>
+  </form>
+</dialog>
+
+<dialog class="mk-dlg mk-setup" data-setup aria-label="Easy setup">
+  <noscript><p>Easy setup needs JavaScript. Everything it does is also in <a href="/community/">Community</a> and the <a href="/help/#technical">technical setup</a>.</p></noscript>
+  <nav class="mk-st-rail" aria-label="Easy setup screens">
+    <p class="mk-st-n"><b>Easy setup</b> <span data-setup-n></span></p>
+    <ol data-setup-rail></ol>
+    <p class="small"><a href="/help/#technical">Technical setup</a></p>
+  </nav>
+  <div class="mk-st-main">
+    <div class="mk-st-body" data-setup-body></div>
+    <p class="mk-st-nav">
+      <button type="button" class="mk-btn" data-setup-back>Back</button>
+      <button type="button" class="mk-btn" data-setup-skip>Skip for now</button>
+      <button type="button" class="go yellow" data-setup-next>Continue</button>
+    </p>
+  </div>
+  <form method="dialog" class="mk-st-x"><button class="mk-x" aria-label="Close Easy setup">×</button></form>
+</dialog>

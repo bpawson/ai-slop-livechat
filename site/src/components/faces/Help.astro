@@ -1,0 +1,133 @@
+---
+// Help, on the bottom face: v1's Help center and its Technical setup page merged (src/content/help.json), with one
+// search over both. Every answer is a disclosure with its own address (/help/#id); the technical sections follow.
+// The words: src/content/help/NN-<group>.json and help/technical/NN-<section>.json, in file-name order. Bodies are
+// HTML (our own words); plan facts are the new ones (Free 10 minutes once, then minute packs).
+import Flow from './Flow.astro';
+import { fill } from './offer.js';
+
+type Group = { id: string; title: string; articles: { id: string; q: string; html: string; show?: string }[] };
+type Tech = { id: string; title: string; html: string };
+const inOrder = <T,>(files: Record<string, { default: T }>) => Object.keys(files).sort().map((k) => files[k].default);
+const groups = inOrder(import.meta.glob<{ default: Group }>('../../content/help/*.json', { eager: true }));
+const technical = inOrder(import.meta.glob<{ default: Tech }>('../../content/help/technical/*.json', { eager: true }));
+// a technical section's own subheads sit one level under its heading
+// and its long code examples can be scrolled sideways from the keyboard
+const deeper = (h: string) => h.replace(/<(\/?)h3/g, '<$1h4');
+const keys = (h: string) => fill(h.replace(/<pre>/g, '<pre tabindex="0">'));
+// "Show me in Make": Make opens the control's step and lights it (/make/#spot-<id>, the ids in src/tool/spots.js);
+// "tour" is Make's whole walk
+const showMe = (spot: string) => (spot === 'tour' ? '/make/?tour=1' : `/make/#spot-${spot}`);
+const count = groups.reduce((n, g) => n + g.articles.length, 0);
+---
+<div class="help" data-help>
+  <h1>Help</h1>
+  <form class="search" role="search" action="/help/" data-search>
+    <label for="help-q">Search help</label>
+    <input id="help-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="green screen, minutes, Discord..." />
+    <button type="submit" class="go">Search</button>
+    <ol class="results" data-results hidden aria-label="Best matches"></ol>
+    <p class="count small" role="status" data-count>{count} answers and {technical.length} technical sections.</p>
+  </form>
+
+  <nav class="topics" aria-label="Help topics">
+    <ul>
+      {groups.filter((g) => g.id !== 'contact').map((g) => <li><a href={`#${g.id}`}>{g.title}</a></li>)}
+      <li><a href="#technical">Technical setup</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="groups">
+    {groups.map((g) => (
+      <section class="group" id={g.id} aria-labelledby={`${g.id}-h`} data-group>
+        <h2 id={`${g.id}-h`}>{g.title}</h2>
+        {g.articles.map((a) => (
+          <details class="art" id={a.id} open={a.id === 'contact-us' ? true : undefined} data-art>
+            <summary>{a.q}</summary>
+            <div class="body" set:html={keys(a.html)} />
+            {a.show && <p class="show"><a class="go" href={showMe(a.show)}>Show me in Make</a></p>}
+          </details>
+        ))}
+      </section>
+    ))}
+  </div>
+
+  <section class="tech" id="technical" aria-labelledby="technical-h" data-group>
+    <h2 id="technical-h">Technical setup</h2>
+    <p>The reference behind the answers above: what each part asks for, its limits, its formats.</p>
+    <nav aria-label="Technical setup">
+      <ul class="toc">{technical.map((t) => <li><a href={`#${t.id}`}>{t.title}</a></li>)}</ul>
+    </nav>
+    {technical.map((t) => {
+      const [before, after] = keys(deeper(t.html)).split('<!--flow-->');
+      return (
+        <section class="sec" id={t.id} aria-labelledby={`${t.id}-h`} data-art>
+          <h3 id={`${t.id}-h`}>{t.title}</h3>
+          <div class="body" set:html={before} />
+          {after !== undefined && <Flow />}
+          {after && <div class="body" set:html={after} />}
+        </section>
+      );
+    })}
+  </section>
+
+  <p class="none" hidden data-none>Try fewer words, or <a href="#contact">ask a human</a>.</p>
+</div>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { wire } from './help.js';
+  onFace('help', wire);
+</script>
+
+<style>
+  .search { display: grid; grid-template-columns: auto minmax(0, 420px) auto; justify-content: start; gap: 6px 10px; align-items: center; margin: 4px 0 12px; }
+  .search label { font-weight: 700; }
+  .search input { padding: 8px 10px; font-size: 16px; border: 1px solid var(--btn-line); border-bottom-width: 3px; background: var(--btn-hover); min-width: 0; }
+  .search .count { grid-column: 1 / -1; margin: 0; }
+  .results { grid-column: 1 / -1; order: 2; margin: 2px 0 0; padding: 6px 10px 6px 30px; background: var(--card); border: 1px solid var(--card-line); font-size: 15.5px; max-width: 720px; }
+  .results li { margin: 2px 0; }
+  .results a { display: inline-block; padding: 2px 0; }
+  .topics ul { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .topics a { display: inline-block; text-decoration: none; font-weight: 700; font-size: 15px; padding: 4px 10px; background: var(--btn); border: 1px solid var(--btn-line); }
+  .topics a:hover { background: var(--btn-hover); }
+
+  .groups { columns: 2 420px; column-gap: 34px; }
+  .group { break-inside: avoid-column; margin: 0 0 18px; scroll-margin-top: 10px; }
+  h2 { font-size: 19px; border-bottom: 3px solid var(--ink); padding-bottom: 3px; margin-bottom: 4px; }
+  .art { border-bottom: 1px solid var(--rule); scroll-margin-top: 10px; }
+  .art summary { cursor: pointer; font-weight: 700; padding: 7px 0; font-size: 16.5px; }
+  .art summary:hover { text-decoration: underline; }
+  .art[open] summary { padding-bottom: 4px; }
+  .art:target summary, .sec:target h3 { box-shadow: inset 4px 0 0 var(--yellow); padding-left: 10px; }
+  .body { font-size: 16px; padding: 0 0 8px; }
+  .show { margin: -2px 0 10px; }
+  .show .go { font-size: 14.5px; padding: 6px 12px; }
+  .body :global(p), .body :global(ul), .body :global(ol) { margin: 0 0 8px; }
+  .body :global(ul), .body :global(ol) { padding-left: 22px; }
+  .body :global(li) { margin: 0 0 4px; }
+  .body :global(code) { background: var(--code); padding: 0 3px; }
+  .body :global(pre) { margin: 0 0 8px; }
+  .body :global(.scroll) { margin: 0 0 10px; }
+  .body :global(table) { font-size: 14.5px; }
+  .body :global(h4) { font-size: 16.5px; margin: 14px 0 4px; }
+  .body :global(.art-foot) { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: 14.5px; color: var(--ink-2); padding-top: 4px; }
+  .body :global(.art-foot button) { min-height: 28px; font-size: 14px; font-weight: 700; padding: 2px 9px; cursor: pointer; background: var(--btn); border: 1px solid var(--btn-line); color: var(--ink); }
+  .body :global(.art-foot button:hover) { background: var(--btn-hover); }
+
+  .tech { margin-top: 10px; scroll-margin-top: 10px; }
+  .tech > p { max-width: 78ch; }
+  .toc { list-style: none; margin: 0 0 14px; padding: 0; columns: 3 220px; column-gap: 24px; font-size: 15.5px; }
+  .toc li { margin: 0; }
+  .toc a { display: inline-block; padding: 3px 0; }
+  .sec { border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 14px; max-width: 980px; scroll-margin-top: 10px; }
+  .sec h3 { font-size: 19px; margin-bottom: 6px; }
+  .none { font-weight: 700; }
+  [hidden] { display: none; }
+
+  @media (max-width: 760px) {
+    .search { grid-template-columns: minmax(0, 1fr) auto; }
+    .search label { grid-column: 1 / -1; }
+  }
+</style>

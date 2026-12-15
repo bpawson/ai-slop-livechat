@@ -1,0 +1,5099 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "wholesome",
+ "label": "Wholesome",
+ "duration": 300.606009,
+ "seed": 1998530282,
+ "accent": "#6fe3a3",
+ "settings": {
+  "style": "wholesome",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "huge",
+  "regulars": 0.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.5,
+  "wordiness": 0.25,
+  "helpfulness": 0.45,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "An NPC-commandeered high-ground coach strategy turns into perfectly timed shield-crack chaos—right up until ferris-wheel regret.",
+  "nicknames": [
+   "Shotgun Sneaker",
+   "High-Ground Hero",
+   "Stephanie’s Runner"
+  ],
+  "bits": [
+   {
+    "bit": "Stephanie Scheduler",
+    "start": 10,
+    "callbacks": [
+     22,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "chant: “Found someone, STEPHANIE!”"
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "spam “Engage decisively!” when shots miss"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "count shield pops: “400, then what?”"
+     }
+    ]
+   },
+   {
+    "bit": "Do Not Stop Doctrine",
+    "start": 46,
+    "callbacks": [
+     53,
+     70
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "type “KEEP GOING” like a drill sergeant"
+     },
+     {
+      "m": 53,
+      "t": 214.0,
+      "do": "nudge: “No hesitation—right now!”"
+     },
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "instantly caption ferris wheel with “wasting time confirmed”"
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel Regret Meter",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "set counter: “Regret points begin!”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "announce: “get off, stay grounded, victory arc late!”"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "the DOUBLE ELIMINATED"
+   },
+   {
+    "m": 15,
+    "t": 62.0,
+    "tag": "We control this zone"
+   },
+   {
+    "m": 25,
+    "t": 102.0,
+    "tag": "boss ahead: should we?"
+   },
+   {
+    "m": 46,
+    "t": 186.0,
+    "tag": "do not stop mantra"
+   },
+   {
+    "m": 57,
+    "t": 230.0,
+    "tag": "exact 90° rotate"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel regret"
+   }
+  ],
+  "copypasta": {
+   "m": 71,
+   "t": 286.0,
+   "text": "“Is that good?” No. Don’t ask. Don’t ride. Get grounded like your life depends on it. ferris wheel time-waste arc activated.",
+   "mutations": [
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“Is that good?” No—only nine left and we’re still queueing regret. Grounded victory path: NOW."
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 42,
+    "t": 170.0,
+    "ask": "Will you punish that crouch enemy next? Odds: 1–100?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   },
+   {
+    "m": 69,
+    "t": 278.0,
+    "ask": "Do you slide down now—or hold high ground longer?",
+    "resolve": 70,
+    "resolve_t": 282.0,
+    "outcome": "They slide down; immediately ferris wheel time."
+   }
+  ],
+  "cast": [
+   {
+    "user": "cheery.sprout",
+    "stance": "believer",
+    "catchphrase": "We control zone!",
+    "pal": "snugCloud",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "snugCloud",
+    "stance": "backseater",
+    "catchphrase": "Hugs after every L",
+    "pal": "warm.pup",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "warm.pup",
+    "stance": "lore keeper",
+    "catchphrase": "Coach energy!",
+    "pal": "cheery_friend",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 46,
+     "t": 186.0,
+     "text": "Chat, this rotation ends with NO ONE left.",
+     "resolve": 70,
+     "resolve_t": 282.0,
+     "right": false
+    },
+    "turn": null
+   }
+  ],
+  "presence": {
+   "warm.pup": [
+    150.35,
+    null
+   ],
+   "snugCloud": [
+    0.0,
+    242.51
+   ],
+   "kit_hd": [
+    66.57,
+    null
+   ],
+   "Luca_2011": [
+    118.28,
+    null
+   ],
+   "alexofficial2009": [
+    92.18,
+    null
+   ],
+   "ninayt2015": [
+    126.25,
+    null
+   ],
+   "realCole": [
+    148.47,
+    null
+   ],
+   "Ivy_420": [
+    11.36,
+    null
+   ],
+   "lily67": [
+    69.83,
+    null
+   ],
+   "maya_plays": [
+    109.69,
+    null
+   ],
+   "ari2015": [
+    54.69,
+    null
+   ],
+   "theo_x": [
+    152.99,
+    null
+   ],
+   "alextv1337": [
+    144.42,
+    null
+   ],
+   "theo69420": [
+    104.46,
+    null
+   ],
+   "sam69420": [
+    168.88,
+    null
+   ],
+   "benyt93": [
+    58.36,
+    null
+   ],
+   "realLily": [
+    105.62,
+    null
+   ],
+   "omar.tv": [
+    162.86,
+    null
+   ],
+   "remy.x": [
+    176.2,
+    null
+   ],
+   "sky.tv": [
+    179.87,
+    null
+   ],
+   "snug.pancake": [
+    21.02,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "warm.pup"
+  ],
+  "exits": [
+   "snugCloud"
+  ],
+  "quirks": {
+   "cheery.sprout": "lower",
+   "snugCloud": "sig:😆|wordy",
+   "warm.pup": "sig:🥹",
+   "cheery_friend": "lower|noemoji",
+   "softCloud": "sig:🥰",
+   "snugDaisy": "sig:🥳",
+   "comfy.pancake": "sig:😆",
+   "GentleBee": "lower|wordy",
+   "ComfyStar": "lower|noemoji",
+   "cozy.pup": "lower",
+   "gentle.otter": "nopunct",
+   "LovelyBun": "sig:😆",
+   "lovelyBear": "nopunct|noemoji",
+   "soft_pal": "sig:🙏|terse",
+   "sunnybun2009": "lower|noemoji",
+   "cozyBee": "lower|noemoji|terse",
+   "little_daisy": "sig:💖",
+   "littlemuffin67": "nopunct|terse",
+   "WarmOtter": "sig:🫂|wordy",
+   "kindstar6681": "lower|noemoji|wordy",
+   "bright.sprout": "lower|noemoji",
+   "little_cloud": "sig:🙏|terse",
+   "SweetPal": "nopunct|noemoji|terse",
+   "snugpup2012": "sig:🙏",
+   "comfy.bee": "lower|terse",
+   "warm.sprout": "sig:🥰|terse",
+   "cheerypal2015": "sig:🌸",
+   "sky.tv": "nopunct|noemoji|terse",
+   "theo69420": "sig:🙏|terse",
+   "maya_plays": "sig:🥰|wordy",
+   "kit_hd": "sig:😆"
+  }
+ },
+ "crowd": [
+  {
+   "name": "realLily",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "sends hugs after losses",
+   "weight": 0.2746
+  },
+  {
+   "name": "SunnyTeacup",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.288
+  },
+  {
+   "name": "gentle.otter",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "celebrates tiny wins",
+   "weight": 0.4452
+  },
+  {
+   "name": "kindstar6681",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "sends hugs after losses",
+   "weight": 0.3421
+  },
+  {
+   "name": "theo_x",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.2653
+  },
+  {
+   "name": "lily67",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "encouraging cheerleader",
+   "weight": 0.2602
+  },
+  {
+   "name": "softCloud",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.5809
+  },
+  {
+   "name": "sweetMuffin",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "says hi to every chatter",
+   "weight": 0.3374
+  },
+  {
+   "name": "snugDaisy",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "gentle helpful tips",
+   "weight": 0.5462
+  },
+  {
+   "name": "LovelyBun",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.4323
+  },
+  {
+   "name": "sunnybun2009",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "shares small life updates",
+   "weight": 0.4009
+  },
+  {
+   "name": "sunnypancake1555",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "encouraging cheerleader",
+   "weight": 0.3578
+  },
+  {
+   "name": "bright_teacup",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.3287
+  },
+  {
+   "name": "cozyBee",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.3923
+  },
+  {
+   "name": "sweet_teacup",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "celebrates tiny wins",
+   "weight": 0.3522
+  },
+  {
+   "name": "comfy.pancake",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.5186
+  },
+  {
+   "name": "sam69420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "shares small life updates",
+   "weight": 0.2707
+  },
+  {
+   "name": "littlemuffin67",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.377
+  },
+  {
+   "name": "SweetPal",
+   "role": "member",
+   "avatar": "#9c27b0",
+   "persona": "encouraging cheerleader",
+   "weight": 0.3104
+  },
+  {
+   "name": "alextv1337",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "gentle helpful tips",
+   "weight": 0.2671
+  },
+  {
+   "name": "kind.friend",
+   "role": "member",
+   "avatar": "#ff9800",
+   "persona": "compliments the outfit",
+   "weight": 0.3702
+  },
+  {
+   "name": "Ivy_420",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "celebrates tiny wins",
+   "weight": 0.2586
+  },
+  {
+   "name": "kindDaisy",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "shares small life updates",
+   "weight": 0.2957
+  },
+  {
+   "name": "warm.pup",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "says hi to every chatter",
+   "weight": 0.4387,
+   "regular": true
+  },
+  {
+   "name": "remy.x",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "celebrates tiny wins",
+   "weight": 0.2788
+  },
+  {
+   "name": "soft_pal",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "says hi to every chatter",
+   "weight": 0.4104
+  },
+  {
+   "name": "cozy.pup",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "encouraging cheerleader",
+   "weight": 0.4597
+  },
+  {
+   "name": "gentle.muffin",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.3041
+  },
+  {
+   "name": "realCole",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.2569
+  },
+  {
+   "name": "lovelyBear",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "sends hugs after losses",
+   "weight": 0.4208
+  },
+  {
+   "name": "benyt93",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "says hi to every chatter",
+   "weight": 0.2727
+  },
+  {
+   "name": "bright.sprout",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "gentle helpful tips",
+   "weight": 0.3249
+  },
+  {
+   "name": "lovely_friend",
+   "role": "member",
+   "avatar": "#009688",
+   "persona": "compliments the outfit",
+   "weight": 0.2855
+  },
+  {
+   "name": "littlepancake420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.3138
+  },
+  {
+   "name": "comfycloud2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.2929
+  },
+  {
+   "name": "ComfyStar",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.4764
+  },
+  {
+   "name": "happybear80",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.347
+  },
+  {
+   "name": "kit_hd",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.2511
+  },
+  {
+   "name": "GentleBee",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "compliments the outfit",
+   "weight": 0.4957
+  },
+  {
+   "name": "comfy.bee",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "sends hugs after losses",
+   "weight": 0.3012
+  },
+  {
+   "name": "warm.sprout",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "says hi to every chatter",
+   "weight": 0.2983
+  },
+  {
+   "name": "snugpup2012",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "celebrates tiny wins",
+   "weight": 0.3072
+  },
+  {
+   "name": "theo69420",
+   "role": "member",
+   "avatar": "#ff5722",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.2689
+  },
+  {
+   "name": "snug.pancake",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.2832
+  },
+  {
+   "name": "happyPal",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "shares small life updates",
+   "weight": 0.3331
+  },
+  {
+   "name": "cheery.sprout",
+   "role": "mod",
+   "avatar": "#03a9f4",
+   "persona": "mod spreading good vibes",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "Luca_2011",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "shares small life updates",
+   "weight": 0.2526
+  },
+  {
+   "name": "ari2015",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "compliments the outfit",
+   "weight": 0.2634
+  },
+  {
+   "name": "maya_plays",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.2618
+  },
+  {
+   "name": "cheery_friend",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "shares small life updates",
+   "weight": 0.6264
+  },
+  {
+   "name": "little_cloud",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.3209
+  },
+  {
+   "name": "sky.tv",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "encouraging cheerleader",
+   "weight": 0.2811
+  },
+  {
+   "name": "WarmOtter",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.3638
+  },
+  {
+   "name": "snugCloud",
+   "role": "member",
+   "avatar": "#673ab7",
+   "persona": "sends hugs after losses",
+   "weight": 0.5946,
+   "regular": true
+  },
+  {
+   "name": "omar.tv",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.2768
+  },
+  {
+   "name": "ninayt2015",
+   "role": "member",
+   "avatar": "#3f51b5",
+   "persona": "sends hugs after losses",
+   "weight": 0.2555
+  },
+  {
+   "name": "softdaisy2012",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "compliments the outfit",
+   "weight": 0.3173
+  },
+  {
+   "name": "cheerypal2015",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "gentle helpful tips",
+   "weight": 0.2905
+  },
+  {
+   "name": "alexofficial2009",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "says hi to every chatter",
+   "weight": 0.2541
+  },
+  {
+   "name": "little_daisy",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "gentle helpful tips",
+   "weight": 0.3843
+  },
+  {
+   "name": "kai2015",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "liam_2k",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Mason_7419",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cozyCloud",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sunnySprout",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sky.2k",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xAlexx",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "brightbee4416",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "CozyBun",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "softotter69420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "warm.friend",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happy.cloud",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsOmar",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happymuffin67",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsLiam",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xOmarx",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentlepal69420",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jadex69420",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sweetBun",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cozy_star",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowan_fn",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sunny.cloud",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xZoex",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realJade",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "comfy.teacup",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "maya_yt",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "softpancake1337",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ava.lol",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cheerycloud53",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xNovax",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsLeo",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "quinn.x",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "comfyMuffin",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "WarmPal",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "softsprout2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realNova",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lovely.pal",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "CheeryBear",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xMaxx",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsTheo",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LeoTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsLily",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "little.friend",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsJake",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sunnyStar",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SnugBun",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "softPup",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "snugTeacup",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "maya.2k",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "masonhd2009",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "soft.bear",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xEthanx",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cozy_bear",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lovely.teacup",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "comfypal2012",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentle.pup",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsAva",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leo3642",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "snugpal8145",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SoftFriend",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mason.yt",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LovelyStar",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mia1337",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kindBear",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cozyotter2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cheerydaisy67",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SnugBear",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsJade",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ben_2680",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xTessx",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ella_gaming",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "AlexTTV",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sweet_cloud",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SunnyPal",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sweet.pancake",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsAlex",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cheeryteacup2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Maya_67",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "warmbun69420",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "remy.official",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kind_pup",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "snug.otter",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cole.2k",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cheeryotter2011",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mia.2k",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "warm.star",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentle_friend",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sweetOtter",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ComfyBun",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xBenx",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "brightCloud",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ruby_420",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bright_bear",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lovelydaisy67",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kind.bun",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BenTTV",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sunnyFriend",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "CozySprout",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kind.teacup",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bright_star",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsAsh",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsNina",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "QuinnTTV",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cheery.muffin",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "snugbee2011",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kindOtter",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "littlepup1629",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ComfyFriend",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "warm.daisy",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SoftBee",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "finn67",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jakehd2011",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sunny_bear",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "warm_bear",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SunnyDaisy",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentle.cloud",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "MasonTTV",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "CozyMuffin",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happy.pup",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "snug_star",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "nova_zz",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "littlebear2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ari_zz",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "little_teacup",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sky2012",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realJules",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cheerystar39",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "JulesTTV",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsZoe",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xTheox",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xRowanx",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happyDaisy",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sunnyotter1337",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "omarx67",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happystar2015",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "zoe.irl",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kind.bee",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsRuby",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lily_vibes",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LovelyCloud",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happy.teacup",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rio.plays",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LittleBun",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SunnyBee",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentlebear89",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lovely_sprout",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kindMuffin",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realZoe",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ava_gaming",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jake_yt",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "warm_cloud",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "CheeryPancake",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "comfy.bear",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "brightpancake67",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kindSprout",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kit.official",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "comfyPup",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "snugsprout67",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happyPancake",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 2.404,
+   "user": "sunnypancake1555",
+   "text": "hi friend!",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 2.729,
+   "user": "gentle.muffin",
+   "text": "good to see everyone 💖",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 2.789,
+   "user": "littlemuffin67",
+   "text": "hi friend!",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 3.166,
+   "user": "soft_pal",
+   "text": "go go go 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 3.542,
+   "user": "cozyBee",
+   "text": "good to see everyone 💖",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 7.724,
+   "user": "kai2015",
+   "text": "so peaceful 🌸",
+   "kind": "filler"
+  },
+  {
+   "t": 8.724,
+   "user": "kai2015",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 8.784,
+   "user": "cheery.sprout",
+   "text": "okay!!",
+   "kind": "ai"
+  },
+  {
+   "t": 9.851,
+   "user": "little_daisy",
+   "text": "yes, do it! nobody runs fast enough 😊",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 12.114,
+   "user": "liam_2k",
+   "text": "believe 💪",
+   "kind": "filler"
+  },
+  {
+   "t": 12.487,
+   "user": "Mason_7419",
+   "text": "careful friend!",
+   "kind": "filler"
+  },
+  {
+   "t": 13.409,
+   "user": "cozyCloud",
+   "text": "love this stream",
+   "kind": "filler"
+  },
+  {
+   "t": 14.508,
+   "user": "sunnySprout",
+   "text": "hello friends",
+   "kind": "filler"
+  },
+  {
+   "t": 15.195,
+   "user": "little_cloud",
+   "text": "coach!! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 15.467,
+   "user": "littlepancake420",
+   "text": "coach energy!",
+   "kind": "ai"
+  },
+  {
+   "t": 16.308,
+   "user": "snugDaisy",
+   "text": "two targets! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 16.865,
+   "user": "SweetPal",
+   "text": "@little_cloud you're sweet",
+   "kind": "filler",
+   "reply_to": "little_cloud"
+  },
+  {
+   "t": 17.064,
+   "user": "liam_2k",
+   "text": "you did it!! 💖",
+   "kind": "filler"
+  },
+  {
+   "t": 17.135,
+   "user": "cheery_friend",
+   "text": "that hill is about to panic",
+   "kind": "ai"
+  },
+  {
+   "t": 17.391,
+   "user": "LovelyBun",
+   "text": "this aiming is sweet 🥹",
+   "kind": "ai"
+  },
+  {
+   "t": 17.926,
+   "user": "softPup",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 18.158,
+   "user": "SnugBun",
+   "text": "👏👏👏",
+   "kind": "spam"
+  },
+  {
+   "t": 18.324,
+   "user": "xMaxx",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 18.384,
+   "user": "snugpup2012",
+   "text": "clean!! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 18.567,
+   "user": "bright_teacup",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 18.627,
+   "user": "itsJake",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 18.687,
+   "user": "CheeryBear",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 18.747,
+   "user": "realNova",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 18.885,
+   "user": "sunnyStar",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 18.945,
+   "user": "cozyBee",
+   "text": "double!",
+   "kind": "ai"
+  },
+  {
+   "t": 19.005,
+   "user": "LeoTTV",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 19.067,
+   "user": "realJules",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.226,
+   "user": "little_teacup",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.286,
+   "user": "warm.sprout",
+   "text": "@snugDaisy you're sweet",
+   "kind": "filler",
+   "reply_to": "snugDaisy"
+  },
+  {
+   "t": 19.362,
+   "user": "Mason_7419",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 19.423,
+   "user": "bright.sprout",
+   "text": "do it like a movie, no hesitation",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 19.483,
+   "user": "sunnySprout",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 19.597,
+   "user": "sky.2k",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 19.657,
+   "user": "itsTheo",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 19.823,
+   "user": "little.friend",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 19.883,
+   "user": "lovely.pal",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 19.991,
+   "user": "itsLily",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 20.051,
+   "user": "cozyCloud",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 20.168,
+   "user": "cozy.pup",
+   "text": "sneaky shotgun arc starts now you got this 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 20.393,
+   "user": "snugCloud",
+   "text": "you already decided, shotgun courage time 💖",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 20.453,
+   "user": "sky2012",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 20.651,
+   "user": "comfy.pancake",
+   "text": "i love the sneaking! patience = cozy victory path to the hill 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 20.711,
+   "user": "little_cloud",
+   "text": "clip 0:16 please 💖",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 21.994,
+   "user": "softCloud",
+   "text": "power enhanced AND double eliminated 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 22.054,
+   "user": "LovelyBun",
+   "text": "the tree just witnessed greatness, sweet 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 22.114,
+   "user": "cheery_friend",
+   "text": "aim small, hit big—send them back to lobby",
+   "kind": "ai"
+  },
+  {
+   "t": 22.225,
+   "user": "cheerystar39",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.426,
+   "user": "bright.sprout",
+   "text": "comfy vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 22.708,
+   "user": "cheery.sprout",
+   "text": "let's keep it cozy, chat",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 22.855,
+   "user": "JulesTTV",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 23.061,
+   "user": "kind.friend",
+   "text": "satisfying!! i can practically hear the pellets 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 23.149,
+   "user": "SunnyTeacup",
+   "text": "pink truck cameo?? love the vibe 🌸",
+   "kind": "ai"
+  },
+  {
+   "t": 24.064,
+   "user": "softdaisy2012",
+   "text": "@cozyBee you're sweet",
+   "kind": "filler",
+   "reply_to": "cozyBee"
+  },
+  {
+   "t": 24.179,
+   "user": "SweetPal",
+   "text": "power",
+   "kind": "ai"
+  },
+  {
+   "t": 24.293,
+   "user": "littlemuffin67",
+   "text": "loot time",
+   "kind": "ai"
+  },
+  {
+   "t": 25.199,
+   "user": "cheery.sprout",
+   "text": "two enemies, one moment: capitalize! cozy chaos incoming 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 25.575,
+   "user": "little_daisy",
+   "text": "that shotgun had manners, then zeroed them 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 25.712,
+   "user": "cozy.pup",
+   "text": "loot looks juicy—don’t rush, you got this 🌸",
+   "kind": "ai"
+  },
+  {
+   "t": 26.712,
+   "user": "cozy.pup",
+   "text": "@cheery.sprout hehe yes",
+   "kind": "filler",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 26.772,
+   "user": "comfy.pancake",
+   "text": "0:16 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 27.217,
+   "user": "snugCloud",
+   "text": "@cheery.sprout exactly, that double was destiny 😆",
+   "kind": "ai",
+   "reply_to": "cheery.sprout",
+   "tag": "punchline"
+  },
+  {
+   "t": 29.249,
+   "user": "xAlexx",
+   "text": "proud of you",
+   "kind": "filler"
+  },
+  {
+   "t": 29.693,
+   "user": "lovely_friend",
+   "text": "@little_daisy so true 💖",
+   "kind": "filler",
+   "reply_to": "little_daisy"
+  },
+  {
+   "t": 29.994,
+   "user": "cheery.sprout",
+   "text": "we control zone!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 30.48,
+   "user": "happybear80",
+   "text": "level!!",
+   "kind": "ai"
+  },
+  {
+   "t": 31.864,
+   "user": "cheerypal2015",
+   "text": "search time",
+   "kind": "ai"
+  },
+  {
+   "t": 33.375,
+   "user": "Ivy_420",
+   "text": "@cheerypal2015 found loot luck incoming, bestie 😆",
+   "kind": "ai",
+   "reply_to": "cheerypal2015"
+  },
+  {
+   "t": 34.0,
+   "user": "comfy.bee",
+   "text": "what song is this? it's lovely",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 36.194,
+   "user": "little_daisy",
+   "text": "blue umbrella drip + chest = comfy power 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 37.896,
+   "user": "cheery_friend",
+   "text": "where next? follow the sparkly glow, i believe!",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 38.179,
+   "user": "softCloud",
+   "text": "town zoom 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 40.145,
+   "user": "sunnybun2009",
+   "text": "@comfy.bee maybe ask after the game!",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "comfy.bee"
+  },
+  {
+   "t": 40.359,
+   "user": "cozyBee",
+   "text": "stinger!",
+   "kind": "ai"
+  },
+  {
+   "t": 41.259,
+   "user": "brightbee4416",
+   "text": "hello from a new viewer 🌸",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 42.096,
+   "user": "GentleBee",
+   "text": "that green-roof town looks like loot heaven",
+   "kind": "ai"
+  },
+  {
+   "t": 42.453,
+   "user": "itsAva",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 42.924,
+   "user": "CozyBun",
+   "text": "you're doing great",
+   "kind": "filler"
+  },
+  {
+   "t": 42.986,
+   "user": "gentle.pup",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 43.441,
+   "user": "sunnypancake1555",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 43.501,
+   "user": "comfypal2012",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 43.617,
+   "user": "cozy_bear",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 44.091,
+   "user": "kindDaisy",
+   "text": "pick it up, brick building’s about to pop",
+   "kind": "ai"
+  },
+  {
+   "t": 44.268,
+   "user": "maya.2k",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 44.35,
+   "user": "snugCloud",
+   "text": "shield cracked!! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 44.511,
+   "user": "masonhd2009",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 44.653,
+   "user": "lovely.teacup",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 44.974,
+   "user": "soft.bear",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 45.034,
+   "user": "softotter69420",
+   "text": "💖",
+   "kind": "filler"
+  },
+  {
+   "t": 45.252,
+   "user": "itsJake",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 45.312,
+   "user": "gentle.otter",
+   "text": "amari canyon bridge energy youre locking it in",
+   "kind": "ai"
+  },
+  {
+   "t": 45.372,
+   "user": "xEthanx",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 45.538,
+   "user": "warm.friend",
+   "text": "you got this!!",
+   "kind": "filler"
+  },
+  {
+   "t": 45.598,
+   "user": "happy.cloud",
+   "text": "🥰",
+   "kind": "filler"
+  },
+  {
+   "t": 45.722,
+   "user": "snugTeacup",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 45.887,
+   "user": "comfy.bee",
+   "text": "proud of you 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 46.323,
+   "user": "snugDaisy",
+   "text": "theyre both gone, so grab fast then reset your angle for the next hill 🥳",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 46.564,
+   "user": "cheery.sprout",
+   "text": "found someone!",
+   "kind": "ai"
+  },
+  {
+   "t": 47.28,
+   "user": "LeoTTV",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 47.564,
+   "user": "cheery_friend",
+   "text": "174 shield damage is pure satisfaction",
+   "kind": "ai"
+  },
+  {
+   "t": 48.726,
+   "user": "little_cloud",
+   "text": "found someone, STEPHANIE! chant ittt 🙏",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 49.689,
+   "user": "warm.sprout",
+   "text": "@cheery.sprout STE PHA N IE 🥰",
+   "kind": "ai",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 49.817,
+   "user": "littlepancake420",
+   "text": "nicee",
+   "kind": "ai"
+  },
+  {
+   "t": 51.38,
+   "user": "brightbee4416",
+   "text": "YAY 🥳",
+   "kind": "filler"
+  },
+  {
+   "t": 52.036,
+   "user": "SweetPal",
+   "text": "youre on fire today",
+   "kind": "ai"
+  },
+  {
+   "t": 53.545,
+   "user": "cheerypal2015",
+   "text": "yes, that was cautious and clean",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 55.656,
+   "user": "cheery_friend",
+   "text": "launch pad",
+   "kind": "ai"
+  },
+  {
+   "t": 55.959,
+   "user": "warm.friend",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 56.427,
+   "user": "sweet_teacup",
+   "text": "that hit line = spooked but slaying",
+   "kind": "ai"
+  },
+  {
+   "t": 59.199,
+   "user": "snugCloud",
+   "text": "@littlepancake420 another chest, another win 😆",
+   "kind": "ai",
+   "reply_to": "littlepancake420"
+  },
+  {
+   "t": 59.875,
+   "user": "cozy.pup",
+   "text": "zipline!!",
+   "kind": "ai"
+  },
+  {
+   "t": 60.431,
+   "user": "itsOmar",
+   "text": "so proud!!",
+   "kind": "filler"
+  },
+  {
+   "t": 60.491,
+   "user": "sunnybun2009",
+   "text": "next storm phase timer: ok but breathe",
+   "kind": "ai"
+  },
+  {
+   "t": 60.662,
+   "user": "softCloud",
+   "text": "@cheery_friend zero build vibes, keep soaring 🥰",
+   "kind": "ai",
+   "reply_to": "cheery_friend"
+  },
+  {
+   "t": 60.73,
+   "user": "kindDaisy",
+   "text": "cliff + kill feed = spicy combo",
+   "kind": "ai"
+  },
+  {
+   "t": 63.064,
+   "user": "itsOmar",
+   "text": "amazing!!",
+   "kind": "filler"
+  },
+  {
+   "t": 63.429,
+   "user": "snugCloud",
+   "text": "Hugs after every L—no Ls today! 😆",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 64.326,
+   "user": "cheerypal2015",
+   "text": "hilltop pop",
+   "kind": "ai"
+  },
+  {
+   "t": 68.154,
+   "user": "gentle.otter",
+   "text": "rifle era",
+   "kind": "ai"
+  },
+  {
+   "t": 68.394,
+   "user": "soft_pal",
+   "text": "zone control 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 68.477,
+   "user": "GentleBee",
+   "text": "@snugCloud aww yes",
+   "kind": "filler",
+   "reply_to": "snugCloud"
+  },
+  {
+   "t": 72.652,
+   "user": "snugDaisy",
+   "text": "hunting rifle + heals = comfy fight setup 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 73.403,
+   "user": "comfy.pancake",
+   "text": "yes keep it",
+   "kind": "ai"
+  },
+  {
+   "t": 74.15,
+   "user": "little_cloud",
+   "text": "send shots first! 🙏",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 76.249,
+   "user": "soft_pal",
+   "text": "shields! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 77.692,
+   "user": "GentleBee",
+   "text": "do it—ammo + range is a hug, not a gamble",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 80.447,
+   "user": "kit_hd",
+   "text": "@GentleBee you're sweet",
+   "kind": "filler",
+   "reply_to": "GentleBee"
+  },
+  {
+   "t": 80.902,
+   "user": "cheery.sprout",
+   "text": "do it exactly like that—find movement, commit, and you’ll own amari canyon",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 81.953,
+   "user": "ComfyStar",
+   "text": "blue!",
+   "kind": "ai"
+  },
+  {
+   "t": 85.916,
+   "user": "kindstar6681",
+   "text": "@cheery_friend agreed!!",
+   "kind": "filler",
+   "reply_to": "cheery_friend"
+  },
+  {
+   "t": 86.151,
+   "user": "LovelyBun",
+   "text": "missed!",
+   "kind": "ai"
+  },
+  {
+   "t": 86.505,
+   "user": "softdaisy2012",
+   "text": "🌸",
+   "kind": "filler"
+  },
+  {
+   "t": 86.565,
+   "user": "happymuffin67",
+   "text": "drink some water!",
+   "kind": "filler"
+  },
+  {
+   "t": 87.565,
+   "user": "happymuffin67",
+   "text": "so cozy",
+   "kind": "filler"
+  },
+  {
+   "t": 88.997,
+   "user": "snugCloud",
+   "text": "aim steadier, but hugs if it whiffs 🫶",
+   "kind": "ai"
+  },
+  {
+   "t": 89.17,
+   "user": "Ben_2680",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 89.328,
+   "user": "kindBear",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 89.388,
+   "user": "cheerydaisy67",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 89.456,
+   "user": "itsJade",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 89.516,
+   "user": "SnugBear",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 89.576,
+   "user": "GentleBee",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 89.658,
+   "user": "snugpal8145",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 89.89,
+   "user": "cozyBee",
+   "text": "400 xp!",
+   "kind": "ai"
+  },
+  {
+   "t": 90.003,
+   "user": "LovelyStar",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 90.196,
+   "user": "mason.yt",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 90.256,
+   "user": "bright_teacup",
+   "text": "“I see someone” energy, gooo Shotgun Sneaker!",
+   "kind": "ai"
+  },
+  {
+   "t": 90.316,
+   "user": "mia1337",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 90.619,
+   "user": "SoftFriend",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 90.685,
+   "user": "GentleBee",
+   "text": "noooo",
+   "kind": "ai"
+  },
+  {
+   "t": 90.745,
+   "user": "snugDaisy",
+   "text": "angle up a bit, then re-peek decisive",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 90.805,
+   "user": "leo3642",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 90.865,
+   "user": "cozyotter2011",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 91.62,
+   "user": "benyt93",
+   "text": "quick reset, don’t panic-step on sand",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 91.83,
+   "user": "cheery.sprout",
+   "text": "@ComfyStar engage with confidence, it’s arid canyon!",
+   "kind": "ai",
+   "reply_to": "ComfyStar"
+  },
+  {
+   "t": 91.89,
+   "user": "xTheox",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.188,
+   "user": "kindBear",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.055,
+   "user": "AlexTTV",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 94.27,
+   "user": "cozy.pup",
+   "text": "12!",
+   "kind": "ai"
+  },
+  {
+   "t": 94.435,
+   "user": "sweet.pancake",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 94.495,
+   "user": "Ben_2680",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.716,
+   "user": "itsZoe",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.845,
+   "user": "SunnyPal",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 95.15,
+   "user": "snugpal8145",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 95.225,
+   "user": "mia1337",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 95.296,
+   "user": "sweet_cloud",
+   "text": "👏👏👏",
+   "kind": "spam"
+  },
+  {
+   "t": 95.37,
+   "user": "ella_gaming",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 95.735,
+   "user": "xTessx",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 95.795,
+   "user": "littlemuffin67",
+   "text": "@cozy.pup beam em",
+   "kind": "ai",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 95.855,
+   "user": "WarmOtter",
+   "text": "step it! 🫂",
+   "kind": "ai"
+  },
+  {
+   "t": 95.915,
+   "user": "itsAlex",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 96.494,
+   "user": "little_daisy",
+   "text": "1:28 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 96.704,
+   "user": "sunnybun2009",
+   "text": "@benyt93 agreed!!",
+   "kind": "filler",
+   "reply_to": "benyt93"
+  },
+  {
+   "t": 96.999,
+   "user": "cozyBee",
+   "text": "now keep it cozy",
+   "kind": "ai"
+  },
+  {
+   "t": 97.676,
+   "user": "cheeryteacup2011",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 97.943,
+   "user": "cheery.sprout",
+   "text": "gentle reminder to be kind 💖",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 98.003,
+   "user": "itsLiam",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 99.148,
+   "user": "xOmarx",
+   "text": "hi everyone 😊",
+   "kind": "filler"
+  },
+  {
+   "t": 99.4,
+   "user": "snugDaisy",
+   "text": "watch recoil, then peek again fast 🥳",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 99.663,
+   "user": "snugCloud",
+   "text": "Engage decisively! keep the pressure on! 😆",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 101.948,
+   "user": "ari2015",
+   "text": "i got them!",
+   "kind": "ai"
+  },
+  {
+   "t": 102.009,
+   "user": "cheerydaisy67",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 102.149,
+   "user": "cozy.pup",
+   "text": "yayyyy",
+   "kind": "ai"
+  },
+  {
+   "t": 102.453,
+   "user": "comfy.pancake",
+   "text": "@bright_teacup love this",
+   "kind": "filler",
+   "reply_to": "bright_teacup"
+  },
+  {
+   "t": 103.143,
+   "user": "bright.sprout",
+   "text": "boss time?",
+   "kind": "ai"
+  },
+  {
+   "t": 103.579,
+   "user": "kindstar6681",
+   "text": "0:16 was so good",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 103.639,
+   "user": "gentle.otter",
+   "text": "stack those taps damage is banking",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 104.382,
+   "user": "warm.sprout",
+   "text": "keep moving",
+   "kind": "ai"
+  },
+  {
+   "t": 106.563,
+   "user": "ComfyStar",
+   "text": "careful",
+   "kind": "ai"
+  },
+  {
+   "t": 107.181,
+   "user": "little_cloud",
+   "text": "then loot fast 🙏",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 109.717,
+   "user": "little_daisy",
+   "text": "that forward push is so confident",
+   "kind": "ai"
+  },
+  {
+   "t": 110.184,
+   "user": "littlemuffin67",
+   "text": "slow steps then the plan",
+   "kind": "ai"
+  },
+  {
+   "t": 112.581,
+   "user": "cozy.pup",
+   "text": "or scout first—storm’s circling, bestie",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 113.009,
+   "user": "cheery.sprout",
+   "text": "cautious is the move—check angles, then engage when you spot breathing room",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 114.344,
+   "user": "warmbun69420",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 114.519,
+   "user": "cheeryteacup2011",
+   "text": "👏👏👏",
+   "kind": "spam"
+  },
+  {
+   "t": 115.003,
+   "user": "kind_pup",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 115.116,
+   "user": "cole.2k",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 115.247,
+   "user": "leo3642",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 115.307,
+   "user": "SnugBear",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 115.367,
+   "user": "remy.official",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 115.797,
+   "user": "Maya_67",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 116.017,
+   "user": "cheery_friend",
+   "text": "crouch reload is stealthy magic",
+   "kind": "ai"
+  },
+  {
+   "t": 116.153,
+   "user": "snug.otter",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 116.242,
+   "user": "little_daisy",
+   "text": "close range—commit, don’t overthink",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 116.493,
+   "user": "cozy.pup",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 117.607,
+   "user": "GentleBee",
+   "text": "shoot!",
+   "kind": "ai"
+  },
+  {
+   "t": 117.781,
+   "user": "kindMuffin",
+   "text": "careful 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 118.047,
+   "user": "snug.otter",
+   "text": "you got this",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 118.948,
+   "user": "sweetMuffin",
+   "text": "@cheery_friend love this",
+   "kind": "filler",
+   "reply_to": "cheery_friend"
+  },
+  {
+   "t": 119.884,
+   "user": "remy.official",
+   "text": "maybe not?",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 119.999,
+   "user": "comfy.pancake",
+   "text": "please shoot them, bestie 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 120.069,
+   "user": "little_cloud",
+   "text": "@GentleBee black hooded!",
+   "kind": "ai",
+   "reply_to": "GentleBee"
+  },
+  {
+   "t": 121.783,
+   "user": "lovely_sprout",
+   "text": "i'd skip it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 122.723,
+   "user": "cheery.sprout",
+   "text": "finish!",
+   "kind": "ai"
+  },
+  {
+   "t": 123.148,
+   "user": "lily67",
+   "text": "hugs after L",
+   "kind": "ai"
+  },
+  {
+   "t": 123.563,
+   "user": "cozy.pup",
+   "text": "that ‘okay’ pause was so cute",
+   "kind": "ai"
+  },
+  {
+   "t": 124.499,
+   "user": "gentlepal69420",
+   "text": "🥰",
+   "kind": "filler"
+  },
+  {
+   "t": 124.832,
+   "user": "softCloud",
+   "text": "reload then beam—storm can’t catch you 🥰",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 125.618,
+   "user": "warm.sprout",
+   "text": "you have to go 🥰",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 126.525,
+   "user": "soft_pal",
+   "text": "75! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 127.255,
+   "user": "cheery_friend",
+   "text": "almost died, yet still vibing",
+   "kind": "ai"
+  },
+  {
+   "t": 128.472,
+   "user": "jadex69420",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 130.95,
+   "user": "gentle.otter",
+   "text": "aiming",
+   "kind": "ai"
+  },
+  {
+   "t": 132.432,
+   "user": "ari2015",
+   "text": "distant shot!",
+   "kind": "ai"
+  },
+  {
+   "t": 132.554,
+   "user": "sweetBun",
+   "text": "first time here, this chat is so nice",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 132.806,
+   "user": "snugCloud",
+   "text": "that almost-hit made my stomach do the tiniest flip, hugs after every L still counts 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 133.103,
+   "user": "ComfyBun",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.268,
+   "user": "softCloud",
+   "text": "you’ve got high ground vibes 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 133.39,
+   "user": "xBenx",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.45,
+   "user": "brightCloud",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.51,
+   "user": "sweetOtter",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.57,
+   "user": "cheeryotter2011",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.687,
+   "user": "jadex69420",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.747,
+   "user": "warmbun69420",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.9,
+   "user": "warm.star",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 133.96,
+   "user": "comfy.pancake",
+   "text": "400! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 134.141,
+   "user": "cole.2k",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 134.214,
+   "user": "Maya_67",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 135.071,
+   "user": "cheery.sprout",
+   "text": "tree cover, lock the head angle, you got this",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 135.331,
+   "user": "happystar2015",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 135.391,
+   "user": "sunnyotter1337",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 135.589,
+   "user": "zoe.irl",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 135.812,
+   "user": "gentle_friend",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 135.892,
+   "user": "Ruby_420",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 136.563,
+   "user": "omarx67",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.677,
+   "user": "ComfyStar",
+   "text": "shield popped",
+   "kind": "ai"
+  },
+  {
+   "t": 136.931,
+   "user": "happyDaisy",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.201,
+   "user": "CozySprout",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 137.557,
+   "user": "mia.2k",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 137.778,
+   "user": "kind.teacup",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 138.014,
+   "user": "gentle.otter",
+   "text": "clip 2:12 please 💖",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 138.101,
+   "user": "sunnypancake1555",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 138.242,
+   "user": "bright_bear",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 138.459,
+   "user": "kit_hd",
+   "text": "400, then what?",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 138.675,
+   "user": "snugCloud",
+   "text": "that target’s spooky, but so are you",
+   "kind": "ai"
+  },
+  {
+   "t": 139.014,
+   "user": "gentle.otter",
+   "text": "Comfy strategy tap reposition tap again 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 139.074,
+   "user": "Ruby_420",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 139.134,
+   "user": "sweetOtter",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 139.194,
+   "user": "xRowanx",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.262,
+   "user": "xBenx",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 139.392,
+   "user": "cheery.sprout",
+   "text": "then execute",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 139.517,
+   "user": "soft_pal",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 139.606,
+   "user": "sunnyFriend",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 139.666,
+   "user": "bright_star",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 139.726,
+   "user": "lovelydaisy67",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 139.786,
+   "user": "itsAsh",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 140.034,
+   "user": "gentlepal69420",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 140.261,
+   "user": "BenTTV",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 140.321,
+   "user": "kind.bun",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 140.647,
+   "user": "itsNina",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 140.787,
+   "user": "softCloud",
+   "text": "400 XP then high-ground pressure, right? 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 140.971,
+   "user": "sweetMuffin",
+   "text": "2:12 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 141.031,
+   "user": "cozy.pup",
+   "text": "@kit_hd stephanie scheduler: stop panicking, reload and re-peek!",
+   "kind": "ai",
+   "reply_to": "kit_hd",
+   "tag": "punchline"
+  },
+  {
+   "t": 141.091,
+   "user": "cheerypal2015",
+   "text": "elevation OP 🌸",
+   "kind": "ai"
+  },
+  {
+   "t": 141.203,
+   "user": "lovely_friend",
+   "text": "power elim!",
+   "kind": "ai"
+  },
+  {
+   "t": 144.03,
+   "user": "kind.friend",
+   "text": "assist secured",
+   "kind": "ai"
+  },
+  {
+   "t": 144.09,
+   "user": "kindstar6681",
+   "text": "power eliminated is the universe cheering for you",
+   "kind": "ai"
+  },
+  {
+   "t": 144.15,
+   "user": "cheery.sprout",
+   "text": "aim, breathe, then snap—rocks will cover your reload",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 144.21,
+   "user": "snug.pancake",
+   "text": "@softCloud agreed!!",
+   "kind": "filler",
+   "reply_to": "softCloud"
+  },
+  {
+   "t": 146.393,
+   "user": "kindDaisy",
+   "text": "+1200!!",
+   "kind": "ai"
+  },
+  {
+   "t": 146.517,
+   "user": "sunny_bear",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 146.584,
+   "user": "snugCloud",
+   "text": "you’re up there like a guardian, protect the angle! 😆",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 146.908,
+   "user": "snugbee2011",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 147.068,
+   "user": "warm_bear",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 147.13,
+   "user": "warm.daisy",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 147.222,
+   "user": "SunnyTeacup",
+   "text": "niceee",
+   "kind": "ai"
+  },
+  {
+   "t": 147.31,
+   "user": "cheery_friend",
+   "text": "nice, that chip meant teamwork damage!",
+   "kind": "ai"
+  },
+  {
+   "t": 147.923,
+   "user": "jakehd2011",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.064,
+   "user": "ComfyFriend",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.193,
+   "user": "QuinnTTV",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.253,
+   "user": "SoftBee",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.313,
+   "user": "littlepup1629",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.373,
+   "user": "kindOtter",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.433,
+   "user": "cheery.muffin",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.493,
+   "user": "Luca_2011",
+   "text": "@cheery.sprout hehe yes",
+   "kind": "filler",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 148.875,
+   "user": "finn67",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 148.935,
+   "user": "lovely_friend",
+   "text": "lovely crack",
+   "kind": "ai"
+  },
+  {
+   "t": 148.995,
+   "user": "ari2015",
+   "text": "you’re farming XP like it’s candy",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 149.362,
+   "user": "snugDaisy",
+   "text": "@SunnyTeacup love this",
+   "kind": "filler",
+   "reply_to": "SunnyTeacup"
+  },
+  {
+   "t": 149.914,
+   "user": "alexofficial2009",
+   "text": "run the reset: rotate left behind trees, line up the next shield crack",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 150.205,
+   "user": "maya_plays",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 150.65,
+   "user": "warm.pup",
+   "text": "hi all! what did i miss?",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 154.094,
+   "user": "cheery.sprout",
+   "text": "@warm.pup shield cracked, then board surf, free fall incoming sweet",
+   "kind": "ai",
+   "reply_to": "warm.pup",
+   "tag": "punchline"
+  },
+  {
+   "t": 154.68,
+   "user": "sunnypancake1555",
+   "text": "gliding down… good call, lovely control",
+   "kind": "ai"
+  },
+  {
+   "t": 155.178,
+   "user": "cheery_friend",
+   "text": "okay… that was clean, proud friend",
+   "kind": "ai"
+  },
+  {
+   "t": 155.524,
+   "user": "cozy.pup",
+   "text": "that “okay” was pure confidence ☺️",
+   "kind": "ai"
+  },
+  {
+   "t": 156.845,
+   "user": "brightCloud",
+   "text": "agreed 😊",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 157.609,
+   "user": "snugCloud",
+   "text": "@cheery_friend the shield popped like popcorn, sweet",
+   "kind": "ai",
+   "reply_to": "cheery_friend",
+   "tag": "punchline"
+  },
+  {
+   "t": 158.166,
+   "user": "soft_pal",
+   "text": "welcome warmpup 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 158.354,
+   "user": "ComfyStar",
+   "text": "@sunnypancake1555 teamwork vibes: go up, then down gently",
+   "kind": "ai",
+   "reply_to": "sunnypancake1555"
+  },
+  {
+   "t": 158.717,
+   "user": "cozy_star",
+   "text": "new here, hi everyone!",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 158.807,
+   "user": "SunnyBee",
+   "text": "this!",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 159.626,
+   "user": "warm.sprout",
+   "text": "aww yes",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 160.354,
+   "user": "gentlebear89",
+   "text": "so true 💖",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 161.955,
+   "user": "cozy.pup",
+   "text": "aim mode",
+   "kind": "ai"
+  },
+  {
+   "t": 162.774,
+   "user": "rowan_fn",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 162.92,
+   "user": "snugCloud",
+   "text": "1:02 zone control said hi, rocks obeyed 😆",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 163.869,
+   "user": "cheery.sprout",
+   "text": "we control zone energy, callback to 1:02 💖",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 166.268,
+   "user": "gentle.cloud",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 166.332,
+   "user": "little_daisy",
+   "text": "yay xp 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 166.409,
+   "user": "nova_zz",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 166.535,
+   "user": "soft_pal",
+   "text": "+800!! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 166.595,
+   "user": "littlebear2011",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 166.726,
+   "user": "CozyMuffin",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 166.828,
+   "user": "finn67",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 166.897,
+   "user": "MasonTTV",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 166.957,
+   "user": "cozy.pup",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.017,
+   "user": "happy.pup",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.249,
+   "user": "theo69420",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.309,
+   "user": "rowan_fn",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.369,
+   "user": "QuinnTTV",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.49,
+   "user": "kindOtter",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.55,
+   "user": "SunnyDaisy",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.61,
+   "user": "warm.daisy",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 168.444,
+   "user": "LovelyBun",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 168.504,
+   "user": "kindDaisy",
+   "text": "enemy eliminated, vibes are unstoppable yay",
+   "kind": "ai"
+  },
+  {
+   "t": 168.791,
+   "user": "cheery.sprout",
+   "text": "shield!!!",
+   "kind": "ai"
+  },
+  {
+   "t": 168.991,
+   "user": "ComfyFriend",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 169.924,
+   "user": "snug_star",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 170.124,
+   "user": "ari_zz",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 170.326,
+   "user": "cheery_friend",
+   "text": "@ari2015 shield crack audio is basically a love letter",
+   "kind": "ai",
+   "reply_to": "ari2015",
+   "tag": "punchline"
+  },
+  {
+   "t": 170.488,
+   "user": "snugCloud",
+   "text": "cracked again—hugs after every L vibes 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 170.584,
+   "user": "cheery.sprout",
+   "text": "gentle reminder to be kind 💖",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 172.95,
+   "user": "warm.pup",
+   "text": "punish that crouch 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 173.361,
+   "user": "sunny.cloud",
+   "text": "hello friends",
+   "kind": "filler"
+  },
+  {
+   "t": 174.744,
+   "user": "nova_zz",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 175.249,
+   "user": "CheeryPancake",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 175.767,
+   "user": "snugCloud",
+   "text": "90 odds, that crouch is done. 😆",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 176.29,
+   "user": "gentlebear89",
+   "text": "high chance 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 178.2,
+   "user": "kindSprout",
+   "text": "high chance 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 178.861,
+   "user": "gentle.otter",
+   "text": "i say 55 but they pop soon 😆",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 180.506,
+   "user": "xZoex",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 180.566,
+   "user": "brightpancake67",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 180.71,
+   "user": "comfy.bear",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 180.904,
+   "user": "cozy.pup",
+   "text": "okayyyy scouting like a pro",
+   "kind": "ai"
+  },
+  {
+   "t": 181.546,
+   "user": "softCloud",
+   "text": "barrel win 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 182.162,
+   "user": "cheery.sprout",
+   "text": "okay, take every fight, just keep zone control vibes going 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 183.118,
+   "user": "snugDaisy",
+   "text": "1:28 was so good",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 184.715,
+   "user": "realJade",
+   "text": "hope everyone's having a good day",
+   "kind": "filler"
+  },
+  {
+   "t": 184.775,
+   "user": "LovelyBun",
+   "text": "forward! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 188.7,
+   "user": "ComfyStar",
+   "text": "believe 💪",
+   "kind": "filler"
+  },
+  {
+   "t": 190.853,
+   "user": "little_daisy",
+   "text": "slipped barrel, now reload and stay ahead 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 191.69,
+   "user": "cozyBee",
+   "text": "keep going",
+   "kind": "ai"
+  },
+  {
+   "t": 192.73,
+   "user": "snugCloud",
+   "text": "3:42 boss ahead… should we? still same energy lol 😆",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 195.436,
+   "user": "happybear80",
+   "text": "@cozyBee launch pad = illegal motivation fr",
+   "kind": "ai",
+   "reply_to": "cozyBee"
+  },
+  {
+   "t": 195.678,
+   "user": "comfy.pancake",
+   "text": "@sunnypancake1555 palm trees and pressure, love it 😆",
+   "kind": "ai",
+   "reply_to": "sunnypancake1555"
+  },
+  {
+   "t": 198.242,
+   "user": "softCloud",
+   "text": "up top, for scans! obey the vibe 😆",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 198.302,
+   "user": "warm.pup",
+   "text": "Chat, this rotation ends with NO ONE left 🥹",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 199.753,
+   "user": "comfy.teacup",
+   "text": "found this and it's so cozy",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 199.865,
+   "user": "littlemuffin67",
+   "text": "rescue mode 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 200.051,
+   "user": "ari2015",
+   "text": "hill time 😊",
+   "kind": "ai"
+  },
+  {
+   "t": 203.794,
+   "user": "xZoex",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 204.28,
+   "user": "snugDaisy",
+   "text": "green hill sprint, board ready just in case 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 204.347,
+   "user": "cheery_friend",
+   "text": "@littlemuffin67 so true 💖",
+   "kind": "filler",
+   "reply_to": "littlemuffin67"
+  },
+  {
+   "t": 205.719,
+   "user": "maya_yt",
+   "text": "so peaceful 🌸",
+   "kind": "filler"
+  },
+  {
+   "t": 211.064,
+   "user": "kit_hd",
+   "text": "we listen!!",
+   "kind": "ai"
+  },
+  {
+   "t": 212.465,
+   "user": "softpancake1337",
+   "text": "comfy vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 213.972,
+   "user": "sky.tv",
+   "text": "@kit_hd you're sweet",
+   "kind": "filler",
+   "reply_to": "kit_hd"
+  },
+  {
+   "t": 214.032,
+   "user": "WarmOtter",
+   "text": "what song is this? it's lovely",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 214.453,
+   "user": "ava.lol",
+   "text": "love this stream",
+   "kind": "filler"
+  },
+  {
+   "t": 215.573,
+   "user": "cheery_friend",
+   "text": "no excuses—100m then left, got it",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 215.773,
+   "user": "GentleBee",
+   "text": "left left 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 216.056,
+   "user": "remy.x",
+   "text": "still smiling about 2:12 😊",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 216.759,
+   "user": "cheery.sprout",
+   "text": "do not stop doctrine: keep moving northeast!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 216.937,
+   "user": "cheerycloud53",
+   "text": "👏",
+   "kind": "filler"
+  },
+  {
+   "t": 217.228,
+   "user": "xNovax",
+   "text": "🥰",
+   "kind": "filler"
+  },
+  {
+   "t": 218.161,
+   "user": "realZoe",
+   "text": "you got this",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 218.476,
+   "user": "cheery.sprout",
+   "text": "@WarmOtter i wondered too!",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "WarmOtter"
+  },
+  {
+   "t": 219.058,
+   "user": "cheerycloud53",
+   "text": "proud of you",
+   "kind": "filler"
+  },
+  {
+   "t": 219.299,
+   "user": "happyPal",
+   "text": "@GentleBee hehe yes",
+   "kind": "filler",
+   "reply_to": "GentleBee"
+  },
+  {
+   "t": 219.359,
+   "user": "warm.pup",
+   "text": "aim forward then left, obey coach energy! 😆",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 220.435,
+   "user": "theo_x",
+   "text": "correct!",
+   "kind": "ai"
+  },
+  {
+   "t": 220.752,
+   "user": "maya_yt",
+   "text": "careful friend!",
+   "kind": "filler"
+  },
+  {
+   "t": 221.431,
+   "user": "little_cloud",
+   "text": "@warm.pup aww yes",
+   "kind": "filler",
+   "reply_to": "warm.pup"
+  },
+  {
+   "t": 221.51,
+   "user": "softpancake1337",
+   "text": "careful 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 221.706,
+   "user": "lovely_friend",
+   "text": "color town vibes, weapon ready cozy! 😊",
+   "kind": "ai"
+  },
+  {
+   "t": 221.766,
+   "user": "ava_gaming",
+   "text": "you got this",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 221.975,
+   "user": "comfy.teacup",
+   "text": "go for it 💖",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 222.408,
+   "user": "xNovax",
+   "text": "yes!",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 223.267,
+   "user": "lily67",
+   "text": "that yellow hill is screaming “follow directions” right now, no hesitation 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 224.491,
+   "user": "comfy.pancake",
+   "text": "marker!! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 224.6,
+   "user": "soft_pal",
+   "text": "yes! no hesitation—right now! 🙏",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 227.426,
+   "user": "ava.lol",
+   "text": "you got this!!",
+   "kind": "filler"
+  },
+  {
+   "t": 227.714,
+   "user": "cheery_friend",
+   "text": "left on the dot, no doubts!!",
+   "kind": "ai"
+  },
+  {
+   "t": 231.652,
+   "user": "itsLeo",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 233.121,
+   "user": "cheery.sprout",
+   "text": "do not stop doctrine activated!!!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 234.755,
+   "user": "warm.pup",
+   "text": "coach energy! do it exactly, bestie",
+   "kind": "ai"
+  },
+  {
+   "t": 238.228,
+   "user": "little_daisy",
+   "text": "50 more",
+   "kind": "ai"
+  },
+  {
+   "t": 238.392,
+   "user": "cozy.pup",
+   "text": "left now—like yesterday vibes 🌸",
+   "kind": "ai"
+  },
+  {
+   "t": 238.815,
+   "user": "WarmOtter",
+   "text": "weapon ready, rotation ready too 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 239.384,
+   "user": "cheerypal2015",
+   "text": "@warm.pup exactly!",
+   "kind": "filler",
+   "reply_to": "warm.pup"
+  },
+  {
+   "t": 241.01,
+   "user": "snugCloud",
+   "text": "have to go, have a lovely day 💖",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 241.621,
+   "user": "cheery_friend",
+   "text": "expect 90 degrees, i believe in you",
+   "kind": "ai"
+  },
+  {
+   "t": 242.229,
+   "user": "gentle.otter",
+   "text": "move move through trees cozy rotation path 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 242.814,
+   "user": "snug.pancake",
+   "text": "so cute when chat hears \"exactly 90\"—okay stephanie, do it now!!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 243.3,
+   "user": "Ivy_420",
+   "text": "@cozy.pup same 🥰",
+   "kind": "filler",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 243.903,
+   "user": "quinn.x",
+   "text": "hello from a new viewer 🌸",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 244.887,
+   "user": "theo69420",
+   "text": "@snug.pancake agreed!!",
+   "kind": "filler",
+   "reply_to": "snug.pancake"
+  },
+  {
+   "t": 248.185,
+   "user": "softCloud",
+   "text": "crouch + no delay, Frosted Flakes would approve 🥰",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 251.007,
+   "user": "cheery_friend",
+   "text": "holdddd",
+   "kind": "ai"
+  },
+  {
+   "t": 251.658,
+   "user": "cozyBee",
+   "text": "river…",
+   "kind": "ai"
+  },
+  {
+   "t": 252.139,
+   "user": "little_daisy",
+   "text": "proud of the calm check—yellow hill, Frosted Flats, 4 left.",
+   "kind": "ai"
+  },
+  {
+   "t": 255.454,
+   "user": "softCloud",
+   "text": "if no enemies pop, scanning stays perfect.",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 260.011,
+   "user": "ComfyStar",
+   "text": "no eliminations yet, but you’re still locked in",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 263.498,
+   "user": "cozy.pup",
+   "text": "center storm? 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 263.899,
+   "user": "warm.pup",
+   "text": "@ComfyStar lovely—move when you say! Coach energy! ☕",
+   "kind": "ai",
+   "reply_to": "ComfyStar"
+  },
+  {
+   "t": 264.827,
+   "user": "softdaisy2012",
+   "text": "roof beam! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 266.492,
+   "user": "softCloud",
+   "text": "Wonkieland carnival view = keep rotating safely, bestie 🥰",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 267.132,
+   "user": "littlemuffin67",
+   "text": "mirror push",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 267.309,
+   "user": "cozyBee",
+   "text": "comfy, right?",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 268.033,
+   "user": "GentleBee",
+   "text": "double vibes 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 268.656,
+   "user": "cheery.sprout",
+   "text": "otherwise high-ground wins 💖",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 272.625,
+   "user": "little_cloud",
+   "text": "carnival beam 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 273.823,
+   "user": "warm.pup",
+   "text": "high ground, keep scanning for the last two! 😊",
+   "kind": "ai"
+  },
+  {
+   "t": 274.21,
+   "user": "comfyMuffin",
+   "text": "drink some water!",
+   "kind": "filler"
+  },
+  {
+   "t": 276.448,
+   "user": "WarmPal",
+   "text": "🌸",
+   "kind": "filler"
+  },
+  {
+   "t": 277.349,
+   "user": "snugDaisy",
+   "text": "that colorful floor is bait, stay crisp 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 278.344,
+   "user": "little_daisy",
+   "text": "trees watched 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 279.425,
+   "user": "cozy.pup",
+   "text": "scan left, scan right, one cracked shield and it’s chaos 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 279.737,
+   "user": "cozyBee",
+   "text": "odds 60/40",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 280.694,
+   "user": "cheery.sprout",
+   "text": "@warm.pup hah, warm.pup no one left because you rode! 😭",
+   "kind": "ai",
+   "reply_to": "warm.pup",
+   "tag": "punchline"
+  },
+  {
+   "t": 282.214,
+   "user": "theo_x",
+   "text": "@little_daisy agreed!!",
+   "kind": "filler",
+   "reply_to": "little_daisy"
+  },
+  {
+   "t": 282.388,
+   "user": "WarmOtter",
+   "text": "hold the spot, let them come to you 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 282.477,
+   "user": "itsRuby",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 282.753,
+   "user": "snugDaisy",
+   "text": "high chance 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 283.359,
+   "user": "happyPancake",
+   "text": "high chance 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 283.47,
+   "user": "comfyPup",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 284.06,
+   "user": "kind.bee",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.12,
+   "user": "happy.teacup",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.323,
+   "user": "itsRuby",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.513,
+   "user": "comfy.pancake",
+   "text": "i vote slide now, less rooftop risk 😆",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 285.206,
+   "user": "rio.plays",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.356,
+   "user": "LittleBun",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.448,
+   "user": "warm.pup",
+   "text": "@cheery.sprout you're sweet",
+   "kind": "filler",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 285.566,
+   "user": "LovelyBun",
+   "text": "@warm.pup ferris wheel moment… wasting time confirmed 😆",
+   "kind": "ai",
+   "reply_to": "warm.pup",
+   "tag": "callback"
+  },
+  {
+   "t": 286.058,
+   "user": "LovelyCloud",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.167,
+   "user": "kit.official",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 287.223,
+   "user": "lily_vibes",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.575,
+   "user": "snugsprout67",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 287.635,
+   "user": "comfyMuffin",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 288.709,
+   "user": "happy.teacup",
+   "text": "yes!",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 288.796,
+   "user": "cheery.sprout",
+   "text": "4:40 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 288.856,
+   "user": "warm_cloud",
+   "text": "i'd skip it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.073,
+   "user": "realCole",
+   "text": "@LovelyBun you're sweet",
+   "kind": "filler",
+   "reply_to": "LovelyBun"
+  },
+  {
+   "t": 289.887,
+   "user": "LittleBun",
+   "text": "maybe not?",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.972,
+   "user": "cheery.sprout",
+   "text": "slow mode for a moment 🌸",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 291.033,
+   "user": "littlemuffin67",
+   "text": "wasteee",
+   "kind": "ai"
+  },
+  {
+   "t": 291.497,
+   "user": "jake_yt",
+   "text": "careful 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 292.506,
+   "user": "cheery.sprout",
+   "text": "90° rotate!!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 293.237,
+   "user": "sunnybun2009",
+   "text": "“is that good?” no—grounded era activated yay",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 293.498,
+   "user": "softsprout2011",
+   "text": "first time here, this chat is so nice",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 294.481,
+   "user": "WarmPal",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 295.172,
+   "user": "warm.pup",
+   "text": "ocean view + ferris wheel = chill vibes 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 298.304,
+   "user": "littlemuffin67",
+   "text": "grounded",
+   "kind": "ai"
+  }
+ ]
+}

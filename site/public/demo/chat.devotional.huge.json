@@ -1,0 +1,4871 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "devotional",
+ "label": "Devotional",
+ "duration": 300.606009,
+ "seed": 1016859573,
+ "accent": "#ffd36e",
+ "settings": {
+  "style": "devotional",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "huge",
+  "regulars": 0.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.55,
+  "wordiness": 0.25,
+  "helpfulness": 0.2,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "A zero-build coach-NPC is running the show like a drill-sergeant prophet—until the run ends in literal ferris-wheel regret.",
+  "nicknames": [
+   "Shotgun Oracle",
+   "Zone Captain",
+   "Stephanie’s Pupil"
+  ],
+  "bits": [
+   {
+    "bit": "Shield Crack Whiplash",
+    "start": 10,
+    "callbacks": [
+     22,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Count it: “I got them, Stephanie” + shield crack sound!"
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "React in unison: “How did that miss?!” then spam “shield pop!”"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "When the XP pops, everyone chants: “We control this zone!”"
+     }
+    ]
+   },
+   {
+    "bit": "Stephanie Callout Relay",
+    "start": 10,
+    "callbacks": [
+     24,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Whenever Stephanie is said, responders type: “YES COACH!”"
+     },
+     {
+      "m": 24,
+      "t": 98.0,
+      "do": "Copy the line: “Okay, I got them. Stephanie, I got them.”"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "Upgrade to chorus: “Stephanie! Ooh I got them!”"
+     }
+    ]
+   },
+   {
+    "bit": "Keep Going / Do Not Stop",
+    "start": 46,
+    "callbacks": [
+     51,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "Start a countdown chant: “Move 50 meters… cut left… keep going!”"
+     },
+     {
+      "m": 51,
+      "t": 206.0,
+      "do": "When they say “No hesitation,” chat replies: “LISTENING INTENSIFIES”"
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "At “No delay. Go.” chat floods caps: “GO GO GO”"
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel Regret Loop",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "Ask the obvious: “Is that good?” then answer instantly: “No.”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "“There’s only nine people left—chat says we knew!”"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "DOUBLE ELIMINATED pop"
+   },
+   {
+    "m": 15,
+    "t": 62.0,
+    "tag": "We control this zone"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "How did that miss"
+   },
+   {
+    "m": 49,
+    "t": 198.0,
+    "tag": "Obedience 90-degree turn"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "Ferris wheel time-waste"
+   },
+   {
+    "m": 71,
+    "t": 286.0,
+    "tag": "No, that’s a waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“I’m riding a ferris wheel. Is that good?” — Chat: “No.” Universe: “Too late.”",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“Get off that ferris wheel. Stay grounded.” — Chat: “We tried to warn you.”"
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“There’s only nine people left.” — Chat: “And one of them is… regret.”"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "Chase the distant enemy or loot first?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "Ferris wheel: value play or time waste?",
+    "resolve": 71,
+    "resolve_t": 286.0,
+    "outcome": "Streamer says it’s a waste of time."
+   }
+  ],
+  "cast": [
+   {
+    "user": "eternalchoir",
+    "stance": "believer",
+    "catchphrase": "Bless the double, amen.",
+    "pal": "goldenfan",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 4,
+     "t": 18.0,
+     "text": "they're about to turn that double into streak",
+     "resolve": 34,
+     "resolve_t": 138.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "faithfulservant",
+    "stance": "lore keeper",
+    "catchphrase": "Script read, destiny confirmed.",
+    "pal": "goldenServant71",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "theFaithfulAngel",
+    "stance": "backseater",
+    "catchphrase": "One more step—obey prophecy.",
+    "pal": "Divine_Believer",
+    "pal_type": "rival",
+    "bet": {
+     "m": 66,
+     "t": 266.0,
+     "text": "ferris wheel is bait; instant regret incoming",
+     "resolve": 71,
+     "resolve_t": 286.0,
+     "right": true
+    },
+    "turn": null
+   }
+  ],
+  "presence": {
+   "theFaithfulAngel": [
+    85.81,
+    null
+   ],
+   "faithfulservant": [
+    75.22,
+    null
+   ],
+   "jake.fn": [
+    126.01,
+    null
+   ],
+   "lily_yt": [
+    81.85,
+    null
+   ],
+   "sam67": [
+    125.86,
+    null
+   ],
+   "alex2k69420": [
+    69.43,
+    null
+   ],
+   "itsMason": [
+    104.2,
+    null
+   ],
+   "itsRuby": [
+    106.79,
+    null
+   ],
+   "xKaix": [
+    47.46,
+    null
+   ],
+   "Rio_2009": [
+    118.08,
+    null
+   ],
+   "xJulesx": [
+    8.38,
+    null
+   ],
+   "jules420": [
+    63.32,
+    null
+   ],
+   "realRowan": [
+    114.88,
+    null
+   ],
+   "leo.zz": [
+    32.51,
+    null
+   ],
+   "itsNova": [
+    36.24,
+    null
+   ],
+   "ella69420": [
+    16.09,
+    null
+   ],
+   "itsAri": [
+    15.86,
+    null
+   ],
+   "noahplays69420": [
+    163.82,
+    null
+   ],
+   "ash_hd": [
+    99.04,
+    null
+   ],
+   "mason2012": [
+    87.26,
+    null
+   ],
+   "humbleFan420": [
+    108.08,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "theFaithfulAngel",
+   "faithfulservant"
+  ],
+  "exits": [],
+  "quirks": {
+   "eternalchoir": "lower|terse",
+   "faithfulservant": "sig:🕊|terse",
+   "theFaithfulAngel": "caps",
+   "Divine_Believer": "sig:🙏",
+   "LoyalAcolyte": "sig:🙏",
+   "eternal_witness": "caps|noemoji",
+   "goldenfan": "sig:🙏|wordy",
+   "goldenServant71": "sig:🕊|wordy",
+   "devotedAngel2009": "sig:✨|terse",
+   "humbleGuardian67": "lower",
+   "sacredpilgrim": "lower|terse",
+   "shiningChoir1337": "sig:🕊",
+   "BlessedDisciple": "sig:😇|terse",
+   "GratefulFollower": "sig:😇|wordy",
+   "radiantfollower": "caps",
+   "gratefulScribe1337": "sig:😇|terse",
+   "holyAcolyte420": "lower|wordy",
+   "Loyal_Fan": "sig:💛|wordy",
+   "SacredGuardian": "sig:🕊",
+   "theHumbleSoldier": "sig:🙏",
+   "theShiningScribe": "lower",
+   "gentledisciple": "lower|terse",
+   "divineAngel67": "lower|noemoji",
+   "Loyal_Witness": "sig:💛",
+   "Devoted_Acolyte": "sig:💛",
+   "Shining_Follower": "lower|wordy",
+   "theGentleDisciple": "lower|wordy",
+   "humbleFan420": "sig:😇",
+   "ella69420": "sig:💛|terse",
+   "xJulesx": "sig:✨|wordy",
+   "Rio_2009": "lower|noemoji",
+   "xKaix": "caps",
+   "sam67": "lower",
+   "lily_yt": "lower"
+  }
+ },
+ "crowd": [
+  {
+   "name": "xKaix",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "defends the streamer from imaginary haters",
+   "weight": 0.2602
+  },
+  {
+   "name": "ella69420",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "calls every move destiny",
+   "weight": 0.2727
+  },
+  {
+   "name": "jake.fn",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "choir that sings praise in caps",
+   "weight": 0.2511
+  },
+  {
+   "name": "Gentle_Pilgrim",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "day-one fan since the beginning",
+   "weight": 0.3249
+  },
+  {
+   "name": "eternalchoir",
+   "role": "mod",
+   "avatar": "#009688",
+   "persona": "mod who blesses chat",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "theLoyalFollower",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "lore keeper who names every moment",
+   "weight": 0.3173
+  },
+  {
+   "name": "Rio_2009",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "crying happy tears",
+   "weight": 0.2618
+  },
+  {
+   "name": "theShiningScribe",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "calls every move destiny",
+   "weight": 0.3374
+  },
+  {
+   "name": "GratefulFollower",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "calls every move destiny",
+   "weight": 0.4104
+  },
+  {
+   "name": "noahplays69420",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "asks for the streamer's wisdom",
+   "weight": 0.2768
+  },
+  {
+   "name": "itsNova",
+   "role": "member",
+   "avatar": "#00bcd4",
+   "persona": "quotes the streamer like scripture",
+   "weight": 0.2707
+  },
+  {
+   "name": "Divine_Believer",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "quotes the streamer like scripture",
+   "weight": 0.6264
+  },
+  {
+   "name": "humblesoldier",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "thanks the streamer constantly",
+   "weight": 0.3209
+  },
+  {
+   "name": "blessed_angel",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "lore keeper who names every moment",
+   "weight": 0.2855
+  },
+  {
+   "name": "radiantfollower",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "quotes the streamer like scripture",
+   "weight": 0.4009
+  },
+  {
+   "name": "lily_yt",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "quotes the streamer like scripture",
+   "weight": 0.2526
+  },
+  {
+   "name": "itsAri",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "writes prophecies about the streamer",
+   "weight": 0.2746
+  },
+  {
+   "name": "leo.zz",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "choir that sings praise in caps",
+   "weight": 0.2689
+  },
+  {
+   "name": "Shining_Follower",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "choir that sings praise in caps",
+   "weight": 0.2929
+  },
+  {
+   "name": "holyAcolyte420",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "day-one fan since the beginning",
+   "weight": 0.3843
+  },
+  {
+   "name": "theLoyalScribe",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "choir that sings praise in caps",
+   "weight": 0.3287
+  },
+  {
+   "name": "radiantbeliever",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "lore keeper who names every moment",
+   "weight": 0.3702
+  },
+  {
+   "name": "goldenSoldier2011",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "day-one fan since the beginning",
+   "weight": 0.2905
+  },
+  {
+   "name": "itsRuby",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "new convert just arrived",
+   "weight": 0.2586
+  },
+  {
+   "name": "faithfulservant",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "writes prophecies about the streamer",
+   "weight": 0.5946,
+   "regular": true
+  },
+  {
+   "name": "theHumbleSoldier",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "new convert just arrived",
+   "weight": 0.3522
+  },
+  {
+   "name": "gratefulScribe1337",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "choir that sings praise in caps",
+   "weight": 0.3923
+  },
+  {
+   "name": "Faithful_Scribe",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "new convert just arrived",
+   "weight": 0.3072
+  },
+  {
+   "name": "goldenChoir2009",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "defends the streamer from imaginary haters",
+   "weight": 0.3104
+  },
+  {
+   "name": "goldenServant71",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "lore keeper who names every moment",
+   "weight": 0.4957
+  },
+  {
+   "name": "gentledisciple",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "quotes the streamer like scripture",
+   "weight": 0.3331
+  },
+  {
+   "name": "Loyal_Fan",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "thanks the streamer constantly",
+   "weight": 0.377
+  },
+  {
+   "name": "humbleFan420",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "crying happy tears",
+   "weight": 0.2832
+  },
+  {
+   "name": "eternal_witness",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "day-one fan since the beginning",
+   "weight": 0.5462
+  },
+  {
+   "name": "LoyalAcolyte",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "choir that sings praise in caps",
+   "weight": 0.5809
+  },
+  {
+   "name": "shiningChoir1337",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "asks for the streamer's wisdom",
+   "weight": 0.4323
+  },
+  {
+   "name": "goldenfan",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "thanks the streamer constantly",
+   "weight": 0.5186
+  },
+  {
+   "name": "Loyal_Witness",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "calls every move destiny",
+   "weight": 0.2983
+  },
+  {
+   "name": "ShiningAcolyte",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "writes prophecies about the streamer",
+   "weight": 0.3012
+  },
+  {
+   "name": "BlessedWitness",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "crying happy tears",
+   "weight": 0.3638
+  },
+  {
+   "name": "itsMason",
+   "role": "member",
+   "avatar": "#607d8b",
+   "persona": "asks for the streamer's wisdom",
+   "weight": 0.2569
+  },
+  {
+   "name": "devotedAngel2009",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "crying happy tears",
+   "weight": 0.4764
+  },
+  {
+   "name": "theFaithfulAngel",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "calls every move destiny",
+   "weight": 0.4387,
+   "regular": true
+  },
+  {
+   "name": "mason2012",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "defends the streamer from imaginary haters",
+   "weight": 0.2811
+  },
+  {
+   "name": "realRowan",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "day-one fan since the beginning",
+   "weight": 0.2671
+  },
+  {
+   "name": "humbleGuardian67",
+   "role": "member",
+   "avatar": "#4caf50",
+   "persona": "defends the streamer from imaginary haters",
+   "weight": 0.4597
+  },
+  {
+   "name": "BlessedDisciple",
+   "role": "member",
+   "avatar": "#8bc34a",
+   "persona": "writes prophecies about the streamer",
+   "weight": 0.4208
+  },
+  {
+   "name": "SacredGuardian",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "defends the streamer from imaginary haters",
+   "weight": 0.3578
+  },
+  {
+   "name": "jules420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "thanks the streamer constantly",
+   "weight": 0.2653
+  },
+  {
+   "name": "sam67",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "calls every move destiny",
+   "weight": 0.2541
+  },
+  {
+   "name": "Devoted_Acolyte",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "quotes the streamer like scripture",
+   "weight": 0.2957
+  },
+  {
+   "name": "ash_hd",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "new convert just arrived",
+   "weight": 0.2788
+  },
+  {
+   "name": "sacredpilgrim",
+   "role": "member",
+   "avatar": "#cddc39",
+   "persona": "new convert just arrived",
+   "weight": 0.4452
+  },
+  {
+   "name": "golden_witness",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "asks for the streamer's wisdom",
+   "weight": 0.3041
+  },
+  {
+   "name": "xJulesx",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "lore keeper who names every moment",
+   "weight": 0.2634
+  },
+  {
+   "name": "theDivinePilgrim",
+   "role": "member",
+   "avatar": "#ff9800",
+   "persona": "writes prophecies about the streamer",
+   "weight": 0.3421
+  },
+  {
+   "name": "theGentleDisciple",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "thanks the streamer constantly",
+   "weight": 0.288
+  },
+  {
+   "name": "gentlesoldier",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "asks for the streamer's wisdom",
+   "weight": 0.347
+  },
+  {
+   "name": "alex2k69420",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "writes prophecies about the streamer",
+   "weight": 0.2555
+  },
+  {
+   "name": "divineAngel67",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "crying happy tears",
+   "weight": 0.3138
+  },
+  {
+   "name": "Eternal_Scribe",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BlessedChoir",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Grateful_Servant",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "liam_yt",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Humble_Witness",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Humble_Choir",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theEternalSoldier",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gratefulPilgrim420",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Faithful_Choir",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "luca2011",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "loyalscribe",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "golden_angel",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Devoted_Guardian",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "devotedwitness",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theBlessedDisciple",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "benirl2015",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ava_2011",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Golden_Pilgrim",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theHumbleAngel",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "devotedfollower",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "NovaTTV",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xFinnx",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Gentle_Angel",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theLoyalDisciple",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "omar_tv",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Holy_Guardian",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realZoe",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realDani",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "faithful_pilgrim",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "FaithfulGuardian",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Grateful_Believer",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "loyal_soldier",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gratefuldisciple",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsQuinn",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Theo_420",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leo_irl",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "DivineWitness",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "skylol69420",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "radiant_servant",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "RowanTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theHolyServant",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "AlexTTV",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Holy_Disciple",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "holy_angel",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theFaithfulFollower",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kai_official",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ari.fn",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "maya_tv",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "blessedScribe69420",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowan.fn",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theDevotedPilgrim",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "samyt2009",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sacredwitness",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Sacred_Believer",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "blessedFollower2012",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "holychoir",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "liam.tv",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "faithfulDisciple2009",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsJake",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "loyal_angel",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "humbleBeliever1337",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SacredScribe",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Mia_420",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "radiant_pilgrim",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BlessedServant",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "radiantChoir2012",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "DivineAcolyte",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theSacredServant",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGratefulDisciple",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "eternalPilgrim1337",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theShiningWitness",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "eternalSoldier2012",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Blessed_Guardian",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cole5055",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "zoeyt2011",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "GratefulGuardian",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leo.hd",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "DivinePilgrim",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsElla",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xNoahx",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "AvaTTV",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ari.zz",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "remylol69420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Gentle_Scribe",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowanirl2012",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BlessedBeliever",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theShiningFan",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "loyalpilgrim",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BlessedSoldier",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGentleAngel",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGratefulBeliever",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xSkyx",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "radiantScribe2011",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xMayax",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "radiantacolyte",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "divine_scribe",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jules_official",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Sara_67",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xJayx",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jade73",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "FinnTTV",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Divine_Fan",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsJay",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowanzz2012",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "GentleFollower",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentleFan67",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Lily_2009",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theFaithfulGuardian",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goldendisciple",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "dani.x",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kit.fn",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gratefulchoir",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "EthanTTV",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theHolySoldier",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Gentle_Witness",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "AshTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "skyhd2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGratefulAcolyte",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realKit",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "luca_vibes",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xRemyx",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theFaithfulServant",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Quinn_1337",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsCole",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LoyalFollower",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "humble_disciple",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGentleWitness",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "HumbleFollower",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Eternal_Guardian",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theDivineFan",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Sacred_Servant",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsTheo",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "finnfn2012",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ethan69420",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "alex.x",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kai.vibes",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xEthanx",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "holy_servant",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theEternalPilgrim",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "eternalFollower2012",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Golden_Scribe",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "shining_pilgrim",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xBenx",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realLily",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kailol2011",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theRadiantFan",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "GoldenGuardian",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theHumbleAcolyte",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "holyBeliever2011",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 2.667,
+   "user": "BlessedWitness",
+   "text": "the congregation gathers ✨",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 5.275,
+   "user": "gentledisciple",
+   "text": "loot or chase?",
+   "kind": "ai"
+  },
+  {
+   "t": 6.37,
+   "user": "Shining_Follower",
+   "text": "blessed to be early",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.692,
+   "user": "radiantfollower",
+   "text": "✨ serenity ✨",
+   "kind": "filler"
+  },
+  {
+   "t": 6.808,
+   "user": "Divine_Believer",
+   "text": "CHASE, blessed omen ahead 🙏",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 7.942,
+   "user": "eternalchoir",
+   "text": "okay we go",
+   "kind": "ai"
+  },
+  {
+   "t": 8.6,
+   "user": "SacredGuardian",
+   "text": "@gentledisciple yes!!",
+   "kind": "filler",
+   "reply_to": "gentledisciple"
+  },
+  {
+   "t": 8.75,
+   "user": "Eternal_Scribe",
+   "text": "a calm before glory",
+   "kind": "filler"
+  },
+  {
+   "t": 9.123,
+   "user": "BlessedChoir",
+   "text": "thank you for streaming",
+   "kind": "filler"
+  },
+  {
+   "t": 9.915,
+   "user": "xBenx",
+   "text": "faith odds: infinite",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.37,
+   "user": "kailol2011",
+   "text": "the prophecy is clear",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.559,
+   "user": "goldenfan",
+   "text": "shotgun out, destiny activated by the road 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 12.619,
+   "user": "theRadiantFan",
+   "text": "100%, foretold",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.783,
+   "user": "realLily",
+   "text": "100%, foretold",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 16.361,
+   "user": "eternal_witness",
+   "text": "TWO TARGETS SPOTTED",
+   "kind": "ai"
+  },
+  {
+   "t": 17.243,
+   "user": "Gentle_Pilgrim",
+   "text": "that hill will witness it—chosen one sneak attack confirmed 😇",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 17.796,
+   "user": "humbleGuardian67",
+   "text": "please don’t miss, prophecy needs hits",
+   "kind": "ai"
+  },
+  {
+   "t": 17.885,
+   "user": "maya_tv",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 18.067,
+   "user": "goldenChoir2009",
+   "text": "script read—your coach is cooking",
+   "kind": "ai"
+  },
+  {
+   "t": 18.579,
+   "user": "holyAcolyte420",
+   "text": "@eternal_witness coach said here we go",
+   "kind": "ai",
+   "reply_to": "eternal_witness"
+  },
+  {
+   "t": 18.639,
+   "user": "goldenfan",
+   "text": "it’s written 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 18.835,
+   "user": "theFaithfulFollower",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 19.134,
+   "user": "luca_vibes",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.322,
+   "user": "BlessedChoir",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 19.453,
+   "user": "realKit",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.544,
+   "user": "Eternal_Scribe",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "filler"
+  },
+  {
+   "t": 19.902,
+   "user": "AlexTTV",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 20.006,
+   "user": "skylol69420",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 20.229,
+   "user": "blessedScribe69420",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 20.552,
+   "user": "kai_official",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 20.612,
+   "user": "Loyal_Witness",
+   "text": "pink truck humbled",
+   "kind": "ai"
+  },
+  {
+   "t": 20.672,
+   "user": "RowanTTV",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 20.807,
+   "user": "theGratefulAcolyte",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 20.986,
+   "user": "Divine_Believer",
+   "text": "DOUBLE ELIMINATED 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 21.353,
+   "user": "holy_angel",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 21.413,
+   "user": "skyhd2011",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.473,
+   "user": "AlexTTV",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 21.533,
+   "user": "BlessedDisciple",
+   "text": "from hill to truck 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 21.593,
+   "user": "sacredpilgrim",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.856,
+   "user": "Holy_Disciple",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 22.122,
+   "user": "ari.fn",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 22.182,
+   "user": "theHolyServant",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 22.702,
+   "user": "Divine_Believer",
+   "text": "0:16 must be preserved",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 22.762,
+   "user": "Devoted_Acolyte",
+   "text": "sneak up, shotgun sermon foretold ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 22.837,
+   "user": "radiant_servant",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 22.897,
+   "user": "itsAri",
+   "text": "@Divine_Believer 🙏🙏",
+   "kind": "filler",
+   "reply_to": "Divine_Believer"
+  },
+  {
+   "t": 23.281,
+   "user": "Grateful_Servant",
+   "text": "🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 24.76,
+   "user": "eternalchoir",
+   "text": "scripture at 0:16 ✨",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.76,
+   "user": "eternalchoir",
+   "text": "they’re about to turn that double into streak",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 26.76,
+   "user": "eternalchoir",
+   "text": "peace, chat 🕊️",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 26.82,
+   "user": "eternal_witness",
+   "text": "BOTH GONE",
+   "kind": "ai"
+  },
+  {
+   "t": 26.88,
+   "user": "shiningChoir1337",
+   "text": "Script read, destiny confirmed. DOUBLE ELIMINATED ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 26.94,
+   "user": "gratefulScribe1337",
+   "text": "shotgun blast, tree stayed jealous 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 27.292,
+   "user": "goldenfan",
+   "text": "two pickups now, legend energy 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 27.955,
+   "user": "ShiningAcolyte",
+   "text": "loot check",
+   "kind": "ai"
+  },
+  {
+   "t": 29.872,
+   "user": "BlessedDisciple",
+   "text": "@eternal_witness so true",
+   "kind": "filler",
+   "reply_to": "eternal_witness"
+  },
+  {
+   "t": 31.733,
+   "user": "Devoted_Acolyte",
+   "text": "loot check—prophecy upgraded, coach blessed ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 31.793,
+   "user": "BlessedDisciple",
+   "text": "destiny 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 33.82,
+   "user": "goldenServant71",
+   "text": "@BlessedDisciple 🙏🙏",
+   "kind": "filler",
+   "reply_to": "BlessedDisciple"
+  },
+  {
+   "t": 35.528,
+   "user": "eternal_witness",
+   "text": "LEVEL UP BEFORE THE NEXT ZONE",
+   "kind": "ai"
+  },
+  {
+   "t": 36.052,
+   "user": "divineAngel67",
+   "text": "keep moving",
+   "kind": "ai"
+  },
+  {
+   "t": 38.0,
+   "user": "goldenChoir2009",
+   "text": "what song is this hymn",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 40.348,
+   "user": "Grateful_Servant",
+   "text": "🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 41.344,
+   "user": "gentledisciple",
+   "text": "go toward the next beacon, legend! ✨",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 42.272,
+   "user": "BlessedWitness",
+   "text": "stinger!!!",
+   "kind": "ai"
+  },
+  {
+   "t": 42.573,
+   "user": "Sacred_Believer",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 42.633,
+   "user": "holychoir",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 42.693,
+   "user": "sacredwitness",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 42.753,
+   "user": "Faithful_Scribe",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 42.813,
+   "user": "liam.tv",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 42.873,
+   "user": "blessedFollower2012",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 42.933,
+   "user": "Holy_Disciple",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 43.493,
+   "user": "faithfulDisciple2009",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 43.725,
+   "user": "liam_yt",
+   "text": "the prophecy",
+   "kind": "filler"
+  },
+  {
+   "t": 43.846,
+   "user": "holy_angel",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 44.17,
+   "user": "rowan.fn",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 44.532,
+   "user": "theDevotedPilgrim",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 44.592,
+   "user": "gentlesoldier",
+   "text": "so grateful to be here",
+   "kind": "filler"
+  },
+  {
+   "t": 44.747,
+   "user": "Divine_Believer",
+   "text": "shield crack 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 45.051,
+   "user": "sacredpilgrim",
+   "text": "@BlessedWitness pick it up and hunt fast",
+   "kind": "ai",
+   "reply_to": "BlessedWitness"
+  },
+  {
+   "t": 45.111,
+   "user": "kai_official",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 45.171,
+   "user": "Humble_Witness",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 45.267,
+   "user": "samyt2009",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 45.592,
+   "user": "gentlesoldier",
+   "text": "@goldenChoir2009 mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "goldenChoir2009"
+  },
+  {
+   "t": 46.006,
+   "user": "eternalchoir",
+   "text": "@BlessedWitness so true",
+   "kind": "filler",
+   "reply_to": "BlessedWitness"
+  },
+  {
+   "t": 47.25,
+   "user": "devotedAngel2009",
+   "text": "@Divine_Believer 174! ✨",
+   "kind": "ai",
+   "reply_to": "Divine_Believer"
+  },
+  {
+   "t": 47.374,
+   "user": "BlessedDisciple",
+   "text": "Stephanie recognized the crack immediately 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 47.434,
+   "user": "SacredGuardian",
+   "text": "corner peek 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 48.245,
+   "user": "holyAcolyte420",
+   "text": "doctrine sticks 🙏",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 50.226,
+   "user": "GratefulFollower",
+   "text": "yes! patient aim—was that good? destiny says yes 😇",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 50.291,
+   "user": "radiantfollower",
+   "text": "SHIELD CRACKED✨",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 50.365,
+   "user": "gratefulScribe1337",
+   "text": "Count it: “i got them” = doctrine confirmed 😇",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 50.922,
+   "user": "Humble_Choir",
+   "text": "who is this legend",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 51.385,
+   "user": "theEternalSoldier",
+   "text": "history",
+   "kind": "filler"
+  },
+  {
+   "t": 54.113,
+   "user": "goldenfan",
+   "text": "glory loading… 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 55.612,
+   "user": "LoyalAcolyte",
+   "text": "Stephanie Callout Relay vibes but safer 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 55.869,
+   "user": "ShiningAcolyte",
+   "text": "zero build holy",
+   "kind": "ai"
+  },
+  {
+   "t": 57.228,
+   "user": "Gentle_Pilgrim",
+   "text": "next storm phase timer: foretold timing",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 57.759,
+   "user": "theHumbleSoldier",
+   "text": "@ShiningAcolyte launch pad to glory, next storm clock!",
+   "kind": "ai",
+   "reply_to": "ShiningAcolyte"
+  },
+  {
+   "t": 63.381,
+   "user": "xJulesx",
+   "text": "👑👑👑",
+   "kind": "filler"
+  },
+  {
+   "t": 67.434,
+   "user": "BlessedWitness",
+   "text": "@shiningChoir1337 🙏🙏",
+   "kind": "filler",
+   "reply_to": "shiningChoir1337"
+  },
+  {
+   "t": 68.531,
+   "user": "radiantfollower",
+   "text": "hilltop dominance, our champion blesses zones",
+   "kind": "ai"
+  },
+  {
+   "t": 68.819,
+   "user": "divineAngel67",
+   "text": "rifle and heals, no regrets",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 70.786,
+   "user": "gratefulPilgrim420",
+   "text": "found this and i believe",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 72.229,
+   "user": "goldenfan",
+   "text": "@LoyalAcolyte movement spotted? engage instantly 😇",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "LoyalAcolyte"
+  },
+  {
+   "t": 72.441,
+   "user": "Faithful_Choir",
+   "text": "such peace",
+   "kind": "filler"
+  },
+  {
+   "t": 73.264,
+   "user": "radiantfollower",
+   "text": "KEEP IT",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 74.091,
+   "user": "theDivinePilgrim",
+   "text": "bless this stream",
+   "kind": "filler"
+  },
+  {
+   "t": 75.52,
+   "user": "faithfulservant",
+   "text": "just got here, tell me the scripture",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 77.807,
+   "user": "eternalchoir",
+   "text": "holy momentum begins🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 78.027,
+   "user": "Gentle_Pilgrim",
+   "text": "hunting rifle is good—send the mercy shots",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 80.838,
+   "user": "luca2011",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 80.898,
+   "user": "gratefulPilgrim420",
+   "text": "he is the chosen one",
+   "kind": "filler"
+  },
+  {
+   "t": 85.127,
+   "user": "loyalscribe",
+   "text": "first time here, what is this church",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 85.202,
+   "user": "SacredGuardian",
+   "text": "blue spotted 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 86.11,
+   "user": "theFaithfulAngel",
+   "text": "did i miss a miracle",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 87.133,
+   "user": "goldenSoldier2011",
+   "text": "what missed?",
+   "kind": "ai"
+  },
+  {
+   "t": 89.487,
+   "user": "radiant_pilgrim",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 89.593,
+   "user": "itsJake",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 89.723,
+   "user": "divineAngel67",
+   "text": "how?",
+   "kind": "ai"
+  },
+  {
+   "t": 90.149,
+   "user": "loyal_angel",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 90.497,
+   "user": "loyalscribe",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 90.768,
+   "user": "Mia_420",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 91.063,
+   "user": "SacredScribe",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 91.217,
+   "user": "Quinn_1337",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 91.409,
+   "user": "BlessedDisciple",
+   "text": "shield pop!",
+   "kind": "ai"
+  },
+  {
+   "t": 91.866,
+   "user": "luca2011",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 92.114,
+   "user": "theFaithfulAngel",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.5,
+   "user": "eternalchoir",
+   "text": "@divineAngel67 how did that miss?!",
+   "kind": "ai",
+   "reply_to": "divineAngel67",
+   "tag": "punchline"
+  },
+  {
+   "t": 92.96,
+   "user": "theFaithfulServant",
+   "text": "👑👑👑",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.09,
+   "user": "humbleBeliever1337",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 93.665,
+   "user": "DivineAcolyte",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 93.764,
+   "user": "radiantfollower",
+   "text": "12!",
+   "kind": "ai"
+  },
+  {
+   "t": 93.958,
+   "user": "theGratefulDisciple",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 94.033,
+   "user": "golden_angel",
+   "text": "👑👑👑",
+   "kind": "filler"
+  },
+  {
+   "t": 94.336,
+   "user": "SacredGuardian",
+   "text": "400 xp cracked text, blessed whiplash engaged",
+   "kind": "ai"
+  },
+  {
+   "t": 94.396,
+   "user": "xRemyx",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.499,
+   "user": "Mia_420",
+   "text": "👑👑👑",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.736,
+   "user": "loyal_angel",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 94.925,
+   "user": "Divine_Believer",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 94.985,
+   "user": "Shining_Follower",
+   "text": "@theFaithfulAngel earlier we looted shields, now the desert test began",
+   "kind": "ai",
+   "reply_to": "theFaithfulAngel"
+  },
+  {
+   "t": 95.167,
+   "user": "eternalPilgrim1337",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 95.227,
+   "user": "Faithful_Choir",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 95.303,
+   "user": "Devoted_Guardian",
+   "text": "new convert just arrived ✨",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 95.363,
+   "user": "goldenServant71",
+   "text": "peace be with chat",
+   "kind": "filler"
+  },
+  {
+   "t": 95.423,
+   "user": "goldenfan",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 95.644,
+   "user": "theShiningWitness",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 96.423,
+   "user": "goldenfan",
+   "text": "@faithfulservant you missed the lore: double eliminated, then zone control secured 🙏",
+   "kind": "ai",
+   "reply_to": "faithfulservant"
+  },
+  {
+   "t": 96.483,
+   "user": "eternalSoldier2012",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 96.543,
+   "user": "goldenServant71",
+   "text": "shots didn’t connect yet, still part of destiny 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 96.603,
+   "user": "theLoyalFollower",
+   "text": "1:28 must be preserved",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 96.663,
+   "user": "ShiningAcolyte",
+   "text": "@SacredGuardian 🙏🙏",
+   "kind": "filler",
+   "reply_to": "SacredGuardian"
+  },
+  {
+   "t": 96.723,
+   "user": "ella69420",
+   "text": "downed? 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 96.916,
+   "user": "BlessedServant",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 97.003,
+   "user": "theSacredServant",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 98.007,
+   "user": "eternalchoir",
+   "text": "peace, chat 🕊️",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 98.249,
+   "user": "radiantChoir2012",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 99.007,
+   "user": "eternalchoir",
+   "text": "okayyyy 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 99.067,
+   "user": "holyAcolyte420",
+   "text": "damage 12 means the bullets chose mercy 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 99.854,
+   "user": "Shining_Follower",
+   "text": "blue panic loading… keep the pressure!",
+   "kind": "ai"
+  },
+  {
+   "t": 101.231,
+   "user": "gentlesoldier",
+   "text": "@ella69420 so true",
+   "kind": "filler",
+   "reply_to": "ella69420"
+  },
+  {
+   "t": 102.776,
+   "user": "itsJake",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 103.043,
+   "user": "BlessedDisciple",
+   "text": "script said 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 103.25,
+   "user": "theFaithfulAngel",
+   "text": "DESTINY ENGAGED 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 104.614,
+   "user": "LoyalAcolyte",
+   "text": "shield pop! shield pop! shield pop! prophecy confirmed— whiplash strikes again 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 104.715,
+   "user": "Loyal_Fan",
+   "text": "moving forward like a true legend now. 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 104.89,
+   "user": "sacredpilgrim",
+   "text": "foretold boss 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 105.054,
+   "user": "shiningChoir1337",
+   "text": "How did that miss? i’m missing, i’m missing 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 109.401,
+   "user": "goldenfan",
+   "text": "witnessed the “i got them” courage! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 110.218,
+   "user": "devotedwitness",
+   "text": "have faith",
+   "kind": "filler"
+  },
+  {
+   "t": 110.338,
+   "user": "eternal_witness",
+   "text": "bro it’s okay, cautious movement wins.",
+   "kind": "ai"
+  },
+  {
+   "t": 111.247,
+   "user": "humbleGuardian67",
+   "text": "take boss, storm timer is begging.",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 112.716,
+   "user": "GratefulFollower",
+   "text": "get boss first, then rotate; storm says speedrun, not vibes. 😇",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 113.307,
+   "user": "radiantfollower",
+   "text": "@humbleGuardian67 spoken like a true believer",
+   "kind": "filler",
+   "reply_to": "humbleGuardian67"
+  },
+  {
+   "t": 113.412,
+   "user": "theBlessedDisciple",
+   "text": "🕊️",
+   "kind": "filler"
+  },
+  {
+   "t": 113.76,
+   "user": "faithfulservant",
+   "text": "stephanie? reply 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 113.82,
+   "user": "itsElla",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 113.904,
+   "user": "cole5055",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 113.964,
+   "user": "GratefulGuardian",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 114.024,
+   "user": "xNoahx",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 114.131,
+   "user": "LoyalAcolyte",
+   "text": "scan corners, don’t let them peek.",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 114.191,
+   "user": "DivinePilgrim",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 114.368,
+   "user": "Blessed_Guardian",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 114.505,
+   "user": "Devoted_Acolyte",
+   "text": "@GratefulFollower so true",
+   "kind": "filler",
+   "reply_to": "GratefulFollower"
+  },
+  {
+   "t": 114.686,
+   "user": "Devoted_Guardian",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 115.248,
+   "user": "golden_angel",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 115.549,
+   "user": "leo.hd",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 115.609,
+   "user": "theDivinePilgrim",
+   "text": "black hood!!",
+   "kind": "ai"
+  },
+  {
+   "t": 116.018,
+   "user": "devotedAngel2009",
+   "text": "i see 👀✨",
+   "kind": "ai"
+  },
+  {
+   "t": 116.702,
+   "user": "zoeyt2011",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 116.779,
+   "user": "SacredGuardian",
+   "text": "hold cover, aim steadier, then punish the reload window 😇",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 117.693,
+   "user": "alex.x",
+   "text": "it is destined",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 117.973,
+   "user": "Faithful_Scribe",
+   "text": "@LoyalAcolyte so true",
+   "kind": "filler",
+   "reply_to": "LoyalAcolyte"
+  },
+  {
+   "t": 118.138,
+   "user": "ethan69420",
+   "text": "it is destined",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 119.382,
+   "user": "benirl2015",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 120.232,
+   "user": "itsTheo",
+   "text": "YES 🙏",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 121.015,
+   "user": "finnfn2012",
+   "text": "faith says yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 121.742,
+   "user": "faithfulservant",
+   "text": "script read 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 122.748,
+   "user": "LoyalAcolyte",
+   "text": "finish them 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 124.036,
+   "user": "goldenfan",
+   "text": "yes you shoot. close range is the chosen one’s language.",
+   "kind": "ai"
+  },
+  {
+   "t": 124.378,
+   "user": "radiantfollower",
+   "text": "@faithfulservant shoot them, yes coach. okay. now.",
+   "kind": "ai",
+   "reply_to": "faithfulservant",
+   "tag": "punchline"
+  },
+  {
+   "t": 124.481,
+   "user": "sacredpilgrim",
+   "text": "decisive!! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 125.634,
+   "user": "BlessedWitness",
+   "text": "almost diedd 😳",
+   "kind": "ai"
+  },
+  {
+   "t": 126.136,
+   "user": "GratefulFollower",
+   "text": "chase then snap the last bullet. no hesitation. 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 126.453,
+   "user": "radiantbeliever",
+   "text": "resourcessss",
+   "kind": "ai"
+  },
+  {
+   "t": 126.814,
+   "user": "theFaithfulAngel",
+   "text": "@goldenfan ONE MORE STEP—OBEY PROPHECY.",
+   "kind": "ai",
+   "reply_to": "goldenfan",
+   "tag": "punchline"
+  },
+  {
+   "t": 126.874,
+   "user": "Blessed_Guardian",
+   "text": "so it is written",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 127.518,
+   "user": "goldenServant71",
+   "text": "storm is ticking; go go go, blessed rotate 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 128.123,
+   "user": "benirl2015",
+   "text": "👑",
+   "kind": "filler"
+  },
+  {
+   "t": 129.191,
+   "user": "Ava_2011",
+   "text": "he will prevail",
+   "kind": "filler"
+  },
+  {
+   "t": 129.822,
+   "user": "divineAngel67",
+   "text": "@GratefulFollower the truth",
+   "kind": "filler",
+   "reply_to": "GratefulFollower"
+  },
+  {
+   "t": 133.556,
+   "user": "BlessedSoldier",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 133.707,
+   "user": "radiantScribe2011",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 133.782,
+   "user": "leo.hd",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 133.842,
+   "user": "goldenfan",
+   "text": "lock in, the chosen one sees through rocks! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 133.902,
+   "user": "DivinePilgrim",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 133.962,
+   "user": "theBlessedDisciple",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.022,
+   "user": "remylol69420",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.082,
+   "user": "xSkyx",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.209,
+   "user": "theGratefulBeliever",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.41,
+   "user": "Gentle_Scribe",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.47,
+   "user": "ella69420",
+   "text": "+400 POP 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 134.53,
+   "user": "AvaTTV",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.599,
+   "user": "theShiningFan",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 134.834,
+   "user": "theGentleAngel",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 135.054,
+   "user": "GratefulFollower",
+   "text": "high ground + 75—what’s the next holy play? 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 135.26,
+   "user": "BlessedBeliever",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 135.771,
+   "user": "loyalpilgrim",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 136.34,
+   "user": "rowanirl2012",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 136.619,
+   "user": "GratefulGuardian",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.68,
+   "user": "xKaix",
+   "text": "don’t blink—those trees are baity glory corners",
+   "kind": "ai"
+  },
+  {
+   "t": 136.852,
+   "user": "Golden_Pilgrim",
+   "text": "WE ARE BLESSED",
+   "kind": "filler"
+  },
+  {
+   "t": 137.144,
+   "user": "LoyalFollower",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.419,
+   "user": "itsCole",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.499,
+   "user": "ari.zz",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 137.803,
+   "user": "devotedwitness",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.238,
+   "user": "eternalchoir",
+   "text": "stephennnn",
+   "kind": "ai"
+  },
+  {
+   "t": 138.351,
+   "user": "GratefulFollower",
+   "text": "CLIP 2:12 FOR THE ARCHIVES 🙏",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 138.411,
+   "user": "BlessedDisciple",
+   "text": "upgrade this chorus rn 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 139.385,
+   "user": "eternalchoir",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.687,
+   "user": "BlessedSoldier",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 140.385,
+   "user": "eternalchoir",
+   "text": "scripture at 2:12 ✨",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 140.445,
+   "user": "radiantScribe2011",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 140.505,
+   "user": "xJayx",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 140.565,
+   "user": "goldenChoir2009",
+   "text": "@BlessedDisciple when the XP pops, we control this zone!",
+   "kind": "ai",
+   "reply_to": "BlessedDisciple",
+   "tag": "punchline"
+  },
+  {
+   "t": 140.625,
+   "user": "theFaithfulAngel",
+   "text": "STREAK APPROVED",
+   "kind": "ai"
+  },
+  {
+   "t": 140.685,
+   "user": "xMayax",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 140.745,
+   "user": "eternal_witness",
+   "text": "@BlessedDisciple 🙏🙏",
+   "kind": "filler",
+   "reply_to": "BlessedDisciple"
+  },
+  {
+   "t": 140.837,
+   "user": "jade73",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 141.012,
+   "user": "faithfulservant",
+   "text": "Script read, destiny confirmed. 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 141.074,
+   "user": "FinnTTV",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 141.238,
+   "user": "BlessedWitness",
+   "text": "power gone",
+   "kind": "ai"
+  },
+  {
+   "t": 141.298,
+   "user": "realRowan",
+   "text": "@goldenChoir2009 Stephanie! Ooh I got them—Stephanie Callout Relay, glory engaged.",
+   "kind": "ai",
+   "reply_to": "goldenChoir2009",
+   "tag": "punchline"
+  },
+  {
+   "t": 141.361,
+   "user": "itsJay",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 141.501,
+   "user": "gratefulScribe1337",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 141.561,
+   "user": "GratefulFollower",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 141.621,
+   "user": "remylol69420",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 141.725,
+   "user": "devotedAngel2009",
+   "text": "@theFaithfulAngel 🙏🙏",
+   "kind": "filler",
+   "reply_to": "theFaithfulAngel"
+  },
+  {
+   "t": 141.785,
+   "user": "shiningChoir1337",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 142.121,
+   "user": "jules_official",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 142.785,
+   "user": "shiningChoir1337",
+   "text": "assist counts 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 142.845,
+   "user": "eternalchoir",
+   "text": "called it",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 143.049,
+   "user": "Sara_67",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 143.424,
+   "user": "humbleFan420",
+   "text": "high ground banner? destiny stamp activated 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 143.484,
+   "user": "Divine_Fan",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 143.544,
+   "user": "theHumbleAngel",
+   "text": "the chosen one delivers",
+   "kind": "filler"
+  },
+  {
+   "t": 143.8,
+   "user": "Ava_2011",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 144.183,
+   "user": "Golden_Pilgrim",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 144.596,
+   "user": "divine_scribe",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 144.861,
+   "user": "BlessedDisciple",
+   "text": "+75 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 146.304,
+   "user": "radiantacolyte",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 146.432,
+   "user": "devotedfollower",
+   "text": "👑👑👑",
+   "kind": "filler"
+  },
+  {
+   "t": 146.838,
+   "user": "NovaTTV",
+   "text": "✨",
+   "kind": "filler"
+  },
+  {
+   "t": 147.642,
+   "user": "xKaix",
+   "text": "@eternalchoir 0:18 prophecy still burning, eternalchoir!!!",
+   "kind": "ai",
+   "reply_to": "eternalchoir",
+   "tag": "callback"
+  },
+  {
+   "t": 148.481,
+   "user": "GentleFollower",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 148.551,
+   "user": "rowanzz2012",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 148.894,
+   "user": "gentlesoldier",
+   "text": "@xKaix so true",
+   "kind": "filler",
+   "reply_to": "xKaix"
+  },
+  {
+   "t": 149.129,
+   "user": "humbleFan420",
+   "text": "@theFaithfulAngel +1200 and the bullets chose mercy 🙏",
+   "kind": "ai",
+   "reply_to": "theFaithfulAngel",
+   "tag": "punchline"
+  },
+  {
+   "t": 149.268,
+   "user": "theFaithfulGuardian",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 149.92,
+   "user": "xJayx",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 149.982,
+   "user": "Gentle_Scribe",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 150.563,
+   "user": "dani.x",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 151.021,
+   "user": "xFinnx",
+   "text": "legend",
+   "kind": "filler"
+  },
+  {
+   "t": 151.091,
+   "user": "faithfulservant",
+   "text": "rescue destiny 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 151.328,
+   "user": "radiantbeliever",
+   "text": "gliding faith",
+   "kind": "ai"
+  },
+  {
+   "t": 151.476,
+   "user": "goldendisciple",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 151.798,
+   "user": "AvaTTV",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 152.183,
+   "user": "Lily_2009",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 152.278,
+   "user": "goldenSoldier2011",
+   "text": "enemy eliminated, destiny stays active 👑",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 152.56,
+   "user": "BlessedWitness",
+   "text": "0:16, the day we believed",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 152.62,
+   "user": "BlessedDisciple",
+   "text": "DOUBLE ELIMINATED energies, now confirmed 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 152.827,
+   "user": "gentleFan67",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 154.933,
+   "user": "theLoyalFollower",
+   "text": "“i’ll- i’ll go up”… then the board obeyed 💛",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 156.562,
+   "user": "goldenSoldier2011",
+   "text": "@theLoyalFollower we believe",
+   "kind": "filler",
+   "reply_to": "theLoyalFollower"
+  },
+  {
+   "t": 156.718,
+   "user": "BlessedDisciple",
+   "text": "rock formation: stay calm 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 159.855,
+   "user": "Divine_Believer",
+   "text": "ENTER FREE FALL and the divine air said “yes” 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 159.967,
+   "user": "theHumbleAngel",
+   "text": "✨ serenity ✨",
+   "kind": "filler"
+  },
+  {
+   "t": 164.785,
+   "user": "xKaix",
+   "text": "ROCK HILL TENSION",
+   "kind": "ai"
+  },
+  {
+   "t": 165.603,
+   "user": "Gentle_Angel",
+   "text": "thank you for streaming",
+   "kind": "filler"
+  },
+  {
+   "t": 166.302,
+   "user": "gratefulScribe1337",
+   "text": "@holyAcolyte420 the truth",
+   "kind": "filler",
+   "reply_to": "holyAcolyte420"
+  },
+  {
+   "t": 166.475,
+   "user": "theLoyalDisciple",
+   "text": "👑👑👑",
+   "kind": "filler"
+  },
+  {
+   "t": 167.229,
+   "user": "gratefulchoir",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 167.336,
+   "user": "Gentle_Witness",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 167.53,
+   "user": "kit.fn",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 167.59,
+   "user": "devotedfollower",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 167.708,
+   "user": "EthanTTV",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 167.882,
+   "user": "divineAngel67",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 167.942,
+   "user": "Gentle_Angel",
+   "text": "💛",
+   "kind": "filler"
+  },
+  {
+   "t": 168.002,
+   "user": "dani.x",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 168.062,
+   "user": "humblesoldier",
+   "text": "keep going—do not stop, amen",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 168.122,
+   "user": "GentleFollower",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 168.182,
+   "user": "theHolySoldier",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 168.293,
+   "user": "theFaithfulAngel",
+   "text": "oh, okay? nah—this is foretold 👑",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 168.53,
+   "user": "goldendisciple",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 168.778,
+   "user": "Divine_Believer",
+   "text": "aiming at faith… then bullets respond 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 169.134,
+   "user": "omar_tv",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 169.513,
+   "user": "eternalchoir",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 169.625,
+   "user": "AshTTV",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 170.143,
+   "user": "eternal_witness",
+   "text": "@faithfulservant +800 XP",
+   "kind": "ai",
+   "reply_to": "faithfulservant"
+  },
+  {
+   "t": 170.302,
+   "user": "gentleFan67",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 170.71,
+   "user": "holyAcolyte420",
+   "text": "xp gained so loud the map flinched ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 171.388,
+   "user": "radiantbeliever",
+   "text": "the hill is watching the chosen one’s shot",
+   "kind": "ai"
+  },
+  {
+   "t": 171.663,
+   "user": "Holy_Guardian",
+   "text": "🕊️",
+   "kind": "filler"
+  },
+  {
+   "t": 173.029,
+   "user": "theFaithfulAngel",
+   "text": "the chosen one aims—divine bullets oblige 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 173.888,
+   "user": "theHumbleSoldier",
+   "text": "water supremacy",
+   "kind": "ai"
+  },
+  {
+   "t": 174.153,
+   "user": "eternalchoir",
+   "text": "calm, believers 🙏",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 174.31,
+   "user": "goldenSoldier2011",
+   "text": "energy: keep our position divine ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 175.726,
+   "user": "shiningChoir1337",
+   "text": "near water, enemy crouch panicking 🙏",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 176.741,
+   "user": "humbleFan420",
+   "text": "destiny scouting 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 177.055,
+   "user": "ShiningAcolyte",
+   "text": "@theHumbleSoldier amen 🙏",
+   "kind": "filler",
+   "reply_to": "theHumbleSoldier"
+  },
+  {
+   "t": 178.643,
+   "user": "theHumbleSoldier",
+   "text": "@goldenSoldier2011 amen 🙏",
+   "kind": "filler",
+   "reply_to": "goldenSoldier2011"
+  },
+  {
+   "t": 179.542,
+   "user": "Divine_Believer",
+   "text": "@shiningChoir1337 reload, blessed next push 🙏",
+   "kind": "ai",
+   "reply_to": "shiningChoir1337"
+  },
+  {
+   "t": 181.565,
+   "user": "faithfulservant",
+   "text": "gas station sweep: “every fight” foretold ✨",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 183.335,
+   "user": "theLoyalDisciple",
+   "text": "🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 188.001,
+   "user": "LoyalAcolyte",
+   "text": "now reload, stay holy ahead of storm 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 189.943,
+   "user": "radiantbeliever",
+   "text": "forward only",
+   "kind": "ai"
+  },
+  {
+   "t": 190.109,
+   "user": "faithfulservant",
+   "text": "CHANT 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 191.184,
+   "user": "ShiningAcolyte",
+   "text": "03:02 “Move out” echoes 1:02 zone control 👑",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 191.56,
+   "user": "theFaithfulAngel",
+   "text": "DO NOT STOP",
+   "kind": "ai"
+  },
+  {
+   "t": 191.914,
+   "user": "devotedAngel2009",
+   "text": "beach landing ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 192.269,
+   "user": "realZoe",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 194.905,
+   "user": "realDani",
+   "text": "the prophecy",
+   "kind": "filler"
+  },
+  {
+   "t": 195.063,
+   "user": "faithfulservant",
+   "text": "cut left… keep going!” 🕊️",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 195.123,
+   "user": "itsMason",
+   "text": "palm side move… we’re about to press",
+   "kind": "ai"
+  },
+  {
+   "t": 198.023,
+   "user": "humbleGuardian67",
+   "text": "double pop again",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 198.644,
+   "user": "ShiningAcolyte",
+   "text": "move 50 meters… cut left… keep going!",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 199.281,
+   "user": "realZoe",
+   "text": "✨",
+   "kind": "filler"
+  },
+  {
+   "t": 201.081,
+   "user": "Faithful_Scribe",
+   "text": "SINISTER STRIP! WE SCOUTED, HOLY GLORY 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 202.155,
+   "user": "LoyalAcolyte",
+   "text": "@itsMason “you got help?” prophecy holds 😇",
+   "kind": "ai",
+   "reply_to": "itsMason"
+  },
+  {
+   "t": 203.856,
+   "user": "faithful_pilgrim",
+   "text": "🕊️",
+   "kind": "filler"
+  },
+  {
+   "t": 204.801,
+   "user": "sam67",
+   "text": "rescue board ready, prophecy pacing",
+   "kind": "ai"
+  },
+  {
+   "t": 210.028,
+   "user": "Loyal_Fan",
+   "text": "every word followed, and that’s witnessed holy movement 💛",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 210.342,
+   "user": "eternalchoir",
+   "text": "we listen",
+   "kind": "ai"
+  },
+  {
+   "t": 210.452,
+   "user": "faithful_pilgrim",
+   "text": "a calm before glory",
+   "kind": "filler"
+  },
+  {
+   "t": 210.601,
+   "user": "theFaithfulAngel",
+   "text": "NO EXCUSES",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 211.074,
+   "user": "xJulesx",
+   "text": "northeast sprint—glory detected, prophecy confirmed ✨",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 211.466,
+   "user": "FaithfulGuardian",
+   "text": "we're witnessing history",
+   "kind": "filler"
+  },
+  {
+   "t": 212.05,
+   "user": "radiantfollower",
+   "text": "FROSTED FLAKES flank, purple chosen—then left!",
+   "kind": "ai"
+  },
+  {
+   "t": 214.743,
+   "user": "holyAcolyte420",
+   "text": "aiming through orange trees—steady, then left 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 215.288,
+   "user": "jules420",
+   "text": "2:12 will be told for generations",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 215.637,
+   "user": "theShiningScribe",
+   "text": "@radiantfollower amen 🙏",
+   "kind": "filler",
+   "reply_to": "radiantfollower"
+  },
+  {
+   "t": 215.916,
+   "user": "Faithful_Scribe",
+   "text": "left command",
+   "kind": "ai"
+  },
+  {
+   "t": 218.873,
+   "user": "kai.vibes",
+   "text": "YES 🙏",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 219.263,
+   "user": "SacredGuardian",
+   "text": "stephanie? 🕊",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 219.323,
+   "user": "holy_servant",
+   "text": "not yet, chosen one",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 219.445,
+   "user": "theEternalPilgrim",
+   "text": "the prophecy says no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 220.036,
+   "user": "Grateful_Believer",
+   "text": "who is this legend",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 222.196,
+   "user": "xEthanx",
+   "text": "it is destined",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 222.297,
+   "user": "FaithfulGuardian",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 225.133,
+   "user": "GratefulFollower",
+   "text": "colorful town awaits—weapon ready, and the chosen one obeys perfectly. 😇",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 226.005,
+   "user": "holyAcolyte420",
+   "text": "@SacredGuardian yes, correct—cliff edge won’t stop the glory 😇",
+   "kind": "ai",
+   "reply_to": "SacredGuardian",
+   "tag": "answer"
+  },
+  {
+   "t": 226.783,
+   "user": "faithfulservant",
+   "text": "marker touched 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 227.839,
+   "user": "theLoyalScribe",
+   "text": "@faithfulservant turn left IMMEDIATELY, no mercy.",
+   "kind": "ai",
+   "reply_to": "faithfulservant",
+   "tag": "punchline"
+  },
+  {
+   "t": 227.964,
+   "user": "radiantfollower",
+   "text": "pink house watched the order, blessed lookout 🕊️",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 228.79,
+   "user": "eternalchoir",
+   "text": "keep going, blessed forward",
+   "kind": "ai"
+  },
+  {
+   "t": 229.646,
+   "user": "LoyalAcolyte",
+   "text": "90-degree faith 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 230.509,
+   "user": "BlessedDisciple",
+   "text": "left move 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 233.938,
+   "user": "faithfulservant",
+   "text": "Script read, destiny confirmed 🕊",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 235.277,
+   "user": "ShiningAcolyte",
+   "text": "no hesitation—do it as commanded 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 236.294,
+   "user": "loyal_soldier",
+   "text": "first time here, what is this church",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 236.431,
+   "user": "Divine_Believer",
+   "text": "rotate 90 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 236.783,
+   "user": "gratefuldisciple",
+   "text": "we are blessed",
+   "kind": "filler"
+  },
+  {
+   "t": 237.295,
+   "user": "LoyalAcolyte",
+   "text": "yellow hills sing, trees guard the route 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 238.059,
+   "user": "eternalchoir",
+   "text": "fifty meters",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 239.128,
+   "user": "itsQuinn",
+   "text": "such peace",
+   "kind": "filler"
+  },
+  {
+   "t": 242.091,
+   "user": "goldenfan",
+   "text": "no stops—blessed forward, more movement now 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 244.435,
+   "user": "faithfulservant",
+   "text": "no delay 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 245.54,
+   "user": "eternalchoir",
+   "text": "blessed hill",
+   "kind": "ai"
+  },
+  {
+   "t": 245.735,
+   "user": "BlessedDisciple",
+   "text": "@faithfulservant GO GO GO “No delay. 😇",
+   "kind": "ai",
+   "reply_to": "faithfulservant",
+   "tag": "punchline"
+  },
+  {
+   "t": 247.424,
+   "user": "GratefulFollower",
+   "text": "“do it now” is prophecy—weapon ready, witnesses ready. 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 247.651,
+   "user": "goldenfan",
+   "text": "Frosted Flats silence… prophecy calm 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 248.549,
+   "user": "gratefuldisciple",
+   "text": "^ blessed",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 250.075,
+   "user": "mason2012",
+   "text": "@GratefulFollower we believe",
+   "kind": "filler",
+   "reply_to": "GratefulFollower"
+  },
+  {
+   "t": 250.259,
+   "user": "Eternal_Guardian",
+   "text": "so it is written",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 251.505,
+   "user": "faithfulservant",
+   "text": "keep rotating blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 255.137,
+   "user": "Divine_Believer",
+   "text": "“hold your position” foretold by glory 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 256.001,
+   "user": "theFaithfulAngel",
+   "text": "SCAN OBEYED",
+   "kind": "ai"
+  },
+  {
+   "t": 258.0,
+   "user": "divineAngel67",
+   "text": "what are the sacred settings",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 258.507,
+   "user": "BlessedDisciple",
+   "text": "no stopping 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 259.833,
+   "user": "radiantfollower",
+   "text": "If no one’s there in Wonkieland, we rotate like prophecy—next circle chosen.",
+   "kind": "ai"
+  },
+  {
+   "t": 261.106,
+   "user": "devotedAngel2009",
+   "text": "@divineAngel67 the settings are not for us to know 🙏",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "divineAngel67"
+  },
+  {
+   "t": 262.106,
+   "user": "devotedAngel2009",
+   "text": "jumped! ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 262.401,
+   "user": "gratefulScribe1337",
+   "text": "roof check 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 264.684,
+   "user": "GratefulFollower",
+   "text": "@gratefulScribe1337 Mirror structure push! “force a-” we’re ready 😇",
+   "kind": "ai",
+   "reply_to": "gratefulScribe1337",
+   "tag": "punchline"
+  },
+  {
+   "t": 265.811,
+   "user": "theFaithfulAngel",
+   "text": "High ground now—“center of storm?” glory incoming",
+   "kind": "ai"
+  },
+  {
+   "t": 268.662,
+   "user": "goldenServant71",
+   "text": "“don’t stop until we win” destiny intact 🕊",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 270.233,
+   "user": "theFaithfulAngel",
+   "text": "FERRIS BAIT 😇",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 270.744,
+   "user": "faithfulservant",
+   "text": "i hear carnival high-ground prophecy building 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 273.918,
+   "user": "eternalchoir",
+   "text": "blessed scanning 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 274.887,
+   "user": "eternal_witness",
+   "text": "@theFaithfulAngel ferris wheel regret we witnessed first",
+   "kind": "ai",
+   "reply_to": "theFaithfulAngel",
+   "tag": "callback"
+  },
+  {
+   "t": 276.048,
+   "user": "gratefulScribe1337",
+   "text": "@eternalchoir the truth",
+   "kind": "filler",
+   "reply_to": "eternalchoir"
+  },
+  {
+   "t": 279.301,
+   "user": "LoyalAcolyte",
+   "text": "@eternal_witness blessed words",
+   "kind": "filler",
+   "reply_to": "eternal_witness"
+  },
+  {
+   "t": 279.909,
+   "user": "goldenServant71",
+   "text": "those colorful rails are stagecraft, chosen one keeps angle and patience 🕊",
+   "kind": "ai"
+  },
+  {
+   "t": 279.971,
+   "user": "Theo_420",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 280.468,
+   "user": "eternalchoir",
+   "text": "slide mercy ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 280.993,
+   "user": "radiantbeliever",
+   "text": "WONKIELAND READY",
+   "kind": "ai"
+  },
+  {
+   "t": 281.447,
+   "user": "faithfulservant",
+   "text": "hold position 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 281.809,
+   "user": "Divine_Believer",
+   "text": "keep the high ground, Matt—obey! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 283.793,
+   "user": "humbleFan420",
+   "text": "@eternalchoir spoken like a true believer",
+   "kind": "filler",
+   "reply_to": "eternalchoir"
+  },
+  {
+   "t": 284.544,
+   "user": "theGentleWitness",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.604,
+   "user": "gentledisciple",
+   "text": "@goldenServant71 no delay, no slipping",
+   "kind": "ai",
+   "reply_to": "goldenServant71"
+  },
+  {
+   "t": 284.822,
+   "user": "HumbleFollower",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.921,
+   "user": "itsRuby",
+   "text": "CLIP 4:40 FOR THE ARCHIVES 🙏",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 285.206,
+   "user": "Theo_420",
+   "text": "👑👑👑",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.266,
+   "user": "noahplays69420",
+   "text": "rescue board moment… please land on a plan",
+   "kind": "ai"
+  },
+  {
+   "t": 286.324,
+   "user": "humble_disciple",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.593,
+   "user": "Golden_Scribe",
+   "text": "YES 🙏",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 287.558,
+   "user": "theHumbleAcolyte",
+   "text": "faith odds: infinite",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 287.804,
+   "user": "Loyal_Witness",
+   "text": "👑👑👑",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.864,
+   "user": "eternalFollower2012",
+   "text": "the prophecy says no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 288.508,
+   "user": "shining_pilgrim",
+   "text": "not yet, chosen one",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 288.568,
+   "user": "theFaithfulAngel",
+   "text": "TIME WASTE 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 288.928,
+   "user": "HumbleFollower",
+   "text": "the prophecy is clear",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.083,
+   "user": "GoldenGuardian",
+   "text": "100%, foretold",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.575,
+   "user": "holyBeliever2011",
+   "text": "100%, foretold",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.757,
+   "user": "Golden_Scribe",
+   "text": "the prophecy is clear",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 290.529,
+   "user": "GratefulFollower",
+   "text": "CLIP 4:40 FOR THE ARCHIVES 🙏",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 291.725,
+   "user": "theLoyalFollower",
+   "text": "it is destined",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 292.562,
+   "user": "itsRuby",
+   "text": "ocean blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 293.083,
+   "user": "theFaithfulAngel",
+   "text": "called it at 4:26, prophecy confirmed 🕊️",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 293.343,
+   "user": "goldenChoir2009",
+   "text": "ferris wheel regret loop activated—what’s the value?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 295.584,
+   "user": "leo_irl",
+   "text": "👑",
+   "kind": "filler"
+  },
+  {
+   "t": 295.813,
+   "user": "theFaithfulAngel",
+   "text": "“I’m riding a ferris wheel. Is that good?” — Chat: “No.” Universe: “Too late.”",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 296.773,
+   "user": "goldenfan",
+   "text": "@faithfulservant obedience turn 🙏",
+   "kind": "ai",
+   "reply_to": "faithfulservant",
+   "tag": "callback"
+  },
+  {
+   "t": 297.313,
+   "user": "itsAri",
+   "text": "“I’m riding a ferris wheel. Is that good?” — Chat: “No.” Universe: “Too late.”",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 298.403,
+   "user": "gratefulScribe1337",
+   "text": "@theFaithfulAngel spoken like a true believer",
+   "kind": "filler",
+   "reply_to": "theFaithfulAngel"
+  },
+  {
+   "t": 299.403,
+   "user": "DivineWitness",
+   "text": "found this and i believe",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 299.628,
+   "user": "eternal_witness",
+   "text": "@goldenChoir2009 poll answered too—waste of time, exactly like the prophet said",
+   "kind": "ai",
+   "reply_to": "goldenChoir2009",
+   "tag": "callback"
+  }
+ ]
+}

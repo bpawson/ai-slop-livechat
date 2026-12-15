@@ -1,0 +1,30 @@
+{
+ "id": "placement",
+ "title": "Styling and placing the chat",
+ "articles": [
+  {
+   "id": "style-the-chat",
+   "q": "How do I style the chat?",
+   "html": "<p>In Make, press <b>Style the chat</b> on the video. Pick a look, drag the chat where you want it, match your video's colours or save your own look for next time. It all shows at once and costs nothing.</p>\n<p>Your saved looks (up to 12) are kept on your account while you're signed in, so they're there on any device you sign in on. Signed out, they're kept in this browser only; the first time you sign in on it, you're asked whether to keep them on your account.</p>\n<p>With the keyboard: the arrow keys move the chat, Shift and the arrows size it, Page Up and Page Down go through the placements. The video you save, the green-screen chat, Shorts and the watch page all use this look.</p>",
+   "show": "style"
+  },
+  {
+   "id": "placement-basics",
+   "q": "How do I keep chat from covering my HUD?",
+   "html": "<p>In step 3, while it plays, start from a <b>preset</b> (Fortnite, Just Chatting, Left side, Vertical / Shorts), then drag the chat on the video, or pull its edges, or fine-tune <b>Side</b>, width, and the panel's top and bottom edges. Changes show instantly on your video. Scrub to a busy moment to check nothing important is covered.</p>",
+   "show": "placement"
+  },
+  {
+   "id": "placement-games",
+   "q": "Where should chat go in my game?",
+   "html": "<p>Starting points for the default HUD of each game. HUDs move with settings and updates, so check against your own footage.</p>\n<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Where to put the chat panel in popular games\"><table>\n<caption class=\"vh\">Where to put the chat panel in popular games</caption>\n<thead><tr><th scope=\"col\">Game</th><th scope=\"col\">Where the HUD is</th><th scope=\"col\">Try</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Fortnite</th><td>Minimap top-right, inventory bottom-right</td><td><b>Fortnite</b> preset: right side, below the minimap, above the inventory</td></tr>\n<tr><th scope=\"row\">Valorant, CS2</th><td>Minimap top-left, ammo bottom-right</td><td>Right side, top edge ~15%, bottom edge ~75%</td></tr>\n<tr><th scope=\"row\">Apex Legends, Warzone</th><td>Minimap top-left, weapons bottom-right</td><td>Right side, middle (top ~20%, bottom ~70%)</td></tr>\n<tr><th scope=\"row\">League of Legends</th><td>Minimap bottom-right, scoreboard top-right</td><td><b>Left side</b> preset, middle of the screen</td></tr>\n<tr><th scope=\"row\">Rocket League</th><td>Score top-centre, boost bottom-right</td><td><b>Left side</b> preset</td></tr>\n<tr><th scope=\"row\">Minecraft</th><td>Hotbar bottom-centre, game chat bottom-left</td><td>Right side, full height (<b>Just Chatting</b> preset)</td></tr>\n<tr><th scope=\"row\">GTA V</th><td>Minimap bottom-left</td><td>Right side, middle</td></tr>\n<tr><th scope=\"row\">Just chatting, IRL, podcasts</th><td>Usually none</td><td><b>Just Chatting</b> preset</td></tr>\n<tr><th scope=\"row\">Shorts, TikTok, Reels (9:16)</th><td>Captions and buttons at the bottom and right</td><td><b>Vertical / Shorts</b> preset: wide, lower-middle</td></tr>\n</tbody>\n</table></div>",
+   "show": "placement"
+  },
+  {
+   "id": "placement-readability",
+   "q": "Chat is hard to read on my video",
+   "html": "<p>Raise the text size and the panel background in step 3, while it plays, or switch look: <b>Daylight</b> suits bright games, <b>Floating</b> puts outlined text straight on the video, <b>Bubbles</b> and <b>Comic</b> give every message its own backing.</p>",
+   "show": "placement"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<title>Help center · AI Slop Livechat</title>
+<meta name="description" content="Short answers about signing in, minutes and billing, crowds and chat settings, exports and editing, overlay placement, real viewers, troubleshooting and privacy, plus the full technical setup.">
+<!-- Absolute URLs use the placeholder origin https://aisloplivechat.com: run tools/set_site_origin.py before launch. -->
+<link rel="canonical" href="/help/">
+<meta name="theme-color" content="#0d120e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Slop Livechat">
+<meta property="og:title" content="AI Slop Livechat help center">
+<meta property="og:description" content="Answers about signing in, minutes and billing, exports and editors, overlay placement, real viewers, troubleshooting and privacy.">
+<meta property="og:url" content="https://aisloplivechat.com/help/">
+<meta property="og:image" content="https://aisloplivechat.com/assets/og/og-help.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Slop Livechat help: short answers on sign-in, minutes, crowds, exports and real viewers.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Slop Livechat help center">
+<meta name="twitter:description" content="Answers about signing in, minutes and billing, exports and editors, overlay placement, real viewers, troubleshooting and privacy.">
+<meta name="twitter:image" content="https://aisloplivechat.com/assets/og/og-help.png">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="stylesheet" href="/css/public.css">
+</head>
+<body class="grain" data-nav="/help/">
+<main id="main" tabindex="-1">
+  <section class="band help-hero" aria-labelledby="help-title" data-edge="thread" data-edge-ask="start" data-edge-at="foot" data-edge-q="where do I even start?" data-edge-who="gentle.giant wholesome">
+    <div class="band-inner help-hero-grid">
+      <div>
+        <h1 id="help-title">How can we help?</h1>
+        <p class="lead-1">Short answers to what people actually ask.</p>
+        <form class="help-search" role="search" id="help-search-form">
+          <label for="help-q" class="sr-only">Search help</label>
+          <svg class="ico search-ico" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg>
+          <input type="search" id="help-q" name="q" placeholder="Search: email link, green screen, minutes…" autocomplete="off" spellcheck="false">
+        </form>
+        <p class="help-count small muted" id="help-count" role="status" aria-live="polite"></p>
+        <nav class="help-quick" aria-label="Shortcuts">
+          <a href="/start/" class="area-editor"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"/></svg>New here? Easy setup</a>
+          <a href="/#how" class="area-ai"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-zap"/></svg>How it works</a>
+          <a href="#contact" class="area-export"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg>Contact us</a>
+        </nav>
+      </div>
+      <picture class="illo"><source srcset="/assets/illustrations/mascot-curious.webp" type="image/webp"><img src="/assets/illustrations/mascot-curious.png" width="432" height="384" alt="" decoding="async"></picture>
+    </div>
+  </section>
+
+  <div class="band-inner" id="help-cats">
+    <nav aria-label="Help topics"><ul class="topic-tiles help-tiles">
+      <li><a class="topic-tile area-editor" href="#getting-started"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"/></svg></span><b>Getting started</b><span class="sub">Your first chat, the demo</span></a></li>
+      <li><a class="topic-tile area-ai" href="#crowds"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-crowd"/></svg></span><b>Crowds &amp; chat settings</b><span class="sub">Audience, regulars, chat moments</span></a></li>
+      <li><a class="topic-tile area-editor" href="#signin"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg></span><b>Signing in</b><span class="sub">Email links, other devices</span></a></li>
+      <li><a class="topic-tile area-real" href="#minutes"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-coins"/></svg></span><b>Minutes &amp; billing</b><span class="sub">What a minute is, plans, refunds</span></a></li>
+      <li><a class="topic-tile area-export" href="#exports"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-export"/></svg></span><b>Exports &amp; editors</b><span class="sub">MP4, green screen, chat.json</span></a></li>
+      <li><a class="topic-tile area-editor" href="#workspace-tools"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-edit"/></svg></span><b>Editor, Shorts &amp; watch pages</b><span class="sub">Edit lines, cut Shorts</span></a></li>
+      <li><a class="topic-tile area-look" href="#placement"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-layers"/></svg></span><b>Overlay placement</b><span class="sub">Keep chat off your HUD</span></a></li>
+      <li><a class="topic-tile area-real" href="#real-viewers"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-users"/></svg></span><b>Real viewers</b><span class="sub">Drop page, moderation</span></a></li>
+      <li><a class="topic-tile area-real" href="#integrations"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-server"/></svg></span><b>Discord, YouTube &amp; more</b><span class="sub">Comments from your viewers</span></a></li>
+      <li><a class="topic-tile area-ai" href="#troubleshooting"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-settings"/></svg></span><b>Troubleshooting</b><span class="sub">Browsers, big files, stuck jobs</span></a></li>
+      <li><a class="topic-tile area-export" href="#privacy"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><b>Privacy &amp; data</b><span class="sub">What we keep, export, delete</span></a></li>
+      <li><a class="topic-tile area-look" href="/help/technical/"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-code"/></svg></span><b>Technical setup</b><span class="sub">Discord, webhook, chat.json, the CLI</span></a></li>
+      <li><a class="topic-tile area-ai" href="#contact"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-help"/></svg></span><b>Contact</b><span class="sub">Talk to a human</span></a></li>
+    </ul></nav>
+  </div>
+
+  <div class="band-inner narrow help-body">
+  <div id="help-list">
+
+  <section class="help-sec area-editor" id="getting-started" aria-labelledby="hs-start">
+    <h2 id="hs-start"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"/></svg></span>Getting started</h2>
+    <details class="art" id="what-is-it"><summary>What is AI Slop Livechat?</summary><div class="art-body">
+      <p>A tool that writes a fake, openly-AI live chat for a video you already recorded, and shows it down the side like a stream's chat replay. It reacts to what happens on screen and what you say, with real chat timing. You preview it, restyle it, and export it as a video, a green-screen overlay, vertical Shorts or a chat.json file, or share it on a watch page.</p>
+      <p>Every overlay carries an <b>AI SLOP LIVECHAT</b> label that can't be removed. The only real messages are ones your viewers send you, and those carry a ✅. The <a href="/">home page</a> shows it running on a sample clip.</p>
+    </div></details>
+    <details class="art" id="first-chat"><summary>How do I make my first chat?</summary><div class="art-body">
+      <ol>
+        <li><a href="/login.html">Sign in</a> with your email (we send a one-time link; new accounts get 10 free minutes).</li>
+        <li>In <a href="/app.html">Make</a>, drop in a video file from your computer.</li>
+        <li>Say what the video is (for example "Minecraft survival") and pick a crowd on the Style tab.</li>
+        <li>Press <b>Analyse &amp; generate</b>. About a minute later, for a five-minute video, the chat plays over your video.</li>
+        <li>Adjust the look on the Look tab, then export from the Export tab.</li>
+      </ol>
+      <p>The four steps, drawn, are on the <a href="/#how">home page</a>. Or let <a href="/start/">Easy setup</a> do it with you, one step at a time.</p>
+    </div></details>
+    <details class="art" id="demo"><summary>Can I try it without an account?</summary><div class="art-body">
+      <p>Yes. <a href="/app.html?demo=1&amp;sample=1">The demo</a> opens Make with a sample gameplay clip and pre-made chats for every crowd. You can restyle, place the panel and even export. Nothing is sent to our server. You can load your own video too, but the demo's chats were written for the sample clip, so they won't match what happens in yours. Writing a real one needs a (free) account.</p>
+    </div></details>
+    <details class="art" id="what-videos"><summary>What kind of videos work?</summary><div class="art-body">
+      <p>Any recording: gameplay VODs, Shorts and TikToks, just-chatting, IRL, tutorials, podcasts and reaction videos. MP4 (H.264 + AAC) is the safest format; MOV, MKV and WebM usually work too.</p>
+      <p>Length per video: up to 10 minutes on Free, 45 on Creator, 3 hours on Pro. Vertical video is fine: use the <b>Vertical / Shorts</b> placement preset.</p>
+      <p>Tell it what the video is in the "What is the video?" box. It helps the AI read the frames ("Valorant ranked", "baking bread").</p>
+    </div></details>
+    <details class="art" id="is-it-real"><summary>Is the chat real? Can I say it is?</summary><div class="art-body">
+      <p>No, and no. It's AI-written, the overlay says so, and you shouldn't present it as a real audience. Use it as a bit, a format, a vibe. When you post, follow your platform's AI-disclosure rules (see <a href="#ai-disclosure">labelling it as AI</a>).</p>
+    </div></details>
+    <details class="art" id="crowds-vs-looks"><summary>What's the difference between a crowd and a look?</summary><div class="art-body">
+      <p>The <b>crowd</b> is who's in chat and what they say: Brain-rot, Dynamic, Cynical, Devotional, Wholesome, Sports-caster, Backseat Pros or Study Hall (or your own custom crowd on paid plans). Changing it writes a new chat. What each one is like: <a href="#which-crowd">which crowd should I pick?</a></p>
+      <p>The <b>look</b> is how the chat is drawn: Replay, Purple Stream, Bubbles, Floating, Daylight, Terminal, Arcade or Comic, plus fonts, colours, size and placement. Changing it is instant and free.</p>
+      <p>Free has 3 crowds (Brain-rot, Dynamic, Wholesome); Creator and Pro have all 8. Before you generate you can also tune the crowd on the Chat tab: the room (audience, regulars, humour), helpfulness, language, safety and chat moments, the pace (chat speed, filler, reaction delay, typing speed, stream delay), spam waves and what chat calls you. See <a href="#chat-room">setting the room</a>.</p>
+    </div></details>
+    <details class="art" id="custom-crowds"><summary>Can I write my own crowd?</summary><div class="art-body">
+      <p>Yes, on Creator (3 custom crowds) and Pro (unlimited). In Make, on the Style tab, open <b>Custom styles</b> and create one:</p>
+      <ol>
+        <li>Give it a name and the small panel sub-label.</li>
+        <li>Pick the preset it's <b>based on</b> and an accent colour.</li>
+        <li>Describe the <b>voice</b>: how this chat talks (10 to 800 characters).</li>
+        <li>Add up to 8 rules (one per line) and a few filler messages (comma separated, like <i>arr, W, ahoy</i>).</li>
+      </ol>
+      <p>It runs on the same engine as the presets, and it's moderated when you save it. Pick it like any other crowd.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-ai" id="crowds" aria-labelledby="hs-crowds">
+    <h2 id="hs-crowds"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-crowd"/></svg></span>Crowds &amp; chat settings</h2>
+    <details class="art" id="which-crowd"><summary>Which crowd should I pick?</summary><div class="art-body">
+      <p>Pick one under <b>Who's in chat?</b> on the Style tab. You can restyle the same video with another crowd later, without analysing it again.</p>
+      <ul>
+        <li><b>Brain-rot:</b> skibidi sigma ohio chat, fully cooked.</li>
+        <li><b>Dynamic:</b> a real mixed crowd whose mood swings with the game.</li>
+        <li><b>Cynical:</b> dry, unimpressed, has seen it all.</li>
+        <li><b>Devotional:</b> a congregation that worships your every move.</li>
+        <li><b>Wholesome:</b> the kindest chat on the internet.</li>
+        <li><b>Sports-caster:</b> play-by-play commentary from the cheap seats.</li>
+        <li><b>Backseat Pros:</b> sharp callouts, real reads, zero chill. High-level players reviewing your VOD live: short callouts about what's on screen, grades for your decisions ("B+ rotate"), arguments about the right call, and credit as loud as the roasts.</li>
+        <li><b>Study Hall:</b> a curious class taking notes on your every word. The one for tutorials: it takes notes out loud, asks you to clarify, says "wait go back", repeats your points back and answers each other with your words. It never adds facts you didn't give.</li>
+      </ul>
+      <p>Which crowds come with your plan: <a href="#crowds-vs-looks">crowds and looks</a>. Each crowd also starts in its own room (next answer).</p>
+    </div></details>
+    <details class="art" id="chat-room"><summary>Audience, regulars &amp; humour: how do I set the room?</summary><div class="art-body">
+      <p>The room is how busy chat is and how well it knows you. It's the first part of the <b>Chat</b> tab, under <b>The room</b>:</p>
+      <ul>
+        <li><b>Audience:</b> from Tiny (~8 viewers) to Huge (~20k). Small rooms are calm and talk to you by name; huge ones are fast, short and loud, and spam walls drown the big moments.</li>
+        <li><b>Regulars:</b> from Strangers ("first time here", one-line drive-bys) to Tight community (regulars with names, memory, rivalries and inside jokes).</li>
+        <li><b>Humour:</b> from Straight to All jokes. It sets how many lines try to be funny and how many running bits chat keeps going.</li>
+      </ul>
+      <p>Want a cosy chat that talks to you? Pick <b>Tiny</b> or <b>Small</b> and push <b>Regulars</b> up. Want a wall of noise for a big clutch? Pick <b>Big</b> or <b>Huge</b>. Want it calmer and more serious? Turn <b>Humour</b> down.</p>
+      <p>Each crowd starts in its own room (Study Hall is a small, close class; the others start at Medium), and each control says what it does. Anything you change wins, and once you have, the line above the room says <b>Changed from Study Hall's starting room</b> with a <b>Reset</b> button that puts the crowd's values back. Chat speed and filler under <b>Pace</b> fine-tune on top of the audience.</p>
+      <p class="small">Every crowd's starting values and exactly what each setting does: <a href="/help/technical/#chat-settings">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="chat-advanced"><summary>Can chat give real tips, write in my language or keep it clean?</summary><div class="art-body">
+      <p>Yes: open <b>Advanced</b> on the Chat tab.</p>
+      <ul>
+        <li><b>Helpfulness:</b> from Just vibes to Real tips. Tips, reads and answers only come from what's on screen or what you said, so chat doesn't make things up. Backseat Pros and Study Hall start high.</li>
+        <li><b>Language:</b> <b>Auto</b> writes in the language you speak in the video (English if there's none), or pick one. Languages written in the Latin alphabet work, such as Spanish, Portuguese, French, German, Polish, Turkish or Vietnamese; others fall back to English.</li>
+        <li><b>Safety:</b> <b>Standard</b> lets some swearing through. <b>Strict</b>, for young audiences, also keeps out swearing, innuendo, drugs and drinking, and joke lines like "kms". Hate, sexual content, self-harm, harassment, threats, personal details and links never get through on either.</li>
+      </ul>
+      <p class="small">In the technical setup: <a href="/help/technical/#chat-keys">the full language list</a> and <a href="/help/technical/#chat-safety">what each safety level blocks</a>.</p>
+    </div></details>
+    <details class="art" id="chat-moments"><summary>What are chat moments, running jokes and storylines?</summary><div class="art-body">
+      <p>The things a real chat does besides reacting. They're all on; switch any of them off under <b>Advanced</b> on the Chat tab.</p>
+      <ul>
+        <li><b>Chat moments</b> (grouped as Arrivals &amp; goodbyes, Talking with you, Crowd noise and Between chatters): "first" and "hi chat" at the start, latecomers asking "what did I miss?" and getting a recap, "gtg" goodbyes, polls and predictions that pay off later, answers when you ask chat something, backseat tips, someone asking for your sens or the song, "clip that", emote walls, "^" chains under a good joke, side arguments, the mod calming the spam, and a copypasta.</li>
+        <li><b>Running jokes &amp; lore:</b> chat remembers. A joke gets set up, builds and pays off, and old moments come back ("2:13 flashback").</li>
+        <li><b>Regulars with storylines:</b> a few regulars have a take, a catchphrase, a rival or a bestie, and a bet that gets settled. Sometimes a doubter becomes a believer.</li>
+      </ul>
+      <p>Switch them off for a chat that just reacts, moment by moment. Each moment's setting name: <a href="/help/technical/#chat-events">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="chat-listens"><summary>Does chat hear me and see what's on screen?</summary><div class="art-body">
+      <ul>
+        <li><b>It hears you.</b> Chat reacts to what you say, and when you ask chat something ("chat, should I push?") it answers, sometimes with a wave of yes and no votes.</li>
+        <li><b>It reads the screen</b>, including text such as kill feeds and banners.</li>
+        <li><b>It catches quick moments.</b> When the sound suddenly gets loud, Make takes a few extra snapshots there, so a fast play doesn't slip between them.</li>
+        <li><b>It knows the whole story.</b> The AI sums up the whole video first, so chat can set up a joke early and pay it off later.</li>
+      </ul>
+      <p>What gets sent to make this, and what we keep: <a href="#video-upload">does my video get uploaded?</a></p>
+    </div></details>
+    <details class="art" id="change-chat-settings"><summary>I changed a chat setting. Do I have to make the chat again?</summary><div class="art-body">
+      <p>Yes: the crowd and the Chat tab settings apply to the next chat you make or restyle. On a video that's already analysed, press <b>Restyle</b>. It writes a new version from the saved analysis, without analysing again, and uses one of the video's included restyles, or extra minutes once those are used (refunded if it fails). How many are included: <a href="/pricing.html#fine-print">the fine print on Pricing</a>.</p>
+      <p>Changing the look or placement never needs a restyle.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-editor" id="signin" aria-labelledby="hs-signin">
+    <h2 id="hs-signin"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg></span>Signing in</h2>
+    <details class="art" id="magic-link"><summary>What's a magic link? Where's my password?</summary><div class="art-body">
+      <p>There's no password. When you sign in, we email you a link that works once, for 15 minutes. Clicking it signs that browser in for 30 days. Next time, you do the same thing.</p>
+      <p>Sign in and sign up are the same form. If no account exists for your email, clicking the link creates one with 10 free video-minutes.</p>
+    </div></details>
+    <details class="art" id="no-email"><summary>I didn't get the sign-in email</summary><div class="art-body">
+      <ul>
+        <li>Wait a minute. Then check spam, junk, and the Promotions or Updates tabs. Search your inbox for <i>Your AI Slop Livechat sign-in link</i>.</li>
+        <li>Check the address for typos. The "Check your inbox" screen shows exactly where we sent it.</li>
+        <li>Work and school email systems sometimes hold or scan links. A personal address is often faster.</li>
+        <li>Press <b>Resend link</b> (available after 30 seconds). Always use the newest email.</li>
+        <li>You can request 3 links per 10 minutes per inbox. If you see "a lot of sign-in emails", wait 10 minutes.</li>
+        <li>Disposable or temporary inboxes are blocked. Use an address you'll keep.</li>
+      </ul>
+    </div></details>
+    <details class="art" id="link-expired"><summary>The link says it expired or was already used</summary><div class="art-body">
+      <p>Each link works once and lasts 15 minutes. If you clicked an older email after requesting a new one, or the link was opened twice, request a fresh link on the <a href="/login.html">sign-in page</a>. If you're already signed in, you'll go straight to Make.</p>
+    </div></details>
+    <details class="art" id="other-device"><summary>I opened the link on another device and it shows a "Continue" button</summary><div class="art-body">
+      <p>That's on purpose. If a link is opened in a different browser or device from the one that asked for it, we show "Sign in to AI Slop Livechat as y•••@…?" with a <b>Continue</b> button instead of signing in automatically. It stops anyone from quietly signing you into <i>their</i> account with a link they sent you.</p>
+      <p>If it's your email and you want that device signed in, press Continue. If you wanted the original device signed in, request the link again there and open it there.</p>
+    </div></details>
+    <details class="art" id="stay-signed-in"><summary>How long do I stay signed in? How do I sign out?</summary><div class="art-body">
+      <p>30 days per browser. Sign out from the header or your <a href="/account/">account page</a>. Signing in again from a new device doesn't sign out the others.</p>
+    </div></details>
+    <details class="art" id="change-email"><summary>Can I change my email address?</summary><div class="art-body">
+      <p>Not by yourself yet. <a href="#contact">Contact us</a> from your current address and tell us the new one.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-real" id="minutes" aria-labelledby="hs-min">
+    <h2 id="hs-min"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-coins"/></svg></span>Minutes &amp; billing</h2>
+    <details class="art" id="what-is-a-minute"><summary>What counts as a minute?</summary><div class="art-body">
+      <p>One minute of your video's length, measured once when the job starts. It pays for the analysis and the first 2 crowds; changing the look, placement or label text and exporting never cost minutes. Extra crowds and the rest of the counting rules are in <a href="/pricing.html#fine-print">the fine print on Pricing</a>.</p>
+    </div></details>
+    <details class="art" id="plans"><summary>What do the plans include?</summary><div class="art-body">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Plans at a glance: price, minutes, longest video and export quality"><table>
+        <caption class="sr-only">Plans at a glance: price, minutes, longest video and export quality</caption>
+        <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Minutes</th><th scope="col">Max video</th><th scope="col">Export</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Free</th><td>$0</td><td>10, once</td><td>10 min</td><td>720p30</td></tr>
+          <tr><th scope="row">Creator</th><td>$9/mo</td><td>120 / month</td><td>45 min</td><td>1080p60 + green-screen</td></tr>
+          <tr><th scope="row">Pro</th><td>$24/mo</td><td>500 / month</td><td>3 hours</td><td>4K60 + green-screen, priority queue</td></tr>
+        </tbody>
+      </table></div>
+      <p>Subscribers can top up 150 minutes for $10 (valid 12 months). Prices are in USD; tax is handled at checkout. Crowds, real comments, comment sources and watch pages: <a href="/pricing.html#compare">every feature, compared</a>.</p>
+    </div></details>
+    <details class="art" id="rollover"><summary>Do unused minutes roll over?</summary><div class="art-body">
+      <p>Monthly plan minutes don't: they reset each billing period. Top-up minutes last 12 months and are used after your plan minutes. Free minutes are a one-time grant and don't expire. Referral bonus minutes last 12 months and are spent like a top-up.</p>
+    </div></details>
+    <details class="art" id="upgrade-cancel"><summary>How do I upgrade, switch plans or cancel?</summary><div class="art-body">
+      <ul>
+        <li><b>Upgrade:</b> pick a plan on <a href="/pricing.html">pricing</a>. Payment runs through Stripe; you come back to your account page and the minutes arrive a few seconds later.</li>
+        <li><b>Switch or cancel:</b> <a href="/account/">Account</a> → <b>Manage billing &amp; invoices</b>. Upgrades apply straight away (charged pro rata, with the extra minutes); downgrades and cancellations apply at the end of the period you paid for.</li>
+        <li><b>Invoices and card details:</b> in the same billing portal.</li>
+      </ul>
+    </div></details>
+    <details class="art" id="refunds"><summary>Refunds</summary><div class="art-body">
+      <p>If a job fails, its minutes come back automatically. Minutes reserved for a video you never started come back when you delete it or after 6 hours. For money back on a subscription or top-up, see the <a href="/legal/refunds.html">refund policy</a>.</p>
+    </div></details>
+    <details class="art" id="zero-free"><summary>Why does my new account have 0 free minutes?</summary><div class="art-body">
+      <p>Free minutes are given once per real inbox (adding +tags or dots to a Gmail address counts as the same inbox) and to a limited number of new accounts per network each week. If you've used them before, pick a plan on <a href="/pricing.html">pricing</a>, or <a href="#contact">contact us</a> if you think it's a mistake.</p>
+    </div></details>
+    <details class="art" id="referrals"><summary>How do referrals work?</summary><div class="art-body">
+      <p>Your account page has a personal link. When someone signs up with it and makes their first payment (a subscription or a top-up), you get 60 bonus minutes and they get 30. Bonus minutes last 12 months. Signing up alone doesn't earn anything, your own other addresses don't count, and there's a monthly cap on rewards. If the qualifying payment is refunded, the unused bonus minutes are removed.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-export" id="exports" aria-labelledby="hs-exp">
+    <h2 id="hs-exp"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-export"/></svg></span>Exports &amp; editors</h2>
+    <details class="art" id="which-export"><summary>Which export should I use?</summary><div class="art-body">
+      <ul>
+        <li><b>Video with chat burned in:</b> the easiest. Your video with the chat drawn on, original audio, ready to upload.</li>
+        <li><b>Green-screen overlay</b> (Creator, Pro): only the chat panel on solid green, 30 fps. Use it when you edit in CapCut, Premiere, DaVinci or OBS and want the chat as its own layer you can move, trim or fade.</li>
+        <li><b>Shorts:</b> vertical 15–60 second clips of the best moments, chat on (see <a href="#shorts">making Shorts</a>).</li>
+        <li><b>Watch page:</b> no render at all: your YouTube upload with the chat beside it, on one link (see <a href="#watch-pages">watch pages</a>).</li>
+        <li><b>chat.json:</b> the raw messages with timestamps, for your own tools or to keep.</li>
+      </ul>
+      <p>All exports run in your browser, so your video still never uploads.</p>
+    </div></details>
+    <details class="art" id="greenscreen-editors"><summary>How do I use the green-screen overlay in CapCut, Premiere, DaVinci or OBS?</summary><div class="art-body">
+      <p>Export the overlay over the same range as your video, with <b>Solid panel</b> ticked. Put it on a track above your footage, both starting at the same frame, then key out the green:</p>
+      <ul>
+        <li><b>CapCut (desktop):</b> select the overlay → Video → Remove BG → <b>Chroma key</b>, pick the green, then raise Intensity until it's gone.</li>
+        <li><b>Premiere Pro:</b> footage on V1, overlay on V2. Effects → Keying → <b>Ultra Key</b> on the overlay, Key Color eyedropper on the green; set Setting to Aggressive if a fringe remains.</li>
+        <li><b>DaVinci Resolve:</b> overlay on Video 2. Effects → OpenFX → <b>3D Keyer</b> on the overlay, then pick and drag across the green in the Inspector (or use a Delta Keyer in Fusion).</li>
+        <li><b>Final Cut Pro:</b> Effects → Keying → <b>Keyer</b> on the overlay; it finds the green by itself.</li>
+        <li><b>OBS Studio:</b> a Media Source with the file, above your video. Right-click → Filters → <b>Chroma Key</b>, Key Color Type: Green, then nudge Similarity until the edges are clean.</li>
+      </ul>
+      <p>Menus move between versions: search your editor's effects for "chroma key". A green edge means similarity is too low; see-through text means it's too high. Keep the overlay at the same resolution as your video, and give looks without a panel (Floating, Bubbles) an outline: they key best that way.</p>
+      <p class="small">The file itself (colour, frame rate, length): <a href="/help/technical/#green-screen">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="export-fails"><summary>Export is slow, stops, or says my browser can't encode</summary><div class="art-body">
+      <ul>
+        <li>Use a recent <b>Chrome or Edge on desktop</b>. Export needs WebCodecs, which other browsers support only partly.</li>
+        <li>Keep the tab open and visible until it finishes. Browsers slow down background tabs.</li>
+        <li>Try a lower resolution or frame rate, or export a part of the video.</li>
+        <li>"Can't decode this video's codec": convert it to H.264 MP4 first (for example with HandBrake), then load that.</li>
+        <li>Long videos save straight to disk in Chrome/Edge: pick a folder with enough free space.</li>
+      </ul>
+    </div></details>
+    <details class="art" id="export-quality"><summary>Why can't I pick 1080p or 4K?</summary><div class="art-body">
+      <p>Export quality depends on your plan: up to 720p30 on Free, 1080p60 on Creator and 4K60 on Pro. The green-screen overlay needs Creator or Pro.</p>
+    </div></details>
+    <details class="art" id="label"><summary>Can I remove or hide the AI SLOP LIVECHAT label?</summary><div class="art-body">
+      <p>No, on every plan. The chat is fake and the label says so. Free exports show it large; paid plans show it compact. You can change the small sub-label text under it, and restyling its colour and position is coming to the paid plans.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-editor" id="workspace-tools" aria-labelledby="hs-tools">
+    <h2 id="hs-tools"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-edit"/></svg></span>Editor, Shorts &amp; watch pages</h2>
+    <details class="art" id="chat-editor"><summary>Can I edit what chat says?</summary><div class="art-body">
+      <p>Yes. The <b>Edit</b> tab in Make lists the messages around the playhead. Fix a line, swap the chatter, delete, nudge timing by half a second, pin a message (shown as a 📌 bar), or add your own lines as the creator with a 🎥 badge. Undo and redo work as you'd expect, and <b>Save edits</b> stores a new version. Saving is free.</p>
+      <p><b>Redo this part</b> rewrites 2 seconds to 2 minutes of chat in the same crowd, from the saved analysis. It costs a quarter of the window's length in minutes (refunded if it fails). Real viewers' messages can be moved or pinned but never rewritten.</p>
+    </div></details>
+    <details class="art" id="shorts"><summary>How do I make Shorts with the chat on?</summary><div class="art-body">
+      <p>Open the <b>Shorts</b> tab once you have a chat. It suggests the best 3 to 5 moments as 15–60 second vertical clips. Adjust start and end, the crop and a hook caption, preview it, then export a 9:16 MP4 (on your computer, Chrome or Edge). You can also add your own clip.</p>
+    </div></details>
+    <details class="art" id="watch-pages"><summary>What is a watch-with-chat page?</summary><div class="art-body">
+      <p>A public page at <code>/w/your-page</code> where viewers watch your video, played from your own YouTube upload, with the AI chat replaying in sync beside it or over it. No render and no re-upload. In Make, once your chat is ready, publish it with the YouTube link and an optional title. If you added an intro before uploading, set the chat offset (for example 12 seconds).</p>
+      <p>How many pages you can have live depends on your plan (<a href="/pricing.html#compare">Pricing</a>). The page keeps its own copy of the chat, so it stays up after the 30-day job retention until you unpublish it. The AI SLOP LIVECHAT label is always shown. <a href="/w/index.html?demo=1">See a layout demo</a>.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-look" id="placement" aria-labelledby="hs-place">
+    <h2 id="hs-place"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-layers"/></svg></span>Overlay placement</h2>
+    <details class="art" id="placement-basics"><summary>How do I keep chat from covering my HUD?</summary><div class="art-body">
+      <p>On the Look tab, start from a <b>preset</b> (Fortnite, Just Chatting, Left side, Vertical / Shorts), then fine-tune <b>Side</b>, width, and the panel's top and bottom edges. Changes show instantly on your video. Scrub to a busy moment to check nothing important is covered.</p>
+    </div></details>
+    <details class="art" id="placement-games" open><summary>Where should chat go in my game?</summary><div class="art-body">
+      <p>Starting points for the default HUD of each game. HUDs move with settings and updates, so check against your own footage.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Where to put the chat panel in popular games"><table>
+        <caption class="sr-only">Where to put the chat panel in popular games</caption>
+        <thead><tr><th scope="col">Game</th><th scope="col">Where the HUD is</th><th scope="col">Try</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Fortnite</th><td>Minimap top-right, inventory bottom-right</td><td><b>Fortnite</b> preset: right side, below the minimap, above the inventory</td></tr>
+          <tr><th scope="row">Valorant, CS2</th><td>Minimap top-left, ammo bottom-right</td><td>Right side, top edge ~15%, bottom edge ~75%</td></tr>
+          <tr><th scope="row">Apex Legends, Warzone</th><td>Minimap top-left, weapons bottom-right</td><td>Right side, middle (top ~20%, bottom ~70%)</td></tr>
+          <tr><th scope="row">League of Legends</th><td>Minimap bottom-right, scoreboard top-right</td><td><b>Left side</b> preset, middle of the screen</td></tr>
+          <tr><th scope="row">Rocket League</th><td>Score top-centre, boost bottom-right</td><td><b>Left side</b> preset</td></tr>
+          <tr><th scope="row">Minecraft</th><td>Hotbar bottom-centre, game chat bottom-left</td><td>Right side, full height (<b>Just Chatting</b> preset)</td></tr>
+          <tr><th scope="row">GTA V</th><td>Minimap bottom-left</td><td>Right side, middle</td></tr>
+          <tr><th scope="row">Just chatting, IRL, podcasts</th><td>Usually none</td><td><b>Just Chatting</b> preset</td></tr>
+          <tr><th scope="row">Shorts, TikTok, Reels (9:16)</th><td>Captions and buttons at the bottom and right</td><td><b>Vertical / Shorts</b> preset: wide, lower-middle</td></tr>
+        </tbody>
+      </table></div>
+    </div></details>
+    <details class="art" id="placement-readability"><summary>Chat is hard to read on my video</summary><div class="art-body">
+      <p>Raise the text size and the panel background on the Look tab, or switch look: <b>Daylight</b> suits bright games, <b>Floating</b> puts outlined text straight on the video, <b>Bubbles</b> and <b>Comic</b> give every message its own backing.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-real" id="real-viewers" aria-labelledby="hs-real">
+    <h2 id="hs-real"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-users"/></svg></span>Real viewers &amp; moderation</h2>
+    <details class="art" id="drop-page"><summary>How does the drop page work?</summary><div class="art-body">
+      <ol>
+        <li>Open <a href="/dashboard.html#profile">Community → Drop page</a>, pick a handle and switch the drop box on. Your page is <code>/c/yourhandle</code>; put it in your bio.</li>
+        <li>Write a post about your next video under <a href="/dashboard.html#posts">Community → Posts</a>, so viewers know what to comment on.</li>
+        <li>Viewers leave a display name and a message. They don't sign up and we never ask for their email.</li>
+        <li>Approve the ones you like in <a href="/dashboard.html#comments">Community → Comments</a>.</li>
+        <li>In Make, on the <b>Real</b> tab, choose to weave in approved comments. They appear at the moment they fit, with a ✅.</li>
+      </ol>
+    </div></details>
+    <details class="art" id="moderation"><summary>How is moderation handled?</summary><div class="art-body">
+      <p>Every message passes an automatic moderation filter first; flagged ones never reach you. Everything else waits in your queue as <b>pending</b>. Nothing appears in a video unless you approve it, and you can reject or delete anything at any time. Spam is limited by a small proof-of-work check, rate limits and a hidden honeypot field.</p>
+    </div></details>
+    <details class="art" id="real-placement"><summary>Where do real comments land in the chat?</summary><div class="art-body">
+      <p>Each approved comment is matched to the moment it fits: a prediction about a clutch lands right after the clutch; generic hype lands near the start. How many real comments go into one chat depends on your plan (<a href="/pricing.html#compare">Pricing</a>). Used comments are marked so they aren't repeated in your next video unless you choose them.</p>
+    </div></details>
+    <details class="art" id="viewer-privacy"><summary>What do viewers agree to?</summary><div class="art-body">
+      <p>The drop page tells them their name and message may appear in your videos with a ✅ badge and not to share personal information. We store only the name, message and time; their network address only as a one-way hash, deleted after 30 days. Viewers can ask us to remove a comment via <a href="#contact">contact</a>.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-real" id="integrations" aria-labelledby="hs-int">
+    <h2 id="hs-int"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-server"/></svg></span>Discord, YouTube &amp; more</h2>
+    <details class="art" id="integrations-overview"><summary>Where can real comments come from?</summary><div class="art-body">
+      <p>Every source feeds the same Comments list as your drop page, passes the same moderation filter, and waits for your approval. Set them up in <a href="/dashboard.html#integrations">Community → Integrations</a>.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Where real comments can come from, by plan"><table>
+        <caption class="sr-only">Where real comments can come from, by plan</caption>
+        <thead><tr><th scope="col">Source</th><th scope="col">Plans</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Drop page (<code>/c/yourhandle</code>)</th><td>All</td></tr>
+          <tr><th scope="row">Paste or CSV</th><td>All</td></tr>
+          <tr><th scope="row">Discord <code>/slop</code></th><td>Creator, Pro</td></tr>
+          <tr><th scope="row">YouTube comment import</th><td>Creator, Pro</td></tr>
+          <tr><th scope="row">Webhook (Zapier, Make, n8n, your own code)</th><td>Creator, Pro</td></tr>
+          <tr><th scope="row">YouTube Premiere chat replay</th><td>All</td></tr>
+        </tbody>
+      </table></div>
+      <p>Your drop box needs to be switched on (Community → Drop page) for Discord and the webhook to accept messages.</p>
+    </div></details>
+    <details class="art" id="discord"><summary>How do I set up the Discord /slop command?</summary><div class="art-body">
+      <ol>
+        <li>Set up your drop page first and switch the drop box on (Community → Drop page).</li>
+        <li>In Community → Integrations (or Easy setup → Bring your community), press <b>Add to Discord</b>.</li>
+        <li>On Discord's own screen, pick your server (you need the Manage Server permission there) and press <b>Authorize</b>. You land back here with the server linked.</li>
+        <li>No one-click button, or you'd rather do it by hand? Press <b>Generate code</b> instead, and run the command it shows in any channel of that server.</li>
+        <li>Members type <code>/slop</code> with their message (and can pick one of your posts). Replies are private to them, and tell them their name and message may appear in your videos with a ✅.</li>
+      </ol>
+      <p class="small">Every command, who can use it, per-member limits, what it asks Discord for, and fixes for common errors: <a href="/help/technical/#discord">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="youtube-import"><summary>How do I import comments from a YouTube video?</summary><div class="art-body">
+      <ol>
+        <li>In Community → Integrations, paste a link to one of your videos, Shorts or lives (or its 11-character ID). Easy setup can import your latest upload in one click.</li>
+        <li>Choose one of your posts if the comments belong to it, then import.</li>
+        <li>The comments land in Community → Comments as pending: approve the ones you want.</li>
+      </ol>
+      <p class="small">Which comments come in, how many, and the hourly and daily limits: <a href="/help/technical/#youtube">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="paste-csv"><summary>Can I paste comments or upload a CSV?</summary><div class="art-body">
+      <p>Yes, on every plan. In Community → Integrations, open <b>Paste or CSV</b>, paste your comments or choose a CSV file, and import them. They land as pending for you to approve.</p>
+      <p class="small">The accepted line and CSV formats, and the limits: <a href="/help/technical/#paste">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="webhook"><summary>How does the webhook work (Zapier, Make, n8n)?</summary><div class="art-body">
+      <ol>
+        <li>In Community → Integrations, create a webhook URL. It's shown once: copy it and treat it like a password.</li>
+        <li>In Zapier, Make, n8n or your own code, add a step that sends each comment to that URL as JSON, with the viewer's name and message (for example from a Google Form or Typeform).</li>
+        <li>Rotate or revoke the URL any time; the old one stops working at once.</li>
+      </ol>
+      <p class="small">The exact step and settings for each tool, the request format, limits and status codes: <a href="/help/technical/#webhook">the technical setup</a>.</p>
+    </div></details>
+    <details class="art" id="premiere-replay"><summary>Can I use my YouTube Premiere's chat?</summary><div class="art-body">
+      <ol>
+        <li>Download the Premiere's chat replay as a <code>.live_chat.json</code> file (the one-line command is in <a href="/help/technical/#premiere">the technical setup</a>).</li>
+        <li>In Make, on the <b>Real</b> tab, attach it under <b>YouTube Premiere chat replay</b>, before you make the chat.</li>
+        <li>If your video doesn't start where the Premiere did (a countdown, an intro), set <b>Offset</b>.</li>
+      </ol>
+      <p>Those messages keep their own timestamps, so they land where people wrote them, with a ✅. Every plan.</p>
+    </div></details>
+    <details class="art" id="block-authors"><summary>Can I block someone who keeps sending junk?</summary><div class="art-body">
+      <p>Reject or delete their messages in Community → Comments. For Discord and YouTube comments you can also block the author, so future messages from them are skipped. Unblock everyone from Integrations.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-ai" id="troubleshooting" aria-labelledby="hs-trouble">
+    <h2 id="hs-trouble"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-settings"/></svg></span>Troubleshooting</h2>
+    <details class="art" id="browsers"><summary>Which browsers are supported?</summary><div class="art-body">
+      <p>Use a recent <b>Chrome or Edge on a desktop or laptop</b>. Everything works there, including export. Other browsers may analyse a video fine but can't always encode one. Make is built for a big screen; phones are fine for the drop page and your account, not for editing.</p>
+    </div></details>
+    <details class="art" id="big-files"><summary>My video file is huge. Is that a problem?</summary><div class="art-body">
+      <p>Usually not: we only send small snapshots and audio, under 1.5 MB per minute of video. Chrome and Edge read big files in pieces. In other browsers, files over about 700 MB can fail to load their audio; switch to Chrome/Edge or convert to an H.264 + AAC MP4. Very long videos also need a plan that allows their length (<a href="/pricing.html#compare">Pricing</a>).</p>
+    </div></details>
+    <details class="art" id="wont-load"><summary>My video won't load, or has no sound</summary><div class="art-body">
+      <ul>
+        <li>Some codecs (for example HEVC/H.265 or unusual MKV audio) don't play in every browser. Convert to H.264 + AAC MP4 with HandBrake or your editor.</li>
+        <li>No audio track? Chat can still react to what's on screen, but it won't hear you.</li>
+        <li>Recording with several audio tracks (OBS)? Only the main (first) track is used, so put your mic and game audio on it.</li>
+      </ul>
+    </div></details>
+    <details class="art" id="vertical"><summary>Does it work with vertical video (Shorts, TikTok, Reels)?</summary><div class="art-body">
+      <p>Yes. Load the 9:16 video, choose the <b>Vertical / Shorts</b> placement preset (wide panel, lower-middle, away from captions and buttons) and export with chat burned in.</p>
+    </div></details>
+    <details class="art" id="stuck"><summary>My job is stuck on "queued"</summary><div class="art-body">
+      <p>Jobs run in order; Pro jobs go first. If it says "paused (high demand)", new processing is briefly on hold and resumes automatically, and your minutes are safe. Previews and exports keep working meanwhile. If it fails, the minutes come back on their own.</p>
+    </div></details>
+    <details class="art" id="not-enough"><summary>It says I don't have enough minutes</summary><div class="art-body">
+      <p>Each video needs as many minutes as it is long. Check your balance on your <a href="/account/">account page</a>, export a shorter part, or get more on <a href="/pricing.html">pricing</a>.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-export" id="privacy" aria-labelledby="hs-priv">
+    <h2 id="hs-priv"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span>Privacy &amp; data</h2>
+    <details class="art" id="video-upload"><summary>Does my video get uploaded?</summary><div class="art-body">
+      <p>No. Your browser extracts a small 512 px snapshot every few seconds and a low-quality mono audio track, and only those are sent. They're deleted right after analysis. Exports are made on your computer.</p>
+    </div></details>
+    <details class="art" id="retention"><summary>What do you keep, and for how long?</summary><div class="art-body">
+      <ul>
+        <li>Snapshots and audio: deleted after analysis (at most 24 hours if it fails).</li>
+        <li>The analysis and generated chats: 30 days, so you can restyle cheaply.</li>
+        <li>Your account, usage and billing records: while your account exists, and billing records as tax law requires.</li>
+        <li>Viewer comments: 30 days after rejection, 90 days after use, up to 12 months if approved but unused.</li>
+      </ul>
+      <p>We don't sell data and don't use your content to train AI models. Every data flow, hash and token: <a href="/help/technical/#privacy">the technical setup</a>. The legal version: <a href="/legal/privacy.html">Privacy Policy</a>.</p>
+    </div></details>
+    <details class="art" id="export-data"><summary>How do I download my data?</summary><div class="art-body">
+      <p><a href="/account/">Account</a> → <b>Download my data</b>. You get a JSON file with your profile, minutes and usage, video jobs and settings, custom styles, creator page, posts and viewer comments.</p>
+    </div></details>
+    <details class="art" id="delete-account"><summary>How do I delete my account?</summary><div class="art-body">
+      <p><a href="/account/">Account</a> → <b>Delete my account</b>, then type your email to confirm. It's immediate: any subscription is cancelled, your content is deleted, unused minutes are lost and you're signed out everywhere. We keep only anonymised billing records that tax law requires. Download your data first if you want a copy.</p>
+    </div></details>
+    <details class="art" id="ai-disclosure"><summary>Do I need to label my video as AI? Is it allowed on YouTube?</summary><div class="art-body">
+      <p>Yes, when the chat could pass for real people, and when unsure, disclose. The big platforms ask you to disclose AI-made content like this:</p>
+      <ul>
+        <li><b>YouTube:</b> in the upload's Details, answer <b>Yes</b> under <b>Altered content</b> when the chat could pass for real people.</li>
+        <li><b>TikTok:</b> under More options, turn on the <b>AI-generated content</b> label.</li>
+        <li><b>Everywhere else:</b> follow that platform's AI rules. "Chat is AI-generated" in the description helps.</li>
+      </ul>
+      <p>The on-screen AI SLOP LIVECHAT label stays on either way, and you shouldn't present the chat as a real audience.</p>
+    </div></details>
+  </section>
+
+  <section class="help-sec area-ai" id="contact" aria-labelledby="hs-contact">
+    <h2 id="hs-contact"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg></span>Contact</h2>
+    <details class="art" id="contact-us" open><summary>Still stuck? Talk to a human</summary><div class="art-body contact-card">
+      <p>Email <a class="mono" href="mailto:support@aisloplivechat.com">support@aisloplivechat.com</a> from the address you sign in with. Include what you were doing, the browser you use, and the link from your address bar in Make if it's about a video.</p>
+      <p>Billing questions are answered fastest with the date of the payment. Privacy requests (access, correction, deletion) go to the same address.</p>
+    </div></details>
+  </section>
+
+  </div>
+  <section id="help-tech" class="help-tech" hidden aria-labelledby="help-tech-h">
+    <h2 id="help-tech-h"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-code"/></svg></span>In the technical setup</h2>
+    <ul id="help-tech-list"></ul>
+  </section>
+  <!-- no results: help.js fills this with the shared empty state (ui.js emptyState, curious Slop) -->
+  <div id="help-empty" hidden>
+    <div class="empty-state page">
+      <picture class="illo empty-art"><source srcset="/assets/illustrations/mascot-curious.webp" type="image/webp"><img src="/assets/illustrations/mascot-curious.png" width="432" height="384" alt="" loading="lazy" decoding="async"></picture>
+      <p class="empty-title">No articles match that</p>
+      <p class="empty-body">Try fewer words, or <a href="#contact">contact us</a>.</p>
+    </div>
+  </div>
+  </div>
+</main>
+<script type="module" src="/js/page.js"></script>
+<script type="module" src="/js/help.js"></script>
+</body>
+</html>

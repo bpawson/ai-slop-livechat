@@ -1,0 +1,2961 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "wholesome",
+ "label": "Wholesome",
+ "duration": 300.606009,
+ "seed": 1998530282,
+ "accent": "#6fe3a3",
+ "settings": {
+  "style": "wholesome",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "medium",
+  "regulars": 0.85,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.5,
+  "wordiness": 0.25,
+  "helpfulness": 0.45,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "A shotgun-coach NPC turns this zero-build run into drill-sergeant obedience—until the “ferris wheel time” regret hits like a slapstick final boss.",
+  "nicknames": [
+   "Shotgun Butler",
+   "Stephanie Coach",
+   "Ferris Wheel Regretter"
+  ],
+  "bits": [
+   {
+    "bit": "We control this zone (countdown)",
+    "start": 15,
+    "callbacks": [
+     33,
+     46
+    ],
+    "beats": [
+     {
+      "m": 15,
+      "t": 62.0,
+      "do": "Chat chants “We control this zone” after the assist banner hits."
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "Chat spam: “Control that zone!” every shield crack XP pop."
+     },
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "When the launch pad goes up: “Do not stop” becomes the beat drop."
+     }
+    ]
+   },
+   {
+    "bit": "Shield-crack whiplash rhythm",
+    "start": 10,
+    "callbacks": [
+     22,
+     36
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Count it: 'Stephanie!' after the first shield crack damage."
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "Chat: 'How did that miss?'—then instantly cheers the next crack."
+     },
+     {
+      "m": 36,
+      "t": 146.0,
+      "do": "When elimination pops, chat declares: 'Whiplash XP!!!'"
+     }
+    ]
+   },
+   {
+    "bit": "Ferris wheel regret stopwatch",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "Chat sets a timer: 'Is that good?'—start chanting."
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "chat groans—“Is that good? No.” bingo card complete."
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Stephanie shield crack"
+   },
+   {
+    "m": 25,
+    "t": 102.0,
+    "tag": "Boss ahead, should we?"
+   },
+   {
+    "m": 29,
+    "t": 118.0,
+    "tag": "Engage decisively panic"
+   },
+   {
+    "m": 46,
+    "t": 186.0,
+    "tag": "Do not stop rotation"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "Four players, no one"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "Ferris wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 72,
+   "t": 290.0,
+   "text": "“Ferris wheel time waste” — says the coach, while the sky rotates. Chat: *mentally exits vehicle*. Is that good? No.",
+   "mutations": [
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "Ferris wheel time waste confirmed. Chat: *wrong choice regret intensifies*. Is that good? No."
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "Chat, should they pursue that distant enemy? Odds?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   },
+   {
+    "m": 42,
+    "t": 170.0,
+    "ask": "Four players left—do we find anyone now? 50/50?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   }
+  ],
+  "cast": [
+   {
+    "user": "cheery.sprout",
+    "stance": "believer, always vibes",
+    "catchphrase": "We control the zone!",
+    "pal": "snugCloud",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "snugCloud",
+    "stance": "first-time viewer excited",
+    "catchphrase": "This is so cool omg",
+    "pal": "ComfyStar",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "warm.pup",
+    "stance": "hugger after losses",
+    "catchphrase": "You got this, champ",
+    "pal": "softCloud",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 7,
+     "t": 30.0,
+     "text": "Stephanie callout means clean follow-up",
+     "resolve": 12,
+     "resolve_t": 50.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "cheery_friend",
+    "stance": "encouraging cheerleader",
+    "catchphrase": "Let’s go, no panic!",
+    "pal": "GentleBee",
+    "pal_type": "rival",
+    "bet": {
+     "m": 17,
+     "t": 70.0,
+     "text": "they miss once… then delete the next shot",
+     "resolve": 22,
+     "resolve_t": 90.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "softCloud",
+    "stance": "celebrates tiny wins",
+    "catchphrase": "XP pop is everything",
+    "pal": "cozyBee",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "snugDaisy",
+    "stance": "style compliments only",
+    "catchphrase": "Good choice, streamer!",
+    "pal": "little_daisy",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 21,
+     "t": 86.0,
+     "text": "‘Stephanie I got them’ ends with a real elim soon",
+     "resolve": 26,
+     "resolve_t": 106.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "comfy.pancake",
+    "stance": "grandma in awe",
+    "catchphrase": "Fortnite is wild, dear",
+    "pal": "littlemuffin67",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "GentleBee",
+    "stance": "small life updates, big hype",
+    "catchphrase": "Small steps, big brain",
+    "pal": "cozy.pup",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "ComfyStar",
+    "stance": "chaotic good greeter",
+    "catchphrase": "Hi hi hi everyone!",
+    "pal": "warm.pup",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 45,
+     "t": 182.0,
+     "text": "‘Do not stop’ causes a clean rotation",
+     "resolve": 50,
+     "resolve_t": 202.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "cozy.pup",
+    "stance": "asks how day was",
+    "catchphrase": "How’s your brain feeling?",
+    "pal": "LovelyBun",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 59,
+     "t": 238.0,
+     "text": "‘No delay. Go.’ hides a perfect high-ground snap",
+     "resolve": 64,
+     "resolve_t": 258.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "gentle.otter",
+    "stance": "gentle helpful tips",
+    "catchphrase": "High ground wins fights",
+    "pal": "soft_pal",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": {
+     "m": 71,
+     "t": 286.0,
+     "to": "believer, memeing triumph"
+    }
+   }
+  ],
+  "presence": {
+   "snugDaisy": [
+    80.98,
+    null
+   ],
+   "comfy.pancake": [
+    81.95,
+    null
+   ],
+   "GentleBee": [
+    0.0,
+    260.62
+   ],
+   "xNovax": [
+    148.47,
+    null
+   ],
+   "ash2k1337": [
+    11.36,
+    null
+   ],
+   "nova.irl": [
+    69.83,
+    null
+   ],
+   "Ava_37": [
+    109.69,
+    null
+   ],
+   "sara.gaming": [
+    54.69,
+    null
+   ],
+   "xArix": [
+    152.99,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "snugDaisy",
+   "comfy.pancake"
+  ],
+  "exits": [
+   "GentleBee"
+  ],
+  "quirks": {
+   "cheery.sprout": "sig:🥳",
+   "snugDaisy": "sig:😬",
+   "gentle.otter": "sig:🥹",
+   "snugCloud": "lower|noemoji",
+   "cheery_friend": "sig:☕",
+   "comfy.pancake": "nopunct",
+   "cozy.pup": "sig:💖",
+   "ComfyStar": "sig:🥰",
+   "warm.pup": "sig:🥳",
+   "softCloud": "sig:😆",
+   "GentleBee": "lower|wordy",
+   "LovelyBun": "lower|noemoji",
+   "lovelyBear": "lower",
+   "soft_pal": "nopunct",
+   "sunnybun2009": "sig:😆",
+   "cozyBee": "nopunct|noemoji",
+   "little_daisy": "sig:🙏|terse",
+   "littlemuffin67": "lower|noemoji",
+   "kind.friend": "lower|noemoji",
+   "WarmOtter": "sig:🌸",
+   "sunnypancake1555": "sig:🫂|terse",
+   "Ava_37": "lower|noemoji|wordy"
+  }
+ },
+ "crowd": [
+  {
+   "name": "sunnypancake1555",
+   "role": "member",
+   "avatar": "#607d8b",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.123
+  },
+  {
+   "name": "snugDaisy",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "compliments the outfit",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "gentle.otter",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "gentle helpful tips",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "sunnybun2009",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "encouraging cheerleader",
+   "weight": 0.1551
+  },
+  {
+   "name": "snugCloud",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "cheery_friend",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "encouraging cheerleader",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "LovelyBun",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.1809
+  },
+  {
+   "name": "itsAva",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "gentle helpful tips",
+   "weight": 0.1191
+  },
+  {
+   "name": "lovelyBear",
+   "role": "member",
+   "avatar": "#00bcd4",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.1712
+  },
+  {
+   "name": "Ava_37",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "celebrates tiny wins",
+   "weight": 0.1035
+  },
+  {
+   "name": "kind.friend",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "shares small life updates",
+   "weight": 0.1319
+  },
+  {
+   "name": "rio.lol",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "sends tea and snacks emojis",
+   "weight": 0.1156
+  },
+  {
+   "name": "comfy.pancake",
+   "role": "member",
+   "avatar": "#9c27b0",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "sara.gaming",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "encouraging cheerleader",
+   "weight": 0.1063
+  },
+  {
+   "name": "cozy.pup",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "asks how the streamer's day was",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "WarmOtter",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "says hi to every chatter",
+   "weight": 0.1272
+  },
+  {
+   "name": "cheery.sprout",
+   "role": "mod",
+   "avatar": "#607d8b",
+   "persona": "mod spreading good vibes",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "ComfyStar",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "says hi to every chatter",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "lilyofficial1337",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "first-time viewer who loves it",
+   "weight": 0.1122
+  },
+  {
+   "name": "cozyBee",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "celebrates tiny wins",
+   "weight": 0.1484
+  },
+  {
+   "name": "little_daisy",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "compliments the outfit",
+   "weight": 0.1423
+  },
+  {
+   "name": "ash2k1337",
+   "role": "member",
+   "avatar": "#ff5722",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.0985
+  },
+  {
+   "name": "warm.pup",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "sends hugs after losses",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "nova.irl",
+   "role": "member",
+   "avatar": "#00bcd4",
+   "persona": "compliments the outfit",
+   "weight": 0.101
+  },
+  {
+   "name": "xArix",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "sends hugs after losses",
+   "weight": 0.1091
+  },
+  {
+   "name": "softCloud",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "celebrates tiny wins",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "soft_pal",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "sends hugs after losses",
+   "weight": 0.1627
+  },
+  {
+   "name": "xNovax",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "shares small life updates",
+   "weight": 0.0963
+  },
+  {
+   "name": "littlemuffin67",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "grandma who just learned what Fortnite is",
+   "weight": 0.1368
+  },
+  {
+   "name": "GentleBee",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "shares small life updates",
+   "weight": 0.895,
+   "regular": true
+  },
+  {
+   "name": "remy.yt",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happy_otter",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "WarmStar",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LittleSprout",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xDanix",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gentlecloud1591",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ninax69420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bright.bee",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xLiamx",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "little.pancake",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "happy_pup",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.883,
+   "user": "sunnybun2009",
+   "text": "so peaceful 🌸",
+   "kind": "filler"
+  },
+  {
+   "t": 4.291,
+   "user": "sunnypancake1555",
+   "text": "good to see everyone 💖",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 4.558,
+   "user": "softCloud",
+   "text": "hi everyone 😊",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 5.29,
+   "user": "snugCloud",
+   "text": "pursue!",
+   "kind": "ai"
+  },
+  {
+   "t": 7.528,
+   "user": "sunnybun2009",
+   "text": "high chance 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 9.088,
+   "user": "cheery_friend",
+   "text": "i’d vote yes—odds: 60/40! ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 9.419,
+   "user": "cheery.sprout",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 11.617,
+   "user": "happy_pup",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 11.677,
+   "user": "GentleBee",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 11.79,
+   "user": "cozyBee",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 13.17,
+   "user": "WarmOtter",
+   "text": "Okay, streamer—commit, but angle toward cover. You got this 💖",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 13.23,
+   "user": "sunnybun2009",
+   "text": "sneaky! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 13.791,
+   "user": "cheery_friend",
+   "text": "let’s go, no panic!",
+   "kind": "ai"
+  },
+  {
+   "t": 14.64,
+   "user": "lovelyBear",
+   "text": "careful friend!",
+   "kind": "filler"
+  },
+  {
+   "t": 15.509,
+   "user": "softCloud",
+   "text": "coach time! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 17.273,
+   "user": "cheery.sprout",
+   "text": "here we go—two targets, one brave blast 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 17.577,
+   "user": "gentle.otter",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 17.751,
+   "user": "lovelyBear",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 17.817,
+   "user": "softCloud",
+   "text": "so proud!!",
+   "kind": "filler"
+  },
+  {
+   "t": 17.893,
+   "user": "LittleSprout",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 20.094,
+   "user": "softCloud",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 20.431,
+   "user": "GentleBee",
+   "text": "small steps, big brain… you’ve got this! 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 20.491,
+   "user": "gentle.otter",
+   "text": "@sunnybun2009 Yes—slow peek, keep the shotgun ready. cozy run! 🥹",
+   "kind": "ai",
+   "tag": "answer",
+   "reply_to": "sunnybun2009"
+  },
+  {
+   "t": 20.551,
+   "user": "warm.pup",
+   "text": "@cheery.sprout agreed!!",
+   "kind": "filler",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 20.662,
+   "user": "cheery_friend",
+   "text": "so cozy",
+   "kind": "filler"
+  },
+  {
+   "t": 21.662,
+   "user": "cheery_friend",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.722,
+   "user": "soft_pal",
+   "text": "double 🫂",
+   "kind": "ai"
+  },
+  {
+   "t": 21.782,
+   "user": "cheery.sprout",
+   "text": "double eliminated AND a shotgun—so cozy ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 22.666,
+   "user": "cheery_friend",
+   "text": "the tree tried to hide them—failed 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 23.106,
+   "user": "bright.bee",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 23.166,
+   "user": "ComfyStar",
+   "text": "0:16 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 23.666,
+   "user": "lovelyBear",
+   "text": "fortnite is wild, dear. wow wow wow! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 24.166,
+   "user": "ComfyStar",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 24.773,
+   "user": "cozy.pup",
+   "text": "@soft_pal that was clean 💖",
+   "kind": "ai",
+   "reply_to": "soft_pal"
+  },
+  {
+   "t": 24.893,
+   "user": "cozyBee",
+   "text": "power enhanced",
+   "kind": "ai"
+  },
+  {
+   "t": 25.12,
+   "user": "GentleBee",
+   "text": "you loot like a pro—no crumbs left! 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 25.506,
+   "user": "gentle.otter",
+   "text": "both gone! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 26.679,
+   "user": "cheery.sprout",
+   "text": "let's keep it cozy, chat",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 26.739,
+   "user": "cozy.pup",
+   "text": "clip 0:16 please 💖",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 27.173,
+   "user": "little_daisy",
+   "text": "@cozy.pup LET’S GO 🙏",
+   "kind": "ai",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 27.233,
+   "user": "ComfyStar",
+   "text": "Wait that timing—shield-crack whiplash, right? you got this! 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 27.67,
+   "user": "snugCloud",
+   "text": "pink truck got served, omg. good choice!",
+   "kind": "ai"
+  },
+  {
+   "t": 29.799,
+   "user": "little_daisy",
+   "text": "searching so focused 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 30.077,
+   "user": "gentle.otter",
+   "text": "grab quick, then reposition. building cover matters 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 31.577,
+   "user": "warm.pup",
+   "text": "“Here I go, coach” is the mood—take the first shot, breathe, then boom 🫂",
+   "kind": "ai"
+  },
+  {
+   "t": 31.707,
+   "user": "softCloud",
+   "text": "level up!! 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 32.113,
+   "user": "ComfyStar",
+   "text": "hi hi hi everyone!",
+   "kind": "ai"
+  },
+  {
+   "t": 33.332,
+   "user": "cheery.sprout",
+   "text": "blue umbrella vibes 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 33.405,
+   "user": "cozy.pup",
+   "text": "where you heading after this, friend? 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 35.228,
+   "user": "lovelyBear",
+   "text": "chest go brrr 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 36.185,
+   "user": "gentle.otter",
+   "text": "@little_daisy nice, chest on the table—slow and safe around the building corners 🥰",
+   "kind": "ai",
+   "reply_to": "little_daisy"
+  },
+  {
+   "t": 36.504,
+   "user": "cheery_friend",
+   "text": "“I got two of them” energy! now just stay chill—loot and rotate ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 37.1,
+   "user": "warm.pup",
+   "text": "warmup loot, now let’s pick route ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 37.206,
+   "user": "sunnybun2009",
+   "text": "green roof town strolls are comfy 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 38.321,
+   "user": "snugCloud",
+   "text": "@cheery_friend agreed!!",
+   "kind": "filler",
+   "reply_to": "cheery_friend"
+  },
+  {
+   "t": 41.215,
+   "user": "lilyofficial1337",
+   "text": "174!!",
+   "kind": "ai"
+  },
+  {
+   "t": 41.518,
+   "user": "soft_pal",
+   "text": "stinger sighted nice loot 😄",
+   "kind": "ai"
+  },
+  {
+   "t": 41.701,
+   "user": "sunnybun2009",
+   "text": "@warm.pup exactly!",
+   "kind": "filler",
+   "reply_to": "warm.pup"
+  },
+  {
+   "t": 42.81,
+   "user": "cozy.pup",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 42.87,
+   "user": "lilyofficial1337",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 42.959,
+   "user": "cheery.sprout",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 43.019,
+   "user": "warm.pup",
+   "text": "shield cr-acked 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 43.863,
+   "user": "remy.yt",
+   "text": "proud of you",
+   "kind": "filler"
+  },
+  {
+   "t": 44.387,
+   "user": "cheery_friend",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 44.504,
+   "user": "snugCloud",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 46.292,
+   "user": "cheery.sprout",
+   "text": "@lilyofficial1337 stephieeee 😭",
+   "kind": "ai",
+   "reply_to": "lilyofficial1337"
+  },
+  {
+   "t": 48.345,
+   "user": "cozy.pup",
+   "text": "corner peek 🫂",
+   "kind": "ai"
+  },
+  {
+   "t": 48.855,
+   "user": "gentle.otter",
+   "text": "Amari Canyon bridge beam energy, don’t let up 🥹",
+   "kind": "ai"
+  },
+  {
+   "t": 50.097,
+   "user": "littlemuffin67",
+   "text": "yay! i love when shields say bye bye",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 51.766,
+   "user": "softCloud",
+   "text": "that whiplash hit, wowie XP pop is everything 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 53.264,
+   "user": "warm.pup",
+   "text": "called it 🥳",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 55.047,
+   "user": "lovelyBear",
+   "text": "launch pad! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 55.256,
+   "user": "cheery_friend",
+   "text": "@soft_pal grab it quick, then angle your fight ☕",
+   "kind": "ai",
+   "tag": "answer",
+   "reply_to": "soft_pal"
+  },
+  {
+   "t": 56.352,
+   "user": "softCloud",
+   "text": "the combo was so clean, Stephanie called it 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 56.907,
+   "user": "snugCloud",
+   "text": "@warm.pup shield crackkk",
+   "kind": "ai",
+   "reply_to": "warm.pup"
+  },
+  {
+   "t": 57.565,
+   "user": "gentle.otter",
+   "text": "yes crosshair ready, just commit safely",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 59.406,
+   "user": "warm.pup",
+   "text": "Stephanie style follow-up perfection, no doubt 🥳",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 59.791,
+   "user": "cheery_friend",
+   "text": "@lovelyBear hehe yes",
+   "kind": "filler",
+   "reply_to": "lovelyBear"
+  },
+  {
+   "t": 60.507,
+   "user": "softCloud",
+   "text": "@lovelyBear watch that timer, set your next angle. 😆",
+   "kind": "ai",
+   "tag": "tip",
+   "reply_to": "lovelyBear"
+  },
+  {
+   "t": 62.009,
+   "user": "gentle.otter",
+   "text": "kill feed means they’re low—punish the cliff. 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 62.825,
+   "user": "cheery_friend",
+   "text": "zero build means move, then beam—go!",
+   "kind": "ai"
+  },
+  {
+   "t": 62.885,
+   "user": "warm.pup",
+   "text": "hi everyone 😊",
+   "kind": "filler"
+  },
+  {
+   "t": 64.207,
+   "user": "cozyBee",
+   "text": "assist",
+   "kind": "ai"
+  },
+  {
+   "t": 64.721,
+   "user": "cheery.sprout",
+   "text": "Count it with me: first crack, then ‘Stephanie!’—that’s the rhythm",
+   "kind": "ai"
+  },
+  {
+   "t": 65.307,
+   "user": "snugCloud",
+   "text": "amari canyon hilltop, that’s comfy range!",
+   "kind": "ai"
+  },
+  {
+   "t": 65.367,
+   "user": "softCloud",
+   "text": "zipline vibes 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 67.94,
+   "user": "warm.pup",
+   "text": "@cozyBee aww yes",
+   "kind": "filler",
+   "reply_to": "cozyBee"
+  },
+  {
+   "t": 68.24,
+   "user": "cozy.pup",
+   "text": "rare chest 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 69.05,
+   "user": "gentle.otter",
+   "text": "rifle jackpot",
+   "kind": "ai"
+  },
+  {
+   "t": 73.341,
+   "user": "little_daisy",
+   "text": "keep it! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 75.946,
+   "user": "itsAva",
+   "text": "that loot is sweet; now take high ground and breathe 😊",
+   "kind": "ai"
+  },
+  {
+   "t": 76.006,
+   "user": "cheery.sprout",
+   "text": "we control this zone—XP pop, take them out! We control this zone!",
+   "kind": "ai"
+  },
+  {
+   "t": 76.905,
+   "user": "GentleBee",
+   "text": "movement spotted? engage instantly like coach said.",
+   "kind": "ai"
+  },
+  {
+   "t": 77.492,
+   "user": "cheery_friend",
+   "text": "they miss once… then delete the next shot",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 78.558,
+   "user": "gentle.otter",
+   "text": "shield up, chill vibes 🥹",
+   "kind": "ai"
+  },
+  {
+   "t": 80.838,
+   "user": "warm.pup",
+   "text": "@cheery.sprout we control this zone!! next shots incoming 🥳",
+   "kind": "ai",
+   "reply_to": "cheery.sprout",
+   "tag": "callback"
+  },
+  {
+   "t": 81.28,
+   "user": "snugDaisy",
+   "text": "hello! did anything fun happen?",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 81.828,
+   "user": "softCloud",
+   "text": "you got this!!",
+   "kind": "filler"
+  },
+  {
+   "t": 82.25,
+   "user": "comfy.pancake",
+   "text": "hi all! what did i miss?",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 86.8,
+   "user": "cozyBee",
+   "text": "oof miss",
+   "kind": "ai"
+  },
+  {
+   "t": 88.375,
+   "user": "snugDaisy",
+   "text": "you missed shield potions + medkit, then “I see someone” time! 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 88.659,
+   "user": "ComfyStar",
+   "text": "blue enemy spotted—don’t blink, chat’s watching!",
+   "kind": "ai"
+  },
+  {
+   "t": 90.376,
+   "user": "gentle.otter",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 91.064,
+   "user": "xDanix",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 91.231,
+   "user": "cozy.pup",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 91.399,
+   "user": "cheery.sprout",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 91.459,
+   "user": "warm.pup",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 92.171,
+   "user": "comfy.pancake",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.301,
+   "user": "soft_pal",
+   "text": "400 xp",
+   "kind": "ai"
+  },
+  {
+   "t": 93.153,
+   "user": "gentle.otter",
+   "text": "@ComfyStar steph grab shields then hunts; now “I see someone” near ARID CANYON",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "ComfyStar"
+  },
+  {
+   "t": 93.22,
+   "user": "lilyofficial1337",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 93.702,
+   "user": "gentlecloud1591",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 93.906,
+   "user": "sunnypancake1555",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 93.966,
+   "user": "warm.pup",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 94.275,
+   "user": "nova.irl",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.338,
+   "user": "snugDaisy",
+   "text": "“Stephanie I got them” ends with a real elim soon 😬",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 94.735,
+   "user": "xDanix",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.925,
+   "user": "comfy.pancake",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 95.002,
+   "user": "sunnybun2009",
+   "text": "12 dmg!!",
+   "kind": "ai"
+  },
+  {
+   "t": 95.925,
+   "user": "comfy.pancake",
+   "text": "youll land it next i believe sweetie",
+   "kind": "ai"
+  },
+  {
+   "t": 95.985,
+   "user": "lovelyBear",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 96.045,
+   "user": "softCloud",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 96.105,
+   "user": "kind.friend",
+   "text": "YAY",
+   "kind": "spam"
+  },
+  {
+   "t": 96.316,
+   "user": "warm.pup",
+   "text": "1:28 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 97.251,
+   "user": "cozy.pup",
+   "text": "@sunnybun2009 keep that beam",
+   "kind": "ai",
+   "reply_to": "sunnybun2009"
+  },
+  {
+   "t": 98.695,
+   "user": "warm.pup",
+   "text": "next bullet’s the finale, i can feel it 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 98.885,
+   "user": "WarmOtter",
+   "text": "@soft_pal called ittt—next shot deletes, we’re ready",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "soft_pal"
+  },
+  {
+   "t": 98.945,
+   "user": "cheery.sprout",
+   "text": "gentle reminder to be kind 💖",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 99.005,
+   "user": "cheery_friend",
+   "text": "“I’m gonna get them” energy—reload brain!",
+   "kind": "ai"
+  },
+  {
+   "t": 99.249,
+   "user": "gentle.otter",
+   "text": "yesss, follow the crack—pressure while they’re stunned",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 100.387,
+   "user": "snugDaisy",
+   "text": "yay hugs 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 101.464,
+   "user": "ComfyStar",
+   "text": "damage numbers are tiny but the vibe is huge!! 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 103.651,
+   "user": "comfy.pancake",
+   "text": "this walk-up confidence is so cute 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 103.873,
+   "user": "cheery_friend",
+   "text": "how did that miss? then boom, whiplash crack! ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 106.093,
+   "user": "snugDaisy",
+   "text": "okay okay, nice momentum now! 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 107.348,
+   "user": "WarmOtter",
+   "text": "@cozy.pup agreed!!",
+   "kind": "filler",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 108.875,
+   "user": "ComfyStar",
+   "text": "@snugDaisy oops 💀",
+   "kind": "ai",
+   "reply_to": "snugDaisy"
+  },
+  {
+   "t": 110.325,
+   "user": "sunnybun2009",
+   "text": "boss it! 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 110.504,
+   "user": "comfy.pancake",
+   "text": "0:16 was so good",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 110.607,
+   "user": "kind.friend",
+   "text": "crouch smarter",
+   "kind": "ai"
+  },
+  {
+   "t": 112.017,
+   "user": "gentle.otter",
+   "text": "check storm timer, then loot safe path first 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 114.25,
+   "user": "cheery_friend",
+   "text": "answer it: go boss! the storm can wait, you can’t 😅",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 115.266,
+   "user": "softCloud",
+   "text": "@kind.friend that crouch reload looked so solid 😆",
+   "kind": "ai",
+   "reply_to": "kind.friend"
+  },
+  {
+   "t": 115.326,
+   "user": "soft_pal",
+   "text": "@snugDaisy you jinxed the “real elim soon” 😅",
+   "kind": "ai",
+   "reply_to": "snugDaisy",
+   "tag": "callback"
+  },
+  {
+   "t": 115.519,
+   "user": "happy_otter",
+   "text": "YAY 🥳",
+   "kind": "filler"
+  },
+  {
+   "t": 116.198,
+   "user": "snugDaisy",
+   "text": "okay okay, i meant “soon-ish” 😬 hugs anyway, Stephanie shield arc comeback",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 116.258,
+   "user": "warm.pup",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 116.407,
+   "user": "cozy.pup",
+   "text": "close range! 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 116.648,
+   "user": "cheery_friend",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 117.158,
+   "user": "lovelyBear",
+   "text": "believe 💪",
+   "kind": "filler"
+  },
+  {
+   "t": 117.291,
+   "user": "gentle.otter",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 117.351,
+   "user": "little_daisy",
+   "text": "shoot! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 117.656,
+   "user": "comfy.pancake",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 118.178,
+   "user": "snugCloud",
+   "text": "this is so cool omg, commit!!",
+   "kind": "ai"
+  },
+  {
+   "t": 119.178,
+   "user": "snugCloud",
+   "text": "you got this",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 120.925,
+   "user": "ComfyStar",
+   "text": "@gentle.otter black hood bout to learn the shotgun butler routine 😭",
+   "kind": "ai",
+   "reply_to": "gentle.otter",
+   "tag": "punchline"
+  },
+  {
+   "t": 121.765,
+   "user": "warm.pup",
+   "text": "^ yes",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 122.832,
+   "user": "ComfyStar",
+   "text": "yes!",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 123.263,
+   "user": "warm.pup",
+   "text": "you got this, champ. ping them and burst! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 123.931,
+   "user": "comfy.pancake",
+   "text": "aww yes",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 124.439,
+   "user": "softCloud",
+   "text": "go finish 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 124.886,
+   "user": "snugCloud",
+   "text": "don’t stop chasing—end it before they heal",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 126.077,
+   "user": "xLiamx",
+   "text": "this!",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 126.342,
+   "user": "GentleBee",
+   "text": "nice!",
+   "kind": "ai"
+  },
+  {
+   "t": 126.956,
+   "user": "cozy.pup",
+   "text": "@softCloud reload mode 💖",
+   "kind": "ai",
+   "reply_to": "softCloud"
+  },
+  {
+   "t": 127.622,
+   "user": "cheery.sprout",
+   "text": "almost died energy 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 127.682,
+   "user": "gentle.otter",
+   "text": "you got this, but reload first—then delete 🥹",
+   "kind": "ai"
+  },
+  {
+   "t": 127.941,
+   "user": "sunnybun2009",
+   "text": "decisive engage! storm stress is loud 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 130.594,
+   "user": "snugDaisy",
+   "text": "love this stream",
+   "kind": "filler"
+  },
+  {
+   "t": 131.594,
+   "user": "snugDaisy",
+   "text": "@cozy.pup exactly!",
+   "kind": "filler",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 131.796,
+   "user": "cheery_friend",
+   "text": "go for that next shield fight, bestie ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 132.222,
+   "user": "softCloud",
+   "text": "aiming time 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 133.228,
+   "user": "cozy.pup",
+   "text": "🌸",
+   "kind": "filler"
+  },
+  {
+   "t": 135.014,
+   "user": "Ava_37",
+   "text": "those trees are bait, keep patience",
+   "kind": "ai"
+  },
+  {
+   "t": 135.197,
+   "user": "cheery.sprout",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 135.77,
+   "user": "kind.friend",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 136.086,
+   "user": "ComfyStar",
+   "text": "2:12 deserves a clip",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 136.359,
+   "user": "cheery.sprout",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 137.359,
+   "user": "cheery.sprout",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.419,
+   "user": "cheery_friend",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.726,
+   "user": "sara.gaming",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.816,
+   "user": "cozy.pup",
+   "text": "open more containers, stack up resources 💖",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 137.924,
+   "user": "littlemuffin67",
+   "text": "💖💖💖",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.419,
+   "user": "cheery_friend",
+   "text": "breathe and re-peek ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 138.479,
+   "user": "soft_pal",
+   "text": "another one",
+   "kind": "ai"
+  },
+  {
+   "t": 138.539,
+   "user": "rio.lol",
+   "text": "drink some water!",
+   "kind": "filler"
+  },
+  {
+   "t": 138.599,
+   "user": "warm.pup",
+   "text": "shield cracked! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 138.703,
+   "user": "snugCloud",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 139.703,
+   "user": "snugCloud",
+   "text": "YAYYY 🥳",
+   "kind": "spam"
+  },
+  {
+   "t": 139.763,
+   "user": "snugDaisy",
+   "text": "that “almost died” hit, but look at you now—still moving like drama-free! 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 139.823,
+   "user": "ComfyStar",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.883,
+   "user": "LovelyBun",
+   "text": "high ground!",
+   "kind": "ai"
+  },
+  {
+   "t": 139.952,
+   "user": "cheery_friend",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 140.017,
+   "user": "cheery.sprout",
+   "text": "take the crack angle—peek, shoot once, then reset up top 🥳",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 141.084,
+   "user": "softCloud",
+   "text": "if you got them, finish… but slowly 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 141.144,
+   "user": "ComfyStar",
+   "text": "control that zone!! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 141.314,
+   "user": "cozy.pup",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 141.87,
+   "user": "snugCloud",
+   "text": "let’s gooo",
+   "kind": "ai"
+  },
+  {
+   "t": 143.048,
+   "user": "GentleBee",
+   "text": "small steps, big brain—another target spotted",
+   "kind": "ai"
+  },
+  {
+   "t": 143.916,
+   "user": "cozyBee",
+   "text": "@littlemuffin67 Stephanie called it",
+   "kind": "ai",
+   "reply_to": "littlemuffin67"
+  },
+  {
+   "t": 144.324,
+   "user": "cheery_friend",
+   "text": "+75 assist 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 144.418,
+   "user": "snugDaisy",
+   "text": "POWER ELIMINATED—clean, no notes 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 144.748,
+   "user": "cheery.sprout",
+   "text": "tiny win win—stack that momentum, bestie",
+   "kind": "ai"
+  },
+  {
+   "t": 145.457,
+   "user": "cheery_friend",
+   "text": "amazing!!",
+   "kind": "filler"
+  },
+  {
+   "t": 145.943,
+   "user": "GentleBee",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 146.255,
+   "user": "cozy.pup",
+   "text": "💖💖💖",
+   "kind": "spam"
+  },
+  {
+   "t": 146.606,
+   "user": "gentle.otter",
+   "text": "watch the next peek, stay above the rocks 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 147.204,
+   "user": "comfy.pancake",
+   "text": "whiplash xp",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 147.264,
+   "user": "ninax69420",
+   "text": "so proud!!",
+   "kind": "spam"
+  },
+  {
+   "t": 147.696,
+   "user": "ComfyStar",
+   "text": "shield pop!! 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 148.055,
+   "user": "kind.friend",
+   "text": "+1,200 day",
+   "kind": "ai"
+  },
+  {
+   "t": 148.656,
+   "user": "snugCloud",
+   "text": "@cheery.sprout what’s the plan, same roof push?",
+   "kind": "ai",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 148.854,
+   "user": "LovelyBun",
+   "text": "💖",
+   "kind": "filler"
+  },
+  {
+   "t": 148.926,
+   "user": "GentleBee",
+   "text": "@comfy.pancake whiplashh xp",
+   "kind": "ai",
+   "reply_to": "comfy.pancake"
+  },
+  {
+   "t": 149.039,
+   "user": "softCloud",
+   "text": "aim, then reposition between shots 😆",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 149.581,
+   "user": "warm.pup",
+   "text": "you’re so comfy on that hill… keep the pressure, champ 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 149.849,
+   "user": "cheery_friend",
+   "text": "keep locking in, no panic moves ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 149.909,
+   "user": "ComfyStar",
+   "text": "@snugCloud love this",
+   "kind": "filler",
+   "reply_to": "snugCloud"
+  },
+  {
+   "t": 150.274,
+   "user": "snugDaisy",
+   "text": "lives!!! whiplash xp!!!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 150.6,
+   "user": "cheery.sprout",
+   "text": "We control the zone!",
+   "kind": "ai"
+  },
+  {
+   "t": 150.887,
+   "user": "gentle.otter",
+   "text": "that shield cracked, then boom elim",
+   "kind": "ai"
+  },
+  {
+   "t": 153.137,
+   "user": "cozy.pup",
+   "text": "rescue board gliding?? cozy!! 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 153.439,
+   "user": "itsAva",
+   "text": "okay turned into instant whiplash—watching the XP fly is medicine 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 154.137,
+   "user": "cozy.pup",
+   "text": "@cheery_friend are you farming XP or hunting the last? 💖",
+   "kind": "ai",
+   "reply_to": "cheery_friend"
+  },
+  {
+   "t": 154.198,
+   "user": "warm.pup",
+   "text": "good choice, that glide was clean 🥳",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 154.452,
+   "user": "snugCloud",
+   "text": "the “okay” was so calm wow",
+   "kind": "ai"
+  },
+  {
+   "t": 159.015,
+   "user": "LovelyBun",
+   "text": "rock formation trying to scare you lol",
+   "kind": "ai"
+  },
+  {
+   "t": 159.915,
+   "user": "gentle.otter",
+   "text": "@cozy.pup slow your descent, aim your landing so you’re ready to shoot",
+   "kind": "ai",
+   "tag": "tip",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 164.893,
+   "user": "lovelyBear",
+   "text": "hope everyone's having a good day",
+   "kind": "filler"
+  },
+  {
+   "t": 165.602,
+   "user": "warm.pup",
+   "text": "still holding a weapon, love that 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 166.505,
+   "user": "little_daisy",
+   "text": "oh okay 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 167.094,
+   "user": "cozy.pup",
+   "text": "XP pop!!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 167.234,
+   "user": "snugDaisy",
+   "text": "+800!! 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 168.234,
+   "user": "snugDaisy",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 168.294,
+   "user": "comfy.pancake",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 168.541,
+   "user": "GentleBee",
+   "text": "small steps, big brain omg",
+   "kind": "ai"
+  },
+  {
+   "t": 168.756,
+   "user": "ComfyStar",
+   "text": "timestamp brain: ‘oh okay’ = action time 🥰",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 169.227,
+   "user": "rio.lol",
+   "text": "you did it!! 💖",
+   "kind": "spam"
+  },
+  {
+   "t": 169.577,
+   "user": "sara.gaming",
+   "text": "that shot was a little laser",
+   "kind": "ai"
+  },
+  {
+   "t": 169.718,
+   "user": "WarmOtter",
+   "text": "@cozy.pup you're sweet",
+   "kind": "filler",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 169.778,
+   "user": "soft_pal",
+   "text": "aim discipline looked so steady",
+   "kind": "ai"
+  },
+  {
+   "t": 171.93,
+   "user": "comfy.pancake",
+   "text": "Fortnite is wild dear wow",
+   "kind": "ai"
+  },
+  {
+   "t": 173.327,
+   "user": "kind.friend",
+   "text": "yes, now!",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 173.51,
+   "user": "gentle.otter",
+   "text": "don’t panic—walk the aim from cover, then squeeze the shot 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 174.202,
+   "user": "itsAva",
+   "text": "they’re coaching the chaos: crack, XP, repeat—sweet momentum 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 175.231,
+   "user": "snugCloud",
+   "text": "@cheery_friend 50/50!",
+   "kind": "ai",
+   "reply_to": "cheery_friend",
+   "tag": "prediction"
+  },
+  {
+   "t": 175.593,
+   "user": "warm.pup",
+   "text": "high chance 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 176.463,
+   "user": "cheery_friend",
+   "text": "100% believe in you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 178.0,
+   "user": "snugDaisy",
+   "text": "what song is this? it's lovely",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 178.738,
+   "user": "cozy.pup",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 178.941,
+   "user": "cheery.sprout",
+   "text": "@gentle.otter you’ve got this, lovely shot incoming 🥳",
+   "kind": "ai",
+   "reply_to": "gentle.otter"
+  },
+  {
+   "t": 179.051,
+   "user": "gentle.otter",
+   "text": "@itsAva yes! keep pressure, they’ll melt next",
+   "kind": "ai",
+   "reply_to": "itsAva",
+   "tag": "prediction"
+  },
+  {
+   "t": 179.86,
+   "user": "softCloud",
+   "text": "gas station scouting is so cozy but tense 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 180.35,
+   "user": "snugCloud",
+   "text": "rooting for you",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 181.363,
+   "user": "warm.pup",
+   "text": "check corners first, then strafe while scanning",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 181.977,
+   "user": "cheery_friend",
+   "text": "@snugCloud half chance—scan near water, then push fast ☕",
+   "kind": "ai",
+   "reply_to": "snugCloud",
+   "tag": "prediction"
+  },
+  {
+   "t": 183.832,
+   "user": "WarmStar",
+   "text": "first time here, this chat is so nice",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 184.413,
+   "user": "Ava_37",
+   "text": "@softCloud agreed!!",
+   "kind": "filler",
+   "reply_to": "softCloud"
+  },
+  {
+   "t": 184.787,
+   "user": "warm.pup",
+   "text": "@snugDaisy i wondered too!",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "snugDaisy"
+  },
+  {
+   "t": 189.244,
+   "user": "soft_pal",
+   "text": "beat drop incoming",
+   "kind": "ai"
+  },
+  {
+   "t": 190.336,
+   "user": "cheery_friend",
+   "text": "launcher goes up and chat GOES OFF",
+   "kind": "ai"
+  },
+  {
+   "t": 191.492,
+   "user": "gentle.otter",
+   "text": "palm check 🥹",
+   "kind": "ai"
+  },
+  {
+   "t": 191.66,
+   "user": "little_daisy",
+   "text": "keep going forward! 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 192.63,
+   "user": "WarmOtter",
+   "text": "do not stop!",
+   "kind": "ai"
+  },
+  {
+   "t": 195.148,
+   "user": "ComfyStar",
+   "text": "do not stop = clean rotation, i agree",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 197.658,
+   "user": "softCloud",
+   "text": "yay landing! forward energy looks sweet 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 199.262,
+   "user": "warm.pup",
+   "text": "@cozyBee reload right now, then glide to next circle—hugs for the forward plan",
+   "kind": "ai",
+   "reply_to": "cozyBee"
+  },
+  {
+   "t": 199.482,
+   "user": "cheery_friend",
+   "text": "no hill, push strip instead",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 200.798,
+   "user": "cozyBee",
+   "text": "yay boarding",
+   "kind": "ai"
+  },
+  {
+   "t": 203.412,
+   "user": "gentle.otter",
+   "text": "@warm.pup hehe yes",
+   "kind": "filler",
+   "reply_to": "warm.pup"
+  },
+  {
+   "t": 204.171,
+   "user": "snugDaisy",
+   "text": "@cheery_friend hill gives angles, but only if safe 😬",
+   "kind": "ai",
+   "reply_to": "cheery_friend",
+   "tag": "answer"
+  },
+  {
+   "t": 205.07,
+   "user": "ComfyStar",
+   "text": "☕☕",
+   "kind": "filler"
+  },
+  {
+   "t": 207.668,
+   "user": "GentleBee",
+   "text": "2:12 was so good",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 208.43,
+   "user": "sunnypancake1555",
+   "text": "still smiling about 1:28 😊",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 212.676,
+   "user": "cozy.pup",
+   "text": "listening mode on",
+   "kind": "ai"
+  },
+  {
+   "t": 215.657,
+   "user": "cheery.sprout",
+   "text": "we win—because you actually obeyed 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 217.578,
+   "user": "gentle.otter",
+   "text": "@ComfyStar called it, ComfyStar—clean rotation, no panic 🥹",
+   "kind": "ai",
+   "reply_to": "ComfyStar",
+   "tag": "callback"
+  },
+  {
+   "t": 217.782,
+   "user": "little.pancake",
+   "text": "careful 😊",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 217.842,
+   "user": "comfy.pancake",
+   "text": "you got this",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 217.906,
+   "user": "lilyofficial1337",
+   "text": "@cheery.sprout hehe yes",
+   "kind": "filler",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 218.494,
+   "user": "softCloud",
+   "text": "left only when told, bestie 😆",
+   "kind": "ai"
+  },
+  {
+   "t": 218.564,
+   "user": "cozy.pup",
+   "text": "maybe not?",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 219.814,
+   "user": "ComfyStar",
+   "text": "go go! 🥰",
+   "kind": "ai"
+  },
+  {
+   "t": 220.112,
+   "user": "littlemuffin67",
+   "text": "stephanie yes",
+   "kind": "ai"
+  },
+  {
+   "t": 220.373,
+   "user": "xNovax",
+   "text": "proud of you",
+   "kind": "filler"
+  },
+  {
+   "t": 220.437,
+   "user": "soft_pal",
+   "text": "@gentle.otter hehe yes",
+   "kind": "filler",
+   "reply_to": "gentle.otter"
+  },
+  {
+   "t": 224.282,
+   "user": "snugDaisy",
+   "text": "@ComfyStar that town looks so comfy 💖",
+   "kind": "ai",
+   "reply_to": "ComfyStar"
+  },
+  {
+   "t": 225.95,
+   "user": "cheery_friend",
+   "text": "@littlemuffin67 boss ahead vibes—go! called it at 1:42 ☕",
+   "kind": "ai",
+   "reply_to": "littlemuffin67",
+   "tag": "callback"
+  },
+  {
+   "t": 232.331,
+   "user": "snugDaisy",
+   "text": "weapon ready vibes only 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 232.444,
+   "user": "cheery_friend",
+   "text": "marker says left—no panic! ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 233.56,
+   "user": "gentle.otter",
+   "text": "turn left at marker fast, then get cover by that rock formation 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 233.826,
+   "user": "warm.pup",
+   "text": "@GentleBee you’re doing great—commit and rotate 🫶",
+   "kind": "ai",
+   "reply_to": "GentleBee"
+  },
+  {
+   "t": 236.143,
+   "user": "xNovax",
+   "text": "@littlemuffin67 they’re listening hard, like drill-sergeant coach 😭",
+   "kind": "ai",
+   "reply_to": "littlemuffin67"
+  },
+  {
+   "t": 236.963,
+   "user": "cozyBee",
+   "text": "exactly 90",
+   "kind": "ai"
+  },
+  {
+   "t": 238.067,
+   "user": "cozy.pup",
+   "text": "back to the 3:06 rule, cozy vibes ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 238.19,
+   "user": "cheery.sprout",
+   "text": "@gentle.otter yep, follow the script exactly! 👏",
+   "kind": "ai",
+   "reply_to": "gentle.otter"
+  },
+  {
+   "t": 238.654,
+   "user": "cheery_friend",
+   "text": "now do it NOW, chat knows! 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 241.553,
+   "user": "GentleBee",
+   "text": "yellow hills to trees is perfect—keep moving, no lingering now",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 242.293,
+   "user": "cozy.pup",
+   "text": "high-ground snap 🥹",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 248.227,
+   "user": "snugCloud",
+   "text": "@cozy.pup “no delay. go.” was a stealth plan",
+   "kind": "ai",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 251.342,
+   "user": "littlemuffin67",
+   "text": "stephanie said rotate exactly ninety so please be the hero",
+   "kind": "ai"
+  },
+  {
+   "t": 251.402,
+   "user": "cozyBee",
+   "text": "no one here? chill scan time",
+   "kind": "ai"
+  },
+  {
+   "t": 251.899,
+   "user": "GentleBee",
+   "text": "@snugCloud same 🥰",
+   "kind": "filler",
+   "reply_to": "snugCloud"
+  },
+  {
+   "t": 252.506,
+   "user": "snugCloud",
+   "text": "river view",
+   "kind": "ai"
+  },
+  {
+   "t": 253.906,
+   "user": "gentle.otter",
+   "text": "hold position, keep eyes moving—4 left means info matters 🥹",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 256.658,
+   "user": "softCloud",
+   "text": "you got this!!",
+   "kind": "filler"
+  },
+  {
+   "t": 259.12,
+   "user": "GentleBee",
+   "text": "bedtime for me, great stream!",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 259.385,
+   "user": "WarmOtter",
+   "text": "if it’s empty, rotate smooth, cozy rotation 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 259.723,
+   "user": "cozy.pup",
+   "text": "don’t stop till we win 🫶",
+   "kind": "ai"
+  },
+  {
+   "t": 262.583,
+   "user": "cheery_friend",
+   "text": "move only when you say—then we cook, no delays ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 264.593,
+   "user": "comfy.pancake",
+   "text": "@GentleBee take care!",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "GentleBee"
+  },
+  {
+   "t": 269.713,
+   "user": "cozy.pup",
+   "text": "railing scan go brrr, keep it tight 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 271.276,
+   "user": "softCloud",
+   "text": "colorful but scary",
+   "kind": "ai"
+  },
+  {
+   "t": 272.522,
+   "user": "snugCloud",
+   "text": "carnival highground",
+   "kind": "ai"
+  },
+  {
+   "t": 272.896,
+   "user": "cheery.sprout",
+   "text": "mirror push—force them down, bestie 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 273.331,
+   "user": "Ava_37",
+   "text": "nah, go center storm later—let’s steal height first",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 273.855,
+   "user": "itsAva",
+   "text": "@softCloud stay on rails, pick one lane to beam",
+   "kind": "ai",
+   "tag": "tip",
+   "reply_to": "softCloud"
+  },
+  {
+   "t": 274.66,
+   "user": "snugDaisy",
+   "text": "hold it 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 274.796,
+   "user": "gentle.otter",
+   "text": "@cheery.sprout yep, take high ground and box them in 🥹",
+   "kind": "ai",
+   "tag": "answer",
+   "reply_to": "cheery.sprout"
+  },
+  {
+   "t": 274.895,
+   "user": "cozy.pup",
+   "text": "are they below? peek then lock it in",
+   "kind": "ai"
+  },
+  {
+   "t": 279.749,
+   "user": "cheery_friend",
+   "text": "@cheery.sprout that 1:58 engage panic… remember? now it’s highground scanning instead 🥰",
+   "kind": "ai",
+   "reply_to": "cheery.sprout",
+   "tag": "callback"
+  },
+  {
+   "t": 283.062,
+   "user": "cheery.sprout",
+   "text": "🥰🥰",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 283.125,
+   "user": "soft_pal",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.411,
+   "user": "cozy.pup",
+   "text": "that drop timing is gonna pay off, please beam first 🥳",
+   "kind": "ai"
+  },
+  {
+   "t": 285.934,
+   "user": "sunnybun2009",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.994,
+   "user": "warm.pup",
+   "text": "trees are sneaky, but you’re planted—hugging cover 🫂",
+   "kind": "ai"
+  },
+  {
+   "t": 286.588,
+   "user": "snugDaisy",
+   "text": "someone clip 4:40 🥰",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 287.537,
+   "user": "cheery.sprout",
+   "text": "ferris wheel time 😭",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 287.597,
+   "user": "gentle.otter",
+   "text": "@cozy.pup slide, then instant aim when you land 🥹",
+   "kind": "ai",
+   "tag": "tip",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 288.762,
+   "user": "lilyofficial1337",
+   "text": "go for it 💖",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.411,
+   "user": "softCloud",
+   "text": "yes!",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.617,
+   "user": "cozy.pup",
+   "text": "someone clip 4:40 🥰",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 289.757,
+   "user": "comfy.pancake",
+   "text": "you got this",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 290.617,
+   "user": "cozy.pup",
+   "text": "is that a controller?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 291.491,
+   "user": "snugCloud",
+   "text": "is that good? chat says: start the stopwatch",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 292.008,
+   "user": "kind.friend",
+   "text": "@gentle.otter hehe yes",
+   "kind": "filler",
+   "reply_to": "gentle.otter"
+  },
+  {
+   "t": 292.81,
+   "user": "gentle.otter",
+   "text": "waste??? nooo 💖",
+   "kind": "ai"
+  },
+  {
+   "t": 293.418,
+   "user": "littlemuffin67",
+   "text": "ferris wheel regret",
+   "kind": "ai"
+  },
+  {
+   "t": 294.471,
+   "user": "comfy.pancake",
+   "text": "@cozy.pup maybe ask after the game!",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "cozy.pup"
+  },
+  {
+   "t": 295.125,
+   "user": "cheery.sprout",
+   "text": "@littlemuffin67 the ocean is pretty… but that copypasta coach is NOT helping 😬",
+   "kind": "ai",
+   "reply_to": "littlemuffin67",
+   "tag": "punchline"
+  },
+  {
+   "t": 298.125,
+   "user": "sunnybun2009",
+   "text": "agreed 😊",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 298.185,
+   "user": "warm.pup",
+   "text": "NO 😭",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 298.739,
+   "user": "cheery_friend",
+   "text": "good, ground time! ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 298.799,
+   "user": "softCloud",
+   "text": "@gentle.otter NOPE, comfy scouting wins—tiny steps, big brain 🥳",
+   "kind": "ai",
+   "reply_to": "gentle.otter"
+  },
+  {
+   "t": 299.781,
+   "user": "warm.pup",
+   "text": "^ yes",
+   "kind": "filler",
+   "tag": "agree"
+  }
+ ]
+}

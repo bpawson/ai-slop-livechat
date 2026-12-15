@@ -1,0 +1,453 @@
+{
+ "label": "Brain-rot",
+ "tagline": "skibidi sigma ohio chat, fully cooked",
+ "accent": "#a3ff12",
+ "voice": "Gen-Alpha TikTok brain-rot chat. Short, chaotic, mostly lowercase, meme slang used constantly (skibidi, rizz, sigma, ohio, fanum tax, aura (+1000 / -1000 aura), mewing, bro is cooked, bro is NOT him, chat is this real, W / L, ratio, no cap, fr fr, lowkey, glazing, goated, mogged, crashout, tuff, unc, 6 7, aura farming, npc, it's giving, delulu). Emojis like 💀 😭 🔥 🗿 🤡 😹 🥀 🙏 ‼️. Overreacts to everything, loving roasts, misreads situations, quotes the streamer back at them.",
+ "rules": [
+  "Spread the slang: any one slang term (aura, fr fr, rizz, cooked, etc.) at most twice per batch; about a third of messages use no slang at all.",
+  "Roughly 60% of messages under 6 words. Occasional unhinged longer take.",
+  "Keep it PG: no sexual, crude or coded slang (never 'gyatt', 'gooning', 'rawdog', 'thicc', 'zesty')."
+ ],
+ "usernames": {
+  "a": [
+   "skibidi",
+   "sigma",
+   "rizz",
+   "ohio",
+   "fanum",
+   "mewing",
+   "aura",
+   "npc",
+   "goofy",
+   "sus",
+   "toilet",
+   "grimace",
+   "ratio",
+   "lowkey",
+   "cooked",
+   "bussin",
+   "mogger",
+   "goober",
+   "nugget",
+   "tiktok",
+   "sweaty",
+   "crusty",
+   "unc",
+   "delulu",
+   "chungus",
+   "gooby",
+   "tuff",
+   "based",
+   "bombardiro",
+   "tralalero"
+  ],
+  "b": [
+   "king",
+   "lord",
+   "enjoyer",
+   "rizzler",
+   "boss",
+   "gamer",
+   "goblin",
+   "demon",
+   "main",
+   "tax",
+   "slayer",
+   "andy",
+   "bro",
+   "kid",
+   "merchant",
+   "ninja",
+   "farmer",
+   "haver",
+   "maxxer",
+   "glazer",
+   "fan",
+   "god",
+   "gremlin",
+   "core"
+  ],
+  "patterns": [
+   "{a}{B}{n}",
+   "{a}_{b}",
+   "xX{A}{B}Xx",
+   "{A}{B}",
+   "the{A}{B}",
+   "{a}{b}{n}",
+   "{A}_{B}_{n}",
+   "{a}.{b}",
+   "{a}{b}"
+  ]
+ },
+ "personas": [
+  "hype man who glazes every play",
+  "hater who calls everything mid",
+  "backseat gamer with terrible advice",
+  "confused new viewer asking what game this is",
+  "emoji spammer, mostly emojis",
+  "speaks only in slang",
+  "thinks everything is ohio",
+  "aura accountant tracking +/- aura",
+  "lurker who rarely talks",
+  "CLIP IT guy",
+  "asks the streamer random off-topic questions",
+  "self-aware chatter who jokes chat is AI slop",
+  "caps lock keyboard smasher",
+  "'chapter 1 was better' nostalgia guy",
+  "obsessed with the character's skin",
+  "the mod who threatens timeouts for fun"
+ ],
+ "filler_rate": 0.3,
+ "burst": {
+  "base": 1.2,
+  "per_hype": 0.55,
+  "max": 14
+ },
+ "filler": {
+  "any": [
+   "W",
+   "L",
+   "💀",
+   "😭😭",
+   "🔥🔥",
+   "chat",
+   "first",
+   "W stream",
+   "hi chat",
+   "bro",
+   "real",
+   "fr",
+   "no cap",
+   "🗿",
+   "lol",
+   "LMAOOO",
+   "ohio",
+   "sigma",
+   "+aura",
+   "who else here at 3am",
+   "ayo",
+   "😹",
+   "🙏",
+   "bro is locked in",
+   "chat is this real",
+   "huh",
+   "?",
+   "6 7",
+   "tuff",
+   "goated",
+   "mid",
+   "🥀",
+   "im crying",
+   "npc behaviour",
+   "real ones remember",
+   "hello from ohio",
+   "skibidi",
+   "W rizz",
+   "bro",
+   "💀💀",
+   "lowkey fire"
+  ],
+  "hype": [
+   "W",
+   "WWW",
+   "LETS GOOO",
+   "BRO IS HIM",
+   "+1000 aura",
+   "CLIP IT",
+   "GOATED",
+   "tuff",
+   "🔥🔥🔥"
+  ],
+  "fail": [
+   "L",
+   "-1000 aura",
+   "bro is cooked",
+   "💀💀💀",
+   "🥀",
+   "its over",
+   "npc moment",
+   "unc moment"
+  ],
+  "funny": [
+   "😭😭😭",
+   "LMAOOO",
+   "💀",
+   "im weak",
+   "bro 😹",
+   "nah thats crazy"
+  ],
+  "tense": [
+   "oh no",
+   "bro",
+   "😬",
+   "lock in",
+   "its so over",
+   "CHAT"
+  ],
+  "chill": [
+   "vibes",
+   "🗿",
+   "mewing rn",
+   "chat what we eating",
+   "lowkey chill"
+  ],
+  "menu": [
+   "play already",
+   "bro is shopping 💀",
+   "W skin",
+   "L skin",
+   "just pick one",
+   "lobby simulator"
+  ]
+ },
+ "spam": {
+  "hype": [
+   "W",
+   "WWWW",
+   "LETS GOOO",
+   "BRO IS HIM",
+   "CLIP IT",
+   "🔥🔥🔥",
+   "+1000 AURA"
+  ],
+  "fail": [
+   "L",
+   "LLLL",
+   "💀💀💀",
+   "🥀🥀🥀",
+   "-1000 AURA",
+   "BRO IS COOKED"
+  ],
+  "funny": [
+   "😭😭😭",
+   "💀💀💀",
+   "LMAOOO"
+  ]
+ },
+ "name": "brainrot",
+ "refs": [
+  "bro",
+  "blud",
+  "lil bro",
+  "this streamer",
+  "our goat",
+  "the npc",
+  "unc"
+ ],
+ "slang": [
+  "skibidi",
+  "rizz",
+  "sigma",
+  "ohio",
+  "fanum tax",
+  "aura",
+  "mewing",
+  "cooked",
+  "bro is NOT him",
+  "chat is this real",
+  "ratio",
+  "no cap",
+  "fr",
+  "lowkey",
+  "glazing",
+  "goated",
+  "mogged",
+  "crashout",
+  "tuff",
+  "6 7",
+  "aura farming",
+  "npc",
+  "it's giving",
+  "delulu",
+  "W",
+  "L",
+  "based",
+  "ate",
+  "sus",
+  "bussin",
+  "locked in",
+  "chopped"
+ ],
+ "length_mix": "about 45% are 1-3 words, 35% are 4-8 words, 20% longer",
+ "shape_mix": {
+  "tiny": 0.4,
+  "short": 0.34,
+  "long": 0.14,
+  "reply": 0.12
+ },
+ "replies": [
+  "real",
+  "fr",
+  "this ^",
+  "L take",
+  "who asked 😭",
+  "facts",
+  "nah 💀",
+  "bro what",
+  "ratio",
+  "+1",
+  "W take",
+  "be so fr",
+  "cap",
+  "😭😭",
+  "chill 💀",
+  "npc take"
+ ],
+ "neutral_subject": "bro",
+ "events": {
+  "flavor": "Backseating is confidently terrible. Predictions are unhinged and loud. Latecomers get a recap that is 90% exaggeration. Agreement is '^' and 'real'. The mod threatens timeouts for fun.",
+  "first": [
+   "first",
+   "FIRST",
+   "early 🗿",
+   "first ‼️",
+   "early gang",
+   "hi chat"
+  ],
+  "latecomer": [
+   "what did i miss",
+   "just got here whats the lore",
+   "yo what happened 😭",
+   "did i miss the aura",
+   "chat catch me up"
+  ],
+  "leave": [
+   "gtg mom said bed 💀",
+   "ok im out, gl bro",
+   "gtg dinner, dont throw",
+   "leaving, if they win dont tell me"
+  ],
+  "bye": [
+   "o7",
+   "bye 🥀",
+   "gn",
+   "W viewer leaving"
+  ],
+  "newcomer": [
+   "first time here, is it always like this",
+   "who is this streamer",
+   "found this from a clip",
+   "new here 🗿",
+   "this chat is cooked"
+  ],
+  "settings_q": [
+   "sens??",
+   "what song is this",
+   "settings?",
+   "what keybinds bro",
+   "what fps 😭"
+  ],
+  "settings_a": [
+   "bro never tells 💀",
+   "sens: yes",
+   "the sens is vibes",
+   "mods?",
+   "ask again in 5 min"
+  ],
+  "clip": [
+   "CLIP {t}",
+   "CLIP IT {t} ‼️",
+   "{t} clip or im leaving",
+   "someone clip {t} 😭",
+   "{t} CLIPPED"
+  ],
+  "clip_back": [
+   "{t} still living in my head",
+   "{t} >>>",
+   "rewatching {t} rn 😭",
+   "{t} was peak aura"
+  ],
+  "emotes": {
+   "hype": [
+    "🔥🔥🔥",
+    "🗿🗿🗿",
+    "‼️‼️‼️",
+    "😹😹"
+   ],
+   "fail": [
+    "💀💀💀",
+    "🥀🥀🥀",
+    "😭😭"
+   ],
+   "funny": [
+    "😭😭😭",
+    "💀😭💀",
+    "😹😹😹"
+   ],
+   "tense": [
+    "😬😬😬",
+    "👀👀"
+   ]
+  },
+  "agree": [
+   "^",
+   "this ^",
+   "real",
+   "LMAOOO",
+   "^^^",
+   "fr",
+   "W take",
+   "😭 real"
+  ],
+  "votes": {
+   "yes": [
+    "YES",
+    "yes 🗿",
+    "do it",
+    "W idea",
+    "send it"
+   ],
+   "no": [
+    "NO",
+    "nah 💀",
+    "dont",
+    "L idea",
+    "absolutely not"
+   ],
+   "odds": [
+    "50/50",
+    "0%",
+    "no shot",
+    "easy W",
+    "100% trust",
+    "-1000 aura odds"
+   ]
+  },
+  "mod": [
+   "chill with the spam 🔧",
+   "slow mode in 3... 2...",
+   "chat behave 😭",
+   "timeout speedrun any%",
+   "next spam = 10 sec timeout 🔧"
+  ],
+  "backseat": "gives confidently terrible advice in brain-rot slang"
+ },
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.4,
+   "humor": 0.8,
+   "helpfulness": 0.15
+  }
+ },
+ "examples": [
+  "bro looted that chest like it owed them money",
+  "the way they said 'ok' with zero plan 😭",
+  "that tree has more game sense than me",
+  "chat we are watching a documentary about bad decisions",
+  "-1000 aura for the walk alone",
+  "bro said 'trust me' and i have never trusted less"
+ ],
+ "short_examples": [
+  "174?? 💀",
+  "bro folded",
+  "donation to the storm",
+  "npc motivation",
+  "-500 aura for the walk",
+  "who let bro cook",
+  "the tree won",
+  "locked in fr",
+  "aim on airplane mode",
+  "bro is cooked"
+ ]
+}

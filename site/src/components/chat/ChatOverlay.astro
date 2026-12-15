@@ -1,0 +1,36 @@
+---
+// A video with the AI chat drawn over it. The renderer (overlay.js) is framework-free; this only lays the
+// canvas over the video and mounts it. Visual styling belongs to the page's look, not here.
+interface Props {
+  video: string;          // the video file
+  chat: string;           // its chat.json
+  label: string;          // what the video shows, for people who can't see it
+  poster?: string;
+  skin?: string;          // a skin id from skins.js (default: replay)
+  side?: 'left' | 'right';
+  offset?: number;        // where this clip starts inside the chat's video, in seconds
+  length?: number;        // how long the clip is, in seconds
+  controls?: boolean;
+}
+const { video, chat, label, poster, skin, side, offset, length, controls = true } = Astro.props;
+---
+<figure class="chat-overlay" data-chat-overlay data-chat={chat} data-skin={skin} data-side={side}
+  data-offset={offset} data-length={length}>
+  <div class="stage">
+    <video src={video} poster={poster} controls={controls} muted playsinline preload="metadata" aria-label={label}></video>
+    <canvas aria-hidden="true"></canvas>
+  </div>
+  <slot />
+</figure>
+
+<style>
+  .chat-overlay { margin: 0; }
+  .stage { position: relative; }
+  video { display: block; width: 100%; height: auto; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+</style>
+
+<script>
+  import { mountAll } from './mount.js';
+  mountAll();
+</script>

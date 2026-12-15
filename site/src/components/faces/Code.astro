@@ -1,0 +1,27 @@
+---
+// A code example with a Copy button. The block is focusable (it scrolls sideways when it's long) and named.
+interface Props { code: string; label: string }
+const { code, label } = Astro.props;
+---
+<div class="code">
+  <pre tabindex="0" role="region" aria-label={label}><code>{code}</code></pre>
+  <button type="button" data-copy>Copy</button>
+</div>
+
+<script>
+  // one listener for every code block on every face that comes round
+  document.addEventListener('click', async (e) => {
+    const b = /** @type {HTMLButtonElement | null} */ (/** @type {Element} */ (e.target).closest('[data-copy]'));
+    const text = b?.parentElement?.querySelector('code')?.textContent;
+    if (!b || text == null) return;
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; } catch { b.textContent = 'Select it and copy'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1600);
+  });
+</script>
+
+<style>
+  .code { position: relative; margin: 4px 0 6px; }
+  pre { margin: 0; padding-right: 64px; font-size: 13px; }
+  button { position: absolute; top: 3px; right: 3px; min-height: 24px; min-width: 48px; font-size: 12.5px; font-weight: 700; padding: 2px 7px; cursor: pointer; background: var(--btn); border: 1px solid var(--btn-line); }
+  button:hover { background: var(--btn-hover); }
+</style>

@@ -1,0 +1,275 @@
+{
+ "about": "Real screenshots of Make (/app.html?demo=1, 1280 wide, 2x) for each step of the Make tour (web/js/make-tour.js). width/height are the CSS size (the webp is 2x; the png fallback is 1x or 2x, see png_px). keys are the controls you press, as % of the image (x, y, w, h), for callouts.. No video footage in any of them. home: tighter crops of the same screens, sized for Home's step cards.",
+ "captured": "2026-11-04",
+ "steps": [
+  {
+   "n": 1,
+   "id": "pick",
+   "title": "Pick your video",
+   "webp": "assets/howto/step-1.webp",
+   "png": "assets/howto/step-1.png",
+   "width": 826,
+   "height": 562,
+   "webp_px": [
+    1652,
+    1124
+   ],
+   "png_px": [
+    826,
+    562
+   ],
+   "alt": "Make's empty stage: the heading Give your video a live chat, a green Pick your video button beside a Try the sample clip button, and MP4, MOV, WebM or MKV underneath.",
+   "keys": [
+    {
+     "name": "Pick your video",
+     "x": 24.5,
+     "y": 64.5,
+     "w": 23.4,
+     "h": 8.5
+    },
+    {
+     "name": "Try the sample clip",
+     "x": 49,
+     "y": 64.5,
+     "w": 26.5,
+     "h": 8.5
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "crowd",
+   "title": "Choose a crowd",
+   "webp": "assets/howto/step-2.webp",
+   "png": "assets/howto/step-2.png",
+   "width": 380,
+   "height": 456,
+   "webp_px": [
+    760,
+    912
+   ],
+   "png_px": [
+    760,
+    912
+   ],
+   "alt": "The Who's in chat? list in Make's Style tab: eight crowd cards, Brain-rot, Dynamic, Cynical, Devotional, Wholesome, Sports-caster, Backseat Pros and Study Hall, each with a line that crowd might say. Brain-rot is picked.",
+   "keys": [
+    {
+     "name": "Selected crowd",
+     "x": 4.5,
+     "y": 8.4,
+     "w": 44.5,
+     "h": 20.8
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "room",
+   "title": "Set the room",
+   "webp": "assets/howto/step-3.webp",
+   "png": "assets/howto/step-3.png",
+   "width": 380,
+   "height": 410,
+   "webp_px": [
+    760,
+    820
+   ],
+   "png_px": [
+    760,
+    820
+   ],
+   "alt": "The room controls in Make's Chat tab: Audience sizes from Tiny (about 8 viewers) to Huge (about 20k) with Medium picked, then the Regulars slider at 40% and the Humour slider at 80%.",
+   "keys": [
+    {
+     "name": "Audience",
+     "x": 4.5,
+     "y": 9.9,
+     "w": 91.1,
+     "h": 17.1
+    },
+    {
+     "name": "Regulars",
+     "x": 5,
+     "y": 47.3,
+     "w": 91.1,
+     "h": 5.9
+    },
+    {
+     "name": "Humour",
+     "x": 5,
+     "y": 76.7,
+     "w": 91.1,
+     "h": 5.9
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "look",
+   "title": "Choose a look",
+   "webp": "assets/howto/step-4.webp",
+   "png": "assets/howto/step-4.png",
+   "width": 380,
+   "height": 544,
+   "webp_px": [
+    760,
+    1088
+   ],
+   "png_px": [
+    760,
+    1088
+   ],
+   "alt": "The Chat look panel in Make's Look tab: tiles for the Replay, Purple Stream, Bubbles, Floating, Daylight and Terminal looks, each showing the same chat in that style. Replay is picked.",
+   "keys": [
+    {
+     "name": "Selected look",
+     "x": 4.5,
+     "y": 24.4,
+     "w": 44.5,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "make",
+   "title": "Make the chat",
+   "webp": "assets/howto/step-5.webp",
+   "png": "assets/howto/step-5.png",
+   "width": 826,
+   "height": 183,
+   "webp_px": [
+    1652,
+    366
+   ],
+   "png_px": [
+    1652,
+    366
+   ],
+   "alt": "Make's Make the chat card: a big green Make the chat button, chips for the crowd (Brain-rot), 0.8 min of 500 left and about 1 min to make, and the line The AI watches your video once, then writes the chat.",
+   "keys": [
+    {
+     "name": "Make the chat",
+     "x": 75.6,
+     "y": 10.7,
+     "w": 22.1,
+     "h": 26.2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "finish",
+   "title": "Edit & export",
+   "webp": "assets/howto/step-6.webp",
+   "png": "assets/howto/step-6.png",
+   "width": 380,
+   "height": 659,
+   "webp_px": [
+    760,
+    1318
+   ],
+   "png_px": [
+    760,
+    1318
+   ],
+   "alt": "Make's Export tab, beside the Edit and Shorts tabs: pick Video with chat, Green-screen overlay or chat.json, set the resolution, fps and range, then press Export MP4. It runs on your computer and nothing is uploaded.",
+   "keys": [
+    {
+     "name": "Edit tab",
+     "x": 57.2,
+     "y": 0.9,
+     "w": 13.3,
+     "h": 8.2
+    },
+    {
+     "name": "Shorts tab",
+     "x": 71,
+     "y": 0.9,
+     "w": 13.3,
+     "h": 8.2
+    },
+    {
+     "name": "Export tab",
+     "x": 84.8,
+     "y": 0.9,
+     "w": 13.3,
+     "h": 8.2
+    },
+    {
+     "name": "Export MP4",
+     "x": 4.5,
+     "y": 83.2,
+     "w": 91.1,
+     "h": 7.3
+    }
+   ]
+  }
+ ],
+ "home": [
+  {
+   "name": "home-pick",
+   "step": "pick",
+   "used_in": "Home, How it works step 2 (Pick a video)",
+   "webp": "assets/howto/home-pick.webp",
+   "png": "assets/howto/home-pick.png",
+   "width": 464,
+   "height": 148,
+   "alt": "Make's stage before a video is in: Drop a video here, or pick one. It stays on your device. A green Pick your video button beside Try the sample clip, and MP4, MOV, WebM or MKV underneath.",
+   "keys": [
+    {
+     "name": "Pick your video",
+     "x": 4.5,
+     "y": 36,
+     "w": 41.6,
+     "h": 32.4
+    },
+    {
+     "name": "Try the sample clip",
+     "x": 48.3,
+     "y": 36,
+     "w": 47.2,
+     "h": 32.4
+    }
+   ]
+  },
+  {
+   "name": "home-make-btn",
+   "step": "make",
+   "used_in": "Home, How it works step 3's heading (Pick a crowd, press Make the chat)",
+   "webp": "assets/howto/home-make-btn.webp",
+   "png": "assets/howto/home-make-btn.png",
+   "width": 191,
+   "height": 66,
+   "alt": "Make the chat",
+   "keys": []
+  },
+  {
+   "name": "home-export",
+   "step": "finish",
+   "used_in": "Home, How it works step 4 (Preview & export)",
+   "webp": "assets/howto/home-export.webp",
+   "png": "assets/howto/home-export.png",
+   "width": 378,
+   "height": 366,
+   "alt": "Make's Export tab, beside the Edit and Shorts tabs: Export runs on your computer and nothing is uploaded. Pick Video with chat, Green-screen overlay or chat.json.",
+   "keys": [
+    {
+     "name": "Export tab",
+     "x": 85,
+     "y": 1.6,
+     "w": 13.4,
+     "h": 14.8
+    },
+    {
+     "name": "Video with chat",
+     "x": 4.2,
+     "y": 36.8,
+     "w": 91.5,
+     "h": 16.9
+    }
+   ]
+  }
+ ]
+}

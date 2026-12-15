@@ -1,0 +1,31 @@
+---
+// "You're the streamer": a line to say to the chat on the clip next to it, or one of four to tap. The page that
+// places it wires it to its clip with streamer.js (Home: streamer(root.querySelector('[data-streamer]'), clip, crowd)).
+// Nothing typed here leaves the page.
+const PICKS = ['chat, should I push or wait?', "I'm so hungry", 'watch this', 'gg'];
+---
+<div class="streamer" data-streamer>
+  <form autocomplete="off" novalidate>
+    <label for="say-in"><b>You're the streamer.</b> Say something to the chat:</label>
+    <div class="row">
+      <input id="say-in" type="text" maxlength="80" placeholder="chat, should I push or wait?" enterkeyhint="send" spellcheck="false" aria-describedby="say-note" />
+      <button class="go" type="submit">Say it</button>
+    </div>
+  </form>
+  <div class="picks" role="group" aria-label="Or say one of these">
+    {PICKS.map((p) => <button type="button" class="pick" data-say>{p}</button>)}
+  </div>
+  <p class="note" id="say-note" role="status" data-note>A taste of it: the chat answers on the clip, a beat late, with replies from a small set written for this clip. Our AI writes new ones for your own video. Nothing you type is sent.</p>
+  <ol class="vh" aria-label="What chat said back" data-heard></ol>
+</div>
+
+<style>
+  .streamer { margin-top: 10px; }
+  label { display: block; font-size: 16px; margin-bottom: 4px; }
+  .row { display: flex; gap: 6px; }
+  input { flex: 1; min-width: 0; font-size: 16px; padding: 7px 10px; background: var(--field); border: 1px solid var(--btn-line); border-bottom-width: 2px; }
+  .row .go { flex: none; font-size: 16px; padding: 7px 16px; }
+  .picks { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .picks .pick { font-size: 14px; padding: 3px 9px; min-height: 30px; }
+  .note { margin: 6px 0 0; font-size: 14.5px; color: var(--ink-2); }
+</style>

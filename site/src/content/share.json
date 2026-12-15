@@ -1,0 +1,14 @@
+{
+ "$comment": "Link previews (a link pasted into a chat app): the words on each face's share picture (a \\n breaks the name's line). tools/og/render.mjs paints the pictures from this file into public/og/<picture>.jpg (1200x630); src/layouts/Share.astro writes the og:/twitter: tags; server/app/pages.py writes the drop page's with the creator's own words. A face that has no picture of its own (Account, Sign in, Legal, ...) uses home's. The tags' links start from offer.json's site; the server's own pages use its APP_URL.",
+ "description": "A fake, openly labelled AI live chat for your recorded videos.",
+ "pictures": {
+  "home": { "big": "Give it a video.\nIt writes the chat.", "line": "The chat is AI and says so in its corner." },
+  "make": { "big": "Make a chat", "line": "Pick a video. Pick a crowd. Watch it write." },
+  "crowds": { "big": "8 crowds", "line": "Same clip. Eight different chats." },
+  "plugins": { "big": "Plugins", "line": "Viewers' comments in. The chat out." },
+  "pricing": { "big": "Pricing", "line": "Minutes when you need them. No subscription." },
+  "help": { "big": "Help", "line": "Answers." },
+  "drop": { "big": "Leave a comment", "line": "It might show up in the next video." },
+  "watch": { "big": "Watch with AI chat", "line": "A video with an AI chat beside it." }
+ }
+}

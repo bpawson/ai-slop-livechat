@@ -1,0 +1,5 @@
+{
+ "id": "tech-paste",
+ "title": "Paste & CSV",
+ "html": "<p>Free too. Community → Integrations → Paste or CSV. Up to 500 lines per import, 30 imports an hour; files are read in your browser and sent as text.</p>\n<p><b>Lines:</b> one comment per line, as <code>name: message</code> or just <code>message</code> (named <code>viewer</code>).</p>\n<pre><code>xX_sniper_Xx: you are NOT landing that jump\nthe bridge again?? 💀\nmod_dave: chat be nice</code></pre>\n<p><b>CSV:</b> a header row with a <code>message</code>, <code>text</code> or <code>comment</code> column, plus an optional <code>name</code>, <code>author</code> or <code>user</code> column. A <code>likes</code> column comes along too (<code>1,204</code> and <code>1.2K</code> both read). Headerless two-column files are read as <code>name,message</code>.</p>\n<pre><code>name,message,likes\nform_fan,\"make the next one a horror game\",212\nviewer42,\"rate my setup\",3</code></pre>"
+}

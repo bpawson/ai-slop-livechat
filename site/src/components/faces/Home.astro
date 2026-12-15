@@ -1,0 +1,168 @@
+---
+// Home: what it is in ten seconds. The clip with its real chat (switch the crowd and the chat changes), the 5 steps
+// (each opens its step in Make), one Try it free, and where the chat connects. Comparing crowds is Crowds' job.
+import Clip from '../clip/Clip.astro';
+import { crowds } from '../clip/lines.js';
+import Badges from './Badges.astro';
+import Streamer from '../streamer/Streamer.astro';
+import offer from '../../content/offer.json';
+import { BANDS } from './audience.js';
+
+const all = crowds();
+const usual = BANDS.find((b) => !b.variant) || BANDS[1]; // the room the clip starts in: the script says the same, so nothing moves
+const STEPS = ['your video', "who's watching", 'watch it write', 'fix anything', 'get it out'];
+---
+<div class="home" data-home>
+  <div class="h-left">
+    <h1>Give it a video. It writes the chat.</h1>
+    <p class="lede">Type-along stream chat for your recording. Every line sits at the moment it reacts to. The chat is AI and
+      says so in its corner.</p>
+    <a class="trybig" href="/make/" data-carry data-zoom=".clip .frame"><b>Try it free</b><span>{offer.free}</span></a>
+    <ol class="mini-steps" aria-label="How it goes, in Make">
+      {STEPS.map((s, i) => <li><a href={`/make/#step-${i + 1}`}><b>{i + 1}</b> {s}</a></li>)}
+    </ol>
+    <p class="small">Runs in Chrome or Edge on a computer. Then minute packs from <b>${offer.packs[0].usd}</b>. <a href="/pricing/">Pricing</a></p>
+    <div class="h-works">
+      <Badges />
+    </div>
+  </div>
+
+  <div class="h-right">
+    <Clip id="home-clip">
+      <span class="status" data-status>{all[0].count} lines in 45 s, written by the AI for this clip (about {usual.viewers.toLocaleString('en')} watching: {usual.says}).</span>
+      <button type="button" class="pick" data-look-cycle>Look: Replay</button>
+    </Clip>
+    <div class="audience" data-audience>
+      <h2 class="pick-h" id="home-crowd-h">Who's watching?</h2>
+      <label for="home-viewers" class="vh">How many are watching</label>
+      <input id="home-viewers" type="range" min="0" max="1000" step="1" value="411" data-viewers />
+      <output for="home-viewers" data-viewers-out>~200</output>
+      <canvas class="room" data-room aria-hidden="true"></canvas>
+    </div>
+    <div class="crowds" role="group" aria-labelledby="home-crowd-h" data-crowds>
+      {all.map((c, i) => (
+        <button type="button" class="pick" data-pick={c.name} data-count={c.count} data-free={c.free ? '' : undefined}
+          aria-pressed={i === 0 ? 'true' : 'false'}>{c.label}{c.free && <span class="fr">FREE</span>}</button>
+      ))}
+    </div>
+    <p class="tagline"><span aria-live="polite" data-tagline data-lock={offer.lock}><b>{all[0].label}</b> is on Free.</span> <a href="/crowds/">Compare all 8 side by side</a>.
+      <a href="/help/#what-videos">What it works on</a></p>
+    <Streamer />
+  </div>
+</div>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { clip } from '../clip/clip.js';
+  import { SKINS, applySkin } from '../chat/overlay.js';
+  import { carry, carryLinks } from '../../lib/carry.js';
+  import { audience } from './audience.js';
+  import { streamer } from '../streamer/streamer.js';
+
+  onFace('home', (el) => {
+    const root = /** @type {HTMLElement} */ (el.querySelector('[data-home]'));
+    const group = /** @type {HTMLElement} */ (root.querySelector('[data-crowds]'));
+    const tag = /** @type {HTMLElement} */ (root.querySelector('[data-tagline]'));
+    const status = /** @type {HTMLElement} */ (root.querySelector('[data-status]'));
+    const buttons = /** @type {HTMLButtonElement[]} */ ([...group.querySelectorAll('[data-pick]')]);
+    const names = buttons.map((b) => b.dataset.pick || '');
+    const c = clip(/** @type {HTMLElement} */ (root.querySelector('.clip')));
+    const had = carry.get();
+    // the chat's look, one press at a time; the one you stop on comes with you to Make (look.js offers it, with Undo)
+    const looks = Object.keys(SKINS), lookBtn = /** @type {HTMLButtonElement} */ (root.querySelector('[data-look-cycle]'));
+    let lookAt = Math.max(0, had.skin ? looks.indexOf(had.skin) : 0);
+    const wear = () => { const id = looks[lookAt]; c.setLook(applySkin({}, id)); lookBtn.textContent = `Look: ${SKINS[id].label}`; };
+    if (lookAt) wear();
+    const onLook = () => { lookAt = (lookAt + 1) % looks.length; wear(); carry.put({ skin: looks[lookAt] }); carryLinks(); };
+    lookBtn.addEventListener('click', onLook);
+    let crowd = had.crowd && names.includes(had.crowd) ? had.crowd : 'brainrot', viewers = had.viewers || 200;
+    /** press one crowd in, the rest out @param {string} name */
+    const press = (name) => { for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.pick === name)); };
+    /** @type {import('./audience.js').BANDS[number] | null} */ let band = null;
+
+    // the chat on the clip: the one the AI wrote for this crowd in the nearest room it has
+    async function show() {
+      if (!band) return;
+      const b = band, chat = await c.load(crowd, b.variant).catch((e) => { console.error('clip chat:', e); return null; });
+      if (chat && b === band) status.textContent = `${chat.messages.length} lines in 45 s, written by the AI for this clip (about ${b.viewers.toLocaleString('en')} watching: ${b.says}).`;
+    }
+    const room = audience(/** @type {HTMLElement} */ (root.querySelector('[data-audience]')), viewers, (v, b, moved) => {
+      // only a move picks a number: coming round to Home never rounds away a count chosen elsewhere (Make goes to 100,000)
+      viewers = v; if (moved) { carry.put({ viewers: v }); carryLinks(); }
+      if (b !== band) { band = b; show(); }
+    });
+
+    /** @param {string} name @param {boolean} [chosen] false for the one Home starts on: only a click carries a crowd to Make */
+    function pick(name, chosen = true) {
+      const b = /** @type {HTMLButtonElement} */ (buttons.find((x) => x.dataset.pick === name));
+      press(name);
+      crowd = name; if (chosen) carry.put({ crowd: name }); carryLinks();
+      const label = b.firstChild?.textContent || name;
+      tag.innerHTML = '';
+      tag.append(Object.assign(document.createElement('b'), { textContent: label }),
+        b.dataset.free !== undefined ? ' is on Free.' : ` comes ${tag.dataset.lock}.`);
+      show();
+    }
+    const onClick = (/** @type {Event} */ e) => {
+      const b = /** @type {HTMLElement | null} */ (/** @type {Element} */ (e.target).closest('[data-pick]'));
+      if (b) pick(b.dataset.pick || '');
+    };
+    group.addEventListener('click', onClick);
+    pick(crowd, false);
+    // you type a line, the picked crowd answers it on the clip
+    const say = streamer(/** @type {HTMLElement} */ (root.querySelector('[data-streamer]')), c, () => crowd);
+    // Try it free hands Make the moment you were watching (and lifts the frame across the turn)
+    const tryIt = /** @type {HTMLElement} */ (root.querySelector('.trybig'));
+    const onTry = () => carry.put({ t: c.now() });
+    tryIt.addEventListener('click', onTry, true);
+    return () => { lookBtn.removeEventListener('click', onLook); group.removeEventListener('click', onClick); tryIt.removeEventListener('click', onTry, true); c.stop(); room.stop(); say.stop(); };
+  });
+</script>
+
+<style>
+  .home { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(0, 1.9fr); gap: 18px 30px; }
+  h1 { font-size: 40px; margin-top: 2px; }
+  .lede { margin-bottom: 10px; font-size: 17px; }
+  .h-left > .small { margin-bottom: 4px; }
+  .trybig {
+    display: block; text-decoration: none; background: var(--yellow); color: #000;
+    padding: 14px 18px 12px; margin: 4px 0 14px; border-bottom: 4px solid var(--yellow-d);
+  }
+  .trybig b { display: block; font-size: 28px; line-height: 1.1; }
+  .trybig span { font-size: 16px; }
+  .trybig:hover { background: var(--yellow-hi); }
+  .mini-steps { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-rows: repeat(3, auto); grid-auto-flow: column; gap: 2px 18px; justify-content: start; font-size: 16.5px; }
+  .mini-steps a { display: inline-flex; align-items: center; min-height: 26px; text-decoration: none; }
+  .mini-steps a:hover { text-decoration: underline; }
+  .mini-steps b { display: inline-block; min-width: 24px; text-align: center; background: var(--ink); color: var(--yellow); margin-right: 7px; padding: 0 4px; }
+  .h-right { min-width: 0; }
+  .status { color: var(--ink-2); }
+  .pick-h { margin: 0; white-space: nowrap; }
+  .audience { display: grid; grid-template-columns: auto minmax(0, 1fr) 4.5em; grid-template-rows: auto 22px; gap: 0 12px; align-items: center; margin: 6px 0 6px; }
+  .audience input { width: 100%; height: 28px; margin: 0; accent-color: var(--ink); }
+  .audience output { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+  .room { grid-column: 1 / -1; width: 100%; height: 22px; display: block; border-bottom: 2px solid var(--ink); }
+  .crowds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .crowds .pick { padding: 6px 10px; }
+  .tagline { margin: 8px 0 0; font-size: 15.5px; color: var(--ink-2); }
+  .tagline b { color: var(--ink); }
+  .h-works { border-top: 3px solid var(--ink); padding-top: 8px; margin-top: 10px; }
+
+  @media (max-width: 900px) {
+    .home { display: flex; flex-direction: column; gap: 0; }
+    .h-left { display: contents; }
+    h1 { font-size: 29px; order: 0; }
+    .h-right { order: 1; margin-bottom: 16px; }
+    .h-left > :not(h1) { order: 2; }
+    .h-works { order: 3; }
+    .crowds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* the heading on its own line, so the slider gets the width */
+    .audience { grid-template-columns: minmax(0, 1fr) 4.5em; }
+    .audience .pick-h { grid-column: 1 / -1; }
+  }
+  /* the smallest phones: two crowds a row still fit, FREE tag and all */
+  @media (max-width: 360px) {
+    .crowds .pick { padding: 6px 7px; font-size: 15px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; white-space: nowrap; }
+    .crowds .fr { margin: 0; } /* the tag drops under the name rather than the name breaking */
+  }
+</style>

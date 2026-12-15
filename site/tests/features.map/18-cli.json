@@ -1,0 +1,16 @@
+{
+ "section": "CLI",
+ "features": {
+  "analyze": "outside:slopchat/cli.py",
+  "sample": "outside:slopchat/cli.py",
+  "still": "outside:slopchat/cli.py",
+  "render --start --duration": "outside:slopchat/cli.py",
+  "render --style NAME": "outside:slopchat/cli.py",
+  "generate --comments FILE": ["outside:slopchat/cli.py", "outside:slopchat/community.py"],
+  "generate --comments-offset": ["outside:slopchat/cli.py", "outside:slopchat/community.py"],
+  "render --set overlay.*": ["outside:slopchat/cli.py", "outside:slopchat/settings.py"],
+  "styles": "outside:slopchat/cli.py",
+  "settings --style NAME": ["outside:slopchat/cli.py", "outside:slopchat/settings.py"],
+  "--config FILE, --set SECTION.KEY=VALUE, --style NAME": ["outside:slopchat/cli.py", "outside:slopchat/settings.py"]
+ }
+}

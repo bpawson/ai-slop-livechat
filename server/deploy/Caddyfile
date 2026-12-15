@@ -1,0 +1,49 @@
+# /etc/caddy/Caddyfile - automatic HTTPS (Let's Encrypt) in front of uvicorn on 127.0.0.1:8000.
+aisloplivechat.com {
+	encode zstd gzip
+
+	# Frame/audio segments are <=10 MB, replays <=20 MB; leave headroom, the app enforces exact limits.
+	# (Discord interactions and the comment webhook are capped at 64 KB by the app itself.)
+	request_body {
+		max_size 25MB
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+
+	reverse_proxy 127.0.0.1:8000 {
+		# long analysis polls are short requests; uploads may be slow on mobile
+		transport http {
+			read_timeout 5m
+			write_timeout 5m
+		}
+	}
+
+	log {
+		output file /var/log/caddy/slopchat.log {
+			roll_size 50MiB
+			roll_keep 5
+		}
+		# don't keep magic-link tokens, Discord OAuth codes/states or creators' webhook secrets (in the path) in access logs
+		# (`multiple` needs Caddy >= 2.8; check with `caddy validate --config /etc/caddy/Caddyfile`)
+		format filter {
+			wrap json
+			fields {
+				request>uri multiple {
+					query {
+						replace token REDACTED
+						replace code REDACTED
+						replace state REDACTED
+					}
+					regexp "^/api/integrations/webhook/[^/?#]+" "/api/integrations/webhook/REDACTED"
+				}
+			}
+		}
+	}
+}
+
+www.aisloplivechat.com {
+	redir https://aisloplivechat.com{uri} permanent
+}

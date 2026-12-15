@@ -1,0 +1,105 @@
+---
+// The site's one layout: the bar, and one concrete block in the middle of the screen with this page on its front
+// face. Every page is a face; nav.js turns the block to the next one. The face's panel scrolls inside the face.
+import Base from '../../layouts/Base.astro';
+import Share from '../../layouts/Share.astro';
+import './block.css';
+
+interface Props {
+  face: string;              // which page this is: home, make, crowds, plugins, pricing, help, legal, missing (signin, community, account, admin: the accounts lane)
+  title: string;
+  description?: string;
+  label?: string;            // the face's name for screen readers, when it isn't its heading
+  side?: 'bottom';           // the face that tips up from underneath (Help) instead of turning in from a side
+  menu?: boolean;            // false: a small block of its own (the viewers' Drop and Watch pages): no menu, no Try it free
+}
+const { face, title, description, label, side = face === 'help' ? 'bottom' : undefined, menu = true } = Astro.props;
+const MENU = [
+  { to: 'home', href: '/', text: 'Home' },
+  { to: 'make', href: '/make/', text: 'Make' },
+  { to: 'crowds', href: '/crowds/', text: 'Crowds' },
+  { to: 'plugins', href: '/plugins/', text: 'Plugins' },
+  { to: 'pricing', href: '/pricing/', text: 'Pricing' },
+  { to: 'help', href: '/help/', text: 'Help' },
+];
+// Scrolling past the end of a face turns to the next one in menu order (Help comes up from the bottom); past the
+// top, back. The ledges under and over the panel say where it goes.
+const i = MENU.findIndex((m) => m.to === face);
+const below = i >= 0 ? MENU[i + 1] : undefined, above = i > 0 ? MENU[i - 1] : undefined;
+// On phones and small tablets (under 900 px, or a phone on its side) the bar is one row: the logo, Menu and Try it free. The menu and the switches fold into the sheet
+// that Menu opens (chrome.js); on wider screens the sheet is just part of the bar.
+---
+<Base title={title} description={description}>
+  <link slot="head" rel="preload" as="image" href="/memefx/concrete-face.webp" fetchpriority="low" />
+  <link slot="head" rel="preload" as="image" href="/memefx/concrete-top.webp" fetchpriority="low" />
+  <Share slot="head" face={face} title={title} description={description} />
+  <slot name="head" slot="head" />
+  <a class="skip" href="#face">Skip to the page</a>
+  <header class="bar">
+    <a class="logo" href="/" data-reload={menu ? undefined : true}>AI Slop Livechat</a>
+    <button type="button" class="sheet-btn" data-sheet-open aria-expanded="false" aria-controls="bar-sheet">Menu</button>
+    <div class="sheet" id="bar-sheet" data-sheet>
+      {menu && (
+        <nav class="menu" aria-label="Main" data-menu>
+          {MENU.map((m) => <a href={m.href} data-to={m.to} aria-current={m.to === face ? 'page' : undefined}>{m.text}</a>)}
+        </nav>
+      )}
+      <div class="bar-r">
+        <button type="button" class="snd find" data-palette-open aria-keyshortcuts="Control+K">Search <kbd>Ctrl K</kbd></button>
+        {menu && <a class="acct" href="/signin/" data-to="signin" data-account-link aria-current={face === 'signin' ? 'page' : undefined}>Sign in</a>}
+        {menu && <button type="button" class="snd" data-account-menu aria-expanded="false" aria-controls="acct-pop" hidden><span data-meter>Minutes</span> ▾</button>}
+        <button type="button" class="snd" data-sound aria-pressed="true" data-tip="The grind on every turn. Off mutes it, remembered.">Sound<span data-sound-state>: on</span></button>
+        <button type="button" class="snd" data-motion aria-pressed="true" data-tip="Full: the whole turn. Less: a short, gentle one.">Motion<span data-motion-state>: full</span></button>
+      </div>
+    </div>
+    {menu && <a class="try" href="/make/" data-carry>Try it free</a>}
+  </header>
+
+  {menu && (
+    <div class="acct-pop" id="acct-pop" data-account-pop hidden>
+      <p data-minutes>Minutes left</p>
+      <a href="/account/">Account</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/help/">Help</a>
+      <button type="button" data-sign-out>Sign out</button>
+    </div>
+  )}
+
+  <dialog class="palette" data-palette aria-label="Go to">
+    <label for="pal-q" class="vh">Go to a page, a Help answer, or do something</label>
+    <input id="pal-q" type="text" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Go to..." />
+    <ul id="pal-list" role="listbox" aria-label="Results"></ul>
+    <p class="keys"><kbd>↑</kbd> <kbd>↓</kbd> move <kbd>Enter</kbd> open <kbd>Esc</kbd> close</p>
+  </dialog>
+
+  {/* data-real: the real cinder block may take over (block3d.js). The viewers' small block never turns (every link
+      there is a plain load), so it keeps the CSS concrete and its viewers keep the maps' 130 kB. */}
+  <div class="stage" data-stage data-real={menu ? '' : undefined}>
+    <div class="floor" data-floor aria-hidden="true"></div>
+    <p class="demo-note" data-demo-note role="status" hidden>Demo: nothing <span class="wide">you do here </span>leaves this browser. <a href="?demo=0" data-reload>Exit demo</a></p>
+    <p class="demo-note" data-net-note role="status" hidden>Couldn't reach the site. Check your connection and try again.</p>
+    <div class="block" data-block>
+      <div class="face deco top" data-deco="top" aria-hidden="true"><i class="shade"></i></div>
+      <div class="face deco back" data-deco="back" aria-hidden="true"><i class="shade"></i></div>
+      <main class="face on" id="face" tabindex="-1" data-face={face} data-side={side} aria-label={label}>
+        <div class="in" data-panel><slot /></div>
+        {below && <p class="ledge down" data-ledge="down" data-href={below.href} aria-hidden="true">{below.text} <b>↓</b></p>}
+        {above && <p class="ledge up" data-ledge="up" data-href={above.href} aria-hidden="true"><b>↑</b> {above.text}</p>}
+        <i class="shade"></i>
+      </main>
+    </div>
+    <footer class="foot">
+      <nav aria-label="More">
+        <a href="/help/#technical">Technical setup</a> <a href="/help/#contact">Contact</a> <a href="/legal/terms/">Terms</a> <a href="/legal/privacy/">Privacy</a> <a href="/legal/refunds/">Refunds</a>
+      </nav>
+      <span>Every chat it makes is labelled AI. Not affiliated with YouTube, Twitch or Discord. &copy; 2026 AI Slop Livechat</span>
+    </footer>
+  </div>
+</Base>
+
+<script>
+  import { start } from './nav.js';
+  import { markBar } from '../account/bar.js';   // the accounts lane's: "Account" for a signed-in visitor, from a hint, no request
+  start();
+  markBar();
+</script>

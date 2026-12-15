@@ -1,0 +1,11 @@
+{
+ "id": "contact",
+ "title": "Contact",
+ "articles": [
+  {
+   "id": "contact-us",
+   "q": "Still stuck? Talk to a human",
+   "html": "<p>Email <a class=\"mono\" href=\"mailto:{{support}}\">{{support}}</a> from the address you sign in with. Include what you were doing, the browser you use, and the link from your address bar in Make if it's about a video.</p>\n<p>Billing questions are answered fastest with the date of the payment. Privacy requests (access, correction, deletion) go to the same address.</p>"
+  }
+ ]
+}

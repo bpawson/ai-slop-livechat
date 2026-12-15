@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d120e">
+<!-- served at /w/{slug}: every path here must be absolute. The server replaces the W:META block with this
+     page's title / description / og:image (link previews don't run JavaScript); keep the markers. -->
+<!--W:META--><title>Watch with AI chat · AI Slop Livechat</title>
+<meta name="description" content="A video with an AI-generated live chat replay (AI SLOP LIVECHAT).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Slop Livechat">
+<meta property="og:title" content="Watch with AI chat">
+<meta property="og:description" content="A video with an AI-generated live chat replay (AI SLOP LIVECHAT).">
+<meta property="og:image" content="https://aisloplivechat.com/assets/og/og-watch.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aisloplivechat.com/assets/og/og-watch.png"><!--/W:META-->
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/css/app.css">
+<style>
+  body { background: var(--bg-2); }
+  :root { --w-pill: var(--brand); } /* app.css --brand is the fill that carries white text */
+  /* The site's three-zone bar (app.css .topbar, as ui.js renderHeader draws it): logo · this video's title at the true
+     centre · actions. A public page, so a signed-out-style bar with no account controls, and not sticky (ui.js isn't
+     loaded here to keep focused elements clear of a sticky bar). Both side tracks are at least --w-side wide (more than
+     the actions need) and the title is capped to the room left between them, so it stays centred and never overlaps. */
+  .topbar.w-bar { position: relative; --w-side: 17.5rem; --w-gap: clamp(16px, 3vw, 40px); }
+  @media (min-width: 761px) { .topbar.w-bar { column-gap: var(--w-gap); grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr); } }
+  .w-bar .w-crumb { grid-column: 2; grid-row: 1; min-width: 0; max-width: max(0px, calc(100cqw - 2 * (var(--w-side) + var(--w-gap))));
+    margin: 0; color: var(--muted); font-weight: 600; font-size: .92rem; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .w-wrap { max-width: 1680px; margin: 0 auto; padding: 16px; }
+  .w-stage { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 14px; align-items: stretch;
+             max-width: calc((100vh - 150px) * 16 / 9 + 394px); margin: 0 auto; }
+  .w-stage.ov { grid-template-columns: minmax(0, 1fr); max-width: calc((100vh - 150px) * 16 / 9); }
+  .w-player { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; }
+  .w-player:has(:focus-visible), .w-player.is-kb-focus { outline: 2px solid var(--focus); outline-offset: 2px; } /* keyboard focus inside the YouTube player: the frame shows it (js/watch.js) */
+  .w-player > div, .w-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  #ov-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+  .w-chat { position: relative; display: flex; flex-direction: column; background: #0e0e12; border: 1px solid; border-color: var(--edges); /* the renderer's own panel colour */
+            border-radius: 12px; overflow: hidden; min-height: 320px; }
+  .w-chat .cv { position: relative; flex: 1; min-height: 0; }
+  .w-chat canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .w-chat.hidden { display: none; }
+  /* until the first message: says why the panel is empty (gone on the first message, watch.js tick) */
+  .w-chat-empty { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 24px; text-align: center;
+                  color: var(--muted); font-weight: 600; font-size: .95rem; pointer-events: none; }
+  .w-info { max-width: calc((100vh - 150px) * 16 / 9 + 394px); margin: 14px auto 0; display: grid; gap: 12px; }
+  .w-info h1 { font-size: clamp(1.25rem, 2.6vw, 1.8rem); margin: 0; overflow-wrap: anywhere; }
+  .w-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+  .w-av { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; overflow: hidden; background: var(--brand); flex: none; }
+  .w-av img { width: 100%; height: 100%; object-fit: cover; }
+  .w-who { display: grid; line-height: 1.25; min-width: 0; }
+  .w-who b { overflow-wrap: anywhere; }
+  .w-label { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; border: 1px solid color-mix(in srgb, var(--area-ai) 35%, var(--line-2));
+             background: linear-gradient(90deg, var(--area-ai-tint), transparent 70%), var(--panel); border-radius: 14px; padding: 10px 14px; font-size: .9rem; }
+  .w-label .real { display: inline-flex; align-items: center; gap: 6px; color: var(--area-real); font-weight: 600; }
+  .w-made { display: grid; justify-items: center; gap: 6px; }
+  .w-made .made { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; }
+  .w-made .made .logo-mark { width: 24px; height: 24px; }
+  .w-msg .empty-title { font-size: clamp(1.4rem, 4vw, 1.9rem); }
+  #drop-link { white-space: normal; text-align: center; max-width: 100%; } /* wraps on a phone instead of widening the page */
+  #drop-link svg.ico { --ico-size: 1.1em; flex: none; }
+  .w-label .pill { background: var(--w-pill); color: #fff; font: 700 .74rem/1 var(--font); letter-spacing: .06em; padding: 6px 10px; border-radius: 999px; white-space: nowrap; }
+  .w-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; color: var(--muted); font-size: .85rem; }
+  .w-tools label { display: inline-flex; gap: 9px; align-items: center; cursor: pointer; min-height: 36px; color: var(--text); font-weight: 600; } /* its checkbox is a switch (app.css CONTROLS) */
+  .w-made { text-align: center; color: var(--faint); font-size: .8rem; margin: 22px 0 8px; }
+  .w-made a { color: var(--muted); }
+  .w-msg { max-width: 640px; margin: 60px auto; text-align: center; }
+  .w-demo { background: var(--gold); color: var(--area-real-ink); font-weight: 600; font-size: .85rem; padding: 8px 16px; text-align: center; }
+  .w-text { border: 1px solid; border-color: var(--edges); border-radius: 10px; background: var(--panel); box-shadow: var(--elev-1); }
+  .w-text > summary { cursor: pointer; padding: 10px 14px; font: 700 .76rem/1.2 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; min-height: 40px; display: flex; align-items: center; gap: 8px; list-style: none; } /* an expander bar, like the console's */
+  .w-text > summary::-webkit-details-marker { display: none; }
+  .w-text > summary::before { content: ""; flex: none; width: 7px; height: 7px; margin: 0 3px 0 1px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform var(--dur-move) var(--ease-out); } /* the site's one tree arrow (Make's sections): right, turning down when open */
+  .w-text[open] > summary::before { transform: rotate(45deg); }
+  @media (prefers-reduced-motion: reduce) { .w-text > summary::before { transition: none; } }
+  .w-text .w-text-body { padding: 0 14px 12px; display: grid; gap: 8px; }
+  .w-text ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; max-height: 280px; overflow-y: auto; }
+  .w-text li { overflow-wrap: anywhere; }
+  .w-text li time { font: 500 .78rem var(--font-mono); color: var(--muted); margin-right: 8px; }
+  .w-text li b { font-weight: 600; margin-right: 6px; color: var(--muted); }
+  .w-text li.real b { color: var(--gold); }
+  .w-text .empty-note { color: var(--muted); font-size: .88rem; margin: 0; }
+  .w-err { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px; z-index: 3; background: #000; color: #ddd; }
+  @media (max-width: 900px) {
+    .w-wrap { padding: 0 0 16px; }
+    .w-stage, .w-stage.ov { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: none; }
+    .w-player { border-radius: 0; }
+    .w-chat { border-radius: 0; border-left: 0; border-right: 0; height: min(62vh, 560px); }
+    .w-chat.hidden { display: flex; }
+    #ov-canvas { display: none; }
+    .w-info { padding: 0 16px; margin-top: 12px; max-width: none; }
+    .w-tools .desk { display: none; }
+    .w-bar .w-crumb { display: none; }
+  }
+  /* ---- hype map: a strip under the video with the chat's loudness over the whole video, 🔥 on the loudest peaks
+     and a gold dot per real ✅ comment (watch.js setupHype). Desktop: under the player, the chat column spans both
+     rows (the strip's 64 px + gap come out of the video height). Phone: video, strip, chat. */
+  .w-stage.has-hm { grid-template-rows: auto auto; row-gap: 10px; max-width: calc((100vh - 228px) * 16 / 9 + 394px); }
+  .w-stage.ov.has-hm { max-width: calc((100vh - 228px) * 16 / 9); }
+  #page.has-hm .w-info { max-width: calc((100vh - 228px) * 16 / 9 + 394px); }
+  .w-stage.has-hm .w-player { grid-column: 1; grid-row: 1; }
+  .w-stage.has-hm .hm { grid-column: 1; grid-row: 2; }
+  .w-stage.has-hm .w-chat { grid-column: 2; grid-row: 1 / span 2; }
+  /* depth: the strip is a well cut under the video (a scrubber track), its REPLAY chip one rung up; edges are lit,
+     not grey lines */
+  .hm { --hm-accent: var(--lime); --hm-ai: var(--area-ai);
+    position: relative; display: flex; align-items: stretch; gap: 12px; height: 64px; padding: 6px 12px 6px 6px;
+    background: var(--well); box-shadow: var(--well-lip); border: 1px solid; border-color: var(--edges); border-radius: 12px; }
+  .hm[hidden] { display: none; }
+  /* REPLAY chip, the strip's "now": the dot beats once per arriving message; paused = a still ring */
+  .hm-chip { flex: none; display: grid; align-content: center; justify-items: start; gap: 4px; padding: 0 12px 0 10px; min-width: 82px;
+    border-radius: var(--radius-sm); background: var(--panel); border: 1px solid; border-color: var(--edges); box-shadow: var(--elev-1); }
+  .hm-chip b { display: inline-flex; align-items: center; gap: 7px; font: 700 .7rem/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: var(--text); }
+  .hm-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--hm-accent); display: inline-block; }
+  .hm-chip .hm-time { font: 600 .8rem/1 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .hm-chip.is-paused .hm-dot { background: transparent; box-shadow: inset 0 0 0 2px var(--muted) !important; transform: none !important; }
+  .hm-track { position: relative; flex: 1; min-width: 0; cursor: pointer; touch-action: manipulation; }
+  .hm-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .hm-area { fill: color-mix(in srgb, var(--muted) 12%, transparent); }
+  .hm-line { fill: none; stroke: color-mix(in srgb, var(--muted) 42%, transparent); stroke-width: 1.5; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  .hm-played { position: absolute; inset: 0; clip-path: inset(0 100% 0 0); }
+  .hm-played .hm-area { fill: color-mix(in srgb, var(--hm-ai) 42%, transparent); }
+  .hm-played .hm-line { stroke: var(--area-ai-text); stroke-width: 2; }
+  .hm-head { position: absolute; top: 4px; bottom: 10px; left: -1px; width: 2px; border-radius: 2px; background: #fff;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .5); pointer-events: none; }
+  /* moments: 24 px targets (WCAG 2.5.8), the visuals are smaller */
+  .hm-mark { position: absolute; left: calc(var(--x) * 100%); width: 26px; height: 24px; margin-left: -13px; padding: 0; border: 0;
+    background: none; cursor: pointer; display: grid; place-items: center; border-radius: 8px; z-index: 2; color: inherit; }
+  .hm-mark[hidden] { display: none; }
+  .hm-mark.peak span { display: grid; place-items: center; width: 22px; height: 19px; border-radius: 10px 10px 10px 3px;
+    background: var(--hm-ai); font-size: 11px; line-height: 1; box-shadow: 0 2px 0 var(--edge-shade); transition: transform var(--dur-state) var(--ease-lift); }
+  .hm-mark.real span { display: grid; place-items: center; width: 11px; height: 11px; border-radius: 50%; background: var(--gold);
+    box-shadow: 0 0 0 2px var(--well), 0 0 0 3px color-mix(in srgb, var(--gold) 50%, transparent); font: 800 .62rem/1 var(--font); color: var(--area-real-ink); transition: transform var(--dur-state) var(--ease-lift); }
+  .hm-mark.real[data-n] span { width: 16px; height: 16px; }
+  .hm-mark:hover span, .hm-mark:focus-visible span { transform: translateY(-1px) scale(1.15); }
+  .hm-mark:focus-visible { outline: var(--focus-w) solid var(--focus); outline-offset: 0; }
+  .hm-tip { position: absolute; bottom: calc(100% + 10px); left: clamp(110px, var(--tx, 50%), calc(100% - 110px)); transform: translateX(-50%);
+    max-width: min(340px, 100%); padding: 7px 11px; border-radius: 10px; background: var(--panel-2); border: 1px solid; border-color: var(--edges);
+    color: var(--text); font: 600 .82rem/1.3 var(--font); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    box-shadow: var(--elev-2); pointer-events: none; z-index: 6; }
+  .hm-tip[hidden] { display: none; }
+
+  /* ---- "In this chat for real": the real viewers whose ✅ comments are in this chat, as chat-bubble chips; one tap
+     jumps there and makes a share card on the device (watch.js setupCredits). Gold = real viewers. */
+  /* the gold reads as gold, not bronze: bright gold accents on the gold ladder's dark well, rising to its band at the
+     top (a gradient change, not a grey line), with gold-lit edges. No gold wash over a brown fill. */
+  .fm { border: 1px solid; border-color: color-mix(in srgb, var(--gold) 55%, transparent) color-mix(in srgb, var(--gold) 26%, transparent) var(--edge-shade);
+    border-radius: var(--radius); padding: 14px 16px 16px; box-shadow: var(--elev-1);
+    background: linear-gradient(180deg, var(--tone-band, var(--bg-2)), var(--well) 75%); }
+  .fm[hidden] { display: none; }
+  .fm-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; }
+  .fm-check { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; background: var(--well);
+    border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent); font-size: 20px; }
+  .fm h2 { font-size: 1.2rem; margin: 2px 0; color: var(--gold); }
+  .fm-head p { margin: 0; color: var(--muted); font-size: .9rem; }
+  .fm-list { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .fm-list li { max-width: 100%; }
+  .fm-name { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; max-width: 100%; padding: 6px 12px 6px 14px;
+    border-radius: var(--radius-bubble); border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); background: var(--well); color: var(--text);
+    font: 600 .92rem/1.2 var(--font); cursor: pointer;
+    transition: border-color var(--dur-move) var(--ease-lift), transform var(--dur-move) var(--ease-lift), box-shadow var(--dur-move) var(--ease-lift); }
+  .fm-name b { color: var(--gold); font-weight: 700; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .fm-name time { font: 600 .78rem/1 var(--font-mono); color: var(--muted); padding-left: 4px; }
+  .fm-name:hover { border-color: var(--gold); transform: translateY(var(--lift-1)); box-shadow: var(--shadow-lift-1); }
+  .fm-name:active { transform: var(--press); transition-duration: var(--dur-press); }
+  /* the share sheet: the site's dialog, a bottom sheet on phones */
+  .fm-dlg { width: min(440px, calc(100vw - 24px)); }
+  .fm-dlg .dlg-body { display: grid; gap: 10px; padding-bottom: 8px; }
+  .fm-card { display: block; width: 100%; height: auto; max-height: calc(100dvh - 240px); object-fit: contain; aspect-ratio: 4 / 5;
+    border-radius: var(--radius); background: var(--bg); box-shadow: var(--shadow-lift-3); }
+  .fm-wait { display: grid; place-items: center; aspect-ratio: 4 / 5; max-height: calc(100dvh - 240px); border-radius: var(--radius); background: var(--well); box-shadow: var(--well-lip); }
+  .fm-wait[hidden], .fm-card[hidden] { display: none; }
+  .fm-acts .btn { flex: 1 1 120px; justify-content: center; }
+  .fm-acts .btn[hidden] { display: none; }
+  .fm-note { margin: 0; min-height: 1.2em; overflow-wrap: anywhere; }
+  @media (max-width: 560px) {
+    .fm-dlg { width: 100vw; max-width: 100vw; margin: auto 0 0; border-radius: var(--radius-lg) var(--radius-lg) 0 0; border-bottom: 0; max-height: 94dvh; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hm-mark span, .fm-name { transition: none; }
+    .fm-name:hover, .fm-name:active, .hm-mark:hover span, .hm-mark:focus-visible span { transform: none; }
+  }
+  :root[data-motion="reduce"] .fm-name:hover, :root[data-motion="reduce"] .hm-mark:hover span { transform: none; }
+  @media (forced-colors: active) {
+    .hm, .fm-name { border: 1px solid CanvasText; }
+    .hm-head { background: CanvasText; }
+    .hm-mark.peak span, .hm-mark.real span { forced-color-adjust: none; }
+  }
+  @media (max-width: 900px) {
+    .w-stage.has-hm { row-gap: 0; max-width: none; }
+    .w-stage.has-hm .w-player, .w-stage.has-hm .hm, .w-stage.has-hm .w-chat { grid-column: 1; grid-row: auto; }
+    #page.has-hm .w-info { max-width: none; }
+    .hm { border-radius: 0; border-left: 0; border-right: 0; height: 62px; padding: 6px 12px 6px 8px; gap: 10px; }
+    .hm-chip { min-width: 74px; padding: 0 9px; }
+    .hm-tip { left: clamp(100px, var(--tx, 50%), calc(100% - 100px)); max-width: min(220px, 100%); }
+  }
+</style>
+</head>
+<body>
+<a class="skip skip-link" href="#main">Skip to content</a>
+<div id="demo-banner" class="w-demo" hidden role="region" aria-label="Layout demo">Layout demo: a sample AI chat over an unrelated public video, so the timing won't match what's on screen.</div>
+<header class="topbar w-bar">
+  <a class="logo" id="home-link" href="/" aria-label="AI Slop Livechat home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M20 8.5c8.3 0 14 5.2 14 12s-5.7 12-14 12c-1.7 0-3.3-.2-4.8-.7L7.5 36l2-6.6C7.3 27.3 6 24.1 6 20.5c0-6.8 5.7-12 14-12z" fill="#5bfd28" stroke="#1c1233" stroke-width="2" stroke-linejoin="round"/><path d="M11.4 16.2c1.2-2.3 3.4-3.8 6.1-4.3" fill="none" stroke="#e2ffdc" stroke-width="2.2" stroke-linecap="round"/><ellipse cx="15.3" cy="20" rx="2.6" ry="3.1" fill="#fff"/><ellipse cx="24.7" cy="20" rx="2.6" ry="3.1" fill="#fff"/><circle cx="15.8" cy="20.6" r="1.6" fill="#1c1233"/><circle cx="25.2" cy="20.6" r="1.6" fill="#1c1233"/><circle cx="16.4" cy="19.7" r=".55" fill="#fff"/><circle cx="25.8" cy="19.7" r=".55" fill="#fff"/><path d="M16.6 25.4c2 1.9 4.8 1.9 6.8 0" fill="none" stroke="#1c1233" stroke-width="1.8" stroke-linecap="round"/><path d="M20 .6c.35 2 1.1 2.65 3 3-1.9.35-2.65 1.1-3 3-.35-1.9-1.1-2.65-3-3 1.9-.35 2.65-1 3-3z" fill="#ffd23f" stroke="#1c1233" stroke-width="1" stroke-linejoin="round"/></svg><span class="pill">AI SLOP LIVECHAT</span></a>
+  <p class="w-crumb" id="crumb">Watch with AI chat</p>
+  <div class="topbar-end">
+    <a class="btn sm outline" id="yt-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" hidden>Open on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
+    <a class="btn primary sm try-btn" id="try-link" href="/app.html?demo=1&amp;sample=1"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-play"/></svg>Try it free</a>
+  </div>
+</header>
+<main id="main" class="w-wrap" tabindex="-1">
+  <!-- the first wait shows before any script runs, so it is ui.js slopTyping()'s markup written out (this page doesn't
+       load ui.js up front); the not-found page is ui.js emptyState({ page: true })'s, with the title as the h1 -->
+  <div id="loading" class="w-msg slop-typing block" role="status"><span class="typing-bubble" aria-hidden="true"><span class="typing-dots"><i></i><i></i><i></i></span></span><span class="typing-label">Loading…</span></div>
+  <div id="missing" class="w-msg" hidden>
+    <div class="empty-state page">
+      <picture class="illo empty-art"><source srcset="/assets/illustrations/mascot-lost.webp" type="image/webp"><img src="/assets/illustrations/mascot-lost.png" width="457" height="386" alt="" loading="lazy" decoding="async"></picture>
+      <h1 class="empty-title">Nothing to watch here</h1>
+      <p class="empty-body" id="missing-text">This page doesn't exist or the creator unpublished it.</p>
+      <div class="empty-actions"><a class="btn" href="/">What is AI Slop Livechat?</a></div>
+    </div>
+  </div>
+
+  <div id="page" hidden>
+    <div class="w-stage" id="stage">
+      <div class="w-player" id="player-box">
+        <div id="player"></div>
+        <canvas id="ov-canvas" aria-hidden="true" hidden></canvas>
+      </div>
+      <div class="hm" id="hype" hidden></div>
+      <section class="w-chat" id="chat-col" aria-label="AI-generated chat replay">
+        <div class="cv" id="chat-box"><canvas id="chat-canvas" role="img" aria-label="AI-generated live chat replay, in sync with the video. A text version is below the video."></canvas><p class="w-chat-empty" id="chat-empty">Chat starts when you press play</p></div>
+      </section>
+    </div>
+
+    <div class="w-info">
+      <div class="w-label" role="note"><span class="ai-label"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-sparkle"/></svg>AI slop livechat</span><span>This chat is AI-generated, not real viewers.</span><span class="real"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"/></svg>Names with ✅ are real comments the creator approved.</span></div>
+      <h1 id="title"></h1>
+      <div class="w-row">
+        <a class="w-row" id="creator" hidden style="text-decoration:none;color:inherit">
+          <span class="w-av" id="avatar" aria-hidden="true"></span>
+          <span class="w-who"><b id="cname"></b><span class="small faint" id="chandle"></span></span>
+        </a>
+        <a class="btn lime sm" id="drop-link" hidden><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-chat"/></svg>Want to be in the next video? Leave a comment</a>
+      </div>
+      <section class="fm area-real" id="credits" hidden aria-labelledby="fm-h"></section>
+      <div class="w-tools">
+        <label class="desk"><input type="checkbox" id="over-toggle"> Chat over the video</label>
+        <span id="sync-note" class="small faint"></span>
+      </div>
+      <details class="w-text" id="chat-text">
+        <summary>Chat as text</summary>
+        <div class="w-text-body">
+          <p class="small muted" style="margin:0">The latest messages up to where the video is now. It follows along while this is open.</p>
+          <label class="small"><input type="checkbox" id="chat-text-live"> Read new messages aloud (screen readers)</label>
+          <p class="empty-note" id="chat-text-empty">No messages yet at this point in the video.</p>
+          <ol id="chat-text-list" aria-label="Recent chat messages" tabindex="0"></ol>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="w-made"><a class="made" id="made-with" href="/"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M20 8.5c8.3 0 14 5.2 14 12s-5.7 12-14 12c-1.7 0-3.3-.2-4.8-.7L7.5 36l2-6.6C7.3 27.3 6 24.1 6 20.5c0-6.8 5.7-12 14-12z" fill="#5bfd28" stroke="#1c1233" stroke-width="2" stroke-linejoin="round"/><ellipse cx="15.3" cy="20" rx="2.6" ry="3.1" fill="#fff"/><ellipse cx="24.7" cy="20" rx="2.6" ry="3.1" fill="#fff"/><circle cx="15.8" cy="20.6" r="1.6" fill="#1c1233"/><circle cx="25.2" cy="20.6" r="1.6" fill="#1c1233"/><path d="M16.6 25.4c2 1.9 4.8 1.9 6.8 0" fill="none" stroke="#1c1233" stroke-width="1.8" stroke-linecap="round"/><path d="M20 .6c.35 2 1.1 2.65 3 3-1.9.35-2.65 1.1-3 3-.35-1.9-1.1-2.65-3-3 1.9-.35 2.65-1 3-3z" fill="#ffd23f" stroke="#1c1233" stroke-width="1" stroke-linejoin="round"/></svg>Made with AI Slop Livechat</a><p style="margin:0">Fake, clearly-labelled AI live chat for videos. · <a href="/legal/privacy.html">Privacy</a> · <a href="/legal/terms.html">Terms</a></p></div>
+</main>
+<dialog id="fm-dlg" class="fm-dlg" aria-labelledby="fm-dlg-h">
+  <div class="dlg-head"><h2 class="dlg-title" id="fm-dlg-h">You made it in ✅</h2><button type="button" class="btn ghost sm icon-btn dlg-x" id="fm-x" aria-label="Close"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-close"/></svg></button></div>
+  <div class="dlg-body">
+    <div class="fm-wait" id="fm-wait"></div>
+    <img class="fm-card" id="fm-card" alt="" width="1080" height="1350" hidden>
+    <p class="fm-note small muted" id="fm-note" role="status"></p>
+  </div>
+  <div class="dlg-foot fm-acts">
+    <button type="button" class="btn primary" id="fm-share"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-share"/></svg>Share</button>
+    <a class="btn" id="fm-save" download="in-the-chat.png" href="#"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-download"/></svg>Save image</a>
+    <button type="button" class="btn" id="fm-copy"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-link"/></svg>Copy link</button>
+  </div>
+</dialog>
+<script type="module" src="/js/watch.js"></script>
+</body>
+</html>

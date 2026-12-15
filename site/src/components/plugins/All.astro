@@ -1,0 +1,50 @@
+---
+// Everything it connects to, at a glance: how comments get in, where they land, how the chat gets out. One line
+// each; "How" opens that one's film and steps in the picker above (its how lives there and nowhere else).
+import { groups, rows, icon, isWord } from '../faces/plugins.js';
+import offer from '../../content/offer.json';
+
+const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
+---
+<section class="all" aria-labelledby="all-h">
+  <h2 id="all-h">Everything it plugs into</h2>
+  <div class="groups">
+    {groups.map((g) => (
+      <section aria-labelledby={`all-${g.id}`}>
+        <h3 id={`all-${g.id}`}>{cap(g.title)}</h3>
+        {g.note && <p class="gn">{cap(g.note)}.</p>}
+        <ul>
+          {rows.filter((r) => r.group === g.id).map((r) => (
+            <li>
+              {isWord(r.id) ? <span class="tl">{r.name.split(' ')[0]}</span> : <img src={icon(r.id)} alt="" width="24" height="24" />}
+              <div>
+                <h4>{r.name} {r.paid === true ? <em>{offer.tag}</em> : <em class="free">FREE</em>}</h4>
+                <p>{r.what} <a href={`#${r.id}`}>How<span class="vh"> to use {r.name}</span></a></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</section>
+
+<style>
+  .all { margin: 0 0 26px; }
+  .all > h2 { font-size: 21px; margin: 0 0 10px; }
+  .groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 24px; align-items: start; }
+  h3 { font-size: 17px; border-bottom: 3px solid var(--ink); padding-bottom: 3px; margin: 0; }
+  .gn { font-size: 14px; margin: 5px 0 2px; color: var(--ink-2); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+  img { width: 24px; height: 24px; display: block; justify-self: center; margin-top: 2px; }
+  .tl { align-self: start; font-size: 12px; white-space: nowrap; overflow: hidden; font-weight: 700; background: var(--ink); color: var(--on-ink); padding: 3px 0; display: block; text-align: center; }
+  h4 { font-size: 15.5px; margin: 0 0 2px; display: flex; flex-wrap: wrap; gap: 3px 8px; align-items: center; }
+  em { font-style: normal; font-size: 12px; font-weight: 700; background: var(--ink); color: var(--on-ink); padding: 0 5px; }
+  em.free { background: var(--yellow); color: #000; }
+  p { font-size: 14.5px; line-height: 1.4; margin: 0; }
+  a { font-weight: 700; white-space: nowrap; }
+
+  @media (max-width: 1000px) { .groups { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .groups { grid-template-columns: 1fr; } }
+</style>

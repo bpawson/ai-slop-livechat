@@ -1,0 +1,201 @@
+---
+// Dev only (see astro.config.mjs): the memefx test run from web/lab/transitions/test.html, unchanged except
+// for the import paths. Every transition seeked and live, cleanup, interrupts, the texture-404 fallback,
+// the watchdog. It sets window.__results for headless runs (tests/pages/check.mjs reads it).
+import Base from '../../layouts/Base.astro';
+---
+<Base title="memefx tests" description="Dev page: the memefx test run.">
+  <meta slot="head" name="robots" content="noindex, nofollow" />
+  <main>
+<h1>memefx tests</h1>
+<p id="sum" role="status">Running...</p>
+<div class="frame" id="frame"><div class="s a" id="A">A</div><div class="s b" id="B" hidden>B</div></div>
+<div class="flow" id="flow"><div id="F1" style="background:#cde">first (in normal flow)</div><div id="F2" hidden style="background:#edc">second (in normal flow)</div><p>after the pair</p></div>
+<div id="fx" style="position:fixed;right:8px;bottom:8px;width:200px;height:120px;z-index:5"><div class="s a" id="X1">fixed 1</div><div class="s b" id="X2" hidden>fixed 2</div></div>
+<div style="height:1600px" aria-hidden="true"></div>
+<table><thead><tr><th scope="col">test</th><th scope="col">result</th><th scope="col">detail</th></tr></thead><tbody id="out"></tbody></table>
+  </main>
+  <script>
+// @ts-nocheck: the test run, ported unchanged from web/lab/transitions/test.html (only the paths moved)
+import { transition, list, clock, register } from '../../effects/memefx/index.js';
+import * as cinderMod from '../../effects/memefx/fx/cinderblock.js';
+
+const out = document.getElementById('out');
+const results = [];
+const A = document.getElementById('A'), B = document.getElementById('B');
+const styleOf = (el) => el.getAttribute('style') || '';
+const leftovers = () => document.querySelectorAll('.memefx-overlay,.memefx-back').length;
+const report = (name, ok, detail = '') => {
+  results.push({ name, ok, detail });
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<td></td><td class="${ok ? 'ok' : 'bad'}">${ok ? 'pass' : 'FAIL'}</td><td></td>`;
+  tr.children[0].textContent = name; tr.children[2].textContent = detail;
+  out.appendChild(tr);
+};
+const timeout = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timed out')), ms))]);
+
+async function check(name, from, to, opts, run) {
+  const sf = styleOf(from), stl = styleOf(to);
+  try {
+    const t = performance.now();
+    await run();
+    const ms = Math.round(performance.now() - t);
+    const problems = [];
+    if (!from.hidden) problems.push('from still showing');
+    if (to.hidden) problems.push('to hidden');
+    if (leftovers()) problems.push(leftovers() + ' leftover nodes');
+    if (styleOf(from) !== sf || styleOf(to) !== stl) problems.push('inline styles not restored');
+    if (document.getAnimations().length) problems.push(document.getAnimations().length + ' animations left');
+    report(name, !problems.length, problems.join('; ') || `finished in ${ms} ms`);
+  } catch (e) { report(name, false, e.message); }
+}
+
+// 1) every transition, frame-exact (manual clock, seek to the end)
+clock.manual = true;
+for (const fx of list()) {
+  for (const dir of fx.directions.length ? fx.directions : ['left']) {
+    const from = A.hidden ? B : A, to = A.hidden ? A : B;
+    await check(`${fx.id} ${dir} (seeked)`, from, to, {}, async () => {
+      const p = transition(fx.id, from, to, { direction: dir, seed: 7 });
+      await new Promise((r) => setTimeout(r, 0));
+      while (!clock.running) await new Promise((r) => setTimeout(r, 5));
+      const len = clock.length;
+      for (let t = 0; t < len; t += 100) clock.seek(t);
+      clock.seek(len);
+      await timeout(p, 2000);
+    });
+  }
+}
+// 2) repeat runs leak nothing
+{
+  const before = document.getElementsByTagName('*').length;
+  for (let i = 0; i < 10; i++) {
+    const from = A.hidden ? B : A, to = A.hidden ? A : B;
+    const p = transition('cinderblock', from, to, { seed: i });
+    while (!clock.running) await new Promise((r) => setTimeout(r, 5));
+    clock.seek(1e9); await p;
+  }
+  const after = document.getElementsByTagName('*').length;
+  report('10 cinder blocks in a row', before === after && !leftovers(), `elements before ${before}, after ${after}`);
+}
+clock.manual = false;
+// 3) live runs on the real clock
+for (const id of ['cinderblock', 'starwipe', 'boompunch', 'vhs']) {
+  const from = A.hidden ? B : A, to = A.hidden ? A : B;
+  await check(`${id} (live)`, from, to, {}, () => timeout(transition(id, from, to, { sound: false }), 5000));
+}
+// 4) screens in normal flow (not stacked) swap places cleanly
+{
+  const F1 = document.getElementById('F1'), F2 = document.getElementById('F2');
+  const y = F1.getBoundingClientRect().top;
+  await check('in-flow siblings (live)', F1, F2, {}, () => timeout(transition('starwipe', F1, F2), 3000));
+  report('in-flow: second lands where first was', Math.abs(F2.getBoundingClientRect().top - y) < 1, `top ${F2.getBoundingClientRect().top} vs ${y}`);
+}
+// 4b) the roulette picks from its pool
+{
+  const from = A.hidden ? B : A, to = A.hidden ? A : B;
+  const res = await timeout(transition('random', from, to, { pool: ['starwipe', 'clockwipe', 'iris'], sound: false }), 3000);
+  report('random picks from its pool', ['starwipe', 'clockwipe', 'iris'].includes(res.name) && from.hidden && !leftovers(), res.name);
+}
+// 5) reduced motion is an instant cut
+{
+  const from = A.hidden ? B : A, to = A.hidden ? A : B;
+  const t = performance.now();
+  await transition('cinderblock', from, to, { reducedMotion: true });
+  report('reduced motion = instant cut', from.hidden && !to.hidden && performance.now() - t < 50 && !leftovers(), `${Math.round(performance.now() - t)} ms`);
+}
+// 6) a second call mid-run finishes the first cleanly
+{
+  const from = A.hidden ? B : A, to = A.hidden ? A : B;
+  const p1 = transition('cinderblock', from, to, { sound: false });
+  await new Promise((r) => setTimeout(r, 300));
+  const p2 = transition('iris', to, from, { sound: false });
+  await timeout(Promise.all([p1, p2]), 4000).then(() => report('interrupt mid-run', !leftovers() && !document.getAnimations().length && to.hidden && !from.hidden), (e) => report('interrupt mid-run', false, e.message));
+}
+// 7) screens fixed to the window: the overlay stays glued on through a scroll
+{
+  clock.manual = true;
+  const X1 = document.getElementById('X1'), X2 = document.getElementById('X2');
+  const p = transition('cinderblock', X1, X2, { seed: 3 });
+  while (!clock.running) await new Promise((r) => setTimeout(r, 5));
+  clock.seek(1200);
+  const ov = document.querySelector('.memefx-overlay');
+  const before = ov.getBoundingClientRect().top - X2.parentElement.getBoundingClientRect().top;
+  window.scrollTo(0, 400);
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  const after = ov.getBoundingClientRect().top - X2.parentElement.getBoundingClientRect().top;
+  const ev = new WheelEvent('wheel', { deltaY: 100, cancelable: true, bubbles: true });
+  document.body.dispatchEvent(ev);
+  const held = ev.defaultPrevented;
+  clock.seek(1e9); await p;
+  const ev2 = new WheelEvent('wheel', { deltaY: 100, cancelable: true, bubbles: true });
+  document.body.dispatchEvent(ev2);
+  report('fixed screens: overlay stays on them through a scroll', Math.abs(after - before) < 1, `offset ${before.toFixed(1)} then ${after.toFixed(1)}`);
+  report('wheel held during a run, released after', held && !ev2.defaultPrevented, `during ${held}, after ${ev2.defaultPrevented}`);
+  window.scrollTo(0, 0);
+  clock.manual = false;
+}
+// 8) bulletproof cleanup
+const clean = () => !leftovers() && !document.getAnimations().length;
+const showing = () => (A.hidden ? B : A);
+const sA = styleOf(A), sB = styleOf(B);
+{ // a texture that 404s: straight to the end state, nothing left behind
+  const save = { ...cinderMod.TEX };
+  cinderMod.TEX.face = '/memefx/missing-404.webp'; cinderMod.resetTextures();
+  const from = showing(), to = from === A ? B : A;
+  const res = await timeout(transition('cinderblock', from, to, { direction: 'right' }), 6000).catch((e) => ({ error: e.message }));
+  report('texture 404: cut to the end state', res.cut === true && from.hidden && !to.hidden && clean(), JSON.stringify(res));
+  Object.assign(cinderMod.TEX, save); cinderMod.resetTextures();
+  const from2 = showing(), to2 = from2 === A ? B : A;
+  const res2 = await timeout(transition('cinderblock', from2, to2, { sound: false, direction: 'right' }), 6000);
+  report('texture back: next run plays normally', !res2.cut && clean(), JSON.stringify(res2));
+}
+{ // a failure mid-run (the build throws after making layers): finally cleans up
+  register({ id: '_broken', name: 'broken', meme: '', plan: () => ({ total: 500 }), build(st) { st.setTotal(500); st.div('', 'position:absolute;inset:0;background:red'); st.anim(st.toEl, [{ opacity: 0 }, { opacity: 1 }]); throw new Error('test failure'); } });
+  const from = showing(), to = from === A ? B : A;
+  const orig = console.error; console.error = () => {};
+  const res = await timeout(transition('_broken', from, to), 3000).catch((e) => ({ error: e.message }));
+  console.error = orig;
+  report('failure mid-run: nothing left, end state', res.cut === true && from.hidden && !to.hidden && clean() && styleOf(A) === sA && styleOf(B) === sB, JSON.stringify(res));
+}
+{ // an animation that stalls: the watchdog force-cleans after duration + 2 s
+  register({ id: '_stall', name: 'stall', meme: '', plan: () => ({ total: 200 }), build(st) { st.setTotal(200); st.anim(st.toEl, [{ opacity: 0 }, { opacity: 1 }]).pause(); } });
+  const from = showing(), to = from === A ? B : A;
+  const t = performance.now();
+  await timeout(transition('_stall', from, to), 4000).catch(() => {});
+  const ms = Math.round(performance.now() - t);
+  report('stalled animation: watchdog cleans at duration + 2 s', clean() && from.hidden && !to.hidden && ms >= 2100 && ms < 3000, `${ms} ms`);
+}
+{ // rapid back/forward clicks: a burst with no gaps, then clicks 120 ms apart mid-run
+  const ids = [['cinderblock', 'right'], ['cinderblock', 'left'], ['iris', 'left'], ['starwipe', 'left'], ['cinderblock', 'right'], ['vhs', 'left'], ['cinderblock', 'left'], ['clockwipe', 'left']];
+  const ps = []; let last = null;
+  for (let i = 0; i < ids.length; i++) {
+    const from = showing(), to = from === A ? B : A;   // what a page would read at click time
+    const p = transition(ids[i][0], from, to, { direction: ids[i][1], sound: false });
+    ps.push(p.catch((e) => ({ error: e.message }))); last = to;
+    if (i >= 4) await new Promise((r) => setTimeout(r, 120));
+    // a burst: the first four in the same task, before any of them has loaded
+  }
+  const res = await timeout(Promise.all(ps), 8000).catch((e) => [{ error: e.message }]);
+  const errs = res.filter((r) => r.error);
+  report('rapid back/forward clicks: all settle, last one wins, nothing left', !errs.length && !last.hidden && (last === A ? B : A).hidden && clean() && styleOf(A) === sA && styleOf(B) === sB,
+    `${res.length} calls, ${errs.length} errors, last showing: ${last.id}`);
+}
+const pass = results.filter((r) => r.ok).length;
+document.getElementById('sum').textContent = `${pass === results.length ? 'PASS' : 'FAIL'} ${pass}/${results.length}`;
+window.__results = { pass, total: results.length, results };
+  </script>
+</Base>
+
+<style is:global>
+  body { margin: 0; padding: 16px; font: 15px/1.4 Arial, Helvetica, sans-serif; background: #fff; color: #111; }
+  .frame { position: relative; width: 480px; max-width: 100%; height: 270px; overflow: hidden; border: 1px solid #666; }
+  .s { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 28px; }
+  .a { background: #234; color: #fff; } .b { background: #fe6; color: #000; }
+  .flow > div { padding: 30px; border: 1px solid #999; }
+  table { border-collapse: collapse; margin-top: 12px; }
+  td, th { border: 1px solid #aaa; padding: 3px 8px; text-align: left; }
+  table { max-width: 100%; } td { overflow-wrap: anywhere; } /* site port: fits a 360px phone */
+  .ok { color: #060; font-weight: bold; } .bad { color: #b00; font-weight: bold; }
+</style>
+

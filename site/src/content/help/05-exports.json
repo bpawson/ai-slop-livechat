@@ -1,0 +1,35 @@
+{
+ "id": "exports",
+ "title": "Exports & editors",
+ "articles": [
+  {
+   "id": "which-export",
+   "q": "Which export should I use?",
+   "html": "<ul>\n<li><b>Video with chat burned in:</b> the easiest. Your video with the chat drawn on, original audio, ready to upload.</li>\n<li><b>Green-screen overlay</b> ({{lock}}): only the chat panel on solid green, 30 fps. Use it when you edit in CapCut, Premiere, DaVinci or OBS and want the chat as its own layer you can move, trim or fade.</li>\n<li><b>Shorts:</b> vertical 15 to 60 second clips of the best moments, chat on (see <a href=\"#shorts\">making Shorts</a>).</li>\n<li><b>Watch page:</b> no render at all: your YouTube upload with the chat beside it, on one link (see <a href=\"#watch-pages\">watch pages</a>).</li>\n<li><b>chat.json:</b> the raw messages with timestamps, for your own tools or to keep.</li>\n</ul>\n<p>All exports run in your browser, so your video still never uploads. Each one, step by step: <a href=\"/plugins/#mp4\">Show me</a>.</p>",
+   "show": "outs"
+  },
+  {
+   "id": "greenscreen-editors",
+   "q": "How do I use the green-screen overlay in CapCut, Premiere, DaVinci or OBS?",
+   "html": "<p>Put the green chat on a track above your video and key the green out with your editor's chroma key. The steps, and the menus in CapCut, Premiere, DaVinci and Final Cut: <a href=\"/plugins/#green\">Show me</a>. In OBS: <a href=\"/plugins/#obs\">its own three steps</a>. The file itself (colour, frame rate, length): <a href=\"/help/#tech-green-screen\">the technical setup</a>.</p>"
+  },
+  {
+   "id": "export-fails",
+   "q": "Export is slow, stops, or says my browser can't encode",
+   "html": "<ul>\n<li>Use a recent <b>Chrome or Edge on desktop</b>. Export needs WebCodecs, which other browsers support only partly.</li>\n<li>Keep the tab open and visible until it finishes. Browsers slow down background tabs.</li>\n<li>Try a lower resolution or frame rate, or export a part of the video.</li>\n<li>\"Can't decode this video's codec\": convert it to H.264 MP4 first (for example with HandBrake), then load that.</li>\n<li>Long videos save straight to disk in Chrome/Edge: pick a folder with enough free space.</li>\n</ul>",
+   "show": "outs"
+  },
+  {
+   "id": "export-quality",
+   "q": "Why can't I pick 1080p?",
+   "html": "<p>Up to 720p at 30 frames a second on Free, and up to 1080p at 60 {{lock}}. The green-screen chat needs bought minutes too.</p>",
+   "show": "outs"
+  },
+  {
+   "id": "label",
+   "q": "Can I remove or hide the AI SLOP LIVECHAT label?",
+   "html": "<p>No, never. The chat is fake and the label says so. Free exports show it large; {{lock}} it's smaller. You can change the small sub-label text under it, and with bought minutes you pick its colours: the letters always stay easy to read on it, so it never goes faint.</p>",
+   "show": "label"
+  }
+ ]
+}

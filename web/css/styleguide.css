@@ -1,0 +1,76 @@
+/* Style guide page only (/styleguide.html). Not part of the product UI. */
+.sg-hero .band-inner { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+.sg-hero h1 { margin: 10px 0 12px; }
+.sg-hero p { max-width: 58ch; font-size: var(--fs-md); }
+.sg-hero .illo { width: min(100%, 300px); justify-self: center; }
+@media (max-width: 760px) { .sg-hero .band-inner { grid-template-columns: minmax(0, 1fr); } .sg-hero .illo { width: 180px; } }
+.sg-toc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+.sg-toc a { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 12px; border-radius: 999px; color: #fff;
+  text-decoration: none; font-weight: 600; font-size: .88rem; background: rgba(255, 255, 255, .14); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .55); }
+.sg-toc a:hover { background: rgba(255, 255, 255, .26); color: #fff; }
+
+.sg-rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.sg-rule { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; padding: 14px 16px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); }
+.sg-rule b { display: block; }
+.sg-rule > div > span { display: block; color: var(--muted); font-size: .9rem; }
+.sg-rule.dont .icon-tile { --accent-tint: rgba(255, 77, 77, .14); --accent-text: var(--bad-text); --accent: var(--bad); }
+
+.sg-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); gap: 10px; }
+.sg-swatch { border-radius: 14px; border: 1px solid var(--line); overflow: hidden; background: var(--panel); font-size: .8rem; }
+.sg-swatch .chip { height: 58px; display: grid; place-items: center; font: 700 .95rem var(--font); border-bottom: 1px solid var(--line); }
+.sg-swatch .meta { padding: 8px 10px; display: grid; gap: 2px; }
+.sg-swatch code { font-size: .78rem; color: var(--text); overflow-wrap: anywhere; }
+.sg-swatch .val { color: var(--muted); font-family: var(--font-mono); font-size: .74rem; }
+.sg-ratio { display: inline-flex; align-items: center; gap: 4px; font: 600 .74rem/1.3 var(--font-mono); }
+.sg-ratio.pass { color: var(--ok-text); } .sg-ratio.fail { color: var(--bad-text); }
+
+.sg-area-table td, .sg-area-table th { vertical-align: middle; }
+.sg-area-table .sw { display: inline-block; width: 22px; height: 22px; border-radius: 6px; vertical-align: middle; margin-right: 6px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .25); }
+.sg-area-table .sample { display: inline-block; padding: 3px 9px; border-radius: 7px; font-weight: 700; }
+
+.sg-demo { margin: 0 0 28px; }
+.sg-demo > h3 { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.sg-demo > p.sg-note { color: var(--muted); margin: 0 0 12px; max-width: 75ch; font-size: .92rem; }
+.sg-stage { padding: clamp(16px, 3vw, 28px); border-radius: 18px 18px 0 0; border: 1px solid var(--line); background: var(--bg); }
+.sg-stage.on-panel { background: var(--panel); }
+.sg-code { position: relative; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 18px 18px; background: var(--bg-2); }
+.sg-code details > summary { padding: 10px 14px; cursor: pointer; font-weight: 600; font-size: .86rem; color: var(--muted); min-height: 40px; display: flex; align-items: center; gap: 8px; border-radius: 0 0 18px 18px; }
+.sg-code details > summary:hover { color: var(--text); }
+.sg-code details > summary:focus-visible { outline-offset: -3px; }
+.sg-code pre { margin: 0; padding: 0 14px 14px; overflow-x: auto; font-size: .8rem; line-height: 1.55; color: #d8dae1; }
+.sg-code .copy-btn { position: absolute; right: 8px; top: 4px; }
+.sg-dodont { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+@media (max-width: 640px) { .sg-dodont { grid-template-columns: minmax(0, 1fr); } }
+.sg-dodont > div { padding: 10px 14px; border-radius: 12px; font-size: .9rem; border: 1px solid var(--line); background: var(--panel); }
+.sg-dodont .do { border-left: 4px solid var(--ok); } .sg-dodont .dont { border-left: 4px solid var(--bad); }
+.sg-dodont b { display: inline-flex; align-items: center; gap: 6px; }
+
+.sg-icon-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 14px; }
+.sg-icon-tools .field { margin: 0; flex: 1 1 260px; max-width: 420px; }
+.sg-icon-group h3 { margin: 18px 0 8px; font-size: .95rem; color: var(--muted); }
+.sg-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.sg-icon {
+  display: grid; justify-items: center; gap: 8px; padding: 14px 6px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel);
+  color: var(--text); cursor: pointer; font: 500 .76rem/1.2 var(--font-mono); min-height: 84px;
+}
+.sg-icon svg.ico { --ico-size: 26px; }
+.sg-icon:hover { border-color: var(--accent); background: var(--panel-2); color: var(--accent-text); }
+.sg-icon span { color: var(--muted); overflow-wrap: anywhere; text-align: center; }
+.sg-icon:hover span { color: var(--text); }
+
+.sg-illos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+.sg-illo { display: grid; gap: 8px; margin: 0; padding: 14px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); }
+.sg-illo .illo { width: 100%; max-width: 200px; justify-self: center; aspect-ratio: 1; }
+.sg-illo .illo img { height: 100%; object-fit: contain; }
+.sg-illo figcaption { display: grid; gap: 4px; font-size: .84rem; color: var(--muted); }
+.sg-illo figcaption code { color: var(--text); font-size: .82rem; }
+
+.sg-band-demo { border-radius: 18px 18px 0 0; overflow: hidden; border: 1px solid var(--line); }
+.sg-band-demo .band { padding-block: 28px; }
+.sg-band-demo .band-inner { padding-inline: 20px; }
+.sg-band-sample { display: grid; gap: 10px; }
+.sg-band-sample .row .field { margin: 0; flex: 1 1 200px; }
+.sg-band-sample h3 { margin: 0; }
+.sg-band-sample p { margin: 0; }
+.sg-band-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.sg-area-table tbody th { text-transform: none; letter-spacing: 0; color: var(--text); font-size: .92rem; font-weight: 700; }

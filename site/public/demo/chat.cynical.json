@@ -1,0 +1,2613 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "cynical",
+ "label": "Cynical",
+ "duration": 300.606009,
+ "seed": 4281268968,
+ "accent": "#9aa4b2",
+ "settings": {
+  "style": "cynical",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "medium",
+  "regulars": 0.7,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.7,
+  "wordiness": 0.35,
+  "helpfulness": 0.35,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "a solo player speedruns obeying an npc coach like it’s a real-time drill sergeant, then spends the final rotation on a ferris wheel anyway 🫠",
+  "nicknames": [
+   "shotgun gremlin",
+   "stephanie’s puppet",
+   "zone-controller"
+  ],
+  "bits": [
+   {
+    "bit": "zone control chant",
+    "start": 15,
+    "callbacks": [
+     33,
+     46,
+     74
+    ],
+    "beats": [
+     {
+      "m": 15,
+      "t": 62.0,
+      "do": "type “we control this zone” like it’s a contract"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "spam “take them out” every shield pop"
+     },
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "when they say “do not stop”, scream “DON’T” back"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "conclude with “still not won, stephanie”"
+     }
+    ]
+   },
+   {
+    "bit": "stephanie callout bingo",
+    "start": 10,
+    "callbacks": [
+     25,
+     33,
+     43
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "count “stephanie” calls like coins, bet who gets cracked"
+     },
+     {
+      "m": 25,
+      "t": 102.0,
+      "do": "put a ? for boss: “boss or loot”"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "everyone types “stephanie i got them” on repeat"
+     },
+     {
+      "m": 43,
+      "t": 174.0,
+      "do": "lock in “take every fight” as the new anthem"
+     }
+    ]
+   },
+   {
+    "bit": "shield pop whiplash",
+    "start": 22,
+    "callbacks": [
+     36,
+     41,
+     72
+    ],
+    "beats": [
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "clip it in chat: “400 xp shield cracked??”"
+     },
+     {
+      "m": 36,
+      "t": 146.0,
+      "do": "react “+1200 shield cracked elimination” with fake disbelief"
+     },
+     {
+      "m": 41,
+      "t": 166.0,
+      "do": "every time xp pops: “rhythm game” spam"
+     },
+     {
+      "m": 72,
+      "t": 290.0,
+      "do": "when no combat: “xp farming where”"
+     }
+    ]
+   },
+   {
+    "bit": "ferris wheel regret counter",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "start counter: “time wasted: 1”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "finish: “regret: confirmed” and demand a rewind"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "stephanie shield crack"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "how did that miss"
+   },
+   {
+    "m": 29,
+    "t": 118.0,
+    "tag": "engage decisively sprint"
+   },
+   {
+    "m": 49,
+    "t": 198.0,
+    "tag": "follow every word"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "no one here"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "bro is really putting the endgame on hard mode by riding a ferris wheel. get off. stay grounded. regret loading...",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "no that’s a waste of time. anyway they're still riding. i can’t stress this enough: get off."
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“there’s only nine people left” yeah and you spent half your brain cells on a wheel."
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 25,
+    "t": 102.0,
+    "ask": "boss ahead, do we commit or keep rotating",
+    "resolve": 26,
+    "resolve_t": 106.0,
+    "outcome": "they ask “stephanie?” while cautiously moving"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "ask": "is the next rotation about to pop off",
+    "resolve": 70,
+    "resolve_t": 282.0,
+    "outcome": "they hop on a ferris wheel instead"
+   }
+  ],
+  "cast": [
+   {
+    "user": "grey.account",
+    "stance": "mod, over it",
+    "catchphrase": "rule one, land shots",
+    "pal": "staleaccount9400",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "averageAnalyst",
+    "stance": "fake-sincere hype",
+    "catchphrase": "great job, seriously",
+    "pal": "median_viewer",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 4,
+     "t": 18.0,
+     "text": "double elim feels lucky, streak ends soon",
+     "resolve": 33,
+     "resolve_t": 134.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "lateCritic",
+    "stance": "counts every mistake",
+    "catchphrase": "where was the spray",
+    "pal": "flat.lurker",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "late_enjoyer57",
+    "stance": "ironic supporter",
+    "catchphrase": "we’re so back fr",
+    "pal": "beigeObserver",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "beigeObserver",
+    "stance": "stats nerd",
+    "catchphrase": "show me the xp",
+    "pal": "lukewarm.observer",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "beigeViewer",
+    "stance": "armchair pro",
+    "catchphrase": "position wins games",
+    "pal": "averageguy420",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 15,
+     "t": 62.0,
+     "text": "“control this zone” actually becomes real",
+     "resolve": 36,
+     "resolve_t": 146.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "staleaccount9400",
+    "stance": "this is content guy",
+    "catchphrase": "when’s the good part",
+    "pal": "meh_analyst2009",
+    "pal_type": "rival",
+    "bet": {
+     "m": 43,
+     "t": 174.0,
+     "text": "“take every fight” ends in a scramble rotation",
+     "resolve": 49,
+     "resolve_t": 198.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "meh_analyst2009",
+    "stance": "deadpan critic",
+    "catchphrase": "obedience arc begins",
+    "pal": "flat_commentator",
+    "pal_type": "rival",
+    "bet": {
+     "m": 46,
+     "t": 186.0,
+     "text": "they follow every command like it’s scripture",
+     "resolve": 59,
+     "resolve_t": 238.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "flat_commentator",
+    "stance": "asks when it’s good",
+    "catchphrase": "so what now though",
+    "pal": "lukewarm_guy2011",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": {
+     "m": 71,
+     "t": 286.0,
+     "to": "believer after regret"
+    }
+   }
+  ],
+  "presence": {
+   "staleaccount9400": [
+    141.22,
+    null
+   ],
+   "meh_analyst2009": [
+    74.62,
+    null
+   ],
+   "averageAnalyst": [
+    0.0,
+    234.83
+   ],
+   "xLilyx": [
+    117.09,
+    null
+   ],
+   "maya_zz": [
+    142.73,
+    null
+   ],
+   "KitTTV": [
+    126.03,
+    null
+   ],
+   "remy.hd": [
+    30.7,
+    null
+   ],
+   "sky_fn": [
+    118.19,
+    null
+   ],
+   "Ella_2011": [
+    110.42,
+    null
+   ],
+   "leo8297": [
+    87.01,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "staleaccount9400",
+   "meh_analyst2009"
+  ],
+  "exits": [
+   "averageAnalyst"
+  ],
+  "quirks": {
+   "grey.account": "nopunct|wordy",
+   "beigeViewer": "lower",
+   "beigeObserver": "sig:🙂",
+   "flat_commentator": "sig:👏",
+   "lateCritic": "nopunct",
+   "meh_analyst2009": "nopunct",
+   "staleaccount9400": "nopunct|terse",
+   "averageAnalyst": "lower",
+   "late_enjoyer57": "nopunct",
+   "tiredEnjoyer": "lower",
+   "lukewarm_guy2011": "nopunct",
+   "grey_tuesday": "nopunct|wordy",
+   "median_viewer": "lower|terse",
+   "flat.lurker": "lower|wordy",
+   "MedianSpectator": "lower|noemoji|terse",
+   "lukewarm.observer": "nopunct",
+   "averageguy420": "lower|terse",
+   "mildSpectator": "lower|noemoji|wordy",
+   "tired.person": "lower|noemoji",
+   "xAlexx": "nopunct|wordy",
+   "remy.hd": "nopunct|noemoji",
+   "maya_zz": "lower|terse"
+  }
+ },
+ "crowd": [
+  {
+   "name": "mildSpectator",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "the 'this is content?' guy",
+   "weight": 0.1636
+  },
+  {
+   "name": "lukewarm.observer",
+   "role": "member",
+   "avatar": "#4caf50",
+   "persona": "stats nerd",
+   "weight": 0.1762
+  },
+  {
+   "name": "grey.account",
+   "role": "mod",
+   "avatar": "#8bc34a",
+   "persona": "mod who is also over it",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "averageguy420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "armchair pro who explains basics",
+   "weight": 0.1696
+  },
+  {
+   "name": "beigeViewer",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "armchair pro who explains basics",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "quiet_toast",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "unimpressed by any win",
+   "weight": 0.1531
+  },
+  {
+   "name": "beigeObserver",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "stats nerd",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "flat_commentator",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "asks when the good part starts",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "lateCritic",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "counts every mistake",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "meh_analyst2009",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "deadpan critic",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "staleaccount9400",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "the 'this is content?' guy",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "tired.person",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "deadpan critic",
+   "weight": 0.1485
+  },
+  {
+   "name": "xAlexx",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "asks when the good part starts",
+   "weight": 0.1443
+  },
+  {
+   "name": "MedianSpectator",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "ironically supportive",
+   "weight": 0.1834
+  },
+  {
+   "name": "tiredEnjoyer",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "bored lurker",
+   "weight": 0.2719
+  },
+  {
+   "name": "grey_tuesday",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "nostalgic for better streams",
+   "weight": 0.2109
+  },
+  {
+   "name": "xLilyx",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "bored lurker",
+   "weight": 0.1188
+  },
+  {
+   "name": "miavibes2011",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "nostalgic for better streams",
+   "weight": 0.1403
+  },
+  {
+   "name": "flat.lurker",
+   "role": "member",
+   "avatar": "#cddc39",
+   "persona": "counts every mistake",
+   "weight": 0.1916
+  },
+  {
+   "name": "remy.hd",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "stats nerd",
+   "weight": 0.1269
+  },
+  {
+   "name": "averageAnalyst",
+   "role": "member",
+   "avatar": "#4caf50",
+   "persona": "fake-sincere 'great job' guy",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "Ella_2011",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "counts every mistake",
+   "weight": 0.1332
+  },
+  {
+   "name": "sky_fn",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "ironically supportive",
+   "weight": 0.13
+  },
+  {
+   "name": "KitTTV",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "armchair pro who explains basics",
+   "weight": 0.1241
+  },
+  {
+   "name": "lukewarm_guy2011",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "unimpressed by any win",
+   "weight": 0.2526
+  },
+  {
+   "name": "late_enjoyer57",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "ironically supportive",
+   "weight": 0.79,
+   "regular": true
+  },
+  {
+   "name": "leo8297",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "fake-sincere 'great job' guy",
+   "weight": 0.1366
+  },
+  {
+   "name": "meh.toast",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "bored lurker",
+   "weight": 0.1582
+  },
+  {
+   "name": "maya_zz",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "the 'this is content?' guy",
+   "weight": 0.1214
+  },
+  {
+   "name": "median_viewer",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "fake-sincere 'great job' guy",
+   "weight": 0.2007
+  },
+  {
+   "name": "liamlol69420",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rio.yt",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kit2009",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "beigecritic2011",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mildenjoyer2011",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sky_x",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsLuca",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "AverageTuesday",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tess71",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "overcast_tuesday",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "dry_witness2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Alex_69420",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Rio_2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "late_observer",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "decafobserver420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "zoeyt69420",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "overcast.critic",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "quinnx2015",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "DryGuy",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "dani420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "OmarTTV",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.545,
+   "user": "flat_commentator",
+   "text": "here again",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 0.786,
+   "user": "miavibes2011",
+   "text": "here again",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 3.101,
+   "user": "grey.account",
+   "text": "hi. i guess",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.813,
+   "user": "beigeViewer",
+   "text": "first, unfortunately",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.876,
+   "user": "averageAnalyst",
+   "text": "sure go after them",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 9.759,
+   "user": "flat_commentator",
+   "text": "shotgun time 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 13.242,
+   "user": "beigeViewer",
+   "text": "position wins games, hug the pole, then peek road again",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 15.828,
+   "user": "tiredEnjoyer",
+   "text": "here we go",
+   "kind": "ai"
+  },
+  {
+   "t": 16.058,
+   "user": "median_viewer",
+   "text": "so they jump",
+   "kind": "ai"
+  },
+  {
+   "t": 16.872,
+   "user": "beigeViewer",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 17.497,
+   "user": "late_enjoyer57",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 17.764,
+   "user": "lateCritic",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 17.911,
+   "user": "xAlexx",
+   "text": "obedience arc begins",
+   "kind": "ai"
+  },
+  {
+   "t": 18.764,
+   "user": "lateCritic",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 18.824,
+   "user": "flat_commentator",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 20.01,
+   "user": "grey.account",
+   "text": "here you go coach rule one land shots",
+   "kind": "ai"
+  },
+  {
+   "t": 20.399,
+   "user": "MedianSpectator",
+   "text": "double elim",
+   "kind": "ai"
+  },
+  {
+   "t": 20.459,
+   "user": "late_enjoyer57",
+   "text": "as expected peak content 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 21.459,
+   "user": "late_enjoyer57",
+   "text": "clip 0:16, for the record",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 21.519,
+   "user": "lukewarm_guy2011",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.579,
+   "user": "lateCritic",
+   "text": "@xAlexx sneak up with a shotgun yeah sure",
+   "kind": "ai",
+   "reply_to": "xAlexx"
+  },
+  {
+   "t": 21.672,
+   "user": "grey.account",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.82,
+   "user": "xAlexx",
+   "text": "🙂",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.889,
+   "user": "decafobserver420",
+   "text": "🙂",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.743,
+   "user": "averageguy420",
+   "text": "that pink truck was a threat legally",
+   "kind": "ai"
+  },
+  {
+   "t": 22.803,
+   "user": "averageAnalyst",
+   "text": "double elim feels lucky, streak ends soon",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 23.019,
+   "user": "mildSpectator",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 25.594,
+   "user": "grey.account",
+   "text": "spam is not content",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 25.825,
+   "user": "late_enjoyer57",
+   "text": "loot looking busy so what now",
+   "kind": "ai"
+  },
+  {
+   "t": 27.655,
+   "user": "flat.lurker",
+   "text": "@late_enjoyer57 enhanced and still not a wallhack, noted",
+   "kind": "ai",
+   "reply_to": "late_enjoyer57"
+  },
+  {
+   "t": 27.823,
+   "user": "median_viewer",
+   "text": "search arc",
+   "kind": "ai"
+  },
+  {
+   "t": 35.342,
+   "user": "lukewarm_guy2011",
+   "text": "blue umbrella delivering ez xp",
+   "kind": "ai"
+  },
+  {
+   "t": 38.923,
+   "user": "averageguy420",
+   "text": "next? the nearest bridge, obviously",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 40.827,
+   "user": "lateCritic",
+   "text": "moving through town like nothing bad can happen",
+   "kind": "ai"
+  },
+  {
+   "t": 42.041,
+   "user": "beigeViewer",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 43.041,
+   "user": "beigeViewer",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 43.101,
+   "user": "flat_commentator",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 44.041,
+   "user": "beigeViewer",
+   "text": "@lukewarm_guy2011 okay, after level up you rotate position wins games, no hesitation",
+   "kind": "ai",
+   "reply_to": "lukewarm_guy2011"
+  },
+  {
+   "t": 44.101,
+   "user": "lateCritic",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 44.161,
+   "user": "grey.account",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 44.221,
+   "user": "mildenjoyer2011",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 44.829,
+   "user": "averageguy420",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 46.358,
+   "user": "lateCritic",
+   "text": "brick building loot though so the angle is cursed already",
+   "kind": "ai"
+  },
+  {
+   "t": 47.856,
+   "user": "grey_tuesday",
+   "text": "stephanie coincount time",
+   "kind": "ai"
+  },
+  {
+   "t": 49.458,
+   "user": "late_enjoyer57",
+   "text": "stephanie 1 coin in the jar",
+   "kind": "ai"
+  },
+  {
+   "t": 50.036,
+   "user": "tiredEnjoyer",
+   "text": "ok we're clapping",
+   "kind": "filler"
+  },
+  {
+   "t": 50.258,
+   "user": "flat_commentator",
+   "text": "@grey_tuesday that cracked sound is illegal",
+   "kind": "ai",
+   "reply_to": "grey_tuesday"
+  },
+  {
+   "t": 53.336,
+   "user": "averageAnalyst",
+   "text": "was that good? only if it hits first",
+   "kind": "ai"
+  },
+  {
+   "t": 54.674,
+   "user": "grey.account",
+   "text": "rule one land shots and yes we heard stephanie",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 56.004,
+   "user": "lukewarm_guy2011",
+   "text": "another chest another 800 classic",
+   "kind": "ai"
+  },
+  {
+   "t": 57.352,
+   "user": "median_viewer",
+   "text": "vibes preserved",
+   "kind": "ai"
+  },
+  {
+   "t": 57.628,
+   "user": "averageguy420",
+   "text": "launch pad over a building like destiny",
+   "kind": "ai"
+  },
+  {
+   "t": 59.204,
+   "user": "flat_commentator",
+   "text": "800 XP. riveting, they really cracked the obeying npc routine",
+   "kind": "ai"
+  },
+  {
+   "t": 59.779,
+   "user": "beigeObserver",
+   "text": "if “stephanie” pops again, we bet the next shield breaks too 🙂",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 64.708,
+   "user": "liamlol69420",
+   "text": "interesting choice",
+   "kind": "filler"
+  },
+  {
+   "t": 68.668,
+   "user": "mildSpectator",
+   "text": "hilltop. engage instantly. obvious plan",
+   "kind": "ai"
+  },
+  {
+   "t": 72.714,
+   "user": "beigeViewer",
+   "text": "“we control this zone” contract signed lol",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 73.092,
+   "user": "averageAnalyst",
+   "text": "hunting rifle plus heals, as expected",
+   "kind": "ai"
+  },
+  {
+   "t": 73.839,
+   "user": "beigeObserver",
+   "text": "peak content. finally a rare chest that pays attention to survival",
+   "kind": "ai"
+  },
+  {
+   "t": 74.705,
+   "user": "lukewarm_guy2011",
+   "text": "loot pickup thrilling truly",
+   "kind": "ai"
+  },
+  {
+   "t": 74.92,
+   "user": "meh_analyst2009",
+   "text": "what did i miss",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 76.586,
+   "user": "averageguy420",
+   "text": "@lukewarm_guy2011 hunting rifle is the point 🙂",
+   "kind": "ai",
+   "tag": "answer",
+   "reply_to": "lukewarm_guy2011"
+  },
+  {
+   "t": 76.889,
+   "user": "grey_tuesday",
+   "text": "@averageAnalyst sure",
+   "kind": "filler",
+   "reply_to": "averageAnalyst"
+  },
+  {
+   "t": 79.252,
+   "user": "meh_analyst2009",
+   "text": "missed what",
+   "kind": "ai"
+  },
+  {
+   "t": 81.736,
+   "user": "beigeViewer",
+   "text": "classic, two shields and a medkit",
+   "kind": "ai"
+  },
+  {
+   "t": 86.46,
+   "user": "averageAnalyst",
+   "text": "@beigeViewer correct, sadly",
+   "kind": "filler",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 87.572,
+   "user": "beigeObserver",
+   "text": "bold. aiming like the sand owes you accuracy",
+   "kind": "ai"
+  },
+  {
+   "t": 87.632,
+   "user": "grey.account",
+   "text": "@meh_analyst2009 shields cracked earlier now youre behind on the obedience arc",
+   "kind": "ai",
+   "reply_to": "meh_analyst2009"
+  },
+  {
+   "t": 88.798,
+   "user": "flat_commentator",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 88.858,
+   "user": "lukewarm_guy2011",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 88.918,
+   "user": "meh_analyst2009",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 88.978,
+   "user": "quiet_toast",
+   "text": "sigh",
+   "kind": "filler"
+  },
+  {
+   "t": 89.09,
+   "user": "averageAnalyst",
+   "text": "sure, stack the shields first then vibe on the hill like it’s speedrun prep",
+   "kind": "ai"
+  },
+  {
+   "t": 90.563,
+   "user": "averageAnalyst",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 90.768,
+   "user": "sky_x",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 91.332,
+   "user": "lateCritic",
+   "text": "@beigeObserver weirdly specific but ok “someone” at ARID CANYON",
+   "kind": "ai",
+   "tag": "answer",
+   "reply_to": "beigeObserver"
+  },
+  {
+   "t": 92.411,
+   "user": "mildSpectator",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.531,
+   "user": "miavibes2011",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.05,
+   "user": "grey.account",
+   "text": "🙂",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.238,
+   "user": "itsLuca",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 93.648,
+   "user": "rio.yt",
+   "text": "👏",
+   "kind": "filler"
+  },
+  {
+   "t": 93.739,
+   "user": "AverageTuesday",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 93.898,
+   "user": "sky_x",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.834,
+   "user": "grey_tuesday",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 94.942,
+   "user": "late_enjoyer57",
+   "text": "shield cracked??",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 95.759,
+   "user": "kit2009",
+   "text": "the algorithm sent me",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 96.196,
+   "user": "overcast.critic",
+   "text": "fair",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 96.609,
+   "user": "grey.account",
+   "text": "clip 1:28. fine.",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 97.176,
+   "user": "grey_tuesday",
+   "text": "we control this zone except physics",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 98.059,
+   "user": "grey.account",
+   "text": "spam is not content",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 98.365,
+   "user": "meh.toast",
+   "text": "they said “gonna get them” like the desert can be reasoned with",
+   "kind": "ai"
+  },
+  {
+   "t": 98.997,
+   "user": "beigeObserver",
+   "text": "clip 1:28, for the record",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 99.526,
+   "user": "flat_commentator",
+   "text": "sure, chip them down. totally safe",
+   "kind": "ai"
+  },
+  {
+   "t": 99.997,
+   "user": "beigeObserver",
+   "text": "@meh.toast no.",
+   "kind": "filler",
+   "reply_to": "meh.toast"
+  },
+  {
+   "t": 100.317,
+   "user": "xAlexx",
+   "text": "got them",
+   "kind": "ai"
+  },
+  {
+   "t": 102.202,
+   "user": "lateCritic",
+   "text": "@flat_commentator mhm",
+   "kind": "filler",
+   "reply_to": "flat_commentator"
+  },
+  {
+   "t": 102.503,
+   "user": "averageAnalyst",
+   "text": "incredible. missed shots, then suddenly the gun remembers its job",
+   "kind": "ai"
+  },
+  {
+   "t": 104.032,
+   "user": "grey.account",
+   "text": "as expected the blue sprite is now paint",
+   "kind": "ai"
+  },
+  {
+   "t": 105.283,
+   "user": "flat_commentator",
+   "text": "stephanie bingo confirmed, lmao",
+   "kind": "ai"
+  },
+  {
+   "t": 105.445,
+   "user": "meh_analyst2009",
+   "text": "400 xp shield cracked?? clip it that miss earlier was just warming up",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 106.369,
+   "user": "flat_commentator",
+   "text": "coin flip, heads they lose",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 108.337,
+   "user": "grey_tuesday",
+   "text": "0%, generously",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 108.701,
+   "user": "DryGuy",
+   "text": "10%",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 109.145,
+   "user": "beigeObserver",
+   "text": "@flat_commentator also yes, commitment accepted",
+   "kind": "ai",
+   "reply_to": "flat_commentator"
+  },
+  {
+   "t": 109.28,
+   "user": "flat_commentator",
+   "text": "coin flip, heads they lose",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 109.596,
+   "user": "lateCritic",
+   "text": "stephanie?",
+   "kind": "ai"
+  },
+  {
+   "t": 109.656,
+   "user": "averageAnalyst",
+   "text": "sure, 5%",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 110.28,
+   "user": "flat_commentator",
+   "text": "commit boss or rotate? 👏",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 111.203,
+   "user": "median_viewer",
+   "text": "reload peek",
+   "kind": "ai"
+  },
+  {
+   "t": 111.643,
+   "user": "meh_analyst2009",
+   "text": "get the boss zone hates courage",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 112.874,
+   "user": "averageAnalyst",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 113.225,
+   "user": "beigeViewer",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 113.641,
+   "user": "meh_analyst2009",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 114.387,
+   "user": "meh.toast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 114.781,
+   "user": "beigeViewer",
+   "text": "@flat_commentator 50 50 tbh commit if storm buys you time",
+   "kind": "ai",
+   "reply_to": "flat_commentator",
+   "tag": "prediction"
+  },
+  {
+   "t": 116.178,
+   "user": "late_enjoyer57",
+   "text": "@lateCritic thats the poll callback right on cue",
+   "kind": "ai",
+   "reply_to": "lateCritic",
+   "tag": "callback"
+  },
+  {
+   "t": 117.274,
+   "user": "tiredEnjoyer",
+   "text": "crouch reload like it’s a lullaby",
+   "kind": "ai"
+  },
+  {
+   "t": 117.61,
+   "user": "meh_analyst2009",
+   "text": "fine",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 120.277,
+   "user": "mildSpectator",
+   "text": "sure",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 120.392,
+   "user": "beigeObserver",
+   "text": "close range, peak content moment 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 120.592,
+   "user": "averageAnalyst",
+   "text": "@meh_analyst2009 prioritize boss then rotate, storm timer already lying to you",
+   "kind": "ai",
+   "reply_to": "meh_analyst2009",
+   "tag": "answer"
+  },
+  {
+   "t": 121.643,
+   "user": "averageAnalyst",
+   "text": "yes, why not",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 122.379,
+   "user": "meh.toast",
+   "text": "okay yes, shoot them",
+   "kind": "ai"
+  },
+  {
+   "t": 123.503,
+   "user": "xAlexx",
+   "text": "finish them while ammo exists",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 124.211,
+   "user": "beigeViewer",
+   "text": "almost died??",
+   "kind": "ai"
+  },
+  {
+   "t": 125.835,
+   "user": "lateCritic",
+   "text": "you chase while reloading where was the spray",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 126.135,
+   "user": "flat_commentator",
+   "text": "they're hesitating, the black hood is about to become lore",
+   "kind": "ai"
+  },
+  {
+   "t": 127.276,
+   "user": "meh_analyst2009",
+   "text": "obedience arc hurts",
+   "kind": "ai"
+  },
+  {
+   "t": 130.135,
+   "user": "lukewarm_guy2011",
+   "text": "@lateCritic said to finish then chose reload again",
+   "kind": "ai",
+   "reply_to": "lateCritic"
+  },
+  {
+   "t": 131.654,
+   "user": "averageAnalyst",
+   "text": "@flat_commentator do it decisively, like you mean it",
+   "kind": "ai",
+   "reply_to": "flat_commentator"
+  },
+  {
+   "t": 132.324,
+   "user": "beigeObserver",
+   "text": "+75 and instant panic, riveting",
+   "kind": "ai"
+  },
+  {
+   "t": 133.652,
+   "user": "late_enjoyer57",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 133.888,
+   "user": "lateCritic",
+   "text": "where was the spray",
+   "kind": "ai"
+  },
+  {
+   "t": 134.456,
+   "user": "averageguy420",
+   "text": "ads yes, just commit already",
+   "kind": "ai"
+  },
+  {
+   "t": 134.941,
+   "user": "xAlexx",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 135.354,
+   "user": "lateCritic",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 136.119,
+   "user": "grey.account",
+   "text": "👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.119,
+   "user": "grey.account",
+   "text": "rule one dont waste that high ground",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 137.179,
+   "user": "KitTTV",
+   "text": "👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.399,
+   "user": "flat_commentator",
+   "text": "👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.568,
+   "user": "averageAnalyst",
+   "text": "called it",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 138.714,
+   "user": "remy.hd",
+   "text": "clip 2:12. fine.",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 138.791,
+   "user": "tess71",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 139.399,
+   "user": "flat_commentator",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 139.568,
+   "user": "averageAnalyst",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 139.628,
+   "user": "meh_analyst2009",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 139.688,
+   "user": "grey.account",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 139.748,
+   "user": "tired.person",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 139.808,
+   "user": "late_enjoyer57",
+   "text": "were so back fr",
+   "kind": "ai"
+  },
+  {
+   "t": 139.868,
+   "user": "flat.lurker",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 140.688,
+   "user": "grey.account",
+   "text": "2:12. someone clip it, i guess",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 140.868,
+   "user": "flat.lurker",
+   "text": "they’re lining up the shot like it owes them rent, okay go",
+   "kind": "ai"
+  },
+  {
+   "t": 141.513,
+   "user": "meh_analyst2009",
+   "text": "stephanie bingo youre welcome",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 141.573,
+   "user": "staleaccount9400",
+   "text": "recap? or is it not worth it",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 142.08,
+   "user": "median_viewer",
+   "text": "+75 gg",
+   "kind": "ai"
+  },
+  {
+   "t": 145.504,
+   "user": "tired.person",
+   "text": "high ground stay, also stop asking us",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 145.744,
+   "user": "late_enjoyer57",
+   "text": "elimination assist damage economy intact",
+   "kind": "ai"
+  },
+  {
+   "t": 145.83,
+   "user": "Alex_69420",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 146.481,
+   "user": "lukewarm_guy2011",
+   "text": "bold strategy see enemy dont celebrate repeat forever",
+   "kind": "ai"
+  },
+  {
+   "t": 146.562,
+   "user": "dry_witness2011",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 146.691,
+   "user": "beigeObserver",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 146.806,
+   "user": "beigeViewer",
+   "text": "control zone!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 146.927,
+   "user": "overcast_tuesday",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 147.269,
+   "user": "averageAnalyst",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 147.968,
+   "user": "tiredEnjoyer",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 148.046,
+   "user": "flat_commentator",
+   "text": "what should you do now? rotate, shoot, then pretend it was planned",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 148.388,
+   "user": "beigeObserver",
+   "text": "power eliminated, next rotation checklist",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 149.405,
+   "user": "lateCritic",
+   "text": "shield finally did",
+   "kind": "ai"
+  },
+  {
+   "t": 150.648,
+   "user": "averageAnalyst",
+   "text": "nah keep the lane, the canyon rewards stubbornness",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 151.226,
+   "user": "remy.hd",
+   "text": "incredible as expected called it",
+   "kind": "ai"
+  },
+  {
+   "t": 152.18,
+   "user": "grey_tuesday",
+   "text": "show me the xp 1200 for the crack ruthless efficiency",
+   "kind": "ai"
+  },
+  {
+   "t": 153.056,
+   "user": "tiredEnjoyer",
+   "text": "free glide",
+   "kind": "ai"
+  },
+  {
+   "t": 154.68,
+   "user": "late_enjoyer57",
+   "text": "@beigeViewer rule one land shots keep the streak honest",
+   "kind": "ai",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 155.941,
+   "user": "meh_analyst2009",
+   "text": "obedience arc begins stats approved",
+   "kind": "ai"
+  },
+  {
+   "t": 156.993,
+   "user": "flat_commentator",
+   "text": "i’ll- i’ll go up… proceeds downward anyway 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 157.629,
+   "user": "median_viewer",
+   "text": "peak content honestly",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 157.997,
+   "user": "mildSpectator",
+   "text": "rock snack",
+   "kind": "ai"
+  },
+  {
+   "t": 160.896,
+   "user": "staleaccount9400",
+   "text": "whens the good part though",
+   "kind": "ai"
+  },
+  {
+   "t": 165.151,
+   "user": "miavibes2011",
+   "text": "BAM",
+   "kind": "ai"
+  },
+  {
+   "t": 165.632,
+   "user": "late_enjoyer57",
+   "text": "oh okay",
+   "kind": "ai"
+  },
+  {
+   "t": 166.077,
+   "user": "lukewarm_guy2011",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 166.403,
+   "user": "Rio_2011",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 166.898,
+   "user": "averageguy420",
+   "text": "peak",
+   "kind": "filler"
+  },
+  {
+   "t": 166.964,
+   "user": "late_observer",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 167.105,
+   "user": "beigeViewer",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 167.293,
+   "user": "meh.toast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 167.775,
+   "user": "Ella_2011",
+   "text": "rocky hill line of sight, let’s go",
+   "kind": "ai"
+  },
+  {
+   "t": 168.1,
+   "user": "meh_analyst2009",
+   "text": "aiming at the rocky hill like a mural",
+   "kind": "ai"
+  },
+  {
+   "t": 168.797,
+   "user": "sky_fn",
+   "text": "surely",
+   "kind": "filler"
+  },
+  {
+   "t": 171.295,
+   "user": "tiredEnjoyer",
+   "text": "reload time",
+   "kind": "ai"
+  },
+  {
+   "t": 172.495,
+   "user": "lukewarm_guy2011",
+   "text": "enemy crouch near water classic freeze",
+   "kind": "ai"
+  },
+  {
+   "t": 174.0,
+   "user": "grey.account",
+   "text": "sens?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 174.404,
+   "user": "xLilyx",
+   "text": "still thinking about 1:28, sadly",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 175.997,
+   "user": "grey.account",
+   "text": "@beigeViewer the plan is aiming everything else is vibes",
+   "kind": "ai",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 178.193,
+   "user": "staleaccount9400",
+   "text": "scramble rotation",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 179.505,
+   "user": "flat_commentator",
+   "text": "incredible, groundbreaking, THE SHIELD CRACKED +800 moment finally happened 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 179.975,
+   "user": "beigeViewer",
+   "text": "+300 xp slipped barrel, peak dedication",
+   "kind": "ai"
+  },
+  {
+   "t": 180.251,
+   "user": "averageAnalyst",
+   "text": "@staleaccount9400 no.",
+   "kind": "filler",
+   "reply_to": "staleaccount9400"
+  },
+  {
+   "t": 181.086,
+   "user": "meh_analyst2009",
+   "text": "@grey.account bold claim",
+   "kind": "filler",
+   "reply_to": "grey.account"
+  },
+  {
+   "t": 182.086,
+   "user": "meh_analyst2009",
+   "text": "@grey.account mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "grey.account"
+  },
+  {
+   "t": 182.146,
+   "user": "staleaccount9400",
+   "text": "@flat_commentator source?",
+   "kind": "filler",
+   "reply_to": "flat_commentator"
+  },
+  {
+   "t": 183.086,
+   "user": "meh_analyst2009",
+   "text": "lock it in stephanie chant now take every fight",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 183.146,
+   "user": "beigeObserver",
+   "text": "ambient content",
+   "kind": "filler"
+  },
+  {
+   "t": 185.147,
+   "user": "lateCritic",
+   "text": "@flat_commentator where was the spray at least this time it landed",
+   "kind": "ai",
+   "reply_to": "flat_commentator"
+  },
+  {
+   "t": 191.294,
+   "user": "median_viewer",
+   "text": "bold. walking into the next decision, great",
+   "kind": "ai"
+  },
+  {
+   "t": 191.8,
+   "user": "Ella_2011",
+   "text": "palm scout",
+   "kind": "ai"
+  },
+  {
+   "t": 192.684,
+   "user": "meh_analyst2009",
+   "text": "scripture commands",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 192.997,
+   "user": "sky_fn",
+   "text": "every command followed, like a drill sergeant simulator",
+   "kind": "ai"
+  },
+  {
+   "t": 194.603,
+   "user": "grey.account",
+   "text": "now reload and rotate like the storm owes you money",
+   "kind": "ai"
+  },
+  {
+   "t": 196.443,
+   "user": "lukewarm.observer",
+   "text": "do not stop ok sure sure",
+   "kind": "ai"
+  },
+  {
+   "t": 199.703,
+   "user": "quinnx2015",
+   "text": "fine",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 200.812,
+   "user": "lateCritic",
+   "text": "you got help? yep then immediately move anyway",
+   "kind": "ai"
+  },
+  {
+   "t": 200.872,
+   "user": "averageguy420",
+   "text": "yes, why not",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 202.614,
+   "user": "staleaccount9400",
+   "text": "scramble rotation called",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 203.352,
+   "user": "beigeObserver",
+   "text": "hill top callout feels right, until the enemy decides to exist 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 207.437,
+   "user": "grey.account",
+   "text": "@staleaccount9400 you gloated early but yeah it turned to chaos",
+   "kind": "ai",
+   "reply_to": "staleaccount9400",
+   "tag": "callback"
+  },
+  {
+   "t": 211.149,
+   "user": "averageAnalyst",
+   "text": "ok",
+   "kind": "filler"
+  },
+  {
+   "t": 212.831,
+   "user": "averageAnalyst",
+   "text": "great job, seriously, you listened",
+   "kind": "ai"
+  },
+  {
+   "t": 213.12,
+   "user": "flat_commentator",
+   "text": "left pending",
+   "kind": "ai"
+  },
+  {
+   "t": 213.3,
+   "user": "meh_analyst2009",
+   "text": "1:58 engage sprint now no excuses",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 215.456,
+   "user": "beigeViewer",
+   "text": "aiming while running, orange trees doing nothing dramatic",
+   "kind": "ai"
+  },
+  {
+   "t": 217.05,
+   "user": "lukewarm_guy2011",
+   "text": "we win because you listen riveting sure peak content",
+   "kind": "ai"
+  },
+  {
+   "t": 219.426,
+   "user": "staleaccount9400",
+   "text": "colorful mission",
+   "kind": "ai"
+  },
+  {
+   "t": 221.696,
+   "user": "meh_analyst2009",
+   "text": "🙂",
+   "kind": "filler"
+  },
+  {
+   "t": 222.805,
+   "user": "averageAnalyst",
+   "text": "@beigeViewer they said stop? lol no, keep going",
+   "kind": "ai",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 224.05,
+   "user": "late_enjoyer57",
+   "text": "stephanie said correct so naturally panic",
+   "kind": "ai"
+  },
+  {
+   "t": 225.508,
+   "user": "beigecritic2011",
+   "text": "another day",
+   "kind": "filler"
+  },
+  {
+   "t": 225.812,
+   "user": "beigeViewer",
+   "text": "marker hit, left immediately, easy",
+   "kind": "ai"
+  },
+  {
+   "t": 227.454,
+   "user": "flat_commentator",
+   "text": "@beigeViewer sure",
+   "kind": "filler",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 228.308,
+   "user": "lateCritic",
+   "text": "pink house jump",
+   "kind": "ai"
+  },
+  {
+   "t": 230.108,
+   "user": "late_enjoyer57",
+   "text": "here we go",
+   "kind": "filler"
+  },
+  {
+   "t": 230.244,
+   "user": "Ella_2011",
+   "text": "“is that correct, stephanie?” classic, ask the npc mid-run, incredible",
+   "kind": "ai"
+  },
+  {
+   "t": 233.33,
+   "user": "averageAnalyst",
+   "text": "gtg. it was fine",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 233.764,
+   "user": "median_viewer",
+   "text": "obedience arc is peak content honestly",
+   "kind": "ai"
+  },
+  {
+   "t": 234.278,
+   "user": "meh_analyst2009",
+   "text": "90 degree turn no vibes do it",
+   "kind": "ai"
+  },
+  {
+   "t": 235.035,
+   "user": "beigeObserver",
+   "text": "50m add",
+   "kind": "ai"
+  },
+  {
+   "t": 235.379,
+   "user": "late_enjoyer57",
+   "text": "@median_viewer source?",
+   "kind": "filler",
+   "reply_to": "median_viewer"
+  },
+  {
+   "t": 238.107,
+   "user": "lateCritic",
+   "text": "@averageAnalyst mhm",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "averageAnalyst"
+  },
+  {
+   "t": 239.083,
+   "user": "meh_analyst2009",
+   "text": "yellow hills trees more marching order",
+   "kind": "ai"
+  },
+  {
+   "t": 240.141,
+   "user": "flat_commentator",
+   "text": "so are they gonna stop or obey",
+   "kind": "ai"
+  },
+  {
+   "t": 245.384,
+   "user": "lukewarm_guy2011",
+   "text": "@flat_commentator they won't stop, they never stop",
+   "kind": "ai",
+   "reply_to": "flat_commentator"
+  },
+  {
+   "t": 246.629,
+   "user": "dani420",
+   "text": "0%, generously",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 247.814,
+   "user": "meh_analyst2009",
+   "text": "told you at 3:06 follow every command like scripture",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 247.905,
+   "user": "beigeObserver",
+   "text": "yep rotation about to pop off",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 248.087,
+   "user": "quiet_toast",
+   "text": "love the pacing",
+   "kind": "filler"
+  },
+  {
+   "t": 249.522,
+   "user": "Ella_2011",
+   "text": "coin flip, heads they lose",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 250.644,
+   "user": "tiredEnjoyer",
+   "text": "sure, 5%",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 250.719,
+   "user": "late_enjoyer57",
+   "text": "holding as ordered",
+   "kind": "ai"
+  },
+  {
+   "t": 252.442,
+   "user": "OmarTTV",
+   "text": "10%",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 254.892,
+   "user": "tiredEnjoyer",
+   "text": "scan river, carnival next, classic",
+   "kind": "ai"
+  },
+  {
+   "t": 257.557,
+   "user": "mildSpectator",
+   "text": "this will end well",
+   "kind": "filler"
+  },
+  {
+   "t": 262.636,
+   "user": "flat.lurker",
+   "text": "sure",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 263.033,
+   "user": "grey.account",
+   "text": "high ground",
+   "kind": "ai"
+  },
+  {
+   "t": 264.934,
+   "user": "staleaccount9400",
+   "text": "center of storm? bold choice",
+   "kind": "ai"
+  },
+  {
+   "t": 266.005,
+   "user": "beigeViewer",
+   "text": "no.",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 267.139,
+   "user": "meh_analyst2009",
+   "text": "obedience arc begins again lol four alive zero damage chilling",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 268.779,
+   "user": "beigeViewer",
+   "text": "@staleaccount9400 yes go center, but quietly",
+   "kind": "ai",
+   "reply_to": "staleaccount9400",
+   "tag": "prediction"
+  },
+  {
+   "t": 268.972,
+   "user": "tiredEnjoyer",
+   "text": "high ground scanning, riveting 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 269.833,
+   "user": "flat_commentator",
+   "text": "so what now though force a- what?",
+   "kind": "ai"
+  },
+  {
+   "t": 271.853,
+   "user": "lateCritic",
+   "text": "rails moment",
+   "kind": "ai"
+  },
+  {
+   "t": 274.506,
+   "user": "staleaccount9400",
+   "text": "hold this angle",
+   "kind": "ai"
+  },
+  {
+   "t": 279.369,
+   "user": "beigeObserver",
+   "text": "rescue board drop",
+   "kind": "ai"
+  },
+  {
+   "t": 282.917,
+   "user": "flat.lurker",
+   "text": "colorful area, still no shots taken i see",
+   "kind": "ai"
+  },
+  {
+   "t": 283.791,
+   "user": "zoeyt69420",
+   "text": "🙂",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.606,
+   "user": "meh_analyst2009",
+   "text": "clip 4:40, for the record",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 286.442,
+   "user": "tired.person",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.502,
+   "user": "late_enjoyer57",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.712,
+   "user": "grey.account",
+   "text": "down we go great… now land the last shots",
+   "kind": "ai"
+  },
+  {
+   "t": 288.358,
+   "user": "meh_analyst2009",
+   "text": "@beigeViewer obedience arc begins matt stays still 🙂",
+   "kind": "ai",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 288.418,
+   "user": "flat_commentator",
+   "text": "time wasted: 1 ferris wheel tourism 🤝",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 290.0,
+   "user": "lateCritic",
+   "text": "sens?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 292.358,
+   "user": "lukewarm_guy2011",
+   "text": "waste confirmed",
+   "kind": "ai"
+  },
+  {
+   "t": 292.845,
+   "user": "flat_commentator",
+   "text": "thrilling",
+   "kind": "filler"
+  },
+  {
+   "t": 292.949,
+   "user": "flat.lurker",
+   "text": "xp farming where 🫠",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 294.488,
+   "user": "late_enjoyer57",
+   "text": "bro really posted endgame hard mode again and we all suffer",
+   "kind": "ai"
+  },
+  {
+   "t": 295.071,
+   "user": "lukewarm.observer",
+   "text": "@lateCritic they'll never tell you",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "lateCritic"
+  },
+  {
+   "t": 296.116,
+   "user": "beigeViewer",
+   "text": "finally",
+   "kind": "ai"
+  },
+  {
+   "t": 299.355,
+   "user": "quiet_toast",
+   "text": "now we’re off the rails again 👏",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 300.197,
+   "user": "beigeViewer",
+   "text": "so we get off, then where do we go now, coach?",
+   "kind": "ai"
+  }
+ ]
+}

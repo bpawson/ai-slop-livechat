@@ -1,0 +1,32 @@
+---
+// The preview: always in view through the five steps. The video with the chat drawn over it, the file line, and
+// the timeline. src/tool/player.js and timeline.js run it; the chat on it can be dragged and sized (look-drag.js).
+---
+<div class="mk-preview" data-preview>
+  <div class="mk-screen" id="spot-preview" data-spot="preview" data-zoom-to>
+    <video controls playsinline preload="metadata" src="/media/clip.mp4" poster="/media/poster.jpg"
+      aria-label="Your video, with the chat drawn over it" data-video></video>
+    <canvas aria-hidden="true"></canvas>
+    <div class="mk-grab" data-grab hidden>
+      <div class="mk-grab-box" data-grab-box data-keys tabindex="0" role="application" aria-roledescription="movable chat"
+        aria-label="The chat on the video" aria-describedby="mk-grab-how" id="spot-drag" data-spot="drag">
+        {['t', 'b', 'l', 'r', 'tl', 'tr', 'bl', 'br'].map((g) => <span class="mk-grip" data-grip={g} aria-hidden="true"></span>)}
+        <span class="mk-grab-read" data-grab-read aria-hidden="true"></span>
+      </div>
+      <span class="vh" id="mk-grab-how">Arrow keys move it. Shift and the arrow keys size it. Page Up and Page Down go through the placements.</span>
+    </div>
+    <button type="button" class="mk-style-open" data-style-open aria-controls="spot-style">Style the chat</button>
+    <span class="mk-tag" data-sample-tag>Sample chat. Step 3 writes yours.</span>
+    <span class="mk-livetag" data-live-tag hidden>LIVE</span>
+  </div>
+  <p class="mk-fileline">
+    <span class="small" data-file-line>sample-fortnite-clip.mp4, 0:45</span>
+    <button type="button" class="mk-btn sm" data-change>Change video</button>
+  </p>
+  <div class="mk-timeline" data-timeline id="spot-timeline" data-spot="timeline">
+    <canvas role="slider" tabindex="0" aria-label="Timeline: chat per moment" aria-valuemin="0" aria-valuemax="45" aria-valuenow="0"></canvas>
+    <p class="mk-legend"><span class="k-bar">chat per moment</span> <span class="k-hot">at its loudest</span> <span class="k-real">real viewers</span> <span class="k-pin">pinned</span> <span class="k-star">★ the best bit</span></p>
+    <p class="mk-jokes" data-jokes hidden></p>
+  </div>
+  <p class="small" data-chat-note hidden>Your chat appears here after step 3.</p>
+</div>

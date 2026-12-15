@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<title>Account · AI Slop Livechat</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d120e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="stylesheet" href="/css/public.css">
+<style>
+  /* Account: one column of calm cards, each with an anchor (#plan, #usage, #pages, #referrals, #data, #signin, #delete). */
+  .acct { max-width: 980px; }
+  .acct-hero { margin-bottom: 4px; }
+  .acct-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 4px; padding: 0; list-style: none; }
+  /* the section jumps: a row of keys (app.css CONTROLS) */
+  .acct-toc a { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border-radius: var(--k-r); border: 1px solid; border-color: var(--k-lit) var(--k-side) var(--k-shade);
+    background: var(--k-key); box-shadow: 0 1px 2px rgb(0 0 0 / .5); color: var(--muted); font-size: .84rem; font-weight: 600; text-decoration: none; }
+  .acct-toc a:hover { color: var(--text); background: var(--k-key-hi); border-color: rgb(255 255 255 / .26) rgb(255 255 255 / .1) var(--k-shade); }
+  .acct-toc a:active { transform: translateY(1px); }
+  #acct > section, #acct > .acct-grid > section, #acct > #referrals { scroll-margin-top: calc(var(--header-h, 64px) + 16px); }
+  .acct .card > p:last-child { margin-bottom: 0; }
+  .acct-lede { margin: -2px 0 12px; }
+  .acct-plan-acts { margin-top: 14px; }
+  .acct-pages { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .acct-page { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; align-items: center; padding: 10px 12px; border-radius: 12px;
+    background: var(--bg-2); border: 1px solid var(--line); }
+  .acct-page b { display: block; overflow-wrap: anywhere; }
+  .acct-page .mono { font-size: .8rem; overflow-wrap: anywhere; }
+  .acct-page-acts { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+  @media (max-width: 600px) { .acct-page { grid-template-columns: minmax(0, 1fr); } .acct-page-acts { justify-content: flex-start; } }
+  .acct-signout { display: flex; flex-wrap: wrap; gap: 8px; }
+  .acct #ledger td.pos { color: var(--ok-text, #7be39a); }
+  .acct .ledger-more { margin-top: 10px; }
+</style>
+</head>
+<body class="grain">
+<main id="main" class="wrap acct" tabindex="-1">
+  <!-- the shared wait (ui.js slopTyping): Slop is typing -->
+  <div id="acct-loading" class="slop-typing block" style="padding:60px 0" role="status"><span class="typing-bubble" aria-hidden="true"><span class="typing-dots"><i></i><i></i><i></i></span></span><span class="typing-label">Loading your account…</span></div>
+  <div id="gate" hidden style="padding-top:28px"></div>
+
+  <div id="acct" hidden>
+    <header class="acct-hero">
+      <div class="who-line">
+        <span class="avatar-dot" id="acct-initial" aria-hidden="true"></span>
+        <div><h1>Account</h1><p id="acct-sub"></p></div>
+      </div>
+    </header>
+    <nav aria-label="Account sections">
+      <ul class="acct-toc">
+        <li><a href="#plan">Plan &amp; minutes</a></li>
+        <li><a href="#usage">Usage</a></li>
+        <li id="toc-pages"><a href="#pages">Watch pages</a></li>
+        <li id="toc-referrals"><a href="#referrals">Invite creators</a></li>
+        <li><a href="#data">Your data</a></li>
+        <li><a href="#signin">Sign-in</a></li>
+      </ul>
+    </nav>
+    <div id="flash" class="notice ok" role="status" hidden></div>
+
+    <section id="plan" class="card acct-plan area-real" aria-labelledby="h-plan">
+      <div class="acct-card-head"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-coins"/></svg></span><h2 id="h-plan">Plan &amp; minutes</h2></div>
+      <div id="plan-body"></div>
+    </section>
+
+    <section id="usage" class="card area-export" aria-labelledby="h-usage">
+      <div class="section-head"><div class="acct-card-head" style="margin:0"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-clock"/></svg></span><h2 id="h-usage">Usage history</h2></div><span class="small muted" id="usage-30d"></span></div>
+      <p class="small muted acct-lede">Every minute in and out of your balance. Failed jobs refund automatically.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Usage history table"><table class="table" id="ledger"></table></div>
+      <div id="ledger-more" class="ledger-more" hidden></div>
+    </section>
+
+    <section id="pages" class="card area-look" aria-labelledby="h-pages">
+      <div class="section-head"><div class="acct-card-head" style="margin:0"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-globe"/></svg></span><h2 id="h-pages">Watch pages</h2></div><span class="small muted" id="pages-used"></span></div>
+      <p class="small muted acct-lede">Your published chats, playing beside your YouTube videos. Publish one from Make.</p>
+      <div id="pages-body"></div>
+    </section>
+
+    <div id="referrals"></div>
+
+    <div class="acct-grid">
+      <section id="data" class="card area-look" aria-labelledby="h-data">
+        <div class="acct-card-head"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-download"/></svg></span><h2 id="h-data">Your data</h2></div>
+        <p class="small muted">Everything we hold about your account, as one JSON file. Your videos never left your device, so they aren't in it.</p>
+        <button class="btn" type="button" id="export"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-download"/></svg>Download my data</button>
+        <p class="small muted" style="margin-top:10px">How long we keep things: <a href="/legal/privacy.html">Privacy Policy</a>.</p>
+      </section>
+
+      <section id="signin" class="card area-editor" aria-labelledby="h-signin">
+        <div class="acct-card-head"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg></span><h2 id="h-signin">Sign-in</h2></div>
+        <dl class="kv" id="signin-kv"></dl>
+        <p class="small muted">No password: every sign-in is a one-time email link. To move to a different email, <a href="/help/#contact">contact us</a>.</p>
+        <div class="acct-signout"><button class="btn" type="button" id="signout"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-sign-out"/></svg>Sign out</button></div>
+      </section>
+    </div>
+
+    <section id="delete" class="card danger-zone" aria-labelledby="h-delete">
+      <div class="acct-card-head"><span class="icon-tile" style="--accent-tint:rgba(255,77,77,.14);--accent-text:var(--bad-text);--accent:var(--bad)"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-trash"/></svg></span><h2 id="h-delete">Delete account</h2></div>
+      <p class="small muted">Permanently deletes your videos' analyses and chats, custom styles, creator page, watch pages and comments, and cancels any subscription right away. Unused minutes are lost. It can't be undone.</p>
+      <button class="btn danger" type="button" id="delete-open">Delete my account…</button>
+    </section>
+  </div>
+</main>
+
+<dialog id="delete-dlg" aria-labelledby="delete-title">
+  <form method="dialog" id="delete-form">
+    <div class="dlg-head"><h2 id="delete-title" style="margin:0">Delete your account?</h2><button class="btn ghost sm" value="cancel" formnovalidate aria-label="Close" title="Close"><span aria-hidden="true">✕</span></button></div>
+    <div class="dlg-body">
+      <p>This happens immediately:</p>
+      <ul class="small" id="delete-list">
+        <li>Any subscription is cancelled now, with no further charges. The current period isn't refunded automatically (see <a href="/legal/refunds.html">refunds</a>).</li>
+        <li>Your remaining minutes are gone.</li>
+        <li>Video analyses, generated chats, custom styles, your creator page, watch pages, posts and viewer comments are deleted.</li>
+        <li>You're signed out everywhere.</li>
+      </ul>
+      <p class="small muted">We keep only what tax law requires (payment and usage records, without your email). Signing up again later with the same email starts a new account without free minutes.</p>
+      <p class="small muted">Tip: <button type="button" class="linkish" id="delete-export">download your data</button> first.</p>
+      <div class="field"><label for="delete-email">Type your email, <b id="delete-email-hint" class="mono"></b>, to confirm</label>
+        <input type="email" id="delete-email" autocomplete="off" spellcheck="false" autocapitalize="off" required></div>
+      <p id="delete-error" class="notice bad" role="alert" hidden></p>
+    </div>
+    <div class="dlg-foot"><button class="btn" value="cancel" formnovalidate>Keep my account</button><button class="btn danger-solid" type="submit" id="delete-go" value="delete" formnovalidate>Delete my account</button></div>
+  </form>
+</dialog>
+
+<script type="module" src="/js/account.js"></script>
+</body>
+</html>

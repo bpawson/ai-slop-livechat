@@ -1,0 +1,2148 @@
+{
+ "version": 1,
+ "style": "brainrot",
+ "label": "Brain-rot",
+ "duration": 300.606009,
+ "seed": 3724382887,
+ "accent": "#a3ff12",
+ "settings": {
+  "style": "brainrot",
+  "model": "gpt-5.4-mini",
+  "temperature": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 4,
+  "seed": 0,
+  "moderate": false
+ },
+ "plan": {
+  "bits": [
+   {
+    "bit": "stephanie as the fake coach / command npc",
+    "start": 10,
+    "callbacks": [
+     24,
+     25,
+     33,
+     52,
+     53,
+     57
+    ]
+   },
+   {
+    "bit": "zero build sermon",
+    "start": 13,
+    "callbacks": [
+     14,
+     43,
+     45,
+     46,
+     50,
+     51
+    ]
+   },
+   {
+    "bit": "high ground religion",
+    "start": 31,
+    "callbacks": [
+     34,
+     37,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "bit": "hold my position / keep scanning loop",
+    "start": 61,
+    "callbacks": [
+     62,
+     63,
+     64
+    ]
+   },
+   {
+    "bit": "ferris wheel is a waste of time",
+    "start": 70,
+    "callbacks": [
+     71,
+     72,
+     73
+    ]
+   },
+   {
+    "bit": "chat counts every time he says 'i see someone'",
+    "start": 0,
+    "callbacks": [
+     9,
+     20,
+     27
+    ]
+   }
+  ],
+  "nicknames": [
+   "stephanie's errand boy",
+   "the high ground pilgrim",
+   "ferris wheel prisoner"
+  ]
+ },
+ "crowd": [
+  {
+   "name": "lowkey.boss",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "thinks everything is ohio"
+  },
+  {
+   "name": "realSara",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "the mod who threatens timeouts for fun"
+  },
+  {
+   "name": "tuff.gremlin",
+   "role": "member",
+   "avatar": "#03a9f4",
+   "persona": "hater who calls everything mid"
+  },
+  {
+   "name": "sigmaMain420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "caps lock keyboard smasher"
+  },
+  {
+   "name": "sigmafarmer",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "the mod who threatens timeouts for fun"
+  },
+  {
+   "name": "CrustyGod",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "emoji spammer, mostly emojis"
+  },
+  {
+   "name": "ratio_demon",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "aura accountant tracking +/- aura"
+  },
+  {
+   "name": "maxirl2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "backseat gamer with terrible advice"
+  },
+  {
+   "name": "maxx2770",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "thinks everything is ohio"
+  },
+  {
+   "name": "toiletEnjoyer2009",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "obsessed with the character's skin"
+  },
+  {
+   "name": "NovaTTV",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "speaks only in slang"
+  },
+  {
+   "name": "tralaleroSlayer67",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "hype man who glazes every play"
+  },
+  {
+   "name": "Based_Goblin_9113",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "hype man who glazes every play"
+  },
+  {
+   "name": "mogger.gamer",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "CLIP IT guy"
+  },
+  {
+   "name": "theGrimaceTax",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "backseat gamer with terrible advice"
+  },
+  {
+   "name": "DeluluTax",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "asks the streamer random off-topic questions"
+  },
+  {
+   "name": "rowan_irl",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "emoji spammer, mostly emojis"
+  },
+  {
+   "name": "sweatyfan",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "aura accountant tracking +/- aura"
+  },
+  {
+   "name": "dani.2k",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "'chapter 1 was better' nostalgia guy"
+  },
+  {
+   "name": "skibidiAndy420",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "speaks only in slang"
+  },
+  {
+   "name": "bombardiroKid36",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "obsessed with the character's skin"
+  },
+  {
+   "name": "ella.zz",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "confused new viewer asking what game this is"
+  },
+  {
+   "name": "realKit",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "self-aware chatter who jokes chat is AI slop"
+  },
+  {
+   "name": "tess_tv",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "CLIP IT guy"
+  },
+  {
+   "name": "theDeluluLord",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "confused new viewer asking what game this is"
+  },
+  {
+   "name": "toilet.ninja",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "lurker who rarely talks"
+  },
+  {
+   "name": "xXGoofyGremlinXx",
+   "role": "mod",
+   "avatar": "#4caf50",
+   "persona": "caps lock keyboard smasher"
+  },
+  {
+   "name": "theNpcGoblin",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "self-aware chatter who jokes chat is AI slop"
+  },
+  {
+   "name": "bussin.farmer",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "'chapter 1 was better' nostalgia guy"
+  },
+  {
+   "name": "mewing.boss",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "asks the streamer random off-topic questions"
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.878,
+   "user": "mewing.boss",
+   "text": "🥀",
+   "kind": "filler"
+  },
+  {
+   "t": 4.667,
+   "user": "Based_Goblin_9113",
+   "text": "i see em",
+   "kind": "ai"
+  },
+  {
+   "t": 5.505,
+   "user": "theGrimaceTax",
+   "text": "bro is NOT HIM",
+   "kind": "ai"
+  },
+  {
+   "t": 6.113,
+   "user": "CrustyGod",
+   "text": "tuff",
+   "kind": "ai"
+  },
+  {
+   "t": 10.261,
+   "user": "DeluluTax",
+   "text": "okay coach mode",
+   "kind": "ai"
+  },
+  {
+   "t": 10.751,
+   "user": "sweatyfan",
+   "text": "bro's creeping by the pole, that's nasty",
+   "kind": "ai"
+  },
+  {
+   "t": 12.551,
+   "user": "theDeluluLord",
+   "text": "all this and no target",
+   "kind": "ai"
+  },
+  {
+   "t": 13.508,
+   "user": "bombardiroKid36",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 14.508,
+   "user": "bombardiroKid36",
+   "text": "fr",
+   "kind": "ai"
+  },
+  {
+   "t": 15.372,
+   "user": "rowan_irl",
+   "text": "👀",
+   "kind": "ai"
+  },
+  {
+   "t": 16.095,
+   "user": "xXGoofyGremlinXx",
+   "text": "THIS IS IT",
+   "kind": "ai"
+  },
+  {
+   "t": 16.627,
+   "user": "toilet.ninja",
+   "text": "ohio aim assist",
+   "kind": "ai"
+  },
+  {
+   "t": 18.732,
+   "user": "realKit",
+   "text": "goated",
+   "kind": "ai"
+  },
+  {
+   "t": 19.001,
+   "user": "DeluluTax",
+   "text": "goated",
+   "kind": "filler"
+  },
+  {
+   "t": 19.156,
+   "user": "sweatyfan",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 19.242,
+   "user": "NovaTTV",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 19.431,
+   "user": "CrustyGod",
+   "text": "💀🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 19.528,
+   "user": "theDeluluLord",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 20.409,
+   "user": "theGrimaceTax",
+   "text": "double knockout on the canyon edge",
+   "kind": "ai"
+  },
+  {
+   "t": 20.513,
+   "user": "Based_Goblin_9113",
+   "text": "two bodies by the tree is insane",
+   "kind": "ai"
+  },
+  {
+   "t": 20.574,
+   "user": "lowkey.boss",
+   "text": "GOATED",
+   "kind": "filler"
+  },
+  {
+   "t": 21.671,
+   "user": "sweatyfan",
+   "text": "level up too, absurd",
+   "kind": "ai"
+  },
+  {
+   "t": 22.583,
+   "user": "mogger.gamer",
+   "text": "clip that canyon wipe",
+   "kind": "ai"
+  },
+  {
+   "t": 23.078,
+   "user": "bombardiroKid36",
+   "text": "power enhanced goes hard",
+   "kind": "ai"
+  },
+  {
+   "t": 24.001,
+   "user": "xXGoofyGremlinXx",
+   "text": "hi chat",
+   "kind": "filler"
+  },
+  {
+   "t": 24.189,
+   "user": "ratio_demon",
+   "text": "@sweatyfan +1000 aura, no debate",
+   "kind": "ai"
+  },
+  {
+   "t": 25.569,
+   "user": "DeluluTax",
+   "text": "two gone?",
+   "kind": "ai"
+  },
+  {
+   "t": 25.743,
+   "user": "Based_Goblin_9113",
+   "text": "loot pile looking rich",
+   "kind": "ai"
+  },
+  {
+   "t": 27.709,
+   "user": "theDeluluLord",
+   "text": "that was clean fr",
+   "kind": "ai"
+  },
+  {
+   "t": 28.794,
+   "user": "bombardiroKid36",
+   "text": "blue building loot",
+   "kind": "ai"
+  },
+  {
+   "t": 29.02,
+   "user": "toilet.ninja",
+   "text": "huh",
+   "kind": "filler"
+  },
+  {
+   "t": 29.194,
+   "user": "maxirl2011",
+   "text": "keep the shotgun out and don't peek first, the road is dead and they're baiting the angle",
+   "kind": "ai"
+  },
+  {
+   "t": 30.573,
+   "user": "lowkey.boss",
+   "text": "xp jump",
+   "kind": "ai"
+  },
+  {
+   "t": 31.687,
+   "user": "maxx2770",
+   "text": "lowkey chill",
+   "kind": "filler"
+  },
+  {
+   "t": 32.513,
+   "user": "CrustyGod",
+   "text": "75 xp 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 34.573,
+   "user": "toilet.ninja",
+   "text": "amari canyon vibe",
+   "kind": "ai"
+  },
+  {
+   "t": 35.973,
+   "user": "maxirl2011",
+   "text": "green roof moment",
+   "kind": "ai"
+  },
+  {
+   "t": 38.731,
+   "user": "xXGoofyGremlinXx",
+   "text": "@toilet.ninja cap",
+   "kind": "filler"
+  },
+  {
+   "t": 39.705,
+   "user": "tess_tv",
+   "text": "33 ammo",
+   "kind": "ai"
+  },
+  {
+   "t": 40.822,
+   "user": "theNpcGoblin",
+   "text": "WWW",
+   "kind": "filler"
+  },
+  {
+   "t": 41.264,
+   "user": "realKit",
+   "text": "+1000 aura",
+   "kind": "filler"
+  },
+  {
+   "t": 41.939,
+   "user": "bombardiroKid36",
+   "text": "😹",
+   "kind": "filler"
+  },
+  {
+   "t": 43.134,
+   "user": "Based_Goblin_9113",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 43.194,
+   "user": "xXGoofyGremlinXx",
+   "text": "174 DAMAGE",
+   "kind": "ai"
+  },
+  {
+   "t": 43.558,
+   "user": "bombardiroKid36",
+   "text": "400 xp crack",
+   "kind": "ai"
+  },
+  {
+   "t": 43.851,
+   "user": "mogger.gamer",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 44.013,
+   "user": "ratio_demon",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 44.949,
+   "user": "theGrimaceTax",
+   "text": "keep scanning bro",
+   "kind": "ai"
+  },
+  {
+   "t": 46.515,
+   "user": "maxirl2011",
+   "text": "heal now",
+   "kind": "ai"
+  },
+  {
+   "t": 47.555,
+   "user": "mogger.gamer",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 47.89,
+   "user": "theDeluluLord",
+   "text": "health bar cried",
+   "kind": "ai"
+  },
+  {
+   "t": 48.379,
+   "user": "CrustyGod",
+   "text": "ROOFTOP SNIPER ENERGY",
+   "kind": "ai"
+  },
+  {
+   "t": 49.477,
+   "user": "toiletEnjoyer2009",
+   "text": "W",
+   "kind": "ai"
+  },
+  {
+   "t": 50.126,
+   "user": "tess_tv",
+   "text": "green pillar saved",
+   "kind": "ai"
+  },
+  {
+   "t": 50.583,
+   "user": "lowkey.boss",
+   "text": "mewing rn",
+   "kind": "filler"
+  },
+  {
+   "t": 51.618,
+   "user": "sweatyfan",
+   "text": "800 xp??",
+   "kind": "ai"
+  },
+  {
+   "t": 51.91,
+   "user": "sigmaMain420",
+   "text": "😭😭",
+   "kind": "filler"
+  },
+  {
+   "t": 52.053,
+   "user": "lowkey.boss",
+   "text": "@mogger.gamer stephanie backseat unlocked",
+   "kind": "ai"
+  },
+  {
+   "t": 52.91,
+   "user": "sigmaMain420",
+   "text": "that cover was clean, but the hit means the lane got messy. still alive though, so the stack keeps moving",
+   "kind": "ai"
+  },
+  {
+   "t": 53.455,
+   "user": "CrustyGod",
+   "text": "🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 60.033,
+   "user": "tuff.gremlin",
+   "text": "sus climb",
+   "kind": "ai"
+  },
+  {
+   "t": 60.885,
+   "user": "mewing.boss",
+   "text": "power enhanced climbing arc",
+   "kind": "ai"
+  },
+  {
+   "t": 62.571,
+   "user": "toiletEnjoyer2009",
+   "text": "W assist",
+   "kind": "ai"
+  },
+  {
+   "t": 62.919,
+   "user": "theGrimaceTax",
+   "text": "🔥🔥🔥",
+   "kind": "filler"
+  },
+  {
+   "t": 63.324,
+   "user": "sweatyfan",
+   "text": "75 xp only?",
+   "kind": "ai"
+  },
+  {
+   "t": 64.202,
+   "user": "xXGoofyGremlinXx",
+   "text": "zero build sermon AGAIN",
+   "kind": "ai"
+  },
+  {
+   "t": 67.973,
+   "user": "CrustyGod",
+   "text": "🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 68.046,
+   "user": "theGrimaceTax",
+   "text": "that launch pad sent lil bro to the sky like they pays rent up there, 900 xp and airborne over amari canyon is tuff",
+   "kind": "ai"
+  },
+  {
+   "t": 68.472,
+   "user": "DeluluTax",
+   "text": "gold chest on a dock is so it's giving main character loot, and bro saying i've been hit while the shield crack pops is peak npc timing",
+   "kind": "ai"
+  },
+  {
+   "t": 68.962,
+   "user": "xXGoofyGremlinXx",
+   "text": "MOVE OR CRASHOUT",
+   "kind": "ai"
+  },
+  {
+   "t": 70.196,
+   "user": "bussin.farmer",
+   "text": "hunting rifle again",
+   "kind": "ai"
+  },
+  {
+   "t": 70.939,
+   "user": "bombardiroKid36",
+   "text": "@mogger.gamer npc take",
+   "kind": "filler"
+  },
+  {
+   "t": 72.34,
+   "user": "toiletEnjoyer2009",
+   "text": "keep it",
+   "kind": "ai"
+  },
+  {
+   "t": 73.45,
+   "user": "mewing.boss",
+   "text": "what even is that floaty thing",
+   "kind": "ai"
+  },
+  {
+   "t": 74.968,
+   "user": "sigmafarmer",
+   "text": "shield time",
+   "kind": "ai"
+  },
+  {
+   "t": 76.913,
+   "user": "lowkey.boss",
+   "text": "medkit secured, lowkey",
+   "kind": "ai"
+  },
+  {
+   "t": 77.098,
+   "user": "DeluluTax",
+   "text": "@mewing.boss nah 💀",
+   "kind": "filler"
+  },
+  {
+   "t": 78.759,
+   "user": "ella.zz",
+   "text": "LMAOOO",
+   "kind": "filler"
+  },
+  {
+   "t": 79.465,
+   "user": "sweatyfan",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 80.465,
+   "user": "sweatyfan",
+   "text": "enemy nearby, keep moving",
+   "kind": "ai"
+  },
+  {
+   "t": 80.76,
+   "user": "bussin.farmer",
+   "text": "W rizz",
+   "kind": "filler"
+  },
+  {
+   "t": 82.948,
+   "user": "xXGoofyGremlinXx",
+   "text": "desert arc",
+   "kind": "ai"
+  },
+  {
+   "t": 84.204,
+   "user": "skibidiAndy420",
+   "text": "rifle or mystery orb? choose wisely, this streamer got the whole inventory in a moral dilemma",
+   "kind": "ai"
+  },
+  {
+   "t": 84.67,
+   "user": "tuff.gremlin",
+   "text": "prep ate tbh, now bro can actually walk into the fight and not instantly get chopped",
+   "kind": "ai"
+  },
+  {
+   "t": 85.204,
+   "user": "skibidiAndy420",
+   "text": "npc moment",
+   "kind": "filler"
+  },
+  {
+   "t": 86.219,
+   "user": "ella.zz",
+   "text": "behind cover at last",
+   "kind": "ai"
+  },
+  {
+   "t": 87.549,
+   "user": "CrustyGod",
+   "text": "i see someone",
+   "kind": "ai"
+  },
+  {
+   "t": 87.609,
+   "user": "xXGoofyGremlinXx",
+   "text": "bro is chopped",
+   "kind": "ai"
+  },
+  {
+   "t": 87.88,
+   "user": "mewing.boss",
+   "text": "assault rifle said no",
+   "kind": "ai"
+  },
+  {
+   "t": 88.054,
+   "user": "ratio_demon",
+   "text": "W",
+   "kind": "filler"
+  },
+  {
+   "t": 88.259,
+   "user": "theNpcGoblin",
+   "text": "CHAT COUNTER GOING UP 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 88.991,
+   "user": "lowkey.boss",
+   "text": "missed all of them",
+   "kind": "ai"
+  },
+  {
+   "t": 89.231,
+   "user": "theDeluluLord",
+   "text": "bro really back on that zero build speech loop while scaling a cliff, the sermon bit is holding up",
+   "kind": "ai"
+  },
+  {
+   "t": 89.58,
+   "user": "Based_Goblin_9113",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 89.906,
+   "user": "bombardiroKid36",
+   "text": "this approach is tuff, but that open sand got no mercy and the next corner looks like a whole trap",
+   "kind": "ai"
+  },
+  {
+   "t": 90.057,
+   "user": "NovaTTV",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 90.192,
+   "user": "dani.2k",
+   "text": "tuff",
+   "kind": "filler"
+  },
+  {
+   "t": 90.906,
+   "user": "bombardiroKid36",
+   "text": "lowkey fire",
+   "kind": "filler"
+  },
+  {
+   "t": 90.966,
+   "user": "lowkey.boss",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 91.026,
+   "user": "xXGoofyGremlinXx",
+   "text": "@ella.zz facts",
+   "kind": "filler"
+  },
+  {
+   "t": 91.468,
+   "user": "sweatyfan",
+   "text": "400 xp pop!",
+   "kind": "ai"
+  },
+  {
+   "t": 92.852,
+   "user": "mogger.gamer",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 94.456,
+   "user": "CrustyGod",
+   "text": "SHIELD GONE 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 95.294,
+   "user": "theNpcGoblin",
+   "text": "How did that miss?",
+   "kind": "ai"
+  },
+  {
+   "t": 96.942,
+   "user": "ella.zz",
+   "text": "lighthouse retreat",
+   "kind": "ai"
+  },
+  {
+   "t": 97.073,
+   "user": "xXGoofyGremlinXx",
+   "text": "chat what we eating",
+   "kind": "filler"
+  },
+  {
+   "t": 97.574,
+   "user": "tuff.gremlin",
+   "text": "this spray was ugly, blud said 'i'm gonna get them' and the bullets went sightseeing instead",
+   "kind": "ai"
+  },
+  {
+   "t": 98.587,
+   "user": "bombardiroKid36",
+   "text": "12 damage only",
+   "kind": "ai"
+  },
+  {
+   "t": 99.502,
+   "user": "NovaTTV",
+   "text": "sand lobby",
+   "kind": "ai"
+  },
+  {
+   "t": 99.64,
+   "user": "ratio_demon",
+   "text": "@theNpcGoblin +400 aura, -2 aim",
+   "kind": "ai"
+  },
+  {
+   "t": 100.632,
+   "user": "sweatyfan",
+   "text": "💀💀",
+   "kind": "filler"
+  },
+  {
+   "t": 101.349,
+   "user": "lowkey.boss",
+   "text": "enemy is flying uphill",
+   "kind": "ai"
+  },
+  {
+   "t": 102.193,
+   "user": "maxx2770",
+   "text": "npc",
+   "kind": "ai"
+  },
+  {
+   "t": 102.282,
+   "user": "realKit",
+   "text": "little hit, huge panic, and now that runner at the lighthouse is getting mogged by gravity more than bullets",
+   "kind": "ai"
+  },
+  {
+   "t": 103.366,
+   "user": "rowan_irl",
+   "text": "sigma",
+   "kind": "filler"
+  },
+  {
+   "t": 105.465,
+   "user": "lowkey.boss",
+   "text": "lock in",
+   "kind": "filler"
+  },
+  {
+   "t": 106.252,
+   "user": "mewing.boss",
+   "text": "aura",
+   "kind": "ai"
+  },
+  {
+   "t": 107.302,
+   "user": "bombardiroKid36",
+   "text": "oh no",
+   "kind": "filler"
+  },
+  {
+   "t": 109.014,
+   "user": "mewing.boss",
+   "text": "6 7",
+   "kind": "filler"
+  },
+  {
+   "t": 109.708,
+   "user": "realKit",
+   "text": "bro got stephanie on speed dial",
+   "kind": "ai"
+  },
+  {
+   "t": 109.806,
+   "user": "Based_Goblin_9113",
+   "text": "CHAT",
+   "kind": "filler"
+  },
+  {
+   "t": 111.78,
+   "user": "DeluluTax",
+   "text": "boss or building?",
+   "kind": "ai"
+  },
+  {
+   "t": 112.409,
+   "user": "sweatyfan",
+   "text": "13 bullets is criminal",
+   "kind": "ai"
+  },
+  {
+   "t": 112.757,
+   "user": "lowkey.boss",
+   "text": "npc behaviour",
+   "kind": "filler"
+  },
+  {
+   "t": 113.693,
+   "user": "maxx2770",
+   "text": "storm eating ankles",
+   "kind": "ai"
+  },
+  {
+   "t": 115.268,
+   "user": "sigmaMain420",
+   "text": "BRO IS HIM",
+   "kind": "filler"
+  },
+  {
+   "t": 116.161,
+   "user": "realKit",
+   "text": "💀",
+   "kind": "filler"
+  },
+  {
+   "t": 116.282,
+   "user": "toilet.ninja",
+   "text": "W",
+   "kind": "filler"
+  },
+  {
+   "t": 116.807,
+   "user": "NovaTTV",
+   "text": "if that purple misses, cooked",
+   "kind": "ai"
+  },
+  {
+   "t": 116.963,
+   "user": "bombardiroKid36",
+   "text": "27 left, no chill",
+   "kind": "ai"
+  },
+  {
+   "t": 118.368,
+   "user": "xXGoofyGremlinXx",
+   "text": "SHOOT IT",
+   "kind": "ai"
+  },
+  {
+   "t": 118.556,
+   "user": "mewing.boss",
+   "text": "peek them",
+   "kind": "ai"
+  },
+  {
+   "t": 118.616,
+   "user": "realKit",
+   "text": "bro said i see someone, chat counts it now",
+   "kind": "ai"
+  },
+  {
+   "t": 118.825,
+   "user": "maxx2770",
+   "text": "47 seconds??",
+   "kind": "ai"
+  },
+  {
+   "t": 119.753,
+   "user": "sigmafarmer",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 120.422,
+   "user": "ella.zz",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 121.667,
+   "user": "CrustyGod",
+   "text": "6 7",
+   "kind": "ai"
+  },
+  {
+   "t": 121.727,
+   "user": "lowkey.boss",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 122.257,
+   "user": "sigmaMain420",
+   "text": "full hp full shield, no excuses",
+   "kind": "ai"
+  },
+  {
+   "t": 123.721,
+   "user": "DeluluTax",
+   "text": "+aura",
+   "kind": "filler"
+  },
+  {
+   "t": 123.781,
+   "user": "maxirl2011",
+   "text": "use the board",
+   "kind": "ai"
+  },
+  {
+   "t": 124.511,
+   "user": "dani.2k",
+   "text": "29 left and bro still asking stephanie, chapter 1 anxiety returning, that tree is bait and the boss is probably a whole trap",
+   "kind": "ai"
+  },
+  {
+   "t": 125.467,
+   "user": "tuff.gremlin",
+   "text": "finish fast",
+   "kind": "ai"
+  },
+  {
+   "t": 131.686,
+   "user": "sigmaMain420",
+   "text": "HIGH GROUND",
+   "kind": "ai"
+  },
+  {
+   "t": 131.84,
+   "user": "CrustyGod",
+   "text": "rock peek time 😹",
+   "kind": "ai"
+  },
+  {
+   "t": 132.078,
+   "user": "realSara",
+   "text": "stephanie clocking in",
+   "kind": "ai"
+  },
+  {
+   "t": 132.203,
+   "user": "bombardiroKid36",
+   "text": "aiminggg",
+   "kind": "ai"
+  },
+  {
+   "t": 134.064,
+   "user": "theGrimaceTax",
+   "text": "that crouch aim is nasty, keep beams on the runner and ignore the storm for one sec, this looks like a free elim",
+   "kind": "ai"
+  },
+  {
+   "t": 138.373,
+   "user": "sigmaMain420",
+   "text": "SHOOT NOW",
+   "kind": "ai"
+  },
+  {
+   "t": 139.365,
+   "user": "xXGoofyGremlinXx",
+   "text": "stephanie 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 140.365,
+   "user": "xXGoofyGremlinXx",
+   "text": "tuff",
+   "kind": "filler"
+  },
+  {
+   "t": 140.425,
+   "user": "CrustyGod",
+   "text": "🏔️🔥🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 140.485,
+   "user": "bombardiroKid36",
+   "text": "chat",
+   "kind": "filler"
+  },
+  {
+   "t": 140.689,
+   "user": "realSara",
+   "text": "hold your breath",
+   "kind": "ai"
+  },
+  {
+   "t": 141.485,
+   "user": "bombardiroKid36",
+   "text": "ONE ELIM",
+   "kind": "ai"
+  },
+  {
+   "t": 141.818,
+   "user": "bussin.farmer",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 141.911,
+   "user": "realKit",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 142.939,
+   "user": "rowan_irl",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 143.269,
+   "user": "sigmafarmer",
+   "text": "enemy deleted",
+   "kind": "ai"
+  },
+  {
+   "t": 143.343,
+   "user": "DeluluTax",
+   "text": "assist secured",
+   "kind": "ai"
+  },
+  {
+   "t": 143.556,
+   "user": "Based_Goblin_9113",
+   "text": "@sigmaMain420 ratio",
+   "kind": "filler"
+  },
+  {
+   "t": 143.97,
+   "user": "sigmaMain420",
+   "text": "+75 LETS GOO",
+   "kind": "ai"
+  },
+  {
+   "t": 145.39,
+   "user": "realSara",
+   "text": "that beam was clean",
+   "kind": "ai"
+  },
+  {
+   "t": 146.427,
+   "user": "ratio_demon",
+   "text": "W",
+   "kind": "ai"
+  },
+  {
+   "t": 147.318,
+   "user": "dani.2k",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.603,
+   "user": "mogger.gamer",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.663,
+   "user": "Based_Goblin_9113",
+   "text": "bro got folded",
+   "kind": "ai"
+  },
+  {
+   "t": 147.908,
+   "user": "theGrimaceTax",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 150.407,
+   "user": "lowkey.boss",
+   "text": "@Based_Goblin_9113 +1",
+   "kind": "filler"
+  },
+  {
+   "t": 151.94,
+   "user": "Based_Goblin_9113",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 152.609,
+   "user": "skibidiAndy420",
+   "text": "@realSara they finally found a target and the lobby folded, this is why the board looked sus earlier",
+   "kind": "ai"
+  },
+  {
+   "t": 153.454,
+   "user": "bussin.farmer",
+   "text": "the sky is the real map",
+   "kind": "ai"
+  },
+  {
+   "t": 153.524,
+   "user": "toilet.ninja",
+   "text": "high ground arc",
+   "kind": "ai"
+  },
+  {
+   "t": 153.75,
+   "user": "bombardiroKid36",
+   "text": "@realSara that elim was clean no cap",
+   "kind": "ai"
+  },
+  {
+   "t": 154.943,
+   "user": "realSara",
+   "text": "okay is crazy after that snipe",
+   "kind": "ai"
+  },
+  {
+   "t": 156.129,
+   "user": "maxx2770",
+   "text": "helipad zone looks cooked",
+   "kind": "ai"
+  },
+  {
+   "t": 157.151,
+   "user": "sweatyfan",
+   "text": "that sandy path angle is evil, if that shot lands it's giving clean second place energy for the lobby",
+   "kind": "ai"
+  },
+  {
+   "t": 157.425,
+   "user": "dani.2k",
+   "text": "hoverboard era lowkey elite",
+   "kind": "ai"
+  },
+  {
+   "t": 158.681,
+   "user": "Based_Goblin_9113",
+   "text": "bro about to free fall menacingly",
+   "kind": "ai"
+  },
+  {
+   "t": 161.381,
+   "user": "sweatyfan",
+   "text": "😹",
+   "kind": "filler"
+  },
+  {
+   "t": 161.802,
+   "user": "sigmafarmer",
+   "text": "33 left still",
+   "kind": "ai"
+  },
+  {
+   "t": 162.938,
+   "user": "maxx2770",
+   "text": "riverbank landing clean",
+   "kind": "ai"
+  },
+  {
+   "t": 163.932,
+   "user": "ratio_demon",
+   "text": "3 kills now",
+   "kind": "ai"
+  },
+  {
+   "t": 163.992,
+   "user": "lowkey.boss",
+   "text": "bro said what should i do now like the command npc rebooted mid fight, stephanie is absolutely driving this",
+   "kind": "ai"
+  },
+  {
+   "t": 164.052,
+   "user": "toilet.ninja",
+   "text": "enemy in sight",
+   "kind": "ai"
+  },
+  {
+   "t": 165.081,
+   "user": "sweatyfan",
+   "text": "that angle is nasty",
+   "kind": "ai"
+  },
+  {
+   "t": 165.656,
+   "user": "DeluluTax",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 165.716,
+   "user": "mewing.boss",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 165.844,
+   "user": "xXGoofyGremlinXx",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 166.305,
+   "user": "bombardiroKid36",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 166.643,
+   "user": "realSara",
+   "text": "postion reset, chat breathe",
+   "kind": "ai"
+  },
+  {
+   "t": 167.026,
+   "user": "xXGoofyGremlinXx",
+   "text": "fr",
+   "kind": "filler"
+  },
+  {
+   "t": 167.305,
+   "user": "bombardiroKid36",
+   "text": "@sweatyfan +1",
+   "kind": "filler"
+  },
+  {
+   "t": 167.365,
+   "user": "theDeluluLord",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 168.166,
+   "user": "CrustyGod",
+   "text": "🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 169.201,
+   "user": "bombardiroKid36",
+   "text": "800 xp is rude",
+   "kind": "ai"
+  },
+  {
+   "t": 169.261,
+   "user": "DeluluTax",
+   "text": "ohio",
+   "kind": "filler"
+  },
+  {
+   "t": 169.891,
+   "user": "tuff.gremlin",
+   "text": "enemy got shredded",
+   "kind": "ai"
+  },
+  {
+   "t": 170.354,
+   "user": "toilet.ninja",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 170.439,
+   "user": "DeluluTax",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 171.555,
+   "user": "mogger.gamer",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 171.773,
+   "user": "xXGoofyGremlinXx",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 173.109,
+   "user": "mogger.gamer",
+   "text": "@sweatyfan that reload was criminal",
+   "kind": "ai"
+  },
+  {
+   "t": 174.14,
+   "user": "sweatyfan",
+   "text": "that knock bought so much space",
+   "kind": "ai"
+  },
+  {
+   "t": 177.22,
+   "user": "DeluluTax",
+   "text": "gas station arc",
+   "kind": "ai"
+  },
+  {
+   "t": 178.325,
+   "user": "lowkey.boss",
+   "text": "reload while soaking, sus",
+   "kind": "ai"
+  },
+  {
+   "t": 178.428,
+   "user": "NovaTTV",
+   "text": "locked in near the river, no cap",
+   "kind": "ai"
+  },
+  {
+   "t": 178.642,
+   "user": "theNpcGoblin",
+   "text": "storm saying hurry up 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 179.075,
+   "user": "tralaleroSlayer67",
+   "text": "first",
+   "kind": "filler"
+  },
+  {
+   "t": 181.019,
+   "user": "tralaleroSlayer67",
+   "text": "zero build sermon at the pump",
+   "kind": "ai"
+  },
+  {
+   "t": 181.303,
+   "user": "theDeluluLord",
+   "text": "wood tax paid",
+   "kind": "ai"
+  },
+  {
+   "t": 181.953,
+   "user": "maxirl2011",
+   "text": "take every fight fr",
+   "kind": "ai"
+  },
+  {
+   "t": 182.089,
+   "user": "sweatyfan",
+   "text": "+75 xp freebie",
+   "kind": "ai"
+  },
+  {
+   "t": 184.226,
+   "user": "bombardiroKid36",
+   "text": "27 left and staring",
+   "kind": "ai"
+  },
+  {
+   "t": 186.195,
+   "user": "Based_Goblin_9113",
+   "text": "WEEEEEE",
+   "kind": "ai"
+  },
+  {
+   "t": 186.688,
+   "user": "toilet.ninja",
+   "text": "im crying",
+   "kind": "filler"
+  },
+  {
+   "t": 188.279,
+   "user": "mogger.gamer",
+   "text": "clip that leap",
+   "kind": "ai"
+  },
+  {
+   "t": 188.645,
+   "user": "xXGoofyGremlinXx",
+   "text": "move already bro",
+   "kind": "ai"
+  },
+  {
+   "t": 189.496,
+   "user": "sweatyfan",
+   "text": "jump pad value insane",
+   "kind": "ai"
+  },
+  {
+   "t": 191.251,
+   "user": "DeluluTax",
+   "text": "palm trees lowkey healing",
+   "kind": "ai"
+  },
+  {
+   "t": 192.242,
+   "user": "bussin.farmer",
+   "text": "lowkey chill",
+   "kind": "filler"
+  },
+  {
+   "t": 193.73,
+   "user": "NovaTTV",
+   "text": "cut left then gas, locked in",
+   "kind": "ai"
+  },
+  {
+   "t": 194.669,
+   "user": "sigmafarmer",
+   "text": "go top",
+   "kind": "ai"
+  },
+  {
+   "t": 195.204,
+   "user": "skibidiAndy420",
+   "text": "26 alive and still marching, fr",
+   "kind": "ai"
+  },
+  {
+   "t": 195.568,
+   "user": "bussin.farmer",
+   "text": "tuff",
+   "kind": "ai"
+  },
+  {
+   "t": 198.966,
+   "user": "sigmaMain420",
+   "text": "@sigmafarmer real",
+   "kind": "filler"
+  },
+  {
+   "t": 200.119,
+   "user": "bombardiroKid36",
+   "text": "100m",
+   "kind": "ai"
+  },
+  {
+   "t": 201.458,
+   "user": "DeluluTax",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 202.866,
+   "user": "sweatyfan",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 203.158,
+   "user": "xXGoofyGremlinXx",
+   "text": "listening mode on",
+   "kind": "ai"
+  },
+  {
+   "t": 203.619,
+   "user": "lowkey.boss",
+   "text": "frosted flats is ohio",
+   "kind": "ai"
+  },
+  {
+   "t": 204.211,
+   "user": "mogger.gamer",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 207.707,
+   "user": "theNpcGoblin",
+   "text": "skibidi",
+   "kind": "ai"
+  },
+  {
+   "t": 210.176,
+   "user": "ratio_demon",
+   "text": "+7 aura",
+   "kind": "ai"
+  },
+  {
+   "t": 210.773,
+   "user": "lowkey.boss",
+   "text": "storm 37",
+   "kind": "ai"
+  },
+  {
+   "t": 210.841,
+   "user": "sigmafarmer",
+   "text": "left after this",
+   "kind": "ai"
+  },
+  {
+   "t": 211.371,
+   "user": "bussin.farmer",
+   "text": "that turn wins games",
+   "kind": "ai"
+  },
+  {
+   "t": 211.813,
+   "user": "bombardiroKid36",
+   "text": "do it",
+   "kind": "ai"
+  },
+  {
+   "t": 213.184,
+   "user": "theNpcGoblin",
+   "text": "vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 213.322,
+   "user": "xXGoofyGremlinXx",
+   "text": "14 left",
+   "kind": "ai"
+  },
+  {
+   "t": 215.713,
+   "user": "DeluluTax",
+   "text": "pretty view",
+   "kind": "ai"
+  },
+  {
+   "t": 217.512,
+   "user": "Based_Goblin_9113",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 217.937,
+   "user": "NovaTTV",
+   "text": "left check",
+   "kind": "ai"
+  },
+  {
+   "t": 221.377,
+   "user": "sigmafarmer",
+   "text": "4s L",
+   "kind": "ai"
+  },
+  {
+   "t": 221.902,
+   "user": "bombardiroKid36",
+   "text": "colorful town?",
+   "kind": "ai"
+  },
+  {
+   "t": 226.026,
+   "user": "lowkey.boss",
+   "text": "rocky outcrop is ohio",
+   "kind": "ai"
+  },
+  {
+   "t": 227.354,
+   "user": "DeluluTax",
+   "text": "4 left 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 228.6,
+   "user": "bussin.farmer",
+   "text": "purple loot carrying",
+   "kind": "ai"
+  },
+  {
+   "t": 229.3,
+   "user": "toilet.ninja",
+   "text": "turn left already",
+   "kind": "ai"
+  },
+  {
+   "t": 230.35,
+   "user": "maxx2770",
+   "text": "L",
+   "kind": "filler"
+  },
+  {
+   "t": 233.21,
+   "user": "sigmaMain420",
+   "text": "four players and 100 hp, this is the calm before the crashout",
+   "kind": "ai"
+  },
+  {
+   "t": 233.791,
+   "user": "NovaTTV",
+   "text": "bro got the whole npc path loaded, keep pushing through the trees, that settlement boutta be tuff if they fumbles now",
+   "kind": "ai"
+  },
+  {
+   "t": 236.333,
+   "user": "Based_Goblin_9113",
+   "text": "@NovaTTV W take",
+   "kind": "filler"
+  },
+  {
+   "t": 236.933,
+   "user": "realKit",
+   "text": "tree reset",
+   "kind": "ai"
+  },
+  {
+   "t": 237.215,
+   "user": "theNpcGoblin",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 237.536,
+   "user": "DeluluTax",
+   "text": "why that tree look cursed?",
+   "kind": "ai"
+  },
+  {
+   "t": 237.596,
+   "user": "xXGoofyGremlinXx",
+   "text": "90 degrees NOW",
+   "kind": "ai"
+  },
+  {
+   "t": 239.413,
+   "user": "CrustyGod",
+   "text": "🥀",
+   "kind": "ai"
+  },
+  {
+   "t": 239.651,
+   "user": "lowkey.boss",
+   "text": "crouch meta",
+   "kind": "ai"
+  },
+  {
+   "t": 240.462,
+   "user": "NovaTTV",
+   "text": "stephanie in full command npc mode",
+   "kind": "ai"
+  },
+  {
+   "t": 243.234,
+   "user": "mewing.boss",
+   "text": "cliff edge goated",
+   "kind": "ai"
+  },
+  {
+   "t": 243.908,
+   "user": "ratio_demon",
+   "text": "@lowkey.boss +1",
+   "kind": "filler"
+  },
+  {
+   "t": 244.643,
+   "user": "sweatyfan",
+   "text": "storm timer screaming and bro still obeying every step like stephanie’s errand boy, 14 left means one bad peek and it’s chopped",
+   "kind": "ai"
+  },
+  {
+   "t": 246.174,
+   "user": "ratio_demon",
+   "text": "+12 aura for not panic spraying, but the scan loop is still farming nothing",
+   "kind": "ai"
+  },
+  {
+   "t": 246.437,
+   "user": "toiletEnjoyer2009",
+   "text": "mewing",
+   "kind": "ai"
+  },
+  {
+   "t": 247.81,
+   "user": "theDeluluLord",
+   "text": "@toiletEnjoyer2009 W take",
+   "kind": "filler"
+  },
+  {
+   "t": 248.048,
+   "user": "xXGoofyGremlinXx",
+   "text": "chat is this real",
+   "kind": "ai"
+  },
+  {
+   "t": 249.048,
+   "user": "xXGoofyGremlinXx",
+   "text": "chat what we eating",
+   "kind": "filler"
+  },
+  {
+   "t": 250.709,
+   "user": "CrustyGod",
+   "text": "hold it bro",
+   "kind": "ai"
+  },
+  {
+   "t": 251.281,
+   "user": "bussin.farmer",
+   "text": "still nothing",
+   "kind": "ai"
+  },
+  {
+   "t": 252.77,
+   "user": "DeluluTax",
+   "text": "jonkeeland arc??",
+   "kind": "ai"
+  },
+  {
+   "t": 256.289,
+   "user": "sigmafarmer",
+   "text": "tuff",
+   "kind": "filler"
+  },
+  {
+   "t": 256.943,
+   "user": "sweatyfan",
+   "text": "waiting mode",
+   "kind": "ai"
+  },
+  {
+   "t": 257.899,
+   "user": "mogger.gamer",
+   "text": "bro's hugging that cliff like it's rent, weapon ready but nobody's home 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 259.852,
+   "user": "realKit",
+   "text": "that roof view is nasty",
+   "kind": "ai"
+  },
+  {
+   "t": 263.046,
+   "user": "sigmaMain420",
+   "text": "@realKit ratio",
+   "kind": "filler"
+  },
+  {
+   "t": 263.106,
+   "user": "CrustyGod",
+   "text": "rooftop sermon",
+   "kind": "ai"
+  },
+  {
+   "t": 264.296,
+   "user": "sweatyfan",
+   "text": "+900 xp nice",
+   "kind": "ai"
+  },
+  {
+   "t": 264.556,
+   "user": "DeluluTax",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 265.661,
+   "user": "xXGoofyGremlinXx",
+   "text": "keep rotating is law, no cap this is the high ground pilgrim bible right here",
+   "kind": "ai"
+  },
+  {
+   "t": 265.721,
+   "user": "toiletEnjoyer2009",
+   "text": "roller coaster climb",
+   "kind": "ai"
+  },
+  {
+   "t": 266.934,
+   "user": "sigmaMain420",
+   "text": "W",
+   "kind": "ai"
+  },
+  {
+   "t": 267.947,
+   "user": "ratio_demon",
+   "text": "@sweatyfan nah 💀",
+   "kind": "filler"
+  },
+  {
+   "t": 268.007,
+   "user": "tralaleroSlayer67",
+   "text": "bro is NOT HIM",
+   "kind": "ai"
+  },
+  {
+   "t": 270.055,
+   "user": "NovaTTV",
+   "text": "19 ammo",
+   "kind": "ai"
+  },
+  {
+   "t": 270.59,
+   "user": "ratio_demon",
+   "text": "high ground just mogged the carnival below",
+   "kind": "ai"
+  },
+  {
+   "t": 271.626,
+   "user": "bombardiroKid36",
+   "text": "chat",
+   "kind": "filler"
+  },
+  {
+   "t": 274.071,
+   "user": "DeluluTax",
+   "text": "why the roller coaster so loud",
+   "kind": "ai"
+  },
+  {
+   "t": 275.006,
+   "user": "Based_Goblin_9113",
+   "text": "bro asked if center, and chat said obedience. keep scanning, then slide when the circle blinks",
+   "kind": "ai"
+  },
+  {
+   "t": 276.876,
+   "user": "tess_tv",
+   "text": "circular structure kinda nice",
+   "kind": "ai"
+  },
+  {
+   "t": 277.969,
+   "user": "skibidiAndy420",
+   "text": "mewing rn",
+   "kind": "filler"
+  },
+  {
+   "t": 278.261,
+   "user": "bombardiroKid36",
+   "text": "11 ammo",
+   "kind": "ai"
+  },
+  {
+   "t": 278.436,
+   "user": "dani.2k",
+   "text": "@ratio_demon bro what",
+   "kind": "filler"
+  },
+  {
+   "t": 279.261,
+   "user": "bombardiroKid36",
+   "text": "@xXGoofyGremlinXx +1",
+   "kind": "filler"
+  },
+  {
+   "t": 279.321,
+   "user": "xXGoofyGremlinXx",
+   "text": "hoverboard entry was bussin",
+   "kind": "ai"
+  },
+  {
+   "t": 279.381,
+   "user": "DeluluTax",
+   "text": "tuff",
+   "kind": "filler"
+  },
+  {
+   "t": 280.321,
+   "user": "xXGoofyGremlinXx",
+   "text": "@bombardiroKid36 L take",
+   "kind": "filler"
+  },
+  {
+   "t": 280.63,
+   "user": "dani.2k",
+   "text": "slide looks free",
+   "kind": "ai"
+  },
+  {
+   "t": 282.338,
+   "user": "skibidiAndy420",
+   "text": "keep height bro",
+   "kind": "ai"
+  },
+  {
+   "t": 282.595,
+   "user": "tralaleroSlayer67",
+   "text": "that climb is cooked if contested",
+   "kind": "ai"
+  },
+  {
+   "t": 282.9,
+   "user": "rowan_irl",
+   "text": "W",
+   "kind": "filler"
+  },
+  {
+   "t": 287.57,
+   "user": "skibidiAndy420",
+   "text": "nah that ride is bait",
+   "kind": "ai"
+  },
+  {
+   "t": 290.073,
+   "user": "toiletEnjoyer2009",
+   "text": "ferris wheel L",
+   "kind": "ai"
+  },
+  {
+   "t": 290.477,
+   "user": "NovaTTV",
+   "text": "that ride screams fanum tax",
+   "kind": "ai"
+  },
+  {
+   "t": 291.62,
+   "user": "realKit",
+   "text": "bro found the scenic route",
+   "kind": "ai"
+  },
+  {
+   "t": 292.011,
+   "user": "theGrimaceTax",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 293.925,
+   "user": "lowkey.boss",
+   "text": "waste",
+   "kind": "ai"
+  },
+  {
+   "t": 294.588,
+   "user": "rowan_irl",
+   "text": "get down bro",
+   "kind": "ai"
+  },
+  {
+   "t": 295.434,
+   "user": "bombardiroKid36",
+   "text": "track arc",
+   "kind": "ai"
+  },
+  {
+   "t": 295.735,
+   "user": "realSara",
+   "text": "waste of time confirmed, move or stay cooked",
+   "kind": "ai"
+  },
+  {
+   "t": 299.795,
+   "user": "Based_Goblin_9113",
+   "text": "endgame vibes",
+   "kind": "ai"
+  }
+ ]
+}

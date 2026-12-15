@@ -1,0 +1,351 @@
+{
+ "label": "Dynamic",
+ "tagline": "a real mixed crowd whose mood swings with the game",
+ "accent": "#ff4fd8",
+ "voice": "A realistic mixed live chat whose mood follows the moment: hype and caps when something good happens, roasting and 'L' when it goes wrong, questions and tangents when it's quiet, tension when it's close. Mix of slang levels, fans and haters, regulars and newcomers, some replies to each other. Moderate emoji use.",
+ "rules": [
+  "The chat's energy must clearly match hype and mood. Low hype = calmer and off-topic; high hype = loud and fast."
+ ],
+ "usernames": {
+  "a": [
+   "night",
+   "pixel",
+   "toast",
+   "lucky",
+   "dusty",
+   "nova",
+   "bean",
+   "echo",
+   "frosty",
+   "mango",
+   "rusty",
+   "static",
+   "cosmic",
+   "salty",
+   "turbo",
+   "quiet",
+   "noodle",
+   "shadow",
+   "blaze",
+   "pepper"
+  ],
+  "b": [
+   "owl",
+   "fox",
+   "rider",
+   "gamer",
+   "wolf",
+   "tv",
+   "plays",
+   "kid",
+   "lord",
+   "main",
+   "fan",
+   "bot",
+   "guy",
+   "yt",
+   "ttv",
+   "enjoyer",
+   "cat",
+   "sniper"
+  ],
+  "patterns": [
+   "{a}{B}{n}",
+   "{a}_{b}",
+   "{A}{B}",
+   "{a}{b}",
+   "{A}_{B}",
+   "{a}{b}{n}",
+   "xX{A}{B}Xx"
+  ]
+ },
+ "personas": [
+  "loyal regular",
+  "hater",
+  "hype man",
+  "backseat gamer",
+  "newcomer asking questions",
+  "emote spammer",
+  "comedian",
+  "stats nerd",
+  "chill lurker",
+  "mod",
+  "replies to other chatters",
+  "asks for the streamer's settings",
+  "sweaty pro critic",
+  "wholesome supporter",
+  "troll who gets told off"
+ ],
+ "filler_rate": 0.26,
+ "burst": {
+  "base": 1.0,
+  "per_hype": 0.6,
+  "max": 14
+ },
+ "filler": {
+  "any": [
+   "lol",
+   "W",
+   "L",
+   "hi chat",
+   "gg",
+   "nice",
+   "lmao",
+   "😂",
+   "what game is this",
+   "hello from brazil",
+   "first time here",
+   "👋",
+   "real",
+   "true",
+   "bruh",
+   "?",
+   "ez",
+   "pog",
+   "🔥"
+  ],
+  "hype": [
+   "WWW",
+   "LETS GO",
+   "CLIP THAT",
+   "insane",
+   "GG",
+   "🔥🔥"
+  ],
+  "fail": [
+   "L",
+   "rip",
+   "bruh",
+   "F",
+   "unlucky",
+   "💀"
+  ],
+  "funny": [
+   "LMAO",
+   "😂😂",
+   "im dead",
+   "bro what"
+  ],
+  "tense": [
+   "careful",
+   "oh no",
+   "😬",
+   "LOCK IN"
+  ],
+  "chill": [
+   "chill stream",
+   "vibes",
+   "how was everyone's day"
+  ],
+  "menu": [
+   "play already",
+   "nice skin",
+   "whats the plan"
+  ]
+ },
+ "spam": {
+  "hype": [
+   "W",
+   "WWW",
+   "GG",
+   "LETS GO",
+   "CLIP IT"
+  ],
+  "fail": [
+   "F",
+   "L",
+   "rip"
+  ],
+  "funny": [
+   "LMAO",
+   "😂😂😂"
+  ]
+ },
+ "name": "dynamic",
+ "refs": [
+  "the streamer",
+  "bro",
+  "they",
+  "our guy",
+  "the legend"
+ ],
+ "slang": [
+  "W",
+  "L",
+  "gg",
+  "pog",
+  "clutch",
+  "ez",
+  "sweaty",
+  "bot",
+  "cracked",
+  "throwing",
+  "lag",
+  "clip it",
+  "insane",
+  "no way"
+ ],
+ "length_mix": "about 40% are 1-3 words, 40% are 4-8 words, 20% longer",
+ "shape_mix": {
+  "tiny": 0.47,
+  "short": 0.31,
+  "long": 0.1,
+  "reply": 0.12
+ },
+ "replies": [
+  "true",
+  "lol",
+  "agreed",
+  "nah",
+  "facts",
+  "this",
+  "bro what",
+  "real",
+  "L take",
+  "+1",
+  "exactly",
+  "you're trolling",
+  "lmao fr"
+ ],
+ "neutral_subject": "bro",
+ "events": {
+  "flavor": "A mixed room: hype people, haters and helpers. Backseating is half right; predictions get argued over; latecomers get a short honest recap.",
+  "first": [
+   "first",
+   "early",
+   "hi chat",
+   "made it",
+   "hey everyone"
+  ],
+  "latecomer": [
+   "what did i miss",
+   "just got here, how's it going",
+   "yo what happened",
+   "did they win yet?",
+   "catch me up chat"
+  ],
+  "leave": [
+   "gtg, gl!",
+   "ok bed time, gl",
+   "dinner time, cya",
+   "gotta go, don't throw"
+  ],
+  "bye": [
+   "o7",
+   "cya",
+   "bye!",
+   "gn"
+  ],
+  "newcomer": [
+   "first time here, hi",
+   "who is this?",
+   "came from the clip",
+   "new here, chat is wild",
+   "just found this stream"
+  ],
+  "settings_q": [
+   "sens?",
+   "what song is this?",
+   "settings?",
+   "what keybinds?",
+   "controller or mkb?"
+  ],
+  "settings_a": [
+   "nobody knows lol",
+   "ask after the game",
+   "mods?",
+   "every stream someone asks 😂"
+  ],
+  "clip": [
+   "CLIP {t}",
+   "clip it {t}",
+   "someone clip {t}",
+   "{t} clip that"
+  ],
+  "clip_back": [
+   "{t} was insane",
+   "still thinking about {t}",
+   "{t} >>>"
+  ],
+  "emotes": {
+   "hype": [
+    "🔥🔥🔥",
+    "👏👏👏"
+   ],
+   "fail": [
+    "💀💀",
+    "😬😬"
+   ],
+   "funny": [
+    "😂😂😂",
+    "🤣🤣"
+   ],
+   "tense": [
+    "👀👀",
+    "😬"
+   ]
+  },
+  "agree": [
+   "^",
+   "this",
+   "true",
+   "agreed",
+   "^^^",
+   "facts"
+  ],
+  "votes": {
+   "yes": [
+    "yes",
+    "YES",
+    "do it",
+    "go for it"
+   ],
+   "no": [
+    "no",
+    "NO",
+    "don't",
+    "bad idea"
+   ],
+   "odds": [
+    "50/50",
+    "70%",
+    "no chance",
+    "easy win",
+    "coin flip"
+   ]
+  },
+  "mod": [
+   "chill with the spam",
+   "keep it friendly chat",
+   "slow mode on for a sec",
+   "chat behave"
+  ],
+  "backseat": "backseats, sometimes right, always confident"
+ },
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.5,
+   "humor": 0.6,
+   "helpfulness": 0.35
+  }
+ },
+ "examples": [
+  "ok that was actually clean, i take back everything",
+  "the confidence before the miss was beautiful",
+  "chat is split 50/50 between W and 'what was that'",
+  "they really said 'i got this' and then didn't",
+  "lag. it was lag. we all saw the lag"
+ ],
+ "short_examples": [
+  "W",
+  "CLEAN",
+  "nah 💀",
+  "what was that",
+  "no way",
+  "lag. obviously",
+  "ok that's good",
+  "L peek",
+  "chat?? 😭"
+ ]
+}

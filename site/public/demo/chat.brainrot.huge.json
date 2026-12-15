@@ -1,0 +1,5309 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "brainrot",
+ "label": "Brain-rot",
+ "duration": 300.606009,
+ "seed": 3938876482,
+ "accent": "#a3ff12",
+ "settings": {
+  "style": "brainrot",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "huge",
+  "regulars": 0.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.8,
+  "wordiness": 0.25,
+  "helpfulness": 0.15,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "zero-build coach-ing a whole lobby like a drill sergeant, until the streamer takes the literal ferris-wheel “no time wasted” L 💀",
+  "nicknames": [
+   "coachbot",
+   "storm wrangler",
+   "high-ground goblin"
+  ],
+  "bits": [
+   {
+    "bit": "stephanie ping-pong",
+    "start": 10,
+    "callbacks": [
+     25,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "count it: “found someone, stephanie” #1"
+     },
+     {
+      "m": 25,
+      "t": 102.0,
+      "do": "spam stephanie whenever a boss is even mentioned"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "chant “stephanie i got them” like it’s a victory royale"
+     }
+    ]
+   },
+   {
+    "bit": "shield cracking whiplash",
+    "start": 10,
+    "callbacks": [
+     22,
+     36
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "type “shield POP” every time damage pops"
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "watch the miss—reply “nah you’re just buffering”"
+     },
+     {
+      "m": 36,
+      "t": 146.0,
+      "do": "go WILD at +1,200 xp shield cracked elimination"
+     }
+    ]
+   },
+   {
+    "bit": "keep going command loop",
+    "start": 46,
+    "callbacks": [
+     51,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "repeat “keep going, do not stop” like a timer"
+     },
+     {
+      "m": 51,
+      "t": 206.0,
+      "do": "when they hesitate, chat: “no excuses”"
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "instant reply “no delay. go.” when they crouch"
+     }
+    ]
+   },
+   {
+    "bit": "ferris wheel time-waste",
+    "start": 70,
+    "callbacks": [
+     73
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "post “is that good?!” like a legal question"
+     },
+     {
+      "m": 73,
+      "t": 294.0,
+      "do": "payload: “stay grounded” gets memed into silence"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "pink truck double"
+   },
+   {
+    "m": 15,
+    "t": 62.0,
+    "tag": "we control this zone"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "how did that miss"
+   },
+   {
+    "m": 46,
+    "t": 186.0,
+    "tag": "move 50m, cut left"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "follow every word"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel regret"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“i’m riding a ferris wheel… is that good?” chat: GET OFF. streamer: “no, that’s a waste of time.” ratio’d by gravity 💀",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“get off that ferris wheel. stay grounded” (chat already posted it, streamer just finally heard it)"
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“there’s only nine people left.” chat: yep, because you spent 4 minutes thinking 😹"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 25,
+    "t": 102.0,
+    "ask": "boss ahead—yolo or regroup on high ground?",
+    "resolve": 34,
+    "resolve_t": 138.0,
+    "outcome": "yolo’d fights from high ground, power eliminated"
+   },
+   {
+    "m": 72,
+    "t": 290.0,
+    "ask": "ferris wheel: commit or escape right now?",
+    "resolve": 74,
+    "resolve_t": 298.0,
+    "outcome": "escapes ferris wheel, asks where to go"
+   }
+  ],
+  "cast": [
+   {
+    "user": "theUncAndy",
+    "stance": "doubter",
+    "catchphrase": "timeouts loaded, bro",
+    "pal": "crusty.haver",
+    "pal_type": "rival",
+    "bet": {
+     "m": 0,
+     "t": 2.0,
+     "text": "they’re about to throw the early advantage",
+     "resolve": 36,
+     "resolve_t": 146.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "Sus_Gamer_67",
+    "stance": "believer",
+    "catchphrase": "stephanie = gps",
+    "pal": "BasedKid",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 42,
+     "t": 170.0,
+     "text": "this ‘take every fight’ ends in clean stack",
+     "resolve": 49,
+     "resolve_t": 198.0,
+     "right": false
+    },
+    "turn": {
+     "m": 49,
+     "t": 198.0,
+     "to": "believer"
+    }
+   },
+   {
+    "user": "xXBussinKidXx",
+    "stance": "backseater",
+    "catchphrase": "caps on, rage mode",
+    "pal": "tiktokbro",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": {
+     "m": 71,
+     "t": 286.0,
+     "to": "hater who secretly cares"
+    }
+   }
+  ],
+  "presence": {
+   "Sus_Gamer_67": [
+    156.59,
+    null
+   ],
+   "xXBussinKidXx": [
+    89.83,
+    null
+   ],
+   "xAshx": [
+    154.19,
+    null
+   ],
+   "realRuby": [
+    44.78,
+    null
+   ],
+   "kai420": [
+    127.1,
+    null
+   ],
+   "maya.yt": [
+    148.02,
+    null
+   ],
+   "LeoTTV": [
+    111.95,
+    null
+   ],
+   "realQuinn": [
+    63.54,
+    null
+   ],
+   "itsIvy": [
+    127.1,
+    null
+   ],
+   "dani_zz": [
+    153.35,
+    null
+   ],
+   "dani.yt": [
+    41.53,
+    null
+   ],
+   "omarfn2012": [
+    16.72,
+    null
+   ],
+   "ZoeTTV": [
+    138.48,
+    null
+   ],
+   "itsSara": [
+    164.04,
+    null
+   ],
+   "xNoahx": [
+    121.88,
+    null
+   ],
+   "xAvax": [
+    79.54,
+    null
+   ],
+   "remy2009": [
+    96.0,
+    null
+   ],
+   "xJakex": [
+    53.46,
+    null
+   ],
+   "itsMia": [
+    137.82,
+    null
+   ],
+   "itsRemy": [
+    48.05,
+    null
+   ],
+   "nugget_glazer": [
+    160.4,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "Sus_Gamer_67",
+   "xXBussinKidXx"
+  ],
+  "exits": [],
+  "quirks": {
+   "theUncAndy": "sig:🔥|terse",
+   "Sus_Gamer_67": "nopunct|noemoji",
+   "xXBussinKidXx": "lower|noemoji|terse",
+   "BasedKid": "nopunct|noemoji|terse",
+   "crusty.haver": "nopunct",
+   "xXFanumGodXx": "nopunct",
+   "Ohio_Lord_2012": "nopunct|wordy",
+   "tiktokbro": "nopunct|wordy",
+   "Ratio_Tax_2011": "sig:😭",
+   "moggerTax2015": "lower",
+   "Tuff_Farmer_2009": "sig:😹",
+   "sweatyGremlin8487": "nopunct|noemoji",
+   "toiletgremlin1337": "sig:👀",
+   "grimace.king": "nopunct",
+   "theAuraHaver": "lower",
+   "tralalerogod2012": "sig:😭",
+   "gooberfan": "nopunct|terse",
+   "bussinKing70": "sig:🤡",
+   "Sus_Ninja_420": "nopunct|terse",
+   "GoobyBoss": "nopunct",
+   "Cooked_Fan_7": "sig:🙏",
+   "MewingMaxxer": "caps|noemoji",
+   "ChungusEnjoyer": "lower|wordy",
+   "grimaceDemon67": "sig:😬",
+   "theGoofySlayer": "sig:🗿",
+   "deluluslayer420": "lower|wordy",
+   "sweatyandy": "nopunct|noemoji|terse",
+   "GoobyNinja": "sig:🗿",
+   "theGoofyDemon": "caps",
+   "tuff.main": "lower|terse",
+   "toiletMain2015": "nopunct|noemoji|terse",
+   "xJakex": "nopunct",
+   "remy2009": "sig:👀",
+   "xAvax": "lower|noemoji",
+   "ZoeTTV": "nopunct",
+   "dani_zz": "sig:😭",
+   "itsIvy": "lower|wordy",
+   "realQuinn": "nopunct|terse",
+   "maya.yt": "lower|terse"
+  }
+ },
+ "crowd": [
+  {
+   "name": "Crusty_Bro_2011",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "self-aware chatter who jokes chat is AI slop",
+   "weight": 0.3638
+  },
+  {
+   "name": "tuff.main",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "obsessed with the character's skin",
+   "weight": 0.2905
+  },
+  {
+   "name": "kai420",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "aura accountant tracking +/- aura",
+   "weight": 0.2541
+  },
+  {
+   "name": "ohioenjoyer",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "speaks only in slang",
+   "weight": 0.3578
+  },
+  {
+   "name": "LeoTTV",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "confused new viewer asking what game this is",
+   "weight": 0.2569
+  },
+  {
+   "name": "Ratio_Tax_2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "obsessed with the character's skin",
+   "weight": 0.4764
+  },
+  {
+   "name": "dani_zz",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "hater who calls everything mid",
+   "weight": 0.2618
+  },
+  {
+   "name": "BasedKid",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "'chapter 1 was better' nostalgia guy",
+   "weight": 0.7914
+  },
+  {
+   "name": "xXFanumGodXx",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "speaks only in slang",
+   "weight": 0.5462
+  },
+  {
+   "name": "dani.yt",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "CLIP IT guy",
+   "weight": 0.2634
+  },
+  {
+   "name": "deluluslayer420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "lurker who rarely talks",
+   "weight": 0.3138
+  },
+  {
+   "name": "xAshx",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "emoji spammer, mostly emojis",
+   "weight": 0.2511
+  },
+  {
+   "name": "Sus_Ninja_420",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "hater who calls everything mid",
+   "weight": 0.347
+  },
+  {
+   "name": "Sus_Gamer_67",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "hype man who glazes every play",
+   "weight": 0.4387,
+   "regular": true
+  },
+  {
+   "name": "xJakex",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "emoji spammer, mostly emojis",
+   "weight": 0.2768
+  },
+  {
+   "name": "GoobyBoss",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "obsessed with the character's skin",
+   "weight": 0.3421
+  },
+  {
+   "name": "realRuby",
+   "role": "member",
+   "avatar": "#009688",
+   "persona": "backseat gamer with terrible advice",
+   "weight": 0.2526
+  },
+  {
+   "name": "remy2009",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "lurker who rarely talks",
+   "weight": 0.2746
+  },
+  {
+   "name": "tralaleroboss",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "caps lock keyboard smasher",
+   "weight": 0.3702
+  },
+  {
+   "name": "tiktokbro",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "hater who calls everything mid",
+   "weight": 0.4957
+  },
+  {
+   "name": "theUncAndy",
+   "role": "mod",
+   "avatar": "#009688",
+   "persona": "the mod who threatens timeouts for fun",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "itsIvy",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "obsessed with the character's skin",
+   "weight": 0.2602
+  },
+  {
+   "name": "realQuinn",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "thinks everything is ohio",
+   "weight": 0.2586
+  },
+  {
+   "name": "Unc_Lord_2012",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "CLIP IT guy",
+   "weight": 0.2957
+  },
+  {
+   "name": "ZoeTTV",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "self-aware chatter who jokes chat is AI slop",
+   "weight": 0.2671
+  },
+  {
+   "name": "MewingMaxxer",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "asks the streamer random off-topic questions",
+   "weight": 0.3287
+  },
+  {
+   "name": "xAvax",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "'chapter 1 was better' nostalgia guy",
+   "weight": 0.2727
+  },
+  {
+   "name": "GoobyNinja",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "self-aware chatter who jokes chat is AI slop",
+   "weight": 0.3012
+  },
+  {
+   "name": "itsRemy",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "aura accountant tracking +/- aura",
+   "weight": 0.2811
+  },
+  {
+   "name": "cookedmaxxer69420",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "CLIP IT guy",
+   "weight": 0.3522
+  },
+  {
+   "name": "itsMia",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "backseat gamer with terrible advice",
+   "weight": 0.2788
+  },
+  {
+   "name": "theAuraHaver",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "emoji spammer, mostly emojis",
+   "weight": 0.4009
+  },
+  {
+   "name": "theGoofySlayer",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "emoji spammer, mostly emojis",
+   "weight": 0.3173
+  },
+  {
+   "name": "SigmaGamer",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "'chapter 1 was better' nostalgia guy",
+   "weight": 0.3104
+  },
+  {
+   "name": "toiletgremlin1337",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "aura accountant tracking +/- aura",
+   "weight": 0.4208
+  },
+  {
+   "name": "Tuff_Farmer_2009",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "confused new viewer asking what game this is",
+   "weight": 0.4452
+  },
+  {
+   "name": "theGoofyDemon",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "speaks only in slang",
+   "weight": 0.2983
+  },
+  {
+   "name": "xXSigmaRizzlerXx",
+   "role": "member",
+   "avatar": "#607d8b",
+   "persona": "hype man who glazes every play",
+   "weight": 0.3072
+  },
+  {
+   "name": "sweatyandy",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "caps lock keyboard smasher",
+   "weight": 0.3041
+  },
+  {
+   "name": "bussinKing70",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "hype man who glazes every play",
+   "weight": 0.377
+  },
+  {
+   "name": "xXBussinKidXx",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "caps lock keyboard smasher",
+   "weight": 0.3536,
+   "regular": true
+  },
+  {
+   "name": "gooberfan",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "'chapter 1 was better' nostalgia guy",
+   "weight": 0.3843
+  },
+  {
+   "name": "ratio.rizzler",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "confused new viewer asking what game this is",
+   "weight": 0.3331
+  },
+  {
+   "name": "xNoahx",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "hype man who glazes every play",
+   "weight": 0.2707
+  },
+  {
+   "name": "nugget_glazer",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "asks the streamer random off-topic questions",
+   "weight": 0.2832
+  },
+  {
+   "name": "crusty.haver",
+   "role": "member",
+   "avatar": "#673ab7",
+   "persona": "self-aware chatter who jokes chat is AI slop",
+   "weight": 0.5809
+  },
+  {
+   "name": "ChungusEnjoyer",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "aura accountant tracking +/- aura",
+   "weight": 0.3249
+  },
+  {
+   "name": "maya.yt",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "asks the streamer random off-topic questions",
+   "weight": 0.2555
+  },
+  {
+   "name": "grimace.king",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "backseat gamer with terrible advice",
+   "weight": 0.4104
+  },
+  {
+   "name": "moggerTax2015",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "thinks everything is ohio",
+   "weight": 0.4597
+  },
+  {
+   "name": "Cooked_Fan_7",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "thinks everything is ohio",
+   "weight": 0.3374
+  },
+  {
+   "name": "tralalerogod2012",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "lurker who rarely talks",
+   "weight": 0.3923
+  },
+  {
+   "name": "toiletMain2015",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "thinks everything is ohio",
+   "weight": 0.288
+  },
+  {
+   "name": "theBasedCore",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "confused new viewer asking what game this is",
+   "weight": 0.2855
+  },
+  {
+   "name": "sweatyGremlin8487",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "asks the streamer random off-topic questions",
+   "weight": 0.4323
+  },
+  {
+   "name": "grimaceDemon67",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "backseat gamer with terrible advice",
+   "weight": 0.3209
+  },
+  {
+   "name": "Ohio_Lord_2012",
+   "role": "member",
+   "avatar": "#f44336",
+   "persona": "CLIP IT guy",
+   "weight": 0.5186
+  },
+  {
+   "name": "omarfn2012",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "speaks only in slang",
+   "weight": 0.2653
+  },
+  {
+   "name": "itsSara",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "caps lock keyboard smasher",
+   "weight": 0.2689
+  },
+  {
+   "name": "Mewing_Farmer_420",
+   "role": "member",
+   "avatar": "#009688",
+   "persona": "hater who calls everything mid",
+   "weight": 0.2929
+  },
+  {
+   "name": "theGoofyKing",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mogger.fan",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ben_yt",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jake6428",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jake_zz",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Mewing_Kid_67",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ash.tv",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tuff_gamer",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cooked.core",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXMewingBossXx",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGoofyTax",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "nuggetDemon1337",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jay.yt",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cole_lol",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsEthan",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "alex.zz",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "toiletKing2012",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ben.irl",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goobygoblin2015",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Sky_2009",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kitvibes69420",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "uncgremlin",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowanofficial2011",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Lowkey_Haver_5110",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsMaya",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tuffboss",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gooberglazer2009",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXTralaleroSlayerXx",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xAlexx",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ethan90",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goober_gremlin",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "crustydemon",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "quinn2009",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ben2340",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mewingSlayer69420",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXSigmaFarmerXx",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realAsh",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "alex1337",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Sweaty_Enjoyer_64",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lucazz67",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xRiox",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Bussin_Gamer_2012",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SweatyGamer",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theGrimaceBoss",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ethan2k67",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sarahd420",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theCookedKid",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "toiletHaver1337",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "uncking2817",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "DeluluTax",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ari_2k",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theTralaleroFan",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "IvyTTV",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXBasedNinjaXx",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leo_plays",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsTess",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "MasonTTV",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realAlex",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bombardirofan2009",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "skibidi_glazer",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsRio",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realEthan",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "grimacehaver",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mewingCore2012",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "deluluNinja1337",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "TralaleroFan",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bombardiroMerchant67",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ethan.x",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tiktokGamer2009",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theCrustyGlazer",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xOmarx",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sweatycore",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "toiletFan2011",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Jay_1337",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsLiam",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kaihd420",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "luca_yt",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sigma.demon",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realAva",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsNoah",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsMax",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bussin.ninja",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theCrustyTax",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "zoe_plays",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "auragamer69420",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sigmaGlazer35",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jakeyt2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "moggermain",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Zoe_2009",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsQuinn",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sigmabro871",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xRubyx",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXBussinGremlinXx",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realCole",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ChungusHaver",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jules_tv",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theLowkeyCore",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Luca_67",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xNinax",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Bussin_Andy_1337",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowan_gaming",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXChungusBossXx",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lowkeyEnjoyer2009",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tuff_merchant",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXBasedFarmerXx",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jayhd2009",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tiktok_demon",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realJade",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realMason",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xFinnx",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kit2012",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xQuinnx",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "NuggetGoblin",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xSamx",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "zoe.yt",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "liam69420",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "novaofficial69420",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ohioHaver420",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Dani_67",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Sweaty_Goblin_1337",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LucaTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gooberMerchant2011",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsOmar",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "fanum.gamer",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tralaleroGremlin69420",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsKit",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rizz_goblin",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Tuff_Glazer_1337",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "noah_yt",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bombardirokid67",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ivy_2015",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "NoahTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realAri",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Nina_2015",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sigmaandy69420",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rio2015",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goobyglazer2015",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "gooby.fan",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXDeluluNinjaXx",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xXGoobyNinjaXx",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "OmarTTV",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsAva",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tess_gaming",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ella.tv",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realIvy",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "colex58",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goober.enjoyer",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tralalerocore",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rio_irl",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mewinggamer69420",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ellagaming57",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "crustyMaxxer69420",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsDani",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mewingninja",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ohioBoss38",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lily_x",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ava_gaming",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realKit",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theToiletEnjoyer",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goober_lord",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theMewingMaxxer",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ava67",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theUncSlayer",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ari1337",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SweatyMain",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "goober_ninja",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theBasedRizzler",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xSarax",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ava.tv",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bussin_main",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rationinja",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lowkeyglazer2009",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theMoggerAndy",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 2.852,
+   "user": "ohioenjoyer",
+   "text": "early 🗿",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 2.912,
+   "user": "BasedKid",
+   "text": "early gang",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 4.041,
+   "user": "theAuraHaver",
+   "text": "early gang",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 5.071,
+   "user": "theUncAndy",
+   "text": "early advantage 🔥",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 5.506,
+   "user": "theGoofyKing",
+   "text": "tuff",
+   "kind": "filler"
+  },
+  {
+   "t": 7.942,
+   "user": "xXFanumGodXx",
+   "text": "chat is this real go chase",
+   "kind": "ai"
+  },
+  {
+   "t": 8.231,
+   "user": "tralaleroboss",
+   "text": "shotgun time",
+   "kind": "ai"
+  },
+  {
+   "t": 8.715,
+   "user": "tiktokbro",
+   "text": "ok ok blud locked in",
+   "kind": "ai"
+  },
+  {
+   "t": 8.775,
+   "user": "theGoofyKing",
+   "text": "who else here at 3am",
+   "kind": "filler"
+  },
+  {
+   "t": 11.42,
+   "user": "toiletgremlin1337",
+   "text": "road + pole + shotgun means chopped up positioning incoming 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 14.303,
+   "user": "SigmaGamer",
+   "text": "sigma route to that hill fr fr",
+   "kind": "ai"
+  },
+  {
+   "t": 14.626,
+   "user": "moggerTax2015",
+   "text": "sneak mode",
+   "kind": "ai"
+  },
+  {
+   "t": 16.21,
+   "user": "tiktokbro",
+   "text": "why aim like that then coach 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 17.354,
+   "user": "xXFanumGodXx",
+   "text": "locked in",
+   "kind": "ai"
+  },
+  {
+   "t": 17.508,
+   "user": "Unc_Lord_2012",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 17.568,
+   "user": "MasonTTV",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 17.628,
+   "user": "realAlex",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 17.688,
+   "user": "crusty.haver",
+   "text": "clipped",
+   "kind": "ai"
+  },
+  {
+   "t": 17.946,
+   "user": "IvyTTV",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 18.359,
+   "user": "theAuraHaver",
+   "text": "🔥🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 18.434,
+   "user": "xXBasedNinjaXx",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 18.527,
+   "user": "itsRio",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 18.597,
+   "user": "leo_plays",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 18.698,
+   "user": "skibidi_glazer",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 18.758,
+   "user": "mogger.fan",
+   "text": "new here 🗿",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 19.139,
+   "user": "bombardirofan2009",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 19.281,
+   "user": "ben_yt",
+   "text": "LETS GOOO",
+   "kind": "filler"
+  },
+  {
+   "t": 19.489,
+   "user": "itsTess",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 19.633,
+   "user": "bussinKing70",
+   "text": "two targets = free aura farm 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 19.693,
+   "user": "Ohio_Lord_2012",
+   "text": "@xXFanumGodXx use it quiet then delete chat is this real",
+   "kind": "ai",
+   "reply_to": "xXFanumGodXx"
+  },
+  {
+   "t": 19.894,
+   "user": "grimace.king",
+   "text": "@theUncAndy bro said here i go coach and i believe",
+   "kind": "ai",
+   "reply_to": "theUncAndy"
+  },
+  {
+   "t": 20.076,
+   "user": "itsAva",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 20.235,
+   "user": "MewingMaxxer",
+   "text": "DOUBLE DELETED",
+   "kind": "ai"
+  },
+  {
+   "t": 20.309,
+   "user": "toiletgremlin1337",
+   "text": "+2000 aura",
+   "kind": "ai"
+  },
+  {
+   "t": 20.765,
+   "user": "OmarTTV",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.584,
+   "user": "theUncAndy",
+   "text": "nah sigma 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 21.893,
+   "user": "jake6428",
+   "text": "goated",
+   "kind": "filler"
+  },
+  {
+   "t": 22.584,
+   "user": "theUncAndy",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.644,
+   "user": "xXGoobyNinjaXx",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.704,
+   "user": "jake_zz",
+   "text": "chat what we eating",
+   "kind": "filler"
+  },
+  {
+   "t": 22.764,
+   "user": "moggerTax2015",
+   "text": "double eliminated is wild bro",
+   "kind": "ai"
+  },
+  {
+   "t": 22.912,
+   "user": "xXDeluluNinjaXx",
+   "text": "🗿🗿🗿",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 23.24,
+   "user": "BasedKid",
+   "text": "CLIP 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 23.3,
+   "user": "Crusty_Bro_2011",
+   "text": "@toiletgremlin1337 cap",
+   "kind": "filler",
+   "reply_to": "toiletgremlin1337"
+  },
+  {
+   "t": 23.36,
+   "user": "Ohio_Lord_2012",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 23.719,
+   "user": "theUncAndy",
+   "text": "slow mode in 3... 2...",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 24.508,
+   "user": "Unc_Lord_2012",
+   "text": "pink truck victims moment of silence 🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 24.89,
+   "user": "cookedmaxxer69420",
+   "text": "loot goblin",
+   "kind": "ai"
+  },
+  {
+   "t": 25.881,
+   "user": "ratio.rizzler",
+   "text": "shotgun said nope to both W",
+   "kind": "ai"
+  },
+  {
+   "t": 26.55,
+   "user": "deluluslayer420",
+   "text": "CLIP IT 0:16 ‼️",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 28.846,
+   "user": "Tuff_Farmer_2009",
+   "text": "SEARCH?? 😹",
+   "kind": "ai"
+  },
+  {
+   "t": 29.937,
+   "user": "Ohio_Lord_2012",
+   "text": "both gone now you loot like the storm owes you money fr",
+   "kind": "ai"
+  },
+  {
+   "t": 30.409,
+   "user": "BasedKid",
+   "text": "level up",
+   "kind": "ai"
+  },
+  {
+   "t": 31.175,
+   "user": "theGoofyDemon",
+   "text": "that chest on the table is free W",
+   "kind": "ai"
+  },
+  {
+   "t": 32.132,
+   "user": "crusty.haver",
+   "text": "bro looting like it spawned for them",
+   "kind": "ai"
+  },
+  {
+   "t": 32.207,
+   "user": "Mewing_Kid_67",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 32.722,
+   "user": "ash.tv",
+   "text": "lol",
+   "kind": "filler"
+  },
+  {
+   "t": 33.711,
+   "user": "moggerTax2015",
+   "text": "@xXFanumGodXx they’re both gone? blud just manifested ammo power 😭",
+   "kind": "ai",
+   "reply_to": "xXFanumGodXx"
+  },
+  {
+   "t": 35.382,
+   "user": "sweatyGremlin8487",
+   "text": "@crusty.haver facts",
+   "kind": "filler",
+   "reply_to": "crusty.haver"
+  },
+  {
+   "t": 35.616,
+   "user": "ChungusEnjoyer",
+   "text": "town moment",
+   "kind": "ai"
+  },
+  {
+   "t": 35.676,
+   "user": "theAuraHaver",
+   "text": "green roof 🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 35.736,
+   "user": "Ohio_Lord_2012",
+   "text": "@BasedKid blue umbrella got the drip loot W",
+   "kind": "ai",
+   "reply_to": "BasedKid"
+  },
+  {
+   "t": 40.23,
+   "user": "Ratio_Tax_2011",
+   "text": "to the next building 🔥",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 40.607,
+   "user": "deluluslayer420",
+   "text": "go next bro trust the npc route glazing",
+   "kind": "ai"
+  },
+  {
+   "t": 41.104,
+   "user": "tuff_gamer",
+   "text": "🔥🔥🔥",
+   "kind": "filler"
+  },
+  {
+   "t": 42.051,
+   "user": "mewingCore2012",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 42.111,
+   "user": "ratio.rizzler",
+   "text": "@Ratio_Tax_2011 L take",
+   "kind": "filler",
+   "reply_to": "Ratio_Tax_2011"
+  },
+  {
+   "t": 42.797,
+   "user": "grimacehaver",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 43.286,
+   "user": "crusty.haver",
+   "text": "@deluluslayer420 npc take",
+   "kind": "filler",
+   "reply_to": "deluluslayer420"
+  },
+  {
+   "t": 43.709,
+   "user": "ben_yt",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 43.848,
+   "user": "ratio.rizzler",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 43.908,
+   "user": "deluluNinja1337",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 43.968,
+   "user": "xXFanumGodXx",
+   "text": "stinger spotted",
+   "kind": "ai"
+  },
+  {
+   "t": 44.347,
+   "user": "mogger.fan",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 44.588,
+   "user": "realEthan",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 44.693,
+   "user": "BasedKid",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 44.956,
+   "user": "TralaleroFan",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 45.699,
+   "user": "theUncAndy",
+   "text": "shield POP 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 46.301,
+   "user": "crusty.haver",
+   "text": "W glazing that shield crack sound",
+   "kind": "ai"
+  },
+  {
+   "t": 46.427,
+   "user": "ChungusEnjoyer",
+   "text": "keep moving dont stare, npc behavior avoided",
+   "kind": "ai"
+  },
+  {
+   "t": 47.39,
+   "user": "Ratio_Tax_2011",
+   "text": "corner peek 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 47.875,
+   "user": "jake_zz",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 48.865,
+   "user": "theGoofyDemon",
+   "text": "chat do we see 2nd shield POP now",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 49.174,
+   "user": "bussinKing70",
+   "text": "found someone stephanie #1",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 50.217,
+   "user": "cooked.core",
+   "text": "who is this streamer",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 50.371,
+   "user": "xXFanumGodXx",
+   "text": "yes now wait one more for free picks",
+   "kind": "ai"
+  },
+  {
+   "t": 51.2,
+   "user": "xXMewingBossXx",
+   "text": "+1000 aura",
+   "kind": "filler"
+  },
+  {
+   "t": 51.757,
+   "user": "grimace.king",
+   "text": "bro ask meta do it again",
+   "kind": "ai"
+  },
+  {
+   "t": 52.643,
+   "user": "MewingMaxxer",
+   "text": "SHIELD CRACKED",
+   "kind": "ai"
+  },
+  {
+   "t": 52.989,
+   "user": "theGoofyTax",
+   "text": "lowkey chill",
+   "kind": "filler"
+  },
+  {
+   "t": 53.336,
+   "user": "Ratio_Tax_2011",
+   "text": "that chest said gimme XP 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 53.674,
+   "user": "tralaleroboss",
+   "text": "stephanie ping-pong on crack rn",
+   "kind": "ai"
+  },
+  {
+   "t": 54.162,
+   "user": "BasedKid",
+   "text": "@toiletgremlin1337 L take",
+   "kind": "filler",
+   "reply_to": "toiletgremlin1337"
+  },
+  {
+   "t": 55.837,
+   "user": "tiktokbro",
+   "text": "no way you said “Stephanie” like bros GPS",
+   "kind": "ai"
+  },
+  {
+   "t": 55.964,
+   "user": "grimaceDemon67",
+   "text": "@MewingMaxxer fr",
+   "kind": "filler",
+   "reply_to": "MewingMaxxer"
+  },
+  {
+   "t": 56.691,
+   "user": "theUncAndy",
+   "text": "keep it clean, no crashout 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 58.0,
+   "user": "theUncAndy",
+   "text": "what song is this",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 58.22,
+   "user": "ChungusEnjoyer",
+   "text": "zero build but you’re flying like it’s arena",
+   "kind": "ai"
+  },
+  {
+   "t": 59.161,
+   "user": "theGoofyTax",
+   "text": "😭😭",
+   "kind": "filler"
+  },
+  {
+   "t": 59.969,
+   "user": "tuff_gamer",
+   "text": "fr",
+   "kind": "filler"
+  },
+  {
+   "t": 60.308,
+   "user": "Ohio_Lord_2012",
+   "text": "okay so youre about to farm kills near that brick wall right?? fanum tax incoming",
+   "kind": "ai"
+  },
+  {
+   "t": 60.667,
+   "user": "grimace.king",
+   "text": "zipline moment",
+   "kind": "ai"
+  },
+  {
+   "t": 61.349,
+   "user": "itsRemy",
+   "text": "@ChungusEnjoyer next storm phase timer = free panic fuel",
+   "kind": "ai",
+   "reply_to": "ChungusEnjoyer"
+  },
+  {
+   "t": 61.622,
+   "user": "sweatyGremlin8487",
+   "text": "@theUncAndy bro never tells 💀",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "theUncAndy"
+  },
+  {
+   "t": 62.06,
+   "user": "moggerTax2015",
+   "text": "WWW",
+   "kind": "filler"
+  },
+  {
+   "t": 62.279,
+   "user": "Tuff_Farmer_2009",
+   "text": "@grimace.king kill feed going crazy near that cliff 😹",
+   "kind": "ai",
+   "reply_to": "grimace.king"
+  },
+  {
+   "t": 62.676,
+   "user": "theGoofyDemon",
+   "text": "bro took the cliff like a tutorial",
+   "kind": "ai"
+  },
+  {
+   "t": 62.746,
+   "user": "BasedKid",
+   "text": "hilltop w",
+   "kind": "ai"
+  },
+  {
+   "t": 63.506,
+   "user": "sweatyandy",
+   "text": "@itsRemy nah 💀",
+   "kind": "filler",
+   "reply_to": "itsRemy"
+  },
+  {
+   "t": 66.021,
+   "user": "sweatyGremlin8487",
+   "text": "how bro aim from that height tho",
+   "kind": "ai"
+  },
+  {
+   "t": 67.233,
+   "user": "nuggetDemon1337",
+   "text": "this chat is cooked",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 70.291,
+   "user": "ChungusEnjoyer",
+   "text": "that rifle is good, keep it and hold angles",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 71.294,
+   "user": "theUncAndy",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 72.541,
+   "user": "theGoofyDemon",
+   "text": "if you see movement you engage instantly—bro is the zone owner, don’t blink",
+   "kind": "ai"
+  },
+  {
+   "t": 73.803,
+   "user": "Ratio_Tax_2011",
+   "text": "hunting rifle glow-up, finally ate 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 76.449,
+   "user": "MewingMaxxer",
+   "text": "SHIELD STACKTIED",
+   "kind": "ai"
+  },
+  {
+   "t": 76.8,
+   "user": "nuggetDemon1337",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 78.143,
+   "user": "Ohio_Lord_2012",
+   "text": "medkit in pocket now were set up real",
+   "kind": "ai"
+  },
+  {
+   "t": 79.233,
+   "user": "theUncAndy",
+   "text": "calm before the disaster 🔥",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 82.868,
+   "user": "Tuff_Farmer_2009",
+   "text": "demon sprite backbling 😹",
+   "kind": "ai"
+  },
+  {
+   "t": 84.052,
+   "user": "dani.yt",
+   "text": "blue target",
+   "kind": "ai"
+  },
+  {
+   "t": 84.112,
+   "user": "jay.yt",
+   "text": "first time here, is it always like this",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 84.693,
+   "user": "xXFanumGodXx",
+   "text": "arid canyon arc",
+   "kind": "ai"
+  },
+  {
+   "t": 87.106,
+   "user": "SigmaGamer",
+   "text": "missed",
+   "kind": "ai"
+  },
+  {
+   "t": 88.275,
+   "user": "BasedKid",
+   "text": "we still got this",
+   "kind": "ai"
+  },
+  {
+   "t": 89.703,
+   "user": "ethan.x",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 89.763,
+   "user": "Ohio_Lord_2012",
+   "text": "ARID CANYON stays cursed when you peek too far",
+   "kind": "ai"
+  },
+  {
+   "t": 89.842,
+   "user": "bombardiroMerchant67",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 90.13,
+   "user": "xXBussinKidXx",
+   "text": "just got here whats the lore",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 90.37,
+   "user": "tiktokGamer2009",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 90.766,
+   "user": "theCrustyGlazer",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 91.022,
+   "user": "sweatycore",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 91.095,
+   "user": "tess_gaming",
+   "text": "🗿🗿🗿",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 91.766,
+   "user": "theCrustyGlazer",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 91.826,
+   "user": "BasedKid",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 91.886,
+   "user": "xOmarx",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 91.946,
+   "user": "toiletFan2011",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 92.093,
+   "user": "Jay_1337",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 92.467,
+   "user": "realIvy",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.946,
+   "user": "toiletFan2011",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.006,
+   "user": "sweatyandy",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.207,
+   "user": "ella.tv",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.287,
+   "user": "theUncAndy",
+   "text": "stephanie ping-pong era 🔥",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 93.371,
+   "user": "sigma.demon",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.431,
+   "user": "cole_lol",
+   "text": "BRO IS HIM",
+   "kind": "filler"
+  },
+  {
+   "t": 93.491,
+   "user": "luca_yt",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.551,
+   "user": "Jay_1337",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 93.611,
+   "user": "itsLiam",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.671,
+   "user": "itsNoah",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.731,
+   "user": "ethan.x",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.791,
+   "user": "realAva",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 93.873,
+   "user": "kaihd420",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 94.006,
+   "user": "gooberfan",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 94.278,
+   "user": "bombardiroMerchant67",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 94.338,
+   "user": "colex58",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.398,
+   "user": "itsEthan",
+   "text": "GOATED",
+   "kind": "filler"
+  },
+  {
+   "t": 94.854,
+   "user": "xOmarx",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 95.106,
+   "user": "moggerTax2015",
+   "text": "mogged maybe",
+   "kind": "ai"
+  },
+  {
+   "t": 95.311,
+   "user": "theUncAndy",
+   "text": "slow mode in 3... 2...",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 95.371,
+   "user": "MewingMaxxer",
+   "text": "CLIP 1:28",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 95.431,
+   "user": "tiktokGamer2009",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 95.828,
+   "user": "jay.yt",
+   "text": "W stream",
+   "kind": "filler"
+  },
+  {
+   "t": 96.167,
+   "user": "alex.zz",
+   "text": "ohio",
+   "kind": "filler"
+  },
+  {
+   "t": 96.965,
+   "user": "itsMax",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 98.16,
+   "user": "tiktokbro",
+   "text": "bro said i see someone… and chose violence fr",
+   "kind": "ai"
+  },
+  {
+   "t": 98.255,
+   "user": "Ratio_Tax_2011",
+   "text": "that’s not missing that’s damage farming 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 98.656,
+   "user": "Ohio_Lord_2012",
+   "text": "@moggerTax2015 damage 12 is the comeback arc in real time",
+   "kind": "ai",
+   "reply_to": "moggerTax2015"
+  },
+  {
+   "t": 99.105,
+   "user": "toiletKing2012",
+   "text": "found this from a clip",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 99.382,
+   "user": "crusty.haver",
+   "text": "we control this zone… kinda vibes only",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 100.11,
+   "user": "dani.yt",
+   "text": "don’t blink, the shield cracked then kept taking hits",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 100.646,
+   "user": "ChungusEnjoyer",
+   "text": "how did it miss?? bro paying fanum tax",
+   "kind": "ai"
+  },
+  {
+   "t": 101.726,
+   "user": "ben.irl",
+   "text": "CHAT",
+   "kind": "filler"
+  },
+  {
+   "t": 102.847,
+   "user": "Ratio_Tax_2011",
+   "text": "@crusty.haver bro what",
+   "kind": "filler",
+   "reply_to": "crusty.haver"
+  },
+  {
+   "t": 103.219,
+   "user": "Cooked_Fan_7",
+   "text": "i got them🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 103.377,
+   "user": "goobygoblin2015",
+   "text": "lock in",
+   "kind": "filler"
+  },
+  {
+   "t": 103.616,
+   "user": "Sky_2009",
+   "text": "its so over",
+   "kind": "filler"
+  },
+  {
+   "t": 103.89,
+   "user": "toiletKing2012",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 104.719,
+   "user": "xXBussinKidXx",
+   "text": "stephanie goat",
+   "kind": "ai"
+  },
+  {
+   "t": 105.316,
+   "user": "tuff.main",
+   "text": "what game",
+   "kind": "ai"
+  },
+  {
+   "t": 105.841,
+   "user": "kitvibes69420",
+   "text": "lol",
+   "kind": "filler"
+  },
+  {
+   "t": 106.725,
+   "user": "Tuff_Farmer_2009",
+   "text": "stephanie = gps bro trust the plan 😹",
+   "kind": "ai"
+  },
+  {
+   "t": 108.745,
+   "user": "theUncAndy",
+   "text": "stop whispering move 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 110.335,
+   "user": "toiletgremlin1337",
+   "text": "+aura? 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 110.402,
+   "user": "xXFanumGodXx",
+   "text": "its giving ohio but boss = aura farm",
+   "kind": "ai"
+  },
+  {
+   "t": 110.462,
+   "user": "bussin_main",
+   "text": "easy W",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 110.522,
+   "user": "crusty.haver",
+   "text": "bro speedrunning the confidence check 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 110.598,
+   "user": "Ohio_Lord_2012",
+   "text": "stephanie??",
+   "kind": "ai"
+  },
+  {
+   "t": 111.925,
+   "user": "Sky_2009",
+   "text": "0%",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 112.548,
+   "user": "grimace.king",
+   "text": "crouch walk dont crashout into sand traps",
+   "kind": "ai"
+  },
+  {
+   "t": 112.79,
+   "user": "xSarax",
+   "text": "-1000 aura odds",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 112.907,
+   "user": "moggerTax2015",
+   "text": "@Ohio_Lord_2012 who asked 😭",
+   "kind": "filler",
+   "reply_to": "Ohio_Lord_2012"
+  },
+  {
+   "t": 112.967,
+   "user": "ava.tv",
+   "text": "100% trust",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 113.216,
+   "user": "theCrustyTax",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 113.792,
+   "user": "jakeyt2011",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 113.852,
+   "user": "zoe_plays",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 114.142,
+   "user": "sweatycore",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 114.372,
+   "user": "sigmaGlazer35",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 114.432,
+   "user": "itsQuinn",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 114.537,
+   "user": "xRubyx",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 114.871,
+   "user": "sigmabro871",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 115.176,
+   "user": "moggermain",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 115.236,
+   "user": "Zoe_2009",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 115.531,
+   "user": "uncgremlin",
+   "text": "hi chat",
+   "kind": "filler"
+  },
+  {
+   "t": 115.651,
+   "user": "theBasedCore",
+   "text": "shoot once from safety, then decide boss vs high ground—storm around 1:20",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 115.749,
+   "user": "bussin.ninja",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 115.83,
+   "user": "auragamer69420",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 116.761,
+   "user": "itsMax",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 116.871,
+   "user": "cole_lol",
+   "text": "oh no",
+   "kind": "filler"
+  },
+  {
+   "t": 117.154,
+   "user": "rowanofficial2011",
+   "text": "sigma",
+   "kind": "filler"
+  },
+  {
+   "t": 118.7,
+   "user": "bussinKing70",
+   "text": "okay 🤡",
+   "kind": "ai"
+  },
+  {
+   "t": 118.82,
+   "user": "tiktokbro",
+   "text": "shoot first no talking lil bro",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 119.511,
+   "user": "goobygoblin2015",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 121.174,
+   "user": "grimaceDemon67",
+   "text": "@bussinKing70 nah 💀",
+   "kind": "filler",
+   "reply_to": "bussinKing70"
+  },
+  {
+   "t": 121.514,
+   "user": "moggerTax2015",
+   "text": "@bussinKing70 it's giving",
+   "kind": "ai",
+   "reply_to": "bussinKing70"
+  },
+  {
+   "t": 121.591,
+   "user": "BasedKid",
+   "text": "chapter 1",
+   "kind": "ai"
+  },
+  {
+   "t": 122.011,
+   "user": "Lowkey_Haver_5110",
+   "text": "fr",
+   "kind": "filler"
+  },
+  {
+   "t": 122.071,
+   "user": "xXFanumGodXx",
+   "text": "finish",
+   "kind": "ai"
+  },
+  {
+   "t": 122.997,
+   "user": "deluluslayer420",
+   "text": "i mean... move",
+   "kind": "ai"
+  },
+  {
+   "t": 123.644,
+   "user": "xXBussinKidXx",
+   "text": "caps on, rage mode do it",
+   "kind": "ai"
+  },
+  {
+   "t": 123.704,
+   "user": "xXSigmaRizzlerXx",
+   "text": "almost dieddd",
+   "kind": "ai"
+  },
+  {
+   "t": 124.464,
+   "user": "ohioenjoyer",
+   "text": "yes shoot them. locked in fr",
+   "kind": "ai"
+  },
+  {
+   "t": 125.561,
+   "user": "Ohio_Lord_2012",
+   "text": "+75 W",
+   "kind": "ai"
+  },
+  {
+   "t": 126.439,
+   "user": "theBasedCore",
+   "text": "black hood at close range is cooked",
+   "kind": "ai"
+  },
+  {
+   "t": 126.644,
+   "user": "Crusty_Bro_2011",
+   "text": "@xXSigmaRizzlerXx timeouts loaded bro",
+   "kind": "ai",
+   "reply_to": "xXSigmaRizzlerXx"
+  },
+  {
+   "t": 126.987,
+   "user": "itsMaya",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 127.314,
+   "user": "bussinKing70",
+   "text": "engage decisively, then dip before reload ends",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 127.52,
+   "user": "tuffboss",
+   "text": "no cap",
+   "kind": "filler"
+  },
+  {
+   "t": 127.765,
+   "user": "crusty.haver",
+   "text": "bro said “should i shoot” like the gun asked for permission first 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 128.91,
+   "user": "BasedKid",
+   "text": "@ohioenjoyer ratio",
+   "kind": "filler",
+   "reply_to": "ohioenjoyer"
+  },
+  {
+   "t": 129.422,
+   "user": "gooberglazer2009",
+   "text": "bro is locked in",
+   "kind": "filler"
+  },
+  {
+   "t": 130.067,
+   "user": "tuffboss",
+   "text": "CHAT",
+   "kind": "filler"
+  },
+  {
+   "t": 131.192,
+   "user": "tiktokbro",
+   "text": "ayo beam",
+   "kind": "ai"
+  },
+  {
+   "t": 133.152,
+   "user": "Bussin_Andy_1337",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 133.558,
+   "user": "grimace.king",
+   "text": "@tiktokbro spray that rock gap trust me",
+   "kind": "ai",
+   "reply_to": "tiktokbro"
+  },
+  {
+   "t": 134.018,
+   "user": "gooberglazer2009",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 134.721,
+   "user": "theCrustyTax",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 134.781,
+   "user": "Luca_67",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 134.841,
+   "user": "xXTralaleroSlayerXx",
+   "text": "6 7",
+   "kind": "filler"
+  },
+  {
+   "t": 134.901,
+   "user": "theLowkeyCore",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 134.961,
+   "user": "moggerTax2015",
+   "text": "open container goated resource farm 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 135.021,
+   "user": "ChungusHaver",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 135.129,
+   "user": "lowkeyEnjoyer2009",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 135.215,
+   "user": "jules_tv",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 135.42,
+   "user": "xNinax",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 135.523,
+   "user": "xXChungusBossXx",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 135.583,
+   "user": "rowan_gaming",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 135.738,
+   "user": "tralalerocore",
+   "text": "🗿🗿🗿",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.215,
+   "user": "jules_tv",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.275,
+   "user": "realCole",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 136.335,
+   "user": "sigmabro871",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 136.451,
+   "user": "xXBussinGremlinXx",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 136.874,
+   "user": "theAuraHaver",
+   "text": "@xXBussinKidXx stephanie i got them",
+   "kind": "ai",
+   "reply_to": "xXBussinKidXx",
+   "tag": "punchline"
+  },
+  {
+   "t": 136.955,
+   "user": "xRubyx",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 137.146,
+   "user": "xXBasedFarmerXx",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 137.239,
+   "user": "xJakex",
+   "text": "aiming is good but reposition first rocks love head glitches",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 137.426,
+   "user": "xFinnx",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 137.585,
+   "user": "Bussin_Andy_1337",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 137.645,
+   "user": "xXFanumGodXx",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 137.705,
+   "user": "xQuinnx",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 137.765,
+   "user": "mewingninja",
+   "text": "W take",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 137.825,
+   "user": "NuggetGoblin",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 137.885,
+   "user": "realMason",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 137.945,
+   "user": "BasedKid",
+   "text": "yoloed",
+   "kind": "ai"
+  },
+  {
+   "t": 138.005,
+   "user": "tuff_merchant",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 138.065,
+   "user": "jakeyt2011",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.15,
+   "user": "tiktok_demon",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 138.21,
+   "user": "Mewing_Farmer_420",
+   "text": "now build or hold still goated",
+   "kind": "ai"
+  },
+  {
+   "t": 138.373,
+   "user": "Ratio_Tax_2011",
+   "text": "bro do it for the skin buffs 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 138.433,
+   "user": "Lowkey_Haver_5110",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 138.621,
+   "user": "xAlexx",
+   "text": "W rizz",
+   "kind": "filler"
+  },
+  {
+   "t": 138.681,
+   "user": "theLowkeyCore",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.945,
+   "user": "BasedKid",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 139.005,
+   "user": "goober.enjoyer",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.065,
+   "user": "kit2012",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 139.125,
+   "user": "jayhd2009",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 139.185,
+   "user": "realJade",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 139.272,
+   "user": "xNoahx",
+   "text": "@xJakex nah 💀",
+   "kind": "filler",
+   "reply_to": "xJakex"
+  },
+  {
+   "t": 139.366,
+   "user": "ethan90",
+   "text": "WWW",
+   "kind": "filler"
+  },
+  {
+   "t": 139.691,
+   "user": "xXBussinKidXx",
+   "text": "someone clip 2:12 😭",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 139.751,
+   "user": "goober_gremlin",
+   "text": "tuff",
+   "kind": "filler"
+  },
+  {
+   "t": 139.811,
+   "user": "xXSigmaRizzlerXx",
+   "text": "🗿🗿🗿",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 140.161,
+   "user": "ohioBoss38",
+   "text": "😭 real",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 140.221,
+   "user": "GoobyNinja",
+   "text": "power gone",
+   "kind": "ai"
+  },
+  {
+   "t": 140.54,
+   "user": "crustydemon",
+   "text": "🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 140.733,
+   "user": "itsRemy",
+   "text": "boss was me 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 141.359,
+   "user": "lily_x",
+   "text": "^^^",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 141.428,
+   "user": "theGoofySlayer",
+   "text": "W pull",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 141.488,
+   "user": "xXSigmaRizzlerXx",
+   "text": "reset angle highground then delete next",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 141.548,
+   "user": "theAuraHaver",
+   "text": "CLIP 2:12",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 141.824,
+   "user": "ava_gaming",
+   "text": "this ^",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 141.884,
+   "user": "SigmaGamer",
+   "text": "@gooberfan chat chant it W energy only",
+   "kind": "ai",
+   "reply_to": "gooberfan",
+   "tag": "punchline"
+  },
+  {
+   "t": 142.693,
+   "user": "xXBussinKidXx",
+   "text": "assist again",
+   "kind": "ai"
+  },
+  {
+   "t": 142.753,
+   "user": "xJakex",
+   "text": "high ground tax",
+   "kind": "ai"
+  },
+  {
+   "t": 143.013,
+   "user": "moggerTax2015",
+   "text": "@itsRemy nah 💀",
+   "kind": "filler",
+   "reply_to": "itsRemy"
+  },
+  {
+   "t": 143.249,
+   "user": "sweatyGremlin8487",
+   "text": "is “another person” the same one chat saw??",
+   "kind": "ai"
+  },
+  {
+   "t": 143.458,
+   "user": "kai420",
+   "text": "real",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 144.716,
+   "user": "moggerTax2015",
+   "text": "stephanie ping pong is actually lethal 😭",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 144.861,
+   "user": "toiletgremlin1337",
+   "text": "who called it at 1:42 bro is NOT HIM 👀",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 145.836,
+   "user": "novaofficial69420",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 145.973,
+   "user": "xNinax",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 146.134,
+   "user": "gooberMerchant2011",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 146.376,
+   "user": "rizz_goblin",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 146.712,
+   "user": "itsRemy",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 146.907,
+   "user": "cookedmaxxer69420",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 146.971,
+   "user": "LucaTTV",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.09,
+   "user": "fanum.gamer",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.241,
+   "user": "NuggetGoblin",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.303,
+   "user": "itsKit",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.4,
+   "user": "tralaleroGremlin69420",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 147.46,
+   "user": "ohioenjoyer",
+   "text": "@moggerTax2015 this ^",
+   "kind": "filler",
+   "reply_to": "moggerTax2015"
+  },
+  {
+   "t": 147.52,
+   "user": "Tuff_Farmer_2009",
+   "text": "lowkey farming like it’s minecraft",
+   "kind": "ai"
+  },
+  {
+   "t": 147.58,
+   "user": "Tuff_Glazer_1337",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 147.675,
+   "user": "Dani_67",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.797,
+   "user": "liam69420",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 147.976,
+   "user": "crusty.haver",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 148.036,
+   "user": "itsOmar",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 148.208,
+   "user": "noah_yt",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 148.316,
+   "user": "theUncAndy",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 148.765,
+   "user": "ohioHaver420",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 148.825,
+   "user": "realJade",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 149.068,
+   "user": "xSamx",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 149.156,
+   "user": "zoe.yt",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 149.348,
+   "user": "Ratio_Tax_2011",
+   "text": "skinwise=mogged 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 149.697,
+   "user": "Sweaty_Goblin_1337",
+   "text": "BRO IS HIM",
+   "kind": "spam"
+  },
+  {
+   "t": 149.758,
+   "user": "xXFanumGodXx",
+   "text": "chat is this real +1200 just landed",
+   "kind": "ai"
+  },
+  {
+   "t": 150.713,
+   "user": "quinn2009",
+   "text": "🥀",
+   "kind": "filler"
+  },
+  {
+   "t": 150.949,
+   "user": "theUncAndy",
+   "text": "called it 🔥",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 151.009,
+   "user": "xXBussinKidXx",
+   "text": "early advantage thrown",
+   "kind": "ai"
+  },
+  {
+   "t": 151.974,
+   "user": "theAuraHaver",
+   "text": "bussin shields be doing backflips 🔥🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 152.307,
+   "user": "toiletgremlin1337",
+   "text": "@Ratio_Tax_2011 shield POP again 👀",
+   "kind": "ai",
+   "reply_to": "Ratio_Tax_2011",
+   "tag": "punchline"
+  },
+  {
+   "t": 153.395,
+   "user": "ben2340",
+   "text": "mid",
+   "kind": "filler"
+  },
+  {
+   "t": 155.551,
+   "user": "mewingSlayer69420",
+   "text": "vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 156.89,
+   "user": "Sus_Gamer_67",
+   "text": "did i miss the aura",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 156.997,
+   "user": "xXBussinKidXx",
+   "text": "rock formation arc",
+   "kind": "ai"
+  },
+  {
+   "t": 158.0,
+   "user": "ZoeTTV",
+   "text": "what song is this",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 158.06,
+   "user": "Ohio_Lord_2012",
+   "text": "okay was all that needed after the wipe",
+   "kind": "ai"
+  },
+  {
+   "t": 158.962,
+   "user": "tiktokbro",
+   "text": "@xXBussinKidXx enter free fall 😭",
+   "kind": "ai",
+   "reply_to": "xXBussinKidXx",
+   "tag": "punchline"
+  },
+  {
+   "t": 159.022,
+   "user": "xXSigmaFarmerXx",
+   "text": "mewing rn",
+   "kind": "filler"
+  },
+  {
+   "t": 160.13,
+   "user": "xXFanumGodXx",
+   "text": "water landing",
+   "kind": "ai"
+  },
+  {
+   "t": 160.67,
+   "user": "BasedKid",
+   "text": "@Sus_Gamer_67 nonstop W/L",
+   "kind": "ai",
+   "reply_to": "Sus_Gamer_67"
+  },
+  {
+   "t": 161.281,
+   "user": "realKit",
+   "text": "LMAOOO",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 161.548,
+   "user": "theUncAndy",
+   "text": "you missed shield cracked then they rescued down",
+   "kind": "ai"
+  },
+  {
+   "t": 162.807,
+   "user": "xXBussinKidXx",
+   "text": "shoot now",
+   "kind": "ai"
+  },
+  {
+   "t": 162.867,
+   "user": "Ratio_Tax_2011",
+   "text": "locked on 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 162.927,
+   "user": "theUncAndy",
+   "text": "@ZoeTTV ask again in 5 min",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "ZoeTTV"
+  },
+  {
+   "t": 164.411,
+   "user": "realAsh",
+   "text": "W",
+   "kind": "filler"
+  },
+  {
+   "t": 164.869,
+   "user": "Ratio_Tax_2011",
+   "text": "@moggerTax2015 npc take",
+   "kind": "filler",
+   "reply_to": "moggerTax2015"
+  },
+  {
+   "t": 165.875,
+   "user": "alex1337",
+   "text": "first",
+   "kind": "filler"
+  },
+  {
+   "t": 166.8,
+   "user": "goobyglazer2015",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 167.129,
+   "user": "toiletgremlin1337",
+   "text": "+800 claimed 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 167.252,
+   "user": "sigmaandy69420",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 167.333,
+   "user": "bombardirokid67",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 167.434,
+   "user": "realAsh",
+   "text": "🔥🔥🔥",
+   "kind": "filler"
+  },
+  {
+   "t": 167.519,
+   "user": "Ivy_2015",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 167.662,
+   "user": "itsOmar",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 167.722,
+   "user": "gooby.fan",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 167.887,
+   "user": "rio2015",
+   "text": "WWWW",
+   "kind": "spam"
+  },
+  {
+   "t": 167.999,
+   "user": "Ohio_Lord_2012",
+   "text": "enemy on the rocky hill yep yep",
+   "kind": "ai"
+  },
+  {
+   "t": 168.171,
+   "user": "noah_yt",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 168.285,
+   "user": "NoahTTV",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 168.516,
+   "user": "Ratio_Tax_2011",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 168.624,
+   "user": "Nina_2015",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 168.904,
+   "user": "moggerTax2015",
+   "text": "@toiletgremlin1337 w shot",
+   "kind": "ai",
+   "reply_to": "toiletgremlin1337",
+   "tag": "punchline"
+  },
+  {
+   "t": 169.35,
+   "user": "bussinKing70",
+   "text": "💀💀",
+   "kind": "filler"
+  },
+  {
+   "t": 169.454,
+   "user": "theUncAndy",
+   "text": "watch the throw, i swear 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 169.645,
+   "user": "realAri",
+   "text": "LETS GOOO",
+   "kind": "spam"
+  },
+  {
+   "t": 170.043,
+   "user": "theAuraHaver",
+   "text": "bussin shield pop +800 lets gooo 🔥🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 171.741,
+   "user": "deluluslayer420",
+   "text": "+1000 AURA",
+   "kind": "spam"
+  },
+  {
+   "t": 172.561,
+   "user": "tiktokbro",
+   "text": "that rocky hill victim didnt stand a chance",
+   "kind": "ai"
+  },
+  {
+   "t": 173.86,
+   "user": "theUncAndy",
+   "text": "timeout speedrun any%",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 173.982,
+   "user": "Sweaty_Enjoyer_64",
+   "text": "huh",
+   "kind": "filler"
+  },
+  {
+   "t": 174.535,
+   "user": "Sus_Gamer_67",
+   "text": "so its just shield crack simulator lol",
+   "kind": "ai"
+  },
+  {
+   "t": 174.698,
+   "user": "lucazz67",
+   "text": "goated",
+   "kind": "filler"
+  },
+  {
+   "t": 175.954,
+   "user": "GoobyNinja",
+   "text": "scout mode 🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 176.396,
+   "user": "xXSigmaRizzlerXx",
+   "text": "@bussinKing70 nah 💀",
+   "kind": "filler",
+   "reply_to": "bussinKing70"
+  },
+  {
+   "t": 176.57,
+   "user": "xXBussinKidXx",
+   "text": "take every fight",
+   "kind": "ai"
+  },
+  {
+   "t": 178.421,
+   "user": "xRiox",
+   "text": "new here 🗿",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 179.167,
+   "user": "Ohio_Lord_2012",
+   "text": "watching this like a documentary about good decisions for once",
+   "kind": "ai"
+  },
+  {
+   "t": 179.27,
+   "user": "Sus_Gamer_67",
+   "text": "clean stack",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 179.78,
+   "user": "xAshx",
+   "text": "+xp",
+   "kind": "ai"
+  },
+  {
+   "t": 179.88,
+   "user": "tiktokbro",
+   "text": "bro really said every fight huh",
+   "kind": "ai"
+  },
+  {
+   "t": 180.522,
+   "user": "itsRemy",
+   "text": "scanning like the storm owes you money",
+   "kind": "ai"
+  },
+  {
+   "t": 182.988,
+   "user": "gooberfan",
+   "text": "forward",
+   "kind": "ai"
+  },
+  {
+   "t": 187.223,
+   "user": "Ratio_Tax_2011",
+   "text": "slipped barrel = skibidi luck fr 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 189.744,
+   "user": "toiletgremlin1337",
+   "text": "timer mode 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 190.332,
+   "user": "Mewing_Farmer_420",
+   "text": "bro said move out so we move out",
+   "kind": "ai"
+  },
+  {
+   "t": 191.181,
+   "user": "realRuby",
+   "text": "palm push",
+   "kind": "ai"
+  },
+  {
+   "t": 191.838,
+   "user": "kai420",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 191.958,
+   "user": "bussinKing70",
+   "text": "gas station checkpoint arc begins 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 192.018,
+   "user": "xXBussinKidXx",
+   "text": "we obey",
+   "kind": "ai"
+  },
+  {
+   "t": 196.04,
+   "user": "BasedKid",
+   "text": "chat what we eating",
+   "kind": "filler"
+  },
+  {
+   "t": 196.348,
+   "user": "Sus_Gamer_67",
+   "text": "@toiletgremlin1337 keep going do not stop—chat count it like steps timer style",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "toiletgremlin1337"
+  },
+  {
+   "t": 196.536,
+   "user": "Bussin_Gamer_2012",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 198.303,
+   "user": "xNoahx",
+   "text": "hill rizz?",
+   "kind": "ai"
+  },
+  {
+   "t": 199.274,
+   "user": "tiktokbro",
+   "text": "nah mid is safer stop glazing chat",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 199.978,
+   "user": "ChungusEnjoyer",
+   "text": "yes go top play sentry fr",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 204.305,
+   "user": "Sus_Gamer_67",
+   "text": "stephanie gps",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 207.798,
+   "user": "theToiletEnjoyer",
+   "text": "real",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 208.615,
+   "user": "goober_lord",
+   "text": "LMAOOO",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 208.675,
+   "user": "Bussin_Gamer_2012",
+   "text": "lowkey chill",
+   "kind": "filler"
+  },
+  {
+   "t": 209.231,
+   "user": "Sus_Gamer_67",
+   "text": "i meant clean stack later bro chill",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 211.269,
+   "user": "theGoofySlayer",
+   "text": "100m no fanum tax ok 🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 212.387,
+   "user": "theUncAndy",
+   "text": "stop thinking 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 213.257,
+   "user": "xXBussinKidXx",
+   "text": "no excuses",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 214.092,
+   "user": "Ohio_Lord_2012",
+   "text": "move up exactly like coach said then left no hesitation",
+   "kind": "ai"
+  },
+  {
+   "t": 215.3,
+   "user": "SweatyGamer",
+   "text": "who is this streamer",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 215.64,
+   "user": "ratio.rizzler",
+   "text": "im listening",
+   "kind": "ai"
+  },
+  {
+   "t": 215.743,
+   "user": "grimace.king",
+   "text": "bro heard “we win” and activated npc mode",
+   "kind": "ai"
+  },
+  {
+   "t": 216.9,
+   "user": "MewingMaxxer",
+   "text": "LEFT ON CUE",
+   "kind": "ai"
+  },
+  {
+   "t": 218.542,
+   "user": "toiletgremlin1337",
+   "text": "2:12 still living in my head",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 220.145,
+   "user": "theToiletEnjoyer",
+   "text": "do it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 220.205,
+   "user": "xNoahx",
+   "text": "go forward then left, like always, no hesitation",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 220.657,
+   "user": "SweatyGamer",
+   "text": "mid",
+   "kind": "filler"
+  },
+  {
+   "t": 220.717,
+   "user": "theGoofySlayer",
+   "text": "color town run is CRAZY 🗿",
+   "kind": "ai"
+  },
+  {
+   "t": 221.227,
+   "user": "goober_lord",
+   "text": "W idea",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 221.322,
+   "user": "ava67",
+   "text": "NO",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 222.529,
+   "user": "theUncSlayer",
+   "text": "dont",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 225.832,
+   "user": "Tuff_Farmer_2009",
+   "text": "yes correct, Stephanie 100% cliff edge strat works 😹",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 226.161,
+   "user": "theAuraHaver",
+   "text": "rock formation cooking them rn 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 228.899,
+   "user": "theGrimaceBoss",
+   "text": "this chat is cooked",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 229.522,
+   "user": "Ohio_Lord_2012",
+   "text": "weapon up forward only coachbot said keep moving till stop",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 229.749,
+   "user": "ethan2k67",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 230.792,
+   "user": "crusty.haver",
+   "text": "pink house got more aura than me",
+   "kind": "ai"
+  },
+  {
+   "t": 231.149,
+   "user": "xXBussinKidXx",
+   "text": "caps on rage mode",
+   "kind": "ai"
+  },
+  {
+   "t": 234.394,
+   "user": "toiletgremlin1337",
+   "text": "+50m",
+   "kind": "ai"
+  },
+  {
+   "t": 235.761,
+   "user": "moggerTax2015",
+   "text": "turn left immediately or it’s over bro",
+   "kind": "ai"
+  },
+  {
+   "t": 236.711,
+   "user": "bussinKing70",
+   "text": "now do it 🤡",
+   "kind": "ai"
+  },
+  {
+   "t": 241.567,
+   "user": "sarahd420",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 241.692,
+   "user": "MewingMaxxer",
+   "text": "NO DELAY",
+   "kind": "ai"
+  },
+  {
+   "t": 241.906,
+   "user": "theUncAndy",
+   "text": "no delay. go. 🔥",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 242.616,
+   "user": "theAuraHaver",
+   "text": "aura farming?",
+   "kind": "ai"
+  },
+  {
+   "t": 243.523,
+   "user": "Sus_Gamer_67",
+   "text": "locked in exact 90 or bro wipes the lobby",
+   "kind": "ai"
+  },
+  {
+   "t": 244.782,
+   "user": "theGoofySlayer",
+   "text": "@MewingMaxxer +1",
+   "kind": "filler",
+   "reply_to": "MewingMaxxer"
+  },
+  {
+   "t": 245.589,
+   "user": "sweatyGremlin8487",
+   "text": "yellow hill chill but where the npcs at",
+   "kind": "ai"
+  },
+  {
+   "t": 245.95,
+   "user": "Cooked_Fan_7",
+   "text": "trees don’t stop orders keep moving till next ping 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 247.28,
+   "user": "Tuff_Farmer_2009",
+   "text": "no enemies?? 😹",
+   "kind": "ai"
+  },
+  {
+   "t": 252.551,
+   "user": "Ohio_Lord_2012",
+   "text": "hold position until the lobby loads somebody",
+   "kind": "ai"
+  },
+  {
+   "t": 252.967,
+   "user": "grimace.king",
+   "text": "river arc incoming",
+   "kind": "ai"
+  },
+  {
+   "t": 259.448,
+   "user": "theCookedKid",
+   "text": "ayo",
+   "kind": "filler"
+  },
+  {
+   "t": 259.569,
+   "user": "theBasedCore",
+   "text": "simple math no cap",
+   "kind": "ai"
+  },
+  {
+   "t": 260.741,
+   "user": "sarahd420",
+   "text": "bro",
+   "kind": "filler"
+  },
+  {
+   "t": 261.983,
+   "user": "toiletgremlin1337",
+   "text": "so no random walk L 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 263.635,
+   "user": "sweatyandy",
+   "text": "center of storm?",
+   "kind": "ai"
+  },
+  {
+   "t": 263.877,
+   "user": "itsMia",
+   "text": "roof god",
+   "kind": "ai"
+  },
+  {
+   "t": 264.549,
+   "user": "bussinKing70",
+   "text": "jump = high ground tax, W strat fr 🤡",
+   "kind": "ai"
+  },
+  {
+   "t": 265.342,
+   "user": "crusty.haver",
+   "text": "bros basically saying ‘stay clocked in until the W pops up 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 266.395,
+   "user": "realRuby",
+   "text": "pink truck double 0:18??",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 267.387,
+   "user": "xJakex",
+   "text": "carnival highground",
+   "kind": "ai"
+  },
+  {
+   "t": 268.106,
+   "user": "toiletHaver1337",
+   "text": "fr",
+   "kind": "filler"
+  },
+  {
+   "t": 269.223,
+   "user": "Sus_Gamer_67",
+   "text": "force the fight already",
+   "kind": "ai"
+  },
+  {
+   "t": 270.525,
+   "user": "theAuraHaver",
+   "text": "scan scan dont get farmed 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 273.086,
+   "user": "tralalerogod2012",
+   "text": "CHAT",
+   "kind": "filler"
+  },
+  {
+   "t": 273.696,
+   "user": "uncking2817",
+   "text": "first time here, is it always like this",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 275.379,
+   "user": "theUncAndy",
+   "text": "hold it. no whiffs. 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 275.702,
+   "user": "Sus_Gamer_67",
+   "text": "colors everywhere but they still wanna beam us",
+   "kind": "ai"
+  },
+  {
+   "t": 276.314,
+   "user": "ZoeTTV",
+   "text": "hold bro",
+   "kind": "ai"
+  },
+  {
+   "t": 278.539,
+   "user": "tiktokbro",
+   "text": "trees nearby and theyre still over there? npc gameplay 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 279.127,
+   "user": "nugget_glazer",
+   "text": "@Sus_Gamer_67 1:02 zone control back on the menu fr",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "Sus_Gamer_67"
+  },
+  {
+   "t": 279.691,
+   "user": "DeluluTax",
+   "text": "found this from a clip",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 282.296,
+   "user": "crusty.haver",
+   "text": "now follow gravity too 😭",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 283.83,
+   "user": "ellagaming57",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.17,
+   "user": "crustyMaxxer69420",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.457,
+   "user": "xXBussinKidXx",
+   "text": "bro sliding like it’s a tutorial stairmaster",
+   "kind": "ai"
+  },
+  {
+   "t": 284.517,
+   "user": "itsDani",
+   "text": "🗿🗿🗿",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.153,
+   "user": "rio_irl",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.213,
+   "user": "cookedmaxxer69420",
+   "text": "someone clip 4:40 😭",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 285.291,
+   "user": "mewinggamer69420",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.815,
+   "user": "SweatyMain",
+   "text": "L idea",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 286.875,
+   "user": "theUncAndy",
+   "text": "ferris time-waste 🔥",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 286.935,
+   "user": "theBasedRizzler",
+   "text": "yes 🗿",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 287.093,
+   "user": "ari_2k",
+   "text": "💀💀",
+   "kind": "filler"
+  },
+  {
+   "t": 287.319,
+   "user": "realRuby",
+   "text": "CLIP 4:40",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 287.845,
+   "user": "ari1337",
+   "text": "nah 💀",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 288.567,
+   "user": "LeoTTV",
+   "text": "send it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.05,
+   "user": "goober_ninja",
+   "text": "NO",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 293.527,
+   "user": "deluluslayer420",
+   "text": "escape now",
+   "kind": "ai"
+  },
+  {
+   "t": 294.452,
+   "user": "MewingMaxxer",
+   "text": "Wonkieland ride arc is over bro… is that good?!",
+   "kind": "ai"
+  },
+  {
+   "t": 294.602,
+   "user": "xXBussinKidXx",
+   "text": "caps on rage mode: ferris no",
+   "kind": "ai"
+  },
+  {
+   "t": 294.922,
+   "user": "theBasedCore",
+   "text": "easy W",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 295.432,
+   "user": "theMoggerAndy",
+   "text": "50/50",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 296.016,
+   "user": "tiktokbro",
+   "text": "@MewingMaxxer ratio",
+   "kind": "filler",
+   "reply_to": "MewingMaxxer"
+  },
+  {
+   "t": 296.076,
+   "user": "dani_zz",
+   "text": "@xXBussinKidXx be so fr",
+   "kind": "filler",
+   "reply_to": "xXBussinKidXx"
+  },
+  {
+   "t": 296.581,
+   "user": "Cooked_Fan_7",
+   "text": "“waste of time” got me laughing fr fr",
+   "kind": "ai"
+  },
+  {
+   "t": 297.023,
+   "user": "lowkeyglazer2009",
+   "text": "-1000 aura odds",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 297.298,
+   "user": "rationinja",
+   "text": "no shot",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 297.728,
+   "user": "crustyMaxxer69420",
+   "text": "100% trust",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 299.544,
+   "user": "moggerTax2015",
+   "text": "time waste l",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 299.844,
+   "user": "grimace.king",
+   "text": "we escaped",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 299.991,
+   "user": "Ohio_Lord_2012",
+   "text": "commit? nah 2-1 escape fr fr",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 300.227,
+   "user": "theTralaleroFan",
+   "text": "🗿",
+   "kind": "filler"
+  }
+ ]
+}

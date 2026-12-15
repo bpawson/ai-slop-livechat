@@ -1,0 +1,27 @@
+---
+// One legal document (server/legal/<doc>.md, the only copy of the words), with links to the other two.
+interface Props { doc: string }
+const { doc } = Astro.props;
+const docs = import.meta.glob('../../../../server/legal/*.md', { eager: true }) as Record<string, { Content: any }>;
+const Content = Object.entries(docs).find(([p]) => p.endsWith(`/${doc}.md`))?.[1]?.Content;
+const OTHERS = [['terms', 'Terms'], ['privacy', 'Privacy'], ['refunds', 'Refunds']];
+---
+<nav class="legal-nav" aria-label="Legal">
+  {OTHERS.map(([id, name]) => <a href={`/legal/${id}/`} aria-current={id === doc ? 'page' : undefined}>{name}</a>)}
+</nav>
+<article class="legal">{Content && <Content />}</article>
+
+<style>
+  .legal-nav { display: flex; gap: 6px; margin: 0 0 14px; }
+  .legal-nav a { text-decoration: none; padding: 4px 10px; border: 1px solid var(--btn-line); background: var(--btn); font-weight: 700; font-size: 15px; }
+  .legal-nav a[aria-current="page"] { background: var(--ink); color: #fff; border-color: #000; }
+  .legal { max-width: 78ch; font-size: 16px; }
+  .legal :global(h1) { font-size: 34px; }
+  .legal :global(h2) { font-size: 20px; margin: 22px 0 6px; }
+  .legal :global(p), .legal :global(li) { margin: 0 0 8px; }
+  .legal :global(blockquote) { margin: 0 0 14px; padding: 8px 12px; background: var(--yellow); border-left: 4px solid var(--ink); }
+  .legal :global(blockquote p) { margin: 0; }
+  .legal :global(table) { border-collapse: collapse; margin: 0 0 12px; font-size: 15px; display: block; overflow-x: auto; }
+  .legal :global(td), .legal :global(th) { border: 1px solid var(--card-line); padding: 4px 8px; text-align: left; vertical-align: top; }
+  .legal :global(code) { background: var(--code); padding: 0 3px; }
+</style>

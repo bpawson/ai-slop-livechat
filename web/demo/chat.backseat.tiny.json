@@ -1,0 +1,1182 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "backseat",
+ "label": "Backseat Pros",
+ "duration": 300.606009,
+ "seed": 1252437757,
+ "accent": "#3ec7ff",
+ "settings": {
+  "style": "backseat",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.5,
+  "wordiness": 0.2,
+  "helpfulness": 0.85,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "The best part of this run is the streamer obeying the “no hesitation” Stephanie coach so hard it turns perfect rotations into ferris-wheel time-waste regret.",
+  "nicknames": [
+   "Shotgun Stephanie-Runner",
+   "High-Ground Matt",
+   "Ferris Wheel Follower"
+  ],
+  "bits": [
+   {
+    "bit": "Shield Crack Whiplash XP",
+    "start": 10,
+    "callbacks": [
+     22,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "count it: “400 SHIELD CRACKED 174” 🎯"
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "chant it: “How did that miss?”—then more cracking"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "rhythm time: another 400 XP pop, no chill"
+     }
+    ]
+   },
+   {
+    "bit": "Keep Going Commandments",
+    "start": 46,
+    "callbacks": [
+     51,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "do: count steps—“Move 50 meters… cut left.”"
+     },
+     {
+      "m": 51,
+      "t": 206.0,
+      "do": "do: mock dramatic pause—“No excuses” but still sprinting."
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "do: yell “No delay. Go.” like it’s a law of physics."
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel “Is that good? No.”",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "do: call for immediate grounding—“Get off that ferris wheel!”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "do: start the regret ticker—“nine left” and we’re still late"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "DOUBLE ELIMINATED"
+   },
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Found someone, STEPHANIE"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "How did that miss"
+   },
+   {
+    "m": 49,
+    "t": 198.0,
+    "tag": "Obedience 90-degree turn"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "Hold position, 4 left"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "Ferris wheel regret"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“Is that good? No.” Bro you’re on a ferris wheel—respectfully, that’s not high ground, that’s lateral movement with vibes.",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“Get off that ferris wheel. Stay grounded.” They did the opposite: ground took the wheel."
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“There’s only nine people left.” Yeah, and our timeline left first."
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "Do we full-send the double peek here or rotate?",
+    "resolve": 4,
+    "resolve_t": 18.0,
+    "outcome": "Full-send—double shotgun wipes."
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "Next move: off ferris wheel instantly or keep riding for info?",
+    "resolve": 73,
+    "resolve_t": 294.0,
+    "outcome": "Gets off the ferris wheel."
+   }
+  ],
+  "cast": [
+   {
+    "user": "driftgrind",
+    "stance": "believer",
+    "catchphrase": "Backseat stays friendly",
+    "pal": "storm.gm",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "storm.gm",
+    "stance": "hype for clean mechanics",
+    "catchphrase": "Shield cracks, we feast",
+    "pal": "sarayt69420",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "fragread2011",
+    "stance": "VOD reviewer",
+    "catchphrase": "Grade the rotate",
+    "pal": "noah2011",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "flankreview",
+    "stance": "backseater",
+    "catchphrase": "Why the angle matters",
+    "pal": "scout_iq",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 44,
+     "t": 178.0,
+     "text": "The launch-pad call sets up high ground",
+     "resolve": 49,
+     "resolve_t": 198.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "scout_iq",
+    "stance": "newer player asking why",
+    "catchphrase": "Explain the callouts",
+    "pal": "driftgrind",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "spray.sensei",
+    "stance": "loot-path critic",
+    "catchphrase": "Loot smart, move faster",
+    "pal": "fragread2011",
+    "pal_type": "rival",
+    "bet": {
+     "m": 16,
+     "t": 66.0,
+     "text": "That hunting rifle timing is clutch",
+     "resolve": 25,
+     "resolve_t": 102.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "noah2011",
+    "stance": "angle and cover purist",
+    "catchphrase": "Peek with purpose",
+    "pal": "storm.gm",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   }
+  ],
+  "presence": {
+   "fragread2011": [
+    148.11,
+    null
+   ],
+   "flankreview": [
+    150.2,
+    null
+   ],
+   "noah2011": [
+    0.0,
+    263.8
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "fragread2011",
+   "flankreview"
+  ],
+  "exits": [
+   "noah2011"
+  ],
+  "quirks": {
+   "scout_iq": "lower|noemoji|terse",
+   "fragread2011": "lower",
+   "flankreview": "lower|noemoji",
+   "noah2011": "nopunct|wordy",
+   "driftgrind": "nopunct|noemoji|terse",
+   "storm.gm": "lower",
+   "spray.sensei": "lower|wordy",
+   "sarayt69420": "lower|wordy"
+  }
+ },
+ "crowd": [
+  {
+   "name": "scout_iq",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "newer player asking why a call was right",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "fragread2011",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "VOD reviewer who grades every decision",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "flankreview",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "ex-tryhard who explains the why",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "noah2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "angle and cover purist",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "driftgrind",
+   "role": "mod",
+   "avatar": "#795548",
+   "persona": "mod who keeps the backseating friendly",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "storm.gm",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "hype for clean mechanics",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "sarayt69420",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "gives credit loudly when it's earned",
+   "weight": 0.2102
+  },
+  {
+   "name": "spray.sensei",
+   "role": "member",
+   "avatar": "#3f51b5",
+   "persona": "loot-path critic",
+   "weight": 1.0,
+   "regular": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 2.563,
+   "user": "noah2011",
+   "text": "early, notes ready",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 4.12,
+   "user": "driftgrind",
+   "text": "early, notes ready",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 5.338,
+   "user": "scout_iq",
+   "text": "early, notes ready",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.712,
+   "user": "storm.gm",
+   "text": "first, pen out",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 7.712,
+   "user": "storm.gm",
+   "text": "rotate, odds are bad double peek",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 8.712,
+   "user": "storm.gm",
+   "text": "coin flip",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 10.882,
+   "user": "scout_iq",
+   "text": "low, no cover",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 13.569,
+   "user": "scout_iq",
+   "text": "sneak up fr",
+   "kind": "ai"
+  },
+  {
+   "t": 19.257,
+   "user": "spray.sensei",
+   "text": "okay, go after it but keep tempo off that pole lane",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 19.835,
+   "user": "noah2011",
+   "text": "peek with purpose here tree cover",
+   "kind": "ai"
+  },
+  {
+   "t": 20.089,
+   "user": "driftgrind",
+   "text": "DOUBLE ELIMINATED?",
+   "kind": "ai"
+  },
+  {
+   "t": 23.213,
+   "user": "noah2011",
+   "text": "🧠🧠",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 24.057,
+   "user": "sarayt69420",
+   "text": "clip 0:16 🎯",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.209,
+   "user": "storm.gm",
+   "text": "shield cracks, we feast damn clean",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 26.704,
+   "user": "spray.sensei",
+   "text": "loot smart move faster, reset now",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 29.463,
+   "user": "driftgrind",
+   "text": "search is free value",
+   "kind": "ai"
+  },
+  {
+   "t": 34.19,
+   "user": "noah2011",
+   "text": "blue umbrella loot then level up momentum go next now",
+   "kind": "ai"
+  },
+  {
+   "t": 39.052,
+   "user": "storm.gm",
+   "text": "stinger time",
+   "kind": "ai"
+  },
+  {
+   "t": 42.064,
+   "user": "scout_iq",
+   "text": "green roof rotate?",
+   "kind": "ai"
+  },
+  {
+   "t": 42.94,
+   "user": "spray.sensei",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 44.215,
+   "user": "scout_iq",
+   "text": "hm",
+   "kind": "filler"
+  },
+  {
+   "t": 44.978,
+   "user": "sarayt69420",
+   "text": "400 shield cracked 174 🎯",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 48.801,
+   "user": "driftgrind",
+   "text": "no, reset",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 49.517,
+   "user": "spray.sensei",
+   "text": "clean",
+   "kind": "filler"
+  },
+  {
+   "t": 49.872,
+   "user": "storm.gm",
+   "text": "@sarayt69420 valid, keep the held angle",
+   "kind": "ai",
+   "reply_to": "sarayt69420",
+   "tag": "tip"
+  },
+  {
+   "t": 56.316,
+   "user": "storm.gm",
+   "text": "shield cracked, clean chest trade for xp",
+   "kind": "ai"
+  },
+  {
+   "t": 62.102,
+   "user": "driftgrind",
+   "text": "zipline cliff feels risky",
+   "kind": "ai"
+  },
+  {
+   "t": 62.455,
+   "user": "spray.sensei",
+   "text": "was that good? only if you reset position after the corner peek",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 63.077,
+   "user": "noah2011",
+   "text": "zero build so no free angles",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 69.913,
+   "user": "scout_iq",
+   "text": "zone gets carved, fast",
+   "kind": "ai"
+  },
+  {
+   "t": 74.807,
+   "user": "spray.sensei",
+   "text": "timing is clutch, hunting rifle + heals",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 76.008,
+   "user": "storm.gm",
+   "text": "shield snacks 🎯",
+   "kind": "ai"
+  },
+  {
+   "t": 76.395,
+   "user": "scout_iq",
+   "text": "keep it, range is king here",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 77.445,
+   "user": "driftgrind",
+   "text": "heal?",
+   "kind": "filler"
+  },
+  {
+   "t": 84.602,
+   "user": "noah2011",
+   "text": "demon sprite on sandy hill steady w key forward",
+   "kind": "ai"
+  },
+  {
+   "t": 88.361,
+   "user": "scout_iq",
+   "text": "why miss that peek",
+   "kind": "ai"
+  },
+  {
+   "t": 92.152,
+   "user": "scout_iq",
+   "text": "clip 1:28 🎯",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 94.284,
+   "user": "driftgrind",
+   "text": "🧠🧠",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.706,
+   "user": "storm.gm",
+   "text": "🎯🎯",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 97.018,
+   "user": "sarayt69420",
+   "text": "how did that miss… then beam anyway",
+   "kind": "ai"
+  },
+  {
+   "t": 100.85,
+   "user": "scout_iq",
+   "text": "@spray.sensei boss timing? baited by storm",
+   "kind": "ai",
+   "reply_to": "spray.sensei",
+   "tag": "punchline"
+  },
+  {
+   "t": 101.318,
+   "user": "noah2011",
+   "text": "okay i got them too",
+   "kind": "ai"
+  },
+  {
+   "t": 103.099,
+   "user": "storm.gm",
+   "text": "keep spraying, but lock the rotate if they reset",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 104.099,
+   "user": "storm.gm",
+   "text": "@noah2011 agreed",
+   "kind": "filler",
+   "reply_to": "noah2011"
+  },
+  {
+   "t": 107.415,
+   "user": "driftgrind",
+   "text": "tempo up",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 118.403,
+   "user": "scout_iq",
+   "text": "shoot it now",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 121.484,
+   "user": "noah2011",
+   "text": "crouch reload is clean hold the angle then check corners",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 122.224,
+   "user": "scout_iq",
+   "text": "rotate instead",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 122.284,
+   "user": "driftgrind",
+   "text": "finish",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 124.314,
+   "user": "storm.gm",
+   "text": "@scout_iq yes close range, beam and trade",
+   "kind": "ai",
+   "reply_to": "scout_iq",
+   "tag": "tip"
+  },
+  {
+   "t": 128.04,
+   "user": "driftgrind",
+   "text": "reload punished the chase tempo",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 133.299,
+   "user": "sarayt69420",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 133.53,
+   "user": "storm.gm",
+   "text": "almost died, but zone says keep running—trees can’t hit like you",
+   "kind": "ai"
+  },
+  {
+   "t": 135.171,
+   "user": "scout_iq",
+   "text": "🧠🧠",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 135.315,
+   "user": "spray.sensei",
+   "text": "popped",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 135.375,
+   "user": "noah2011",
+   "text": "peek with purpose that angle",
+   "kind": "ai"
+  },
+  {
+   "t": 136.171,
+   "user": "scout_iq",
+   "text": "rotate then take that high",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 136.375,
+   "user": "noah2011",
+   "text": "🧠🧠",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.435,
+   "user": "spray.sensei",
+   "text": "clip 2:12, textbook",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 136.5,
+   "user": "sarayt69420",
+   "text": "@storm.gm another 400 shield cracked—no chill now",
+   "kind": "ai",
+   "reply_to": "storm.gm",
+   "tag": "punchline"
+  },
+  {
+   "t": 141.164,
+   "user": "noah2011",
+   "text": "clean high ground",
+   "kind": "ai"
+  },
+  {
+   "t": 143.78,
+   "user": "driftgrind",
+   "text": "trade angles",
+   "kind": "ai"
+  },
+  {
+   "t": 145.853,
+   "user": "spray.sensei",
+   "text": "+75 assist, loot-path next",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 146.15,
+   "user": "storm.gm",
+   "text": "🎯🎯🎯",
+   "kind": "spam"
+  },
+  {
+   "t": 147.15,
+   "user": "storm.gm",
+   "text": "shielded.",
+   "kind": "ai"
+  },
+  {
+   "t": 147.21,
+   "user": "scout_iq",
+   "text": "avoid getting thirded",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 148.41,
+   "user": "fragread2011",
+   "text": "just got here, how are the rotations",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 149.626,
+   "user": "noah2011",
+   "text": "@storm.gm that shield crack was clean",
+   "kind": "ai",
+   "tag": "prediction",
+   "reply_to": "storm.gm"
+  },
+  {
+   "t": 150.5,
+   "user": "flankreview",
+   "text": "recap? how many mistakes so far",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 153.807,
+   "user": "noah2011",
+   "text": "@fragread2011 you missed the glide",
+   "kind": "ai",
+   "reply_to": "fragread2011"
+  },
+  {
+   "t": 156.966,
+   "user": "sarayt69420",
+   "text": "okay is understatement, +1200!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 159.457,
+   "user": "flankreview",
+   "text": "remember 0:16: that's the read",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 160.673,
+   "user": "scout_iq",
+   "text": "still got the weapon.",
+   "kind": "ai"
+  },
+  {
+   "t": 162.535,
+   "user": "driftgrind",
+   "text": "nice hold",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 164.225,
+   "user": "spray.sensei",
+   "text": "@flankreview rescue board drop, surf near rocks, then it’s enter free fall vibes.",
+   "kind": "ai",
+   "reply_to": "flankreview"
+  },
+  {
+   "t": 166.776,
+   "user": "storm.gm",
+   "text": "+800 let’s go",
+   "kind": "ai"
+  },
+  {
+   "t": 166.912,
+   "user": "sarayt69420",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 170.95,
+   "user": "sarayt69420",
+   "text": "shield cracked again, don’t blink.",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 174.0,
+   "user": "flankreview",
+   "text": "what fov",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 178.263,
+   "user": "noah2011",
+   "text": "take every fight ok",
+   "kind": "ai"
+  },
+  {
+   "t": 178.765,
+   "user": "spray.sensei",
+   "text": "near water crouch… that reload is brave, danger’s in ankle range",
+   "kind": "ai"
+  },
+  {
+   "t": 178.91,
+   "user": "fragread2011",
+   "text": "@flankreview ask after the game",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "flankreview"
+  },
+  {
+   "t": 179.453,
+   "user": "noah2011",
+   "text": "1:28 still the best call this game",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 187.962,
+   "user": "flankreview",
+   "text": "launch-pad call sets high ground",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 189.125,
+   "user": "spray.sensei",
+   "text": "🎯",
+   "kind": "filler"
+  },
+  {
+   "t": 189.511,
+   "user": "fragread2011",
+   "text": "forward w-key",
+   "kind": "ai"
+  },
+  {
+   "t": 191.639,
+   "user": "driftgrind",
+   "text": "no stops",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 196.128,
+   "user": "spray.sensei",
+   "text": "yes, take it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 198.147,
+   "user": "flankreview",
+   "text": "hill’s bait, go now",
+   "kind": "ai"
+  },
+  {
+   "t": 198.313,
+   "user": "storm.gm",
+   "text": "palm landing, help check—tempo up, don’t hesitate, keep rolling",
+   "kind": "ai"
+  },
+  {
+   "t": 202.649,
+   "user": "flankreview",
+   "text": "called it",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 212.026,
+   "user": "noah2011",
+   "text": "tempo locked keep left later",
+   "kind": "ai"
+  },
+  {
+   "t": 212.523,
+   "user": "fragread2011",
+   "text": "aim while moving, then left obeyed",
+   "kind": "ai"
+  },
+  {
+   "t": 217.096,
+   "user": "storm.gm",
+   "text": "we win off perfect obedience, listen paid dividends again",
+   "kind": "ai"
+  },
+  {
+   "t": 223.829,
+   "user": "storm.gm",
+   "text": "keep going!",
+   "kind": "ai"
+  },
+  {
+   "t": 224.012,
+   "user": "fragread2011",
+   "text": "2:12 still the best call this game",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 236.945,
+   "user": "flankreview",
+   "text": "90-degree turn on command, no hesitation, straight to better angles",
+   "kind": "ai"
+  },
+  {
+   "t": 241.383,
+   "user": "driftgrind",
+   "text": "@flankreview this",
+   "kind": "filler",
+   "reply_to": "flankreview"
+  },
+  {
+   "t": 243.303,
+   "user": "spray.sensei",
+   "text": "@storm.gm yellow hills, another 50. go",
+   "kind": "ai",
+   "reply_to": "storm.gm"
+  },
+  {
+   "t": 244.296,
+   "user": "driftgrind",
+   "text": "no delay go physics law",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 250.336,
+   "user": "driftgrind",
+   "text": "hold it",
+   "kind": "ai"
+  },
+  {
+   "t": 256.111,
+   "user": "flankreview",
+   "text": "scan then rotate, no delay",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 258.417,
+   "user": "storm.gm",
+   "text": "yellow hill moment—4 left, no one spotted, just vibes? nice",
+   "kind": "ai"
+  },
+  {
+   "t": 260.856,
+   "user": "fragread2011",
+   "text": "obey. no hesitation. win only",
+   "kind": "ai"
+  },
+  {
+   "t": 262.3,
+   "user": "noah2011",
+   "text": "gtg, good review session",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 265.568,
+   "user": "scout_iq",
+   "text": "@noah2011 gg",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "noah2011"
+  },
+  {
+   "t": 267.47,
+   "user": "storm.gm",
+   "text": "high-ground mind.",
+   "kind": "ai"
+  },
+  {
+   "t": 273.977,
+   "user": "sarayt69420",
+   "text": "push mirror, pressure downhill, ez resets",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 274.593,
+   "user": "fragread2011",
+   "text": "scan faster, railing is bait",
+   "kind": "ai"
+  },
+  {
+   "t": 280.447,
+   "user": "driftgrind",
+   "text": "board grief lol",
+   "kind": "ai"
+  },
+  {
+   "t": 280.556,
+   "user": "flankreview",
+   "text": "hold it, trees won’t save",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 284.01,
+   "user": "storm.gm",
+   "text": "🧠🧠",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 288.359,
+   "user": "scout_iq",
+   "text": "clip 4:40, textbook",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 289.64,
+   "user": "driftgrind",
+   "text": "favourable",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 290.0,
+   "user": "spray.sensei",
+   "text": "sens?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 293.338,
+   "user": "storm.gm",
+   "text": "respectfully, that copypasta is right on the nose 💀",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 293.94,
+   "user": "fragread2011",
+   "text": "ferris wheel = time-waste ferris",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 295.647,
+   "user": "scout_iq",
+   "text": "“Is that good? No.” Bro you’re on a ferris wheel—respectfully, that’s not high ground, that’s lateral movement with vibes.",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 296.451,
+   "user": "driftgrind",
+   "text": "@spray.sensei mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "spray.sensei"
+  },
+  {
+   "t": 296.919,
+   "user": "sarayt69420",
+   "text": "@storm.gm hearing “waste of time” again lol",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "storm.gm"
+  },
+  {
+   "t": 297.147,
+   "user": "storm.gm",
+   "text": "“Is that good? No.” Bro you’re on a ferris wheel—respectfully, that’s not high ground, that’s lateral movement with vibes.",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 298.147,
+   "user": "storm.gm",
+   "text": "ocean view, ferris wheel calm 😮‍💨",
+   "kind": "ai"
+  }
+ ]
+}

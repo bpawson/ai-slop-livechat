@@ -1,0 +1,167 @@
+{
+  "generated_by": "tools/gen_illustrations.py",
+  "style": "flat vector sticker, transparent background",
+  "usage": "<picture><source srcset=WEBP type=image/webp><img src=PNG width height alt></picture> or ui.js illustration(name, {alt})",
+  "items": {
+    "mascot-wave": {
+      "alt": "Slop, the slime-green chat-bubble mascot with a gold AI sparkle over its head, waving hello.",
+      "width": 415,
+      "height": 404,
+      "sheet": "mascot",
+      "webp": "/assets/illustrations/mascot-wave.webp",
+      "png": "/assets/illustrations/mascot-wave.png",
+      "webp_bytes": 20714,
+      "png_bytes": 13801
+    },
+    "mascot-curious": {
+      "alt": "Slop the chat-bubble mascot peeking curiously at a floating video card.",
+      "width": 432,
+      "height": 384,
+      "sheet": "mascot",
+      "webp": "/assets/illustrations/mascot-curious.webp",
+      "png": "/assets/illustrations/mascot-curious.png",
+      "webp_bytes": 21180,
+      "png_bytes": 15033
+    },
+    "mascot-celebrate": {
+      "alt": "Slop the chat-bubble mascot jumping for joy in a burst of confetti and tiny chat bubbles.",
+      "width": 516,
+      "height": 419,
+      "sheet": "mascot",
+      "webp": "/assets/illustrations/mascot-celebrate.webp",
+      "png": "/assets/illustrations/mascot-celebrate.png",
+      "webp_bytes": 39460,
+      "png_bytes": 25901
+    },
+    "mascot-sleep": {
+      "alt": "Slop the chat-bubble mascot dozing peacefully.",
+      "width": 351,
+      "height": 406,
+      "sheet": "mascot",
+      "webp": "/assets/illustrations/mascot-sleep.webp",
+      "png": "/assets/illustrations/mascot-sleep.png",
+      "webp_bytes": 18230,
+      "png_bytes": 11999
+    },
+    "mascot-lost": {
+      "alt": "Slop the chat-bubble mascot shrugging, holding an unplugged cable.",
+      "width": 457,
+      "height": 386,
+      "sheet": "mascot",
+      "webp": "/assets/illustrations/mascot-lost.webp",
+      "png": "/assets/illustrations/mascot-lost.png",
+      "webp_bytes": 27736,
+      "png_bytes": 19532
+    },
+    "mascot-point": {
+      "alt": "Slop the chat-bubble mascot pointing to the right.",
+      "width": 466,
+      "height": 380,
+      "sheet": "mascot",
+      "webp": "/assets/illustrations/mascot-point.webp",
+      "png": "/assets/illustrations/mascot-point.png",
+      "webp_bytes": 21946,
+      "png_bytes": 15250
+    },
+    "pick-video": {
+      "alt": "The mascot pulls a video card out of a laptop: pick a video from your computer.",
+      "width": 481,
+      "height": 406,
+      "sheet": "scenes",
+      "webp": "/assets/illustrations/pick-video.webp",
+      "png": "/assets/illustrations/pick-video.png",
+      "webp_bytes": 27682,
+      "png_bytes": 23267
+    },
+    "crowd-watches": {
+      "alt": "A video screen with a stream of colourful chat bubbles beside it while tiny bubble creatures react: the AI crowd watches your video.",
+      "width": 496,
+      "height": 421,
+      "sheet": "scenes",
+      "webp": "/assets/illustrations/crowd-watches.webp",
+      "png": "/assets/illustrations/crowd-watches.png",
+      "webp_bytes": 42594,
+      "png_bytes": 31653
+    },
+    "export-share": {
+      "alt": "A video card flies out of a box towards a phone and a green panel: export and share.",
+      "width": 507,
+      "height": 435,
+      "sheet": "scenes",
+      "webp": "/assets/illustrations/export-share.webp",
+      "png": "/assets/illustrations/export-share.png",
+      "webp_bytes": 38568,
+      "png_bytes": 28863
+    },
+    "real-viewers": {
+      "alt": "Smiling gold viewer faces with heart and star chat bubbles above two slime-green chat-bubble mascots high-fiving: real viewers join the AI chat.",
+      "width": 440,
+      "height": 439,
+      "sheet": "scenes",
+      "webp": "/assets/illustrations/real-viewers.webp",
+      "png": "/assets/illustrations/real-viewers.png",
+      "webp_bytes": 42290,
+      "png_bytes": 31809
+    },
+    "setup-done": {
+      "alt": "The mascot gives a thumbs up next to a checklist with every box ticked: all set up.",
+      "width": 511,
+      "height": 397,
+      "sheet": "scenes",
+      "webp": "/assets/illustrations/setup-done.webp",
+      "png": "/assets/illustrations/setup-done.png",
+      "webp_bytes": 34264,
+      "png_bytes": 32502
+    },
+    "empty-chat": {
+      "alt": "An empty chat window with dashed placeholder bubbles and the mascot peeking out from behind it.",
+      "width": 485,
+      "height": 358,
+      "sheet": "scenes",
+      "webp": "/assets/illustrations/empty-chat.webp",
+      "png": "/assets/illustrations/empty-chat.png",
+      "webp_bytes": 17000,
+      "png_bytes": 14368
+    },
+    "mascot-mic": {
+      "alt": "Slop the chat-bubble mascot talking excitedly into a microphone, sound waves coming off it.",
+      "width": 240,
+      "height": 232,
+      "sheet": "poses",
+      "webp": "/assets/illustrations/mascot-mic.webp",
+      "png": "/assets/illustrations/mascot-mic.png",
+      "webp_bytes": 8290,
+      "png_bytes": 9379
+    },
+    "mascot-listen": {
+      "alt": "Slop the chat-bubble mascot with a hand cupped behind its ear, listening closely.",
+      "width": 240,
+      "height": 241,
+      "sheet": "poses",
+      "webp": "/assets/illustrations/mascot-listen.webp",
+      "png": "/assets/illustrations/mascot-listen.png",
+      "webp_bytes": 7588,
+      "png_bytes": 8494
+    },
+    "mascot-showrunner": {
+      "alt": "Slop the chat-bubble mascot as the showrunner, in a headset and holding a clipboard.",
+      "width": 240,
+      "height": 265,
+      "sheet": "poses",
+      "webp": "/assets/illustrations/mascot-showrunner.webp",
+      "png": "/assets/illustrations/mascot-showrunner.png",
+      "webp_bytes": 9100,
+      "png_bytes": 10120
+    },
+    "slop-trophy": {
+      "alt": "Slop the chat-bubble mascot holding a gold medal with a tick on it high over its head.",
+      "width": 432,
+      "height": 520,
+      "sheet": "trophy",
+      "webp": "/assets/illustrations/slop-trophy.webp",
+      "png": "/assets/illustrations/slop-trophy.png",
+      "webp_bytes": 20820,
+      "png_bytes": 24308
+    }
+  }
+}

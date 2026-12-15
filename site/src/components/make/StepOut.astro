@@ -1,0 +1,120 @@
+---
+// Step 5, get it out: one question with five answers. The videos are made in this browser (WebCodecs), nothing
+// is uploaded; the watch page is the one thing that goes to the server. Under it, the pinned comment for YouTube
+// that names every real viewer in the chat. src/tool/out.js, shorts.js and shout.js run it.
+import { LOCKED } from '../../tool/words.js';
+import { SHOUT_HOW } from '../../lib/shoutout.js';
+const OUTS = [
+  ['mp4', 'Your video with the chat on it', 'MP4'],
+  ['green', 'Just the chat, on green', 'a video of only the chat, to lay over your edit or OBS'],
+  ['short', 'Shorts', 'upright 9:16 clips of the moments chat goes off'],
+  ['watch', 'A watch page', 'your YouTube video with this chat replaying beside it'],
+  ['json', 'The chat as a file', 'chat.json, every line with its time'],
+];
+---
+<section class="mk-step" id="step-5" data-step="5" aria-labelledby="mk-h5" hidden>
+  <h2 id="mk-h5" tabindex="-1"><b>5</b> Get it out</h2>
+  <p class="mk-warn" data-support hidden></p>
+
+  <fieldset class="mk-outs" id="spot-outs" data-spot="outs">
+    <legend>What do you want?</legend>
+    {OUTS.map(([v, b, s], i) => (
+      <label class="mk-opt" data-out-opt={v}><input type="radio" name="mk-out" value={v} checked={i === 0} /> <span><b>{b}</b> {s} <i class="mk-lockt" hidden>{LOCKED}</i></span></label>
+    ))}
+  </fieldset>
+  <p class="small" data-out-how></p>
+
+  <div class="mk-outopts" data-for="mp4 green" id="spot-mp4" data-spot="mp4">
+    <p class="mk-row">
+      <label class="mk-field">Size <select data-res></select></label>
+      <label class="mk-field">Frames a second <select data-fps></select></label>
+    </p>
+    <p class="mk-eff">Bigger and more frames look sharper and take longer to save. As recorded keeps your video's own size.</p>
+    <fieldset class="mk-seg">
+      <legend>How much</legend>
+      <label><input type="radio" name="mk-range" value="all" checked /><span>The whole video</span></label>
+      <label><input type="radio" name="mk-range" value="part" /><span>Only a part</span></label>
+    </fieldset>
+    <p class="mk-row" data-range hidden>
+      <label class="mk-field">From (seconds) <input type="number" min="0" step="0.1" value="0" data-part-from aria-describedby="mk-range-err" /></label>
+      <button type="button" class="mk-btn sm" data-now="part-from">Use the playhead</button>
+      <label class="mk-field">To (seconds) <input type="number" min="0" step="0.1" value="10" data-part-to aria-describedby="mk-range-err" /></label>
+      <button type="button" class="mk-btn sm" data-now="part-to">Use the playhead</button>
+    </p>
+    <p class="mk-errline" id="mk-range-err" data-range-err hidden></p>
+    <label class="mk-check" data-for="green" id="spot-green" data-spot="green"><input type="checkbox" data-solid checked /> <span><b>Solid panel</b> keys cleaner than a see-through one</span></label>
+    <p class="small" data-gate-note></p>
+  </div>
+
+  <div class="mk-shorts" data-for="short" hidden id="spot-shorts" data-spot="shorts">
+    <p class="mk-row">
+      <label class="mk-field">Size <select data-sh-size></select></label>
+      <label class="mk-field">Chat position <select data-sh-place><option value="middle">Middle</option><option value="low">Low</option><option value="high">High</option></select></label>
+    </p>
+    <fieldset class="mk-seg">
+      <legend>Fit</legend>
+      <label><input type="radio" name="mk-fit" value="crop" checked /><span>Crop to fill</span></label>
+      <label><input type="radio" name="mk-fit" value="letterbox" /><span>Letterbox</span></label>
+      <p class="mk-eff">Crop fills the upright frame with part of your video (slide it on each clip). Letterbox shows all of it, over a darkened copy.</p>
+    </fieldset>
+    <label class="mk-check"><input type="checkbox" data-sh-green /> <span><b>On green</b> just the chat and the caption <i class="mk-lockt" hidden>{LOCKED}</i></span></label>
+    <p class="mk-row"><b>The moments chat goes off</b> <button type="button" class="mk-btn sm" data-sh-again>Find them again</button></p>
+    <p class="small" data-sh-note></p>
+    <div class="mk-cards" role="list" aria-label="Clips" data-sh-cards></div>
+    <p><button type="button" class="mk-btn" data-sh-add>Clip 30 seconds from the playhead</button></p>
+  </div>
+
+  <div class="mk-watch" data-for="watch" hidden id="spot-watch" data-spot="watch">
+    <p class="small">Viewers watch your YouTube video with this chat replaying beside it, in sync, clearly labelled AI SLOP LIVECHAT. Nothing is uploaded again: put the video on YouTube first (public or unlisted, embedding allowed).</p>
+    <p data-watch-state class="small" role="status"></p>
+    <form class="mk-watchform" data-watch-form hidden>
+      <p class="mk-field"><label for="mk-yt">The video on YouTube</label><input type="url" id="mk-yt" name="yt" required maxlength="200" placeholder="https://www.youtube.com/watch?v=..." /></p>
+      <p class="mk-field"><label for="mk-wtitle">Title (optional)</label><input type="text" id="mk-wtitle" name="title" maxlength="100" /></p>
+      <p class="mk-field"><label for="mk-woff">Where the chat's 0:00 falls in it (seconds)</label><input type="number" id="mk-woff" name="offset" step="0.1" value="0" /></p>
+      <fieldset class="mk-seg">
+        <legend>The chat sits</legend>
+        <label><input type="radio" name="layout" value="side" checked /><span>Beside the video</span></label>
+        <label><input type="radio" name="layout" value="overlay" /><span>Over the video</span></label>
+      </fieldset>
+      <p class="mk-row">
+        <button type="submit" class="go yellow" data-watch-go>Publish the page</button>
+        <button type="button" class="mk-btn" data-watch-copy hidden>Copy link</button>
+        <button type="button" class="mk-btn" data-watch-down hidden>Take it down</button>
+      </p>
+    </form>
+  </div>
+
+  <div class="mk-act">
+    <p class="small" data-out-note></p>
+    <p><button type="button" class="go yellow" data-save-out>Save the MP4</button></p>
+    <div class="mk-prog" data-out-prog hidden>
+      <progress max="100" value="0" aria-label="How far the video is" data-out-bar></progress>
+      <span class="small" data-out-status></span>
+      <button type="button" class="mk-btn sm" data-out-cancel>Cancel</button>
+    </div>
+    <div class="mk-result" data-out-result role="status" hidden></div>
+    <p class="small">Best in Chrome or Edge on a computer. Keep this tab open and in front while it runs.</p>
+  </div>
+
+  <section class="mk-shout" aria-labelledby="mk-shout-h" id="spot-shout" data-spot="shout" data-shout hidden>
+    <h3 id="mk-shout-h">The pinned comment</h3>
+    <p class="small" data-shout-what></p>
+    <div data-shout-body>
+      <p class="mk-field"><label for="mk-shout-text">For under the video on YouTube</label><textarea id="mk-shout-text" rows="6" readonly spellcheck="false" aria-describedby="mk-shout-how" data-shout-text></textarea></p>
+      <p><button type="button" class="mk-btn" data-shout-copy>Copy the comment</button></p>
+      <p class="small" id="mk-shout-how">{SHOUT_HOW}</p>
+    </div>
+  </section>
+
+  <details class="mk-more" id="spot-after" data-spot="after">
+    <summary>Where it goes after this</summary>
+    <p class="small">Each one, step by step, on Plugins:</p>
+    <ul class="mk-after">
+      <li><a href="/plugins/#green">A video editor</a> (Premiere, DaVinci Resolve, CapCut, Final Cut)</li>
+      <li><a href="/plugins/#obs">OBS Studio</a></li>
+      <li><a href="/plugins/#mp4">YouTube</a>, or <a href="/plugins/#watch">a watch page</a></li>
+      <li><a href="/plugins/">Your viewers' comments</a>: the drop page, Discord, YouTube comments, a paste or a webhook</li>
+    </ul>
+  </details>
+  <p><button type="button" class="mk-btn" data-new-video>Start a new video</button></p>
+</section>

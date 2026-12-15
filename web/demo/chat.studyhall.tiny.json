@@ -1,0 +1,1143 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "studyhall",
+ "label": "Study Hall",
+ "duration": 300.606009,
+ "seed": 227154101,
+ "accent": "#ffb347",
+ "settings": {
+  "style": "studyhall",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.4,
+  "wordiness": 0.35,
+  "helpfulness": 0.9,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "A shotgun-thieving solo pusher obeys an “AI coach” NPC so strictly that even rotations turn into a ferris-wheel regret simulator.",
+  "nicknames": [
+   "Coach-Obeyer",
+   "Highground Goblin",
+   "Stephanie-Simp"
+  ],
+  "bits": [
+   {
+    "bit": "Zone Control Mantra",
+    "start": 15,
+    "callbacks": [
+     33,
+     46
+    ],
+    "beats": [
+     {
+      "m": 15,
+      "t": 62.0,
+      "do": "Count it: repeat “We control this zone” in unison."
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "When shield pops: chant “do not stop” like it’s XP gospel."
+     },
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "Any hesitation triggers “Move 50 meters… do not stop!” chant."
+     }
+    ]
+   },
+   {
+    "bit": "Shield-Cracking Whiplash",
+    "start": 10,
+    "callbacks": [
+     33,
+     41
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Yell “Stephanie!” at first shield crack damage number."
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "React on cue: “Ooh… 400 XP shield cracked!”"
+     },
+     {
+      "m": 41,
+      "t": 166.0,
+      "do": "If another crack happens, do the “Okay.” dramatic whisper."
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "double shotgun sneaks"
+   },
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Stephanie shield crack"
+   },
+   {
+    "m": 25,
+    "t": 102.0,
+    "tag": "boss: should we?"
+   },
+   {
+    "m": 46,
+    "t": 186.0,
+    "tag": "move 50m left ballet"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "four players, no one"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "I’m riding a ferris wheel. Is that good? …No. That’s a waste of time. (Chat: get off!)",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "No, that’s a waste of time—now get off that ferris wheel, we’re rotating!"
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "Only nine people left and you’re still doing the wheel DLC. Get grounded!"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 1,
+    "t": 6.0,
+    "ask": "Should we chase that distant hill fight? odds?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "Ferris wheel: is it good or time-waste? vote!",
+    "resolve": 71,
+    "resolve_t": 286.0,
+    "outcome": "Streamer says it’s a waste of time."
+   }
+  ],
+  "cast": [
+   {
+    "user": "syllabus_nerd8311",
+    "stance": "believer",
+    "catchphrase": "keep it tight, chat",
+    "pal": "PencilNerd",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "PencilNerd",
+    "stance": "lore keeper",
+    "catchphrase": "read ahead, stay ahead",
+    "pal": "notes.scholar",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 5,
+     "t": 22.0,
+     "text": "stinger is the next fight button",
+     "resolve": 10,
+     "resolve_t": 42.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "notes.scholar",
+    "stance": "backseater",
+    "catchphrase": "mnemonics for the masses",
+    "pal": "marginclub67",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "essayTaker",
+    "stance": "believer",
+    "catchphrase": "draw the plan, win",
+    "pal": "JulesTTV",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "marginclub67",
+    "stance": "doubter",
+    "catchphrase": "wait go back pls",
+    "pal": "IndexFan",
+    "pal_type": "rival",
+    "bet": {
+     "m": 41,
+     "t": 166.0,
+     "text": "this ‘forward’ call gets punished",
+     "resolve": 46,
+     "resolve_t": 186.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "IndexFan",
+    "stance": "believer",
+    "catchphrase": "say it like it is",
+    "pal": "RubyTTV",
+    "pal_type": "rival",
+    "bet": {
+     "m": 66,
+     "t": 266.0,
+     "text": "ferris wheel time gets memed instantly",
+     "resolve": 71,
+     "resolve_t": 286.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "RubyTTV",
+    "stance": "hater who secretly cares",
+    "catchphrase": "coffee = cracked aim",
+    "pal": "syllabus_nerd8311",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   }
+  ],
+  "presence": {
+   "essayTaker": [
+    94.62,
+    null
+   ],
+   "IndexFan": [
+    108.25,
+    null
+   ],
+   "PencilNerd": [
+    0.0,
+    273.18
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "essayTaker",
+   "IndexFan"
+  ],
+  "exits": [
+   "PencilNerd"
+  ],
+  "quirks": {
+   "PencilNerd": "lower|terse",
+   "notes.scholar": "sig:😬",
+   "essayTaker": "nopunct|noemoji",
+   "IndexFan": "lower",
+   "marginclub67": "sig:☕",
+   "syllabus_nerd8311": "sig:😬|terse",
+   "RubyTTV": "sig:☕",
+   "JulesTTV": "sig:✏|wordy"
+  }
+ },
+ "crowd": [
+  {
+   "name": "PencilNerd",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "the one who already read ahead",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "notes.scholar",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "turns the lesson into a mnemonic",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "JulesTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "answers other chatters with the creator's words",
+   "weight": 0.2102
+  },
+  {
+   "name": "essayTaker",
+   "role": "member",
+   "avatar": "#00bcd4",
+   "persona": "draws diagrams in words",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "IndexFan",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "takes notes out loud",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "marginclub67",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "asks 'wait, go back' a lot",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "syllabus_nerd8311",
+   "role": "mod",
+   "avatar": "#3f51b5",
+   "persona": "mod who keeps chat on topic",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "RubyTTV",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "coffee-fuelled crammer",
+   "weight": 1.0,
+   "regular": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.734,
+   "user": "JulesTTV",
+   "text": "first, notebook open 📝",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 3.239,
+   "user": "PencilNerd",
+   "text": "hi class",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.775,
+   "user": "syllabus_nerd8311",
+   "text": "first, notebook open 📝",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 7.619,
+   "user": "marginclub67",
+   "text": "chase hill fight? odds, chat? ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 11.214,
+   "user": "syllabus_nerd8311",
+   "text": "i'm guessing yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 15.577,
+   "user": "marginclub67",
+   "text": "pop quiz: 60% yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 16.242,
+   "user": "notes.scholar",
+   "text": "@marginclub67 here we go coach 😬",
+   "kind": "ai",
+   "reply_to": "marginclub67"
+  },
+  {
+   "t": 18.334,
+   "user": "PencilNerd",
+   "text": "double elim 💀",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 19.286,
+   "user": "syllabus_nerd8311",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.346,
+   "user": "PencilNerd",
+   "text": "💡💡💡",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.234,
+   "user": "syllabus_nerd8311",
+   "text": "@PencilNerd chat key point 😬",
+   "kind": "ai",
+   "reply_to": "PencilNerd"
+  },
+  {
+   "t": 21.842,
+   "user": "RubyTTV",
+   "text": "sneak up, then shotgun—coach obeyed, coffee = cracked aim ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 22.842,
+   "user": "RubyTTV",
+   "text": "0:16 is the key part 📝",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 22.967,
+   "user": "marginclub67",
+   "text": "bookmark 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 23.967,
+   "user": "marginclub67",
+   "text": "review time",
+   "kind": "filler"
+  },
+  {
+   "t": 27.723,
+   "user": "marginclub67",
+   "text": "searching… noted 📝",
+   "kind": "ai"
+  },
+  {
+   "t": 28.113,
+   "user": "PencilNerd",
+   "text": "betting that power-enhanced push ✏",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 34.353,
+   "user": "RubyTTV",
+   "text": "blue umbrella, level up, we cookin ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 37.575,
+   "user": "PencilNerd",
+   "text": "town pathing",
+   "kind": "ai"
+  },
+  {
+   "t": 39.954,
+   "user": "notes.scholar",
+   "text": "stinger bait spotted, move in 😬",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 40.675,
+   "user": "PencilNerd",
+   "text": "💡💡",
+   "kind": "filler"
+  },
+  {
+   "t": 49.225,
+   "user": "syllabus_nerd8311",
+   "text": "was that good? 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 49.285,
+   "user": "PencilNerd",
+   "text": "agree, yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 53.481,
+   "user": "marginclub67",
+   "text": "shield cracked, 800, nice 😬",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 54.956,
+   "user": "PencilNerd",
+   "text": "called it at 0:22 stinger is next fight button 😤",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 57.262,
+   "user": "RubyTTV",
+   "text": "@PencilNerd stephanie! shield cracked whiplash lol ☕",
+   "kind": "ai",
+   "reply_to": "PencilNerd",
+   "tag": "punchline"
+  },
+  {
+   "t": 57.454,
+   "user": "notes.scholar",
+   "text": "this is the hard part",
+   "kind": "filler"
+  },
+  {
+   "t": 67.743,
+   "user": "RubyTTV",
+   "text": "zero build moment, eyes on the storm timer next",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 70.56,
+   "user": "PencilNerd",
+   "text": "read ahead: assist means zone",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 70.72,
+   "user": "notes.scholar",
+   "text": "rare chest win 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 73.442,
+   "user": "RubyTTV",
+   "text": "@notes.scholar i think they meant the first one",
+   "kind": "filler",
+   "reply_to": "notes.scholar"
+  },
+  {
+   "t": 75.414,
+   "user": "JulesTTV",
+   "text": "hunting rifle good, keep it? ✏",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 77.907,
+   "user": "marginclub67",
+   "text": "noted",
+   "kind": "filler"
+  },
+  {
+   "t": 83.114,
+   "user": "RubyTTV",
+   "text": "shield potions + medkit, noted, on the test this is survival insurance ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 87.387,
+   "user": "marginclub67",
+   "text": "wait go back, who’s there first? ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 90.351,
+   "user": "PencilNerd",
+   "text": "missed again? pop quiz 💀",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 92.889,
+   "user": "marginclub67",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.374,
+   "user": "RubyTTV",
+   "text": "1:28: rewatch this",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 94.904,
+   "user": "syllabus_nerd8311",
+   "text": "1:28 is the key part 📝",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 94.964,
+   "user": "essayTaker",
+   "text": "what chapter are we on",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 96.611,
+   "user": "JulesTTV",
+   "text": "damage 12, keep the pressure ✏",
+   "kind": "ai"
+  },
+  {
+   "t": 98.426,
+   "user": "RubyTTV",
+   "text": "@essayTaker stinger chapter but with Stephanie 😂",
+   "kind": "ai",
+   "reply_to": "essayTaker",
+   "tag": "punchline"
+  },
+  {
+   "t": 100.176,
+   "user": "marginclub67",
+   "text": "@JulesTTV “i'm gonna get them” say it like it is ☕",
+   "kind": "ai",
+   "reply_to": "JulesTTV"
+  },
+  {
+   "t": 101.753,
+   "user": "notes.scholar",
+   "text": "step one: crack the shield, how did that miss, missing missing 😬",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 104.968,
+   "user": "RubyTTV",
+   "text": "boss or die time",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 108.55,
+   "user": "IndexFan",
+   "text": "just joined, can someone share notes?",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 117.261,
+   "user": "syllabus_nerd8311",
+   "text": "shoot 😬",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 117.536,
+   "user": "PencilNerd",
+   "text": "@IndexFan highground first then storm timer stuff",
+   "kind": "ai",
+   "reply_to": "IndexFan",
+   "tag": "answer"
+  },
+  {
+   "t": 117.721,
+   "user": "essayTaker",
+   "text": "pew pew",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 117.781,
+   "user": "notes.scholar",
+   "text": "mnemonics for the masses cautious movement: clear angles then commit no sprinting ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 119.775,
+   "user": "IndexFan",
+   "text": "yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 123.851,
+   "user": "notes.scholar",
+   "text": "go back to 0:16 if confused",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 128.708,
+   "user": "marginclub67",
+   "text": "almost died, prof?? 😬",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 129.067,
+   "user": "JulesTTV",
+   "text": "engage decisively and finish them off, then go go go—tight rotations only 💡",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 133.815,
+   "user": "notes.scholar",
+   "text": "aiming distant, don’t blink ✏️",
+   "kind": "ai"
+  },
+  {
+   "t": 134.795,
+   "user": "PencilNerd",
+   "text": "high ground. do that again",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 137.483,
+   "user": "JulesTTV",
+   "text": "💡💡",
+   "kind": "filler"
+  },
+  {
+   "t": 137.687,
+   "user": "RubyTTV",
+   "text": "2:12 is the key part 📝",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 139.185,
+   "user": "syllabus_nerd8311",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.708,
+   "user": "essayTaker",
+   "text": "2:12 is the key part 📝",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 140.358,
+   "user": "IndexFan",
+   "text": "highground wins",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 141.697,
+   "user": "RubyTTV",
+   "text": "shield cracked and +400 XP, Stephanie torque engaged instantly ☕",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 144.243,
+   "user": "syllabus_nerd8311",
+   "text": "+75 assist noted study break 😬",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 144.516,
+   "user": "JulesTTV",
+   "text": "@RubyTTV stephanie i got them so… what now? ✏",
+   "kind": "ai",
+   "tag": "answer",
+   "reply_to": "RubyTTV"
+  },
+  {
+   "t": 146.723,
+   "user": "essayTaker",
+   "text": "next enemy spotted power eliminated tree path",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 147.133,
+   "user": "notes.scholar",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 153.379,
+   "user": "syllabus_nerd8311",
+   "text": "@IndexFan keep it tight, chat 😬",
+   "kind": "ai",
+   "reply_to": "IndexFan"
+  },
+  {
+   "t": 155.696,
+   "user": "marginclub67",
+   "text": "1:28 explains everything",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 160.957,
+   "user": "notes.scholar",
+   "text": "mnemonics for the masses free fall",
+   "kind": "ai"
+  },
+  {
+   "t": 161.517,
+   "user": "RubyTTV",
+   "text": "I'll go up… then glide down like an overcommitted chapter recap ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 162.058,
+   "user": "PencilNerd",
+   "text": "still armed",
+   "kind": "ai"
+  },
+  {
+   "t": 166.586,
+   "user": "RubyTTV",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 168.524,
+   "user": "syllabus_nerd8311",
+   "text": "forward call punished 😬",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 173.283,
+   "user": "IndexFan",
+   "text": "@syllabus_nerd8311 yes, they said that",
+   "kind": "filler",
+   "reply_to": "syllabus_nerd8311"
+  },
+  {
+   "t": 173.417,
+   "user": "essayTaker",
+   "text": "aim on the rocky hill then shoot same lecture energy please",
+   "kind": "ai"
+  },
+  {
+   "t": 174.319,
+   "user": "marginclub67",
+   "text": "@syllabus_nerd8311 this forward call gets punished lol ☕",
+   "kind": "ai",
+   "reply_to": "syllabus_nerd8311",
+   "tag": "prediction"
+  },
+  {
+   "t": 175.625,
+   "user": "notes.scholar",
+   "text": "mnemonic: near water reload 📝😬",
+   "kind": "ai"
+  },
+  {
+   "t": 179.77,
+   "user": "marginclub67",
+   "text": "okay, take every fight, noted ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 190.663,
+   "user": "PencilNerd",
+   "text": "forward. next. chap.",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 194.0,
+   "user": "PencilNerd",
+   "text": "what's the setup?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 194.968,
+   "user": "essayTaker",
+   "text": "wait go back pls",
+   "kind": "ai"
+  },
+  {
+   "t": 195.2,
+   "user": "marginclub67",
+   "text": "called it—forward got punished again ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 196.2,
+   "user": "marginclub67",
+   "text": "@PencilNerd same question",
+   "kind": "filler",
+   "reply_to": "PencilNerd"
+  },
+  {
+   "t": 198.631,
+   "user": "RubyTTV",
+   "text": "+300 XP off a slipped barrel, now reload and stay ahead of storm ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 199.386,
+   "user": "syllabus_nerd8311",
+   "text": "@PencilNerd good question for office hours",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "PencilNerd"
+  },
+  {
+   "t": 209.243,
+   "user": "IndexFan",
+   "text": "follow every word, copy that",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 210.271,
+   "user": "JulesTTV",
+   "text": "they’re asking for help, then immediately greenlighting the forward push ✏️",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 210.453,
+   "user": "PencilNerd",
+   "text": "listening",
+   "kind": "ai"
+  },
+  {
+   "t": 220.648,
+   "user": "notes.scholar",
+   "text": "go forward now then left no hesitation 😬",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 226.53,
+   "user": "notes.scholar",
+   "text": "noted: keep going forward 😬",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 231.219,
+   "user": "marginclub67",
+   "text": "wait go back pls marker left ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 231.393,
+   "user": "JulesTTV",
+   "text": "is that correct, Stephanie? i mean yes thats the lesson today ✏️",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 237.57,
+   "user": "PencilNerd",
+   "text": "do it now",
+   "kind": "ai"
+  },
+  {
+   "t": 238.763,
+   "user": "essayTaker",
+   "text": "rotate left 90 now no hesitation pink house view draw the plan win",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 240.162,
+   "user": "JulesTTV",
+   "text": "then you move another 50 meters ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 246.246,
+   "user": "RubyTTV",
+   "text": "behind tree no delay crouch, got it ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 265.854,
+   "user": "RubyTTV",
+   "text": "i think yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 269.027,
+   "user": "IndexFan",
+   "text": "big brain question pop quiz: push center of storm or keep highground?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 270.105,
+   "user": "essayTaker",
+   "text": "👀",
+   "kind": "filler"
+  },
+  {
+   "t": 271.68,
+   "user": "PencilNerd",
+   "text": "gotta go, thanks for the lesson",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 271.807,
+   "user": "syllabus_nerd8311",
+   "text": "wait wait",
+   "kind": "filler"
+  },
+  {
+   "t": 272.001,
+   "user": "marginclub67",
+   "text": "wait go back pls mirror first? ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 273.31,
+   "user": "IndexFan",
+   "text": "ferris wheel time gets memed instantly",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 273.395,
+   "user": "marginclub67",
+   "text": "highground scan",
+   "kind": "ai"
+  },
+  {
+   "t": 274.31,
+   "user": "IndexFan",
+   "text": "what settings?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 280.924,
+   "user": "notes.scholar",
+   "text": "@IndexFan maybe in the next lesson",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "IndexFan"
+  },
+  {
+   "t": 280.984,
+   "user": "marginclub67",
+   "text": "wait go back pls hold position ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 283.125,
+   "user": "RubyTTV",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.435,
+   "user": "JulesTTV",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 287.8,
+   "user": "notes.scholar",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 288.8,
+   "user": "notes.scholar",
+   "text": "4:40: rewatch this",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 289.156,
+   "user": "RubyTTV",
+   "text": "rescue board slide, keep high-ground vibes or we’re cooked 😬",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 291.247,
+   "user": "JulesTTV",
+   "text": "ferris wheel: is that good or time-waste ✏",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 296.463,
+   "user": "IndexFan",
+   "text": "@JulesTTV time-waste, called it already",
+   "kind": "ai",
+   "reply_to": "JulesTTV",
+   "tag": "prediction"
+  },
+  {
+   "t": 297.075,
+   "user": "marginclub67",
+   "text": "grounded time 😬",
+   "kind": "ai"
+  },
+  {
+   "t": 299.841,
+   "user": "syllabus_nerd8311",
+   "text": "No, that’s a waste of time—now get off that ferris wheel, we’re rotating!",
+   "kind": "ai",
+   "tag": "copypasta"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d120e">
+<!-- served at /c/{handle}: the server replaces the C:META block with this creator's name/bio (link previews
+     don't run JavaScript); keep the markers. -->
+<!--C:META--><title>Leave a comment · AI Slop Livechat</title>
+<meta name="description" content="Leave a comment for this creator. It might show up in their next video.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Slop Livechat">
+<meta property="og:title" content="Leave a comment · AI Slop Livechat">
+<meta property="og:description" content="Leave a comment for this creator. It might show up in their next video.">
+<meta property="og:image" content="https://aisloplivechat.com/assets/og/og-drop.png">
+<meta name="twitter:card" content="summary_large_image"><!--/C:META-->
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<!-- served at /c/{handle}: every path here must be absolute -->
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="stylesheet" href="/css/public.css">
+<style>
+  /* ---- "Up next": the creator's newest open post as a starting-soon title card (drop.js renderUpNext).
+     Posts are AI hype, so the section is .area-ai and stands on the AI ladder (app.css, blacklight indigo): the scene is a card that
+     falls from the ladder's panel to its band (a gradient change, not a line), with a slime glow and slime-lit edges.
+     The pile count stays gold (real viewers). */
+  .drop-v .upnext { margin: 4px 0 14px; display: grid; gap: 8px; }
+  .drop-v .un-scene { position: relative; overflow: hidden; isolation: isolate; border-radius: var(--radius-lg); padding: 18px 18px 16px;
+    background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--accent) 30%, transparent), transparent 55%),
+      linear-gradient(180deg, var(--panel), var(--tone-band, var(--bg-2)));
+    border: 1px solid; border-color: var(--edges);
+    box-shadow: var(--elev-1), 0 22px 50px -26px color-mix(in srgb, var(--brand) 75%, transparent); }
+  .drop-v .un-scene::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--bubbles-pattern) 0 0 / 260px 220px repeat; opacity: .7; pointer-events: none; }
+  .drop-v .un-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 10px; }
+  .drop-v .un-chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px 6px 9px; border-radius: var(--radius-pill); background: var(--brand); color: var(--brand-ink);
+    font: 700 .72rem/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+  .drop-v .un-chip::before { content: ""; width: 0; height: 0; border-left: 7px solid currentColor; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
+  .drop-v .un-ask { color: var(--area-ai-text); font: 700 .74rem/1 var(--font); letter-spacing: .12em; text-transform: uppercase; }
+  .drop-v .un-title { font-size: clamp(1.55rem, 6.6vw, 2.15rem); line-height: 1.04; margin: 0 0 8px; color: var(--text); text-wrap: balance; overflow-wrap: anywhere; }
+  .drop-v .un-body { color: var(--text); margin: 0 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .drop-v .un-count { margin: 0 0 4px; color: var(--muted); font-weight: 600; }
+  .drop-v .un-count b { font: 400 1.5rem/1 var(--font-display); color: var(--gold); margin-right: 4px; font-variant-numeric: tabular-nums; }
+  .drop-v .un-foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; min-height: 64px; }
+  .drop-v .un-go { justify-self: end; min-width: 58%; margin-left: 96px; }
+  .drop-v .un-slop { position: absolute; left: 4px; bottom: 4px; z-index: 0; width: 92px; pointer-events: none; filter: drop-shadow(0 8px 14px var(--edge-shade)); }
+  .drop-v .un-slop img { display: block; width: 100%; height: auto; }
+  .drop-v .un-scene > :not(.un-slop) { position: relative; z-index: 1; }
+  .drop-v .un-more { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .drop-v .un-more li { display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 14px; border-radius: 16px; background: var(--panel);
+    border: 1px solid; border-color: var(--edges); box-shadow: var(--elev-1); }
+  .drop-v .un-more-l { flex: none; color: var(--area-ai-text); font: 700 .66rem/1.2 var(--font); letter-spacing: .1em; text-transform: uppercase; }
+  .drop-v .un-more b { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  .drop-v .un-more .btn { flex: none; }
+  @media (max-width: 380px) {
+    .drop-v .un-slop { width: 76px; }
+    .drop-v .un-go { margin-left: 80px; min-width: 0; }
+    .drop-v .un-more li { flex-wrap: wrap; }
+  }
+
+  /* ---- "See it in chat": a mini AI SLOP LIVECHAT panel (the real renderer) sits on the message box, which becomes
+     its input bar, so panel + textarea read as one chat window (drop.js setupPreview) */
+  /* the panel's ground is the renderer's own panel colour (drop.js sets it from the creator's skin); it shares the
+     field's edge (--line-strong), so panel + textarea read as one window, and the textarea stays a field: a well */
+  .drop-v .sic { position: relative; height: clamp(150px, 42vw, 188px); margin-top: 6px; background: var(--well);
+    border: 1px solid var(--line-strong); border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
+  .drop-v .sic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .drop-v .sic-field textarea { margin-top: 0; border-top-left-radius: 0; border-top-right-radius: 0; background: var(--well); min-height: 64px; }
+  .drop-v .sic-field textarea:focus-visible { outline-offset: -3px; } /* the ring stays inside the joined window */
+  .drop-v #missing h1.empty-title { font-size: clamp(1.5rem, 6vw, 2rem); }
+
+  @media (forced-colors: active) {
+    .drop-v .un-scene, .drop-v .sic { border: 1px solid CanvasText; }
+    .drop-v .un-scene::before { display: none; }
+  }
+</style>
+</head>
+<body class="grain">
+<main id="main" class="drop-v" tabindex="-1">
+  <div class="drop-cover" aria-hidden="true"></div>
+  <div class="drop">
+  <!-- the first wait shows before any script runs, so it is ui.js slopTyping()'s markup written out; the 404 is
+       ui.js emptyState({ page: true })'s, with the title as the page's h1. Everything drop.js draws uses the primitives. -->
+  <div id="loading" class="slop-typing block" role="status" style="padding:60px 12px"><span class="typing-bubble" aria-hidden="true"><span class="typing-dots"><i></i><i></i><i></i></span></span><span class="typing-label">Loading…</span></div>
+
+  <div id="missing" hidden style="padding:56px 0 30px">
+    <div class="empty-state page">
+      <picture class="illo empty-art"><source srcset="/assets/illustrations/mascot-lost.webp" type="image/webp"><img src="/assets/illustrations/mascot-lost.png" width="457" height="386" alt="" loading="lazy" decoding="async"></picture>
+      <h1 class="empty-title">Nobody here (yet)</h1>
+      <p class="empty-body">There's no creator at this link. Check the spelling, or ask them for their link again.</p>
+      <div class="empty-actions"><a class="btn" href="/">What is AI Slop Livechat?</a></div>
+    </div>
+  </div>
+
+  <div id="page" hidden>
+    <header class="drop-head">
+      <div class="avatar" id="avatar" aria-hidden="true"></div>
+      <h1 id="name"></h1>
+      <div class="small faint drop-handle" id="handle"></div>
+      <p class="bio" id="bio"></p>
+    </header>
+
+    <ol class="drop-steps" aria-label="How it works">
+      <li class="area-ai"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-edit"/></svg></span>Write a message</li>
+      <li class="area-editor"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"/></svg></span>The creator approves it</li>
+      <li class="area-real"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-video"/></svg></span>It shows up in a video with ✅</li>
+    </ol>
+
+    <section class="drop-card form" aria-labelledby="form-h" id="form-card">
+      <h2 id="form-h">Leave a comment</h2>
+      <p class="consent" id="consent"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-info"/></svg><span><b>Heads up:</b> Your name and message may appear in this creator's videos, inside the AI SLOP LIVECHAT overlay with a ✅ real badge. Don't share personal info.</span></p>
+      <form id="cform" novalidate>
+        <div class="field" id="post-pick-wrap" hidden>
+          <span class="small muted" style="font-weight:600" id="pp-lbl">Replying to</span>
+          <div class="pick-post" id="post-pick" role="group" aria-labelledby="pp-lbl"></div>
+        </div>
+        <div class="field">
+          <label for="cname">Your name <span class="hint">shown in chat</span></label>
+          <input type="text" id="cname" name="name" maxlength="22" required autocomplete="nickname" placeholder="e.g. pasta_fan_99" autocapitalize="off" spellcheck="false">
+        </div>
+        <div class="field sic-field">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><label for="ctext">Message</label><span class="counter" id="ccount">0/180</span></div>
+          <!-- a visual echo of the two fields (the consent note above says it in words), drawn by js/chat-overlay.js -->
+          <div class="sic" id="sic" aria-hidden="true"><canvas></canvas></div>
+          <textarea id="ctext" name="text" maxlength="180" required rows="3" placeholder="bet he misses the first shot 💀" aria-describedby="ccount consent"></textarea>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="website">Website (leave empty)</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <p id="cerror" class="notice bad" role="alert" hidden></p>
+        <button class="btn primary lg block" type="submit" id="csend">Send comment</button>
+        <p class="tiny faint center" style="margin:10px 0 0">No sign-up, no email.</p>
+      </form>
+      <div class="sent" id="sent" hidden role="status">
+        <div class="big" aria-hidden="true">✅</div>
+        <picture class="illo"><source srcset="/assets/illustrations/mascot-celebrate.webp" type="image/webp"><img src="/assets/illustrations/mascot-celebrate.png" width="516" height="419" alt="" loading="lazy" decoding="async"></picture>
+        <h2>Sent!</h2>
+        <p class="muted">If the creator approves it, you might spot it in their next video's chat.</p>
+        <button class="btn" type="button" id="again">Send another</button>
+      </div>
+      <div id="closed" hidden><p class="notice" style="margin:0">This creator isn't taking comments right now. Check back later.</p></div>
+    </section>
+
+    <section id="posts" aria-label="Posts from this creator"></section>
+    <section id="realwall" class="drop-card" hidden aria-labelledby="wall-h">
+      <div class="wall-head area-real"><span class="icon-tile"><svg class="ico" aria-hidden="true"><use href="/assets/icons.svg#i-users"/></svg></span><h2 id="wall-h">Already in chat ✅</h2></div>
+      <div class="realchat" id="wall"></div>
+    </section>
+  </div>
+
+  <div class="powered">
+    <a class="made" href="/"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M20 8.5c8.3 0 14 5.2 14 12s-5.7 12-14 12c-1.7 0-3.3-.2-4.8-.7L7.5 36l2-6.6C7.3 27.3 6 24.1 6 20.5c0-6.8 5.7-12 14-12z" fill="#5bfd28" stroke="#1c1233" stroke-width="2" stroke-linejoin="round"/><ellipse cx="15.3" cy="20" rx="2.6" ry="3.1" fill="#fff"/><ellipse cx="24.7" cy="20" rx="2.6" ry="3.1" fill="#fff"/><circle cx="15.8" cy="20.6" r="1.6" fill="#1c1233"/><circle cx="25.2" cy="20.6" r="1.6" fill="#1c1233"/><path d="M16.6 25.4c2 1.9 4.8 1.9 6.8 0" fill="none" stroke="#1c1233" stroke-width="1.8" stroke-linecap="round"/><path d="M20 .6c.35 2 1.1 2.65 3 3-1.9.35-2.65 1.1-3 3-.35-1.9-1.1-2.65-3-3 1.9-.35 2.65-1 3-3z" fill="#ffd23f" stroke="#1c1233" stroke-width="1" stroke-linejoin="round"/></svg>Made with AI Slop Livechat</a>
+    <p style="margin:0">Fake, clearly-labelled AI live chat for videos. · <a href="/legal/privacy.html">Privacy</a> · <a href="/legal/terms.html">Terms</a></p>
+  </div>
+  </div>
+</main>
+<script type="module" src="/js/drop.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+---
+// Plugins: how the chat gets into the apps you already use, and comments out of them. It opens on the app you
+// came with (the picker: its film, three steps and Do it, the one home of each how), then everything it plugs
+// into at a glance, then the real-viewers demo. The technical reference stays on Help.
+import Picker from '../plugins/Picker.astro';
+import All from '../plugins/All.astro';
+import ViewerDemo from './ViewerDemo.astro';
+---
+<div data-pluginface>
+  <h1>Plugins and exports</h1>
+  <p class="lede">How comments get in and how the chat gets out, in three steps each.</p>
+  <Picker />
+  <All />
+  <ViewerDemo />
+</div>

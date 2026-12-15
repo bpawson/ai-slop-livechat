@@ -1,0 +1,41 @@
+{
+ "id": "integrations",
+ "title": "Discord, YouTube & more",
+ "articles": [
+  {
+   "id": "integrations-overview",
+   "q": "Where can real comments come from?",
+   "html": "<p>Every source feeds the same Comments list as your drop page, passes the same moderation filter, and waits for your approval. Set them up in <a href=\"/community/\">Community → Integrations</a>.</p>\n<div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Where real comments can come from, Free or bought minutes\"><table>\n<caption class=\"vh\">Where real comments can come from, Free or bought minutes</caption>\n<thead><tr><th scope=\"col\">Source</th><th scope=\"col\">Works on</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Drop page (<code>/c/yourhandle</code>)</th><td>Free too</td></tr>\n<tr><th scope=\"row\">Paste or CSV</th><td>Free too</td></tr>\n<tr><th scope=\"row\">Discord <code>/slop</code></th><td>Bought minutes</td></tr>\n<tr><th scope=\"row\">YouTube comment import</th><td>Bought minutes</td></tr>\n<tr><th scope=\"row\">Webhook (Zapier, Make, n8n, your own code)</th><td>Bought minutes</td></tr>\n<tr><th scope=\"row\">YouTube Premiere chat replay</th><td>Free too</td></tr>\n</tbody>\n</table></div>\n<p>Your drop box needs to be switched on (Community → Drop page) for Discord and the webhook to accept messages.</p>"
+  },
+  {
+   "id": "discord",
+   "q": "How do I set up the Discord /slop command?",
+   "html": "<p>Members of your Discord server send comments with <code>/slop</code>; they wait in your queue like any other. <a href=\"/plugins/#discord\">Show me</a>. Every command, its limits and the fixes for common errors: <a href=\"/help/#tech-discord\">the technical setup</a>.</p>"
+  },
+  {
+   "id": "youtube-import",
+   "q": "How do I import comments from a YouTube video?",
+   "html": "<p>Paste a link to one of your videos, Shorts or lives: up to 500 of its public comments come into your queue. <a href=\"/plugins/#youtube\">Show me</a>. Which comments come in and the limits: <a href=\"/help/#tech-youtube\">the technical setup</a>.</p>"
+  },
+  {
+   "id": "paste-csv",
+   "q": "Can I paste comments or upload a CSV?",
+   "html": "<p>Yes, on Free too: one per line as <code>name: message</code>, or a CSV. <a href=\"/plugins/#paste\">Show me</a>. The accepted formats and limits: <a href=\"/help/#tech-paste\">the technical setup</a>.</p>"
+  },
+  {
+   "id": "webhook",
+   "q": "How does the webhook work (Zapier, Make, n8n)?",
+   "html": "<p>A private address that anything able to send JSON can post comments to: a form, Zapier, Make, n8n, your own code. <a href=\"/plugins/#webhook\">Show me</a>. The request, the limits and the status codes: <a href=\"/help/#tech-webhook\">the technical setup</a>.</p>"
+  },
+  {
+   "id": "premiere-replay",
+   "q": "Can I use my YouTube Premiere's chat?",
+   "html": "<p>Yes, on Free too: its real chat, each line at the second it was sent, mixed in with the AI and marked ✅. <a href=\"/plugins/#premiere\">Show me</a>. The download command and the rules: <a href=\"/help/#tech-premiere\">the technical setup</a>.</p>"
+  },
+  {
+   "id": "block-authors",
+   "q": "Can I block someone who keeps sending junk?",
+   "html": "<p>Reject or delete their messages in Community → Comments. For Discord and YouTube comments you can also block the author, so future messages from them are skipped. Unblock everyone from Integrations.</p>"
+  }
+ ]
+}

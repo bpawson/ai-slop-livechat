@@ -1,0 +1,75 @@
+---
+// The Make face: the whole tool on the block's face. A fixed-size panel that fills the face and scrolls inside
+// itself: the steps bar on top, the preview (video, chat, timeline) always in view, the step you're on beside it
+// (under it on narrow faces) with one Back / Next bar. src/tool/make.js runs it; each step's markup is its own file.
+import Preview from './Preview.astro';
+import StepVideo from './StepVideo.astro';
+import StepCrowd from './StepCrowd.astro';
+import StepWrite from './StepWrite.astro';
+import StepFix from './StepFix.astro';
+import StepOut from './StepOut.astro';
+import Dialogs from './Dialogs.astro';
+import { STEP_NAMES as NAMES } from '../../tool/words.js';
+const SHORT = ['Video', 'Crowd', 'Write', 'Fix', 'Out']; // the steps bar on a narrow face
+import '../account/forms.css'; // the shared sign-in form (step 3, Easy setup)
+import './make.css';
+import './make-steps.css';
+---
+<div class="mk" data-make>
+  <header class="mk-head">
+    <h1>Make a chat</h1>
+    <nav class="mk-bar" aria-label="The five steps" id="spot-steps" data-spot="steps">
+      <ol>
+        {NAMES.map((name, i) => (
+          <li><button type="button" data-go-step={i + 1} aria-current={i === 0 ? 'step' : undefined} aria-keyshortcuts={String(i + 1)}>
+            <b>{i + 1}</b> <span class="mk-bar-name">{name}</span><span class="mk-bar-short" aria-hidden="true">{SHORT[i]}</span> <small data-st></small>
+          </button></li>
+        ))}
+      </ol>
+    </nav>
+    <p class="mk-tools">
+      <button type="button" class="mk-link" data-tour id="spot-tour" data-spot="tour">Show me around</button>
+      <button type="button" class="mk-btn sm" data-keys-open id="spot-shortcuts" data-spot="shortcuts" aria-keyshortcuts="?">Shortcuts <kbd>?</kbd></button>
+    </p>
+  </header>
+  <p class="small mk-loading" data-loading>Loading: checking who's signed in.</p>
+  <div class="mk-note" data-note hidden></div>
+  <p class="vh" data-live aria-live="polite"></p>
+
+  <div class="mk-body">
+    <Preview />
+    <div class="mk-side">
+      <div class="mk-tour" data-tour-box role="region" aria-label="Show me around" hidden>
+        <p><b>Show me around</b> <span data-tour-n></span></p>
+        <p data-tour-text></p>
+        <p class="mk-row">
+          <button type="button" class="mk-btn sm" data-tour-back>Back</button>
+          <button type="button" class="go yellow" data-tour-next>Next</button>
+          <button type="button" class="mk-btn sm" data-tour-end aria-keyshortcuts="Escape">End</button>
+        </p>
+      </div>
+      <div class="mk-pane" data-pane>
+        <StepVideo />
+        <StepCrowd />
+        <StepWrite />
+        <StepFix />
+        <StepOut />
+      </div>
+      <div class="mk-stepnav">
+        <span class="mk-below" data-below hidden aria-hidden="true">more below ↓</span>
+        <button type="button" class="mk-btn" data-back hidden>Back<span></span></button>
+        <button type="button" class="go" data-next>Next<span>: who's watching</span></button>
+      </div>
+    </div>
+  </div>
+  <Dialogs />
+</div>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { mountMake } from '../../tool/make.js';
+  onFace('make', (face) => {
+    const root = face.querySelector<HTMLElement>('[data-make]');
+    return root ? mountMake(root) : undefined;
+  });
+</script>

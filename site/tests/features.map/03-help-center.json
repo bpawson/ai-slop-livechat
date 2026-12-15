@@ -1,0 +1,33 @@
+{
+ "section": "Help center",
+ "features": {
+  "Deep link (#article-id)": "src/components/faces/help.js",
+  "Article disclosures (60 articles)": ["src/components/faces/Help.astro", "src/content/help/01-getting-started.json"],
+  "Article: Copy link": "src/components/faces/help.js",
+  "Article: Did this answer it? No": "src/components/faces/help.js",
+  "Article: Did this answer it? Yes": "src/components/faces/help.js",
+  "Category tile: Contact": "src/components/faces/Help.astro",
+  "Category tile: Crowds and chat settings": "src/components/faces/Help.astro",
+  "Category tile: Editor, Shorts and watch pages": "src/components/faces/Help.astro",
+  "Category tile: Exports and editors": "src/components/faces/Help.astro",
+  "Category tile: Getting started": "src/components/faces/Help.astro",
+  "Category tile: Integrations": "src/components/faces/Help.astro",
+  "Category tile: Minutes and billing": "src/components/faces/Help.astro",
+  "Category tile: Overlay placement": "src/components/faces/Help.astro",
+  "Category tile: Privacy and data": "src/components/faces/Help.astro",
+  "Category tile: Real viewers": "src/components/faces/Help.astro",
+  "Category tile: Signing in": "src/components/faces/Help.astro",
+  "Category tile: Technical setup": "src/components/faces/Help.astro",
+  "Category tile: Troubleshooting": "src/components/faces/Help.astro",
+  "Command palette Help articles": "src/components/block/palette.js",
+  "Contact card (open by default)": ["src/components/faces/Help.astro", "src/content/help/12-contact.json"],
+  "Contact us link (top)": "src/components/faces/Help.astro",
+  "Escape clears search": "src/components/faces/help.js",
+  "Help search box": "src/components/faces/help.js",
+  "Help search form (Enter)": "src/components/faces/help.js",
+  "No-results message": "src/components/faces/Help.astro",
+  "Search query (?q=)": "src/components/faces/help.js",
+  "Search result count": "src/components/faces/help.js",
+  "Technical-setup matches list": "src/components/faces/help.js"
+ }
+}

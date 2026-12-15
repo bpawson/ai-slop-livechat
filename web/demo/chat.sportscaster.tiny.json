@@ -1,0 +1,1250 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "sportscaster",
+ "label": "Sports-caster",
+ "duration": 300.606009,
+ "seed": 3536003844,
+ "accent": "#ff8a1f",
+ "settings": {
+  "style": "sportscaster",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.65,
+  "wordiness": 0.25,
+  "helpfulness": 0.4,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "A zero-build player obeys an NPC-voice “coach” with drill-sergeant energy—until the ferris wheel kills all momentum and chat calls it pure sabotage.",
+  "nicknames": [
+   "High-Ground Hero",
+   "Coach-Listening Captain",
+   "Ferris Wheel Regretor"
+  ],
+  "bits": [
+   {
+    "bit": "STephanie Shield Pop",
+    "start": 10,
+    "callbacks": [
+     22,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Count it: “Stephanie!” as shield cracks go WHIPLASH fast."
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "Spam “How did that miss?” like it’s scripted bad luck."
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "When it cracks again, chant “Ooh—Stephanie—do it again!”"
+     }
+    ]
+   },
+   {
+    "bit": "No Delay, Go",
+    "start": 46,
+    "callbacks": [
+     53,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "Chat copies: “Move 50 meters—cut left—keep going!”"
+     },
+     {
+      "m": 53,
+      "t": 214.0,
+      "do": "Every turn becomes a call-and-response: “Is that correct, Stephanie?!”"
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "Chat erupts: “NO DELAY. GO.” as the tree bunker lands."
+     }
+    ]
+   },
+   {
+    "bit": "High Ground, Low Mercy",
+    "start": 18,
+    "callbacks": [
+     34
+    ],
+    "beats": [
+     {
+      "m": 18,
+      "t": 74.0,
+      "do": "React to the rifle moment: “Hunting rifle? Chef’s kiss.”"
+     },
+     {
+      "m": 34,
+      "t": 138.0,
+      "do": "When “POWER ELIMINATED” pops, everyone goes quiet then GASPS."
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel Ferric Doom",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "Betting odds joke: “Over/under minutes wasted—set the line!”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "Final boss: “Only nine people left”—chat calls it the penalty flag."
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "the double shotgun"
+   },
+   {
+    "m": 15,
+    "t": 62.0,
+    "tag": "we control this zone"
+   },
+   {
+    "m": 25,
+    "t": 102.0,
+    "tag": "boss ahead, should we?"
+   },
+   {
+    "m": 46,
+    "t": 186.0,
+    "tag": "keep going, do not stop"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "hold your position"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris-wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“Is that good?” “No, that’s a waste of time.” *Me:* okay I’m getting off. *Storm:* still rotating. *Chat:* FERRIS WHEEL REGRET!",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“Get off that ferris wheel. Stay grounded.” *Player:* tries. *Chat:* FERRIS WHEEL REGRET continues."
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“Only nine people left.” Chat: “Congrats on the sightseeing, now fight.”"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 25,
+    "t": 102.0,
+    "ask": "Boss ahead—grab it or keep high-ground rotation? Odds?",
+    "resolve": 36,
+    "resolve_t": 146.0,
+    "outcome": "High-ground fights first: shield crack, then elimination."
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "Ferris wheel play—good idea or time-waster? Vote!",
+    "resolve": 74,
+    "resolve_t": 298.0,
+    "outcome": "Time-waste payoff: chat lands on ground; “only nine people left.”"
+   }
+  ],
+  "cast": [
+   {
+    "user": "punditinsider",
+    "stance": "mod running broadcast",
+    "catchphrase": "Mic’s hot, eyes up",
+    "pal": "booth_tv",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "varsitylegend",
+    "stance": "rookie fan",
+    "catchphrase": "I believe in the push",
+    "pal": "playoff_guy",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "booth_tv",
+    "stance": "old-school coach",
+    "catchphrase": "Let’s lock the zone",
+    "pal": "refanalyst",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "playoff_guy",
+    "stance": "crowd chant leader",
+    "catchphrase": "DO NOT STOP! GO!",
+    "pal": "leo_2k",
+    "pal_type": "rival",
+    "bet": {
+     "m": 46,
+     "t": 186.0,
+     "text": "The 50m cut-left obeys and clicks",
+     "resolve": 59,
+     "resolve_t": 238.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "SidelineLegend67",
+    "stance": "colour commentator with stats",
+    "catchphrase": "Damage tally, baby",
+    "pal": "itsAsh",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "refanalyst",
+    "stance": "hot-take pundit",
+    "catchphrase": "That’s questionable, though",
+    "pal": "varsitylegend",
+    "pal_type": "rival",
+    "bet": {
+     "m": 12,
+     "t": 50.0,
+     "text": "They're gonna get hit and panic after XP",
+     "resolve": 21,
+     "resolve_t": 86.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "itsAsh",
+    "stance": "replay analyst",
+    "catchphrase": "Show me the angle",
+    "pal": "punditinsider",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   }
+  ],
+  "presence": {
+   "playoff_guy": [
+    134.48,
+    null
+   ],
+   "varsitylegend": [
+    0.0,
+    230.78
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "playoff_guy"
+  ],
+  "exits": [
+   "varsitylegend"
+  ],
+  "quirks": {
+   "itsAsh": "lower|noemoji",
+   "varsitylegend": "nopunct|noemoji",
+   "booth_tv": "lower|terse",
+   "punditinsider": "sig:🏆|terse",
+   "playoff_guy": "lower|noemoji",
+   "refanalyst": "sig:👏",
+   "SidelineLegend67": "lower",
+   "leo_2k": "caps"
+  }
+ },
+ "crowd": [
+  {
+   "name": "leo_2k",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "betting odds guy",
+   "weight": 0.2102
+  },
+  {
+   "name": "itsAsh",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "replay analyst",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "varsitylegend",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "rookie fan",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "booth_tv",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "old-school coach",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "punditinsider",
+   "role": "mod",
+   "avatar": "#795548",
+   "persona": "mod running the broadcast",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "playoff_guy",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "crowd chant leader",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "refanalyst",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "hot-take pundit",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "SidelineLegend67",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "colour commentator with stats",
+   "weight": 1.0,
+   "regular": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 1.416,
+   "user": "SidelineLegend67",
+   "text": "and we are LIVE",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 1.652,
+   "user": "itsAsh",
+   "text": "pregame crew here",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 3.507,
+   "user": "refanalyst",
+   "text": "first in the stadium",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 8.461,
+   "user": "varsitylegend",
+   "text": "rookie mistake engage? maybe",
+   "kind": "ai"
+  },
+  {
+   "t": 9.662,
+   "user": "booth_tv",
+   "text": "no delay go",
+   "kind": "ai"
+  },
+  {
+   "t": 15.737,
+   "user": "refanalyst",
+   "text": "@booth_tv here we go coach mode ON 👏",
+   "kind": "ai",
+   "reply_to": "booth_tv"
+  },
+  {
+   "t": 20.319,
+   "user": "leo_2k",
+   "text": "DOUBLE?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 20.391,
+   "user": "itsAsh",
+   "text": "“sneaking up” is clean… but show me the angle on this hill rush",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 23.856,
+   "user": "varsitylegend",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 24.172,
+   "user": "booth_tv",
+   "text": "loot and lock",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 24.856,
+   "user": "varsitylegend",
+   "text": "REPLAY 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.507,
+   "user": "itsAsh",
+   "text": "REPLAY 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 28.323,
+   "user": "SidelineLegend67",
+   "text": "shotgun siege, two down in sync",
+   "kind": "ai"
+  },
+  {
+   "t": 28.782,
+   "user": "punditinsider",
+   "text": "MVP pace just popped: DOUBLE ELIMINATED and the replay is inevitable 🏆",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 31.47,
+   "user": "itsAsh",
+   "text": "chest popped, table vibes",
+   "kind": "ai"
+  },
+  {
+   "t": 41.028,
+   "user": "leo_2k",
+   "text": "174!!",
+   "kind": "ai"
+  },
+  {
+   "t": 41.484,
+   "user": "booth_tv",
+   "text": "stinger secured",
+   "kind": "ai"
+  },
+  {
+   "t": 42.533,
+   "user": "SidelineLegend67",
+   "text": "green roofs in the rearview, clean town move, keep tempo",
+   "kind": "ai"
+  },
+  {
+   "t": 44.197,
+   "user": "varsitylegend",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 47.79,
+   "user": "refanalyst",
+   "text": "@leo_2k shield cracked like a highlight reel 👏",
+   "kind": "ai",
+   "reply_to": "leo_2k"
+  },
+  {
+   "t": 48.032,
+   "user": "punditinsider",
+   "text": "Mic’s hot, eyes up Stephanie! 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 48.628,
+   "user": "SidelineLegend67",
+   "text": "bad call",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 52.782,
+   "user": "punditinsider",
+   "text": "@refanalyst facts",
+   "kind": "filler",
+   "reply_to": "refanalyst"
+  },
+  {
+   "t": 54.185,
+   "user": "refanalyst",
+   "text": "panic after XP",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 54.798,
+   "user": "booth_tv",
+   "text": "corner peek, stay lethal rookie",
+   "kind": "ai"
+  },
+  {
+   "t": 59.408,
+   "user": "leo_2k",
+   "text": "they crack it, then freeze—odds just moved from 8-1 to please",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 61.016,
+   "user": "itsAsh",
+   "text": "and the crowd goes wild",
+   "kind": "ai"
+  },
+  {
+   "t": 61.432,
+   "user": "SidelineLegend67",
+   "text": "clip said zipline; killfeed confirms",
+   "kind": "ai"
+  },
+  {
+   "t": 62.253,
+   "user": "booth_tv",
+   "text": "75!!",
+   "kind": "ai"
+  },
+  {
+   "t": 71.269,
+   "user": "punditinsider",
+   "text": "crowd goes fourth quarter 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 74.244,
+   "user": "refanalyst",
+   "text": "keep it 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 82.834,
+   "user": "booth_tv",
+   "text": "high ground hunting rifle chef’s kiss",
+   "kind": "ai"
+  },
+  {
+   "t": 87.595,
+   "user": "varsitylegend",
+   "text": "@refanalyst wrong call",
+   "kind": "ai",
+   "reply_to": "refanalyst",
+   "tag": "callback"
+  },
+  {
+   "t": 94.112,
+   "user": "itsAsh",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.338,
+   "user": "booth_tv",
+   "text": "REPLAY 1:28",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 94.42,
+   "user": "refanalyst",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 95.134,
+   "user": "punditinsider",
+   "text": "shield cracked, 400 xp, LET’S GOOOO 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 95.365,
+   "user": "itsAsh",
+   "text": "arid canyon drip, blue figure locked—rookie’s got tunnel vision, yep.",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 95.668,
+   "user": "varsitylegend",
+   "text": "damage 12?",
+   "kind": "ai"
+  },
+  {
+   "t": 96.976,
+   "user": "leo_2k",
+   "text": "@refanalyst odds shifting—ref jumped lanes, that’s panic money now. please. 👀",
+   "kind": "ai",
+   "reply_to": "refanalyst",
+   "tag": "prediction"
+  },
+  {
+   "t": 100.672,
+   "user": "itsAsh",
+   "text": "@varsitylegend show me the angle, that 12 is screaming repaint",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "varsitylegend"
+  },
+  {
+   "t": 101.253,
+   "user": "varsitylegend",
+   "text": "i got them LETS GO",
+   "kind": "ai"
+  },
+  {
+   "t": 105.263,
+   "user": "itsAsh",
+   "text": "stephanie locked",
+   "kind": "ai"
+  },
+  {
+   "t": 111.764,
+   "user": "SidelineLegend67",
+   "text": "lock of the week",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 112.245,
+   "user": "punditinsider",
+   "text": "50/50",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 113.773,
+   "user": "punditinsider",
+   "text": "POCKET FIGHT 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 115.754,
+   "user": "refanalyst",
+   "text": "cautious walk… that’s a rookie mistake brewing",
+   "kind": "ai"
+  },
+  {
+   "t": 118.496,
+   "user": "SidelineLegend67",
+   "text": "damage tally time baby",
+   "kind": "ai"
+  },
+  {
+   "t": 120.078,
+   "user": "booth_tv",
+   "text": "scan and lock the zone",
+   "kind": "ai"
+  },
+  {
+   "t": 120.316,
+   "user": "SidelineLegend67",
+   "text": "what a game",
+   "kind": "filler"
+  },
+  {
+   "t": 122.464,
+   "user": "refanalyst",
+   "text": "finish!",
+   "kind": "ai"
+  },
+  {
+   "t": 124.866,
+   "user": "itsAsh",
+   "text": "solid positioning",
+   "kind": "filler"
+  },
+  {
+   "t": 127.516,
+   "user": "varsitylegend",
+   "text": "almost died nice save",
+   "kind": "ai"
+  },
+  {
+   "t": 130.983,
+   "user": "booth_tv",
+   "text": "aimed up",
+   "kind": "ai"
+  },
+  {
+   "t": 131.842,
+   "user": "varsitylegend",
+   "text": "spend it then push southeast",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 134.78,
+   "user": "playoff_guy",
+   "text": "joining at halftime, recap?",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 136.578,
+   "user": "leo_2k",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.318,
+   "user": "playoff_guy",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 138.979,
+   "user": "booth_tv",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.384,
+   "user": "leo_2k",
+   "text": "HIGH GROUND KING",
+   "kind": "ai"
+  },
+  {
+   "t": 140.137,
+   "user": "varsitylegend",
+   "text": "low mercy",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 140.228,
+   "user": "SidelineLegend67",
+   "text": "ooh stephanie do it again",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 140.607,
+   "user": "playoff_guy",
+   "text": "CLIP 2:12",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 140.854,
+   "user": "itsAsh",
+   "text": "replay shows it: decisive engage or you eat the storm timer",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 142.228,
+   "user": "booth_tv",
+   "text": "2:12 for the highlight reel",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 143.228,
+   "user": "booth_tv",
+   "text": "@refanalyst let’s lock the zone first",
+   "kind": "ai",
+   "reply_to": "refanalyst",
+   "tag": "answer"
+  },
+  {
+   "t": 145.566,
+   "user": "punditinsider",
+   "text": "assist points, clean pressure 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 145.753,
+   "user": "itsAsh",
+   "text": "power eliminated—everyone breathe… gasps",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 148.358,
+   "user": "playoff_guy",
+   "text": "thats elimination assist, not charity—keep the rifle trained, no heroics",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 149.684,
+   "user": "varsitylegend",
+   "text": "odds moved",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 153.616,
+   "user": "refanalyst",
+   "text": "cracks the shield, now what? fourth quarter instincts kick in or we rotate late",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 155.892,
+   "user": "punditinsider",
+   "text": "mic’s hot, eyes up 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 158.313,
+   "user": "itsAsh",
+   "text": "@refanalyst you called it at 1:42, textbook shields first",
+   "kind": "ai",
+   "reply_to": "refanalyst",
+   "tag": "callback"
+  },
+  {
+   "t": 163.522,
+   "user": "playoff_guy",
+   "text": "@punditinsider bounce to water then reload speedrun!",
+   "kind": "ai",
+   "reply_to": "punditinsider"
+  },
+  {
+   "t": 165.801,
+   "user": "varsitylegend",
+   "text": "oh okay",
+   "kind": "ai"
+  },
+  {
+   "t": 166.017,
+   "user": "leo_2k",
+   "text": "800!!",
+   "kind": "ai"
+  },
+  {
+   "t": 167.622,
+   "user": "booth_tv",
+   "text": "fourth quarter pressure just landed",
+   "kind": "ai"
+  },
+  {
+   "t": 170.217,
+   "user": "playoff_guy",
+   "text": "shield cracked, keep cooking!",
+   "kind": "ai"
+  },
+  {
+   "t": 173.964,
+   "user": "booth_tv",
+   "text": "reload commit, water setup",
+   "kind": "ai"
+  },
+  {
+   "t": 180.473,
+   "user": "varsitylegend",
+   "text": "1:28 still on the highlight reel",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 181.473,
+   "user": "varsitylegend",
+   "text": "take every fight i believe",
+   "kind": "ai"
+  },
+  {
+   "t": 181.929,
+   "user": "punditinsider",
+   "text": "crowd's on its feet",
+   "kind": "filler"
+  },
+  {
+   "t": 182.657,
+   "user": "varsitylegend",
+   "text": "timeout on the field",
+   "kind": "filler"
+  },
+  {
+   "t": 187.473,
+   "user": "leo_2k",
+   "text": "ODDS LOCKED",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 188.68,
+   "user": "booth_tv",
+   "text": "lock zone",
+   "kind": "ai"
+  },
+  {
+   "t": 193.805,
+   "user": "itsAsh",
+   "text": "slipped barrel got +300 xp, that was pure timing, not luck",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 194.918,
+   "user": "playoff_guy",
+   "text": "no delay go, cut left clicked",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 195.616,
+   "user": "refanalyst",
+   "text": "palm trees cant save this push 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 198.364,
+   "user": "itsAsh",
+   "text": "2:12 still on the highlight reel",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 199.129,
+   "user": "varsitylegend",
+   "text": "no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 205.574,
+   "user": "booth_tv",
+   "text": "yes coach follow every word",
+   "kind": "ai"
+  },
+  {
+   "t": 206.624,
+   "user": "itsAsh",
+   "text": "sinister strip callout, rook agrees—scanning like a dynasty on defense",
+   "kind": "ai"
+  },
+  {
+   "t": 209.932,
+   "user": "refanalyst",
+   "text": "warmups",
+   "kind": "filler"
+  },
+  {
+   "t": 211.732,
+   "user": "varsitylegend",
+   "text": "no hesitation",
+   "kind": "ai"
+  },
+  {
+   "t": 219.914,
+   "user": "itsAsh",
+   "text": "keep going… hall of fame?",
+   "kind": "ai"
+  },
+  {
+   "t": 223.067,
+   "user": "varsitylegend",
+   "text": "left now",
+   "kind": "ai"
+  },
+  {
+   "t": 229.28,
+   "user": "varsitylegend",
+   "text": "gotta go, will catch the replay",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 229.696,
+   "user": "playoff_guy",
+   "text": "replay that",
+   "kind": "filler"
+  },
+  {
+   "t": 233.56,
+   "user": "punditinsider",
+   "text": "@varsitylegend bye",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "varsitylegend"
+  },
+  {
+   "t": 236.011,
+   "user": "refanalyst",
+   "text": "no excuses now",
+   "kind": "ai"
+  },
+  {
+   "t": 236.681,
+   "user": "booth_tv",
+   "text": "no hesitation rook, rotate clean",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 238.069,
+   "user": "SidelineLegend67",
+   "text": "halftime vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 241.673,
+   "user": "SidelineLegend67",
+   "text": "another 50, damage tally climbing",
+   "kind": "ai"
+  },
+  {
+   "t": 244.259,
+   "user": "booth_tv",
+   "text": "yellow hill vibes",
+   "kind": "ai"
+  },
+  {
+   "t": 253.533,
+   "user": "playoff_guy",
+   "text": "called it!! the cut-left clicks",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 256.613,
+   "user": "SidelineLegend67",
+   "text": "river to wonkieland, scanning lanes like a calm drive-by audit",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 257.464,
+   "user": "punditinsider",
+   "text": "hold it 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 269.1,
+   "user": "playoff_guy",
+   "text": "go storm center? do not stop",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 272.046,
+   "user": "leo_2k",
+   "text": "odds say this push gets flagged",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 273.168,
+   "user": "playoff_guy",
+   "text": "high ground still",
+   "kind": "ai"
+  },
+  {
+   "t": 274.0,
+   "user": "itsAsh",
+   "text": "what song is the stadium playing",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 278.209,
+   "user": "itsAsh",
+   "text": "taking the high ground, carnival mode… scanning like a highlight reel",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 281.14,
+   "user": "refanalyst",
+   "text": "keep it, coach is barking 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 281.936,
+   "user": "SidelineLegend67",
+   "text": "@itsAsh classified, playbook stuff",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "itsAsh"
+  },
+  {
+   "t": 282.936,
+   "user": "SidelineLegend67",
+   "text": "rescue board slide, touchdown??",
+   "kind": "ai"
+  },
+  {
+   "t": 283.737,
+   "user": "itsAsh",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.822,
+   "user": "punditinsider",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.0,
+   "user": "booth_tv",
+   "text": "settings?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 287.0,
+   "user": "booth_tv",
+   "text": "-200",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 288.067,
+   "user": "refanalyst",
+   "text": "4:40 for the highlight reel",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 288.977,
+   "user": "leo_2k",
+   "text": "OVER/UNDER MINUTES",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 290.07,
+   "user": "booth_tv",
+   "text": "vote time-waster or play",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 291.07,
+   "user": "booth_tv",
+   "text": "punt it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 291.13,
+   "user": "refanalyst",
+   "text": "even money",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 292.53,
+   "user": "itsAsh",
+   "text": "@booth_tv classified, playbook stuff",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "booth_tv"
+  },
+  {
+   "t": 293.204,
+   "user": "punditinsider",
+   "text": "ref says waste of time 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 296.249,
+   "user": "SidelineLegend67",
+   "text": "“Is that good?” “No, that’s a waste of time.” *Me:* okay I’m getting off. *Storm:* still rotating. *Chat:* FERRIS WHEEL REGRET!",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 296.51,
+   "user": "itsAsh",
+   "text": "ocean view coach says stay grounded",
+   "kind": "ai"
+  },
+  {
+   "t": 297.749,
+   "user": "playoff_guy",
+   "text": "“Is that good?” “No, that’s a waste of time.” *Me:* okay I’m getting off. *Storm:* still rotating. *Chat:* FERRIS WHEEL REGRET!",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 298.994,
+   "user": "itsAsh",
+   "text": "“Is that good?” “No, that’s a waste of time.” *Me:* okay I’m getting off. *Storm:* still rotating. *Chat:* FERRIS WHEEL REGRET!",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 299.511,
+   "user": "booth_tv",
+   "text": "let’s lock the zone",
+   "kind": "ai"
+  },
+  {
+   "t": 300.233,
+   "user": "itsAsh",
+   "text": "here we go",
+   "kind": "filler"
+  }
+ ]
+}

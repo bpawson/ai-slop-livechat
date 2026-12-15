@@ -1,0 +1,71 @@
+/* Dashboard > Integrations (Discord, YouTube import, paste/CSV, webhook) and the queue's source badges.
+   Uses the tokens from app.css; nothing here is page-global. */
+
+.int-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 14px; align-items: start; }
+.int-grid .card + .card { margin-top: 0; }
+.int-card { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.int-card > * { margin: 0; }
+.int-head { display: flex; align-items: center; justify-content: space-between; gap: 8px 10px; flex-wrap: wrap; }
+.int-head h2 { margin: 0; font: 700 1.02rem/1.2 var(--font); letter-spacing: .01em; display: flex; align-items: center; gap: 10px; }
+.int-head h2 .icon-tile { --tile: 36px; border-radius: 11px 11px 11px 4px; }
+.int-card { position: relative; overflow: hidden; }
+.int-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: var(--accent); opacity: .85; box-shadow: 0 0 12px var(--accent); } /* a channel strip lit along the top */
+.int-card p { color: var(--muted); font-size: .9rem; }
+.int-card .field { margin-bottom: 0; }
+.int-steps { margin: 0; padding-left: 1.3em; display: grid; gap: 12px; color: var(--muted); font-size: .9rem; }
+.int-steps li::marker { color: var(--accent-text); font-weight: 700; }
+.int-steps li[aria-current="step"] { color: var(--text); }
+.int-steps li.done { color: var(--muted); }
+.int-steps li.done::marker { content: "✓  "; color: var(--ok-text); }
+.int-steps li.done > b { text-decoration: line-through; text-decoration-color: var(--line-2); }
+.int-wait { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; color: var(--text); }
+.int-code-box:empty { display: none; }
+.int-code-box { display: grid; gap: 6px; margin-top: 8px; }
+.int-code-box p { margin: 0; }
+/* status line: a light and a word, never colour alone (app.css CONTROLS, status chips) */
+.int-status { margin: 0; white-space: nowrap; }
+.int-status svg.ico { --ico-size: 15px; }
+/* one-time secret */
+.secret-box { border: 1px solid rgba(255, 214, 102, .5); border-left: 4px solid var(--gold); background: rgba(255, 214, 102, .07); border-radius: var(--radius-sm); padding: 12px 14px; display: grid; gap: 10px; }
+.secret-box h3 { margin: 0; font-size: 1rem; color: var(--gold); display: flex; align-items: center; gap: 8px; }
+.secret-box h3:focus { outline: none; }
+.secret-box h3:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.secret-box p { margin: 0; color: var(--text); font-size: .88rem; }
+.secret-box .btn.ghost { justify-self: start; }
+.int-blocked { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.int-blocked p { margin: 0; }
+.int-steps li > .row, .int-steps li > .copy-row { margin-top: 6px; }
+.int-code { font-family: var(--font-mono); font-size: 1rem; letter-spacing: .04em; }
+/* what is linked: a black readout panel, small-caps names, monospace values */
+.int-linked { background: var(--well); border: 1px solid rgb(255 255 255 / .08); border-radius: var(--k-r); box-shadow: inset 0 1px 3px rgb(0 0 0 / .6); padding: 10px 12px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; margin: 0; }
+.int-linked dt { color: var(--muted); font: 700 .66rem/1.7 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+.int-linked dd { margin: 0; font: 400 .8rem/1.5 var(--font-mono); overflow-wrap: anywhere; }
+.int-linked b { color: var(--text); overflow-wrap: anywhere; }
+.int-cmds { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: .84rem; color: var(--muted); }
+.int-cmds code { color: var(--text); background: var(--well); padding: 1px 6px; border-radius: 3px; box-shadow: 0 0 0 1px rgb(255 255 255 / .08); }
+.int-sum { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.int-sum li { background: var(--well); border: 1px solid rgb(255 255 255 / .08); border-radius: var(--k-r); padding: 6px 10px; font: 700 .7rem/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.int-sum b { font: 600 1rem/1 var(--font-mono); color: var(--text); margin-right: 5px; letter-spacing: 0; }
+.int-curl { margin: 0; background: var(--well); border: 1px solid rgb(255 255 255 / .08); border-radius: var(--k-r); padding: 10px 12px; overflow-x: auto; font-family: var(--font-mono); font-size: .76rem; line-height: 1.5; white-space: pre; color: var(--text); max-width: 100%; }
+.int-card .plan-lock { margin: 0; }
+.int-card textarea { min-height: 120px; font-family: var(--font-mono); font-size: .84rem; }
+.int-card .copy-row input { min-width: 0; }
+.int-card details summary { cursor: pointer; color: var(--muted); font: 700 .72rem/1.2 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; min-height: 32px;
+  display: flex; align-items: center; gap: 8px; list-style: none; }
+.int-card details summary::-webkit-details-marker { display: none; }
+.int-card details summary::before { content: ""; flex: none; width: 7px; height: 7px; margin: 0 3px 0 1px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform var(--dur-move) var(--ease-out); } /* the site's one tree arrow */
+.int-card details[open] summary::before { transform: rotate(45deg); }
+.int-card details summary:hover { color: var(--text); }
+@media (prefers-reduced-motion: reduce) { .int-card details summary::before { transition: none; } }
+.int-curl:focus-visible { outline: 2px solid var(--focus); }
+.int-skel { min-height: 160px; }
+.int-card details[open] summary { margin-bottom: 8px; }
+
+/* source badge in the comment queue: icon + name (generic glyphs, no third-party brand colours) */
+.badge.src { font-size: .68rem; letter-spacing: .06em; background: var(--well); color: var(--muted); }
+.badge.src svg.ico { --ico-size: 12px; }
+.badge.src[data-src="dropbox"] { background: var(--well); color: var(--area-export-text); }
+.badge.src[data-src="discord"] { background: var(--well); color: var(--area-look-text); }
+.badge.src[data-src="youtube"] { background: var(--well); color: var(--area-ai-text); }
+.badge.src[data-src="webhook"] { background: var(--well); color: var(--area-real-text); }
+.badge.src[data-src="paste"] { background: var(--well); color: var(--area-editor-text); }

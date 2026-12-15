@@ -1,0 +1,242 @@
+/* The frame: the bar, the block and its faces, and the few things every face's panel shares (headings, the lede,
+   the two buttons, the FREE tag, a card). block.js sets the block's exact pixels; the custom properties here are
+   the same sums, so a page without scripts still shows its face in the same place. Colours: src/styles/base.css. */
+:root {
+  --barh: 56px; --gx: 40px; --top: 62px; --bot: 34px; --rim-y: 20px; --rim-x: 20px;
+  --W: min(calc(100vw - 2 * var(--gx)), 1280px);
+  --H: max(360px, calc(100dvh - var(--barh) - var(--top) - var(--bot)));
+  --left: calc((100vw - var(--W)) / 2);
+}
+html, body { height: 100%; }
+body { overflow: hidden; background: var(--void); }
+
+a.skip { position: fixed; left: 8px; top: -60px; z-index: 20; background: var(--yellow); color: #000; font-weight: 700; padding: 8px 14px; }
+a.skip:focus { top: 8px; }
+
+/* ---------- the bar ---------- */
+.bar {
+  position: fixed; inset: 0 0 auto 0; height: var(--barh); z-index: 10;
+  display: flex; align-items: center; gap: 28px; padding: 0 24px;
+  background: var(--bar); color: var(--bar-ink); border-bottom: 1px solid var(--bar-line);
+}
+.bar > .logo { display: inline-flex; align-items: center; min-height: 28px; font-weight: 700; font-size: 20px; text-decoration: none; letter-spacing: -.2px; white-space: nowrap; }
+.bar .menu { display: flex; gap: 2px; }
+.bar .menu a { text-decoration: none; padding: 7px 13px; font-size: 16px; color: var(--bar-dim); border: 1px solid transparent; }
+.bar .menu a:hover { color: #fff; border-color: var(--bar-btn-line); }
+.bar .menu a[aria-current="page"] { background: var(--yellow); color: #000; font-weight: 700; }
+.bar .bar-r { margin-left: auto; display: flex; gap: 12px; align-items: center; }
+.bar .acct { display: inline-flex; align-items: center; min-height: 28px; color: var(--bar-dim); font-size: 16px; padding: 4px 4px; text-decoration: none; white-space: nowrap; }
+.bar .acct:hover { color: #fff; text-decoration: underline; }
+.bar .acct[aria-current="page"] { color: #fff; text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--yellow); }
+.bar .snd { min-height: 28px; background: var(--bar-btn); border: 1px solid var(--bar-btn-line); padding: 6px 11px; font-size: 15px; color: var(--bar-btn-on); cursor: pointer; }
+.bar .snd[aria-pressed="true"] { color: #000; background: var(--bar-btn-on); }
+.bar .find kbd { font: inherit; font-size: 12px; color: var(--bar-dim); border: 1px solid var(--bar-btn-line); padding: 0 4px; margin-left: 4px; }
+.bar > .try { background: var(--yellow); color: #000; font-weight: 700; text-decoration: none; padding: 8px 16px; font-size: 16px; border-bottom: 3px solid var(--yellow-d); white-space: nowrap; }
+.bar > .try:hover { background: var(--yellow-hi); }
+/* wide: the sheet is just part of the bar, and Menu isn't needed */
+.bar > .sheet { display: contents; }
+.bar > .sheet-btn { display: none; }
+
+/* a picture held still over a turn (zoom.js): Try it free's clip frame on its way to Make's player */
+canvas.held { position: fixed; z-index: 9; pointer-events: none; transform-origin: 0 0; box-shadow: 0 0 0 2px #000; }
+
+/* the account menu (signed in): minutes left and the account's places */
+.acct-pop { position: fixed; z-index: 15; top: calc(var(--barh) + 4px); right: 12px; min-width: 220px; display: grid; gap: 2px; padding: 8px;
+  background: var(--paint); color: var(--ink); border: 2px solid #000; box-shadow: 0 8px 0 rgba(0, 0, 0, .45); }
+.acct-pop[hidden] { display: none; }
+.acct-pop p { margin: 0 0 4px; font-weight: 700; padding: 4px 6px; border-bottom: 1px solid var(--rule); }
+.acct-pop a, .acct-pop button { display: flex; align-items: center; min-height: 32px; padding: 0 6px; text-decoration: none; font-size: 15.5px; background: none; border: 0; text-align: left; cursor: pointer; }
+.acct-pop a:hover, .acct-pop button:hover { background: var(--ink); color: #fff; }
+
+/* tooltips (data-tip): a short hint under a bar control on hover or focus; Escape hides it */
+.bar [data-tip] { position: relative; }
+.bar [data-tip]:is(:hover, :focus-visible):not([data-tip-off])::after {
+  content: attr(data-tip); position: absolute; top: calc(100% + 8px); right: 0; z-index: 12; width: max-content; max-width: 240px;
+  padding: 6px 9px; background: var(--paint); color: var(--ink); border: 1px solid #000; font-size: 13.5px; font-weight: 400; line-height: 1.3; text-align: left; white-space: normal; pointer-events: none;
+}
+
+/* demo mode: a plain note in the gap over the block, with the way out */
+.stage > .demo-note { position: absolute; left: 50%; top: 4px; z-index: 6; transform: translateX(-50%); margin: 0; padding: 0 10px;
+  width: max-content; max-width: calc(100vw - 16px); text-align: center; background: var(--yellow); color: #000; font-size: 13.5px; font-weight: 700; }
+.stage > .demo-note[hidden] { display: none; }
+.stage > .demo-note a { display: inline-flex; align-items: center; min-height: 24px; margin-left: 6px; white-space: nowrap; }
+/* a phone: the short words, so it stays one line over the block (it wraps, never clips, if even that won't fit) */
+@media (max-width: 560px) { .stage > .demo-note { top: 1px; font-size: 13px; } .stage > .demo-note .wide { display: none; } }
+@media (max-width: 360px) { .stage > .demo-note { padding: 0 6px; font-size: 12.5px; letter-spacing: -.1px; } .stage > .demo-note a { margin-left: 4px; } }
+
+/* ---------- the palette (Ctrl+K) ---------- */
+dialog.palette { width: min(560px, calc(100vw - 24px)); max-height: min(520px, calc(100dvh - 80px)); margin: 70px auto auto; padding: 0;
+  border: 2px solid #000; background: var(--paint); color: var(--ink); box-shadow: 0 10px 0 rgba(0, 0, 0, .45); }
+dialog.palette[open] { display: flex; flex-direction: column; }
+dialog.palette::backdrop { background: rgba(0, 0, 0, .55); }
+dialog.palette input { border: 0; border-bottom: 3px solid var(--ink); padding: 12px 14px; font-size: 18px; background: var(--btn-hover); outline: none; }
+dialog.palette ul { list-style: none; margin: 0; padding: 4px 0; overflow-y: auto; flex: 1; }
+dialog.palette li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 14px; cursor: pointer; font-size: 16px; }
+dialog.palette li[aria-selected="true"] { background: var(--ink); color: #fff; }
+dialog.palette li .hint { font-size: 13px; color: var(--ink-2); }
+dialog.palette li[aria-selected="true"] .hint { color: var(--yellow); }
+dialog.palette li.empty { cursor: default; color: var(--ink-2); }
+dialog.palette .keys { margin: 0; padding: 6px 14px; font-size: 13px; color: var(--ink-2); border-top: 1px solid var(--rule); }
+dialog.palette kbd { border: 1px solid var(--btn-line); background: var(--btn); padding: 0 4px; font-size: 12px; }
+
+/* ---------- the stage and the block ---------- */
+.stage { position: fixed; top: var(--barh); left: 0; right: 0; bottom: 0; overflow: clip; touch-action: pan-y; }
+/* the shadow it sits in: a soft dark ellipse just under the bottom edge */
+.stage > .floor {
+  position: absolute; left: 50%; width: var(--W); height: 26px; margin-left: calc(var(--W) / -2);
+  top: calc(var(--top) + var(--H) - 16px); border-radius: 50%;
+  background: var(--floor); box-shadow: 0 0 26px 14px var(--floor); pointer-events: none;
+}
+.stage > .block { position: absolute; left: var(--left); top: var(--top); width: var(--W); height: var(--H); transform-style: preserve-3d; transform-origin: 0 0 0; }
+.block > .face {
+  position: absolute; left: 0; top: 0; width: var(--W); height: var(--H); transform-origin: 0 0 0;
+  backface-visibility: hidden; visibility: hidden; overflow: clip;
+}
+/* the CSS block's concrete, under everything on the face, so it can fade off the real block (below) */
+.block > .face::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: var(--concrete) var(--concrete-tex) 0 0 / 380px;
+  box-shadow: inset 0 2px 0 var(--edge-lit), inset 2px 0 0 var(--edge-lit-2), inset 0 -3px 0 var(--edge-dark), inset -2px 0 0 var(--edge-dark-2);
+}
+.block > .face.on { visibility: visible; }
+.block > .face > .shade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 5; }
+.turning .block > .face.on { will-change: transform; }
+.turning .block > .face .shade { will-change: opacity; }
+.block > .face.deco::before { background: var(--concrete) var(--concrete-top) center / 100% 100% no-repeat; box-shadow: inset 0 -3px 0 var(--edge-lit); }
+
+/* the real block (block3d.js, gl.js): the concrete is drawn under the faces, with their light. The CSS concrete,
+   the top's picture and the floor's shadow fade off it; the painted panels stay, and only they take the DOM shade. */
+.stage > canvas.real { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+.stage[data-block="3d"] > .floor, .stage[data-block="3d"] .block > .face::before, .stage[data-block="3d"] .block > .face.deco { opacity: 0; transition: opacity .35s ease-out; }
+.stage[data-block="3d"] .block > .face > .shade { inset: var(--rim-y) var(--rim-x); }
+
+/* the ledges: under the panel, the face that scrolling on brings round; over it, the one before. The yellow line
+   fills as the visitor keeps scrolling past the end (gestures.js sets --pull). */
+.block > .face > .ledge {
+  position: absolute; left: 50%; z-index: 4; margin: 0; transform: translateX(-50%); pointer-events: none; white-space: nowrap;
+  font-size: 12px; font-weight: 700; line-height: 1; padding: 2px 8px 3px; background: var(--paint); color: var(--ink); box-shadow: 0 0 0 1px var(--paint-line);
+}
+.block > .face > .ledge.down { bottom: 1px; }
+.block > .face > .ledge.up { top: 1px; }
+.block > .face > .ledge::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--yellow); transform: scaleX(var(--pull, 0)); transform-origin: 0 0; }
+
+/* the painted panel set into the concrete: a normal page that scrolls inside the face. The wash is an inset
+   shadow over the texture, so the concrete shows faintly through the paint. */
+.block > .face > .in {
+  position: absolute; inset: var(--rim-y) var(--rim-x); overflow: hidden auto; padding: 22px 30px 20px;
+  background: var(--paint) var(--concrete-tex) 37px 11px / 380px;
+  box-shadow: inset 0 0 0 100vmax var(--paint-wash), 0 0 0 1px var(--paint-line);
+  overscroll-behavior: contain; scrollbar-color: var(--scroll) transparent;
+}
+
+/* under the block: the legal links */
+.stage > .foot {
+  position: absolute; left: var(--left); width: var(--W); top: calc(var(--top) + var(--H) + 8px);
+  display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--under);
+}
+.stage > .foot nav { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.stage > .foot a { color: var(--under-link); display: inline-flex; align-items: center; min-height: 24px; }
+.stage > .foot span { margin-left: auto; }
+
+.stage > .dust { position: absolute; left: 0; top: 0; border-radius: 50%; pointer-events: none; z-index: 3; background: var(--dust); }
+.stage > .dust.dark { background: var(--dust-dark); }
+.stage > .dust.puff { background: radial-gradient(closest-side, var(--dust-puff), transparent); }
+
+/* ---------- what every face's panel shares ---------- */
+:where(.face > .in) h1 { font-size: 36px; line-height: 1.08; margin: 0 0 10px; letter-spacing: -.6px; }
+:where(.face > .in) h2 { font-size: 20px; margin: 0; }
+:where(.face > .in) h3 { font-size: 18px; margin: 0 0 6px; }
+:where(.face > .in) p { margin: 0 0 10px; }
+.lede { font-size: 18px; margin: 0 0 16px; max-width: 62ch; }
+.small { font-size: 15.5px; color: var(--ink-2); }
+/* the black button, and the yellow one (only for Try it free and the one thing to do next) */
+.go {
+  display: inline-block; cursor: pointer; text-decoration: none; text-align: left;
+  background: var(--ink); color: var(--on-ink); border: 0; padding: 9px 15px; font-weight: 700; font-size: 16px;
+}
+.go:hover { background: var(--ink-hover); }
+.go.yellow { background: var(--yellow); color: #000; border-bottom: 3px solid var(--yellow-d); }
+.go.yellow:hover { background: var(--yellow-hi); }
+/* a light button that can be pressed in (crowd pickers, toggles) */
+.pick {
+  cursor: pointer; text-align: left; padding: 8px 10px; font-size: 16px; font-weight: 700;
+  background: var(--btn); border: 1px solid var(--btn-line); border-bottom-width: 3px; color: var(--ink);
+}
+.pick:hover { background: var(--btn-hover); }
+.pick[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: #000; }
+/* a link in a sentence is a finger-sized target too: inline padding grows where it can be pressed, not the line */
+:where(.face > .in) :where(p, li, dd, td, th, figcaption, span, small) > a { padding-block: 4px; }
+.fr { font-size: 12px; font-weight: 700; background: var(--yellow); color: #000; padding: 1px 4px; margin-left: 6px; vertical-align: 2px; }
+.card { background: var(--card); border: 1px solid var(--card-line); padding: 14px; }
+/* code, wide tables (in a named region that scrolls sideways), and words only a screen reader needs (lowest specificity, so a face can restyle them) */
+:where(.face > .in) pre { background: var(--chat); color: var(--chat-ink); padding: 8px 10px; font-size: 13.5px; line-height: 1.4; overflow-x: auto; white-space: pre; }
+:where(.face > .in) pre code { background: none; padding: 0; }
+pre:focus-visible, .scroll:focus-visible { outline: 3px solid var(--yellow); outline-offset: 0; }
+.scroll { overflow-x: auto; }
+:where(.face > .in) table { border-collapse: collapse; min-width: 100%; }
+:where(.face > .in) caption { text-align: left; font-weight: 700; padding: 0 0 4px; }
+:where(.face > .in) th, :where(.face > .in) td { text-align: left; vertical-align: top; padding: 4px 8px; border-bottom: 1px solid var(--rule); }
+:where(.face > .in) thead th { border-bottom: 3px solid var(--ink); }
+/* the one visually-hidden rule for the whole site */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- narrower: the bar tightens, then folds into the sheet ---------- */
+@media (max-width: 1200px) {
+  :root { --bot: 52px; }   /* the links under the block take two lines */
+  .bar .find { display: none; }
+  .bar { gap: 16px; padding: 0 16px; }
+  .bar > .logo { font-size: 18px; }
+  .bar .menu a { padding: 7px 9px; }
+  .bar .bar-r { gap: 8px; }
+}
+/* phones, small tablets, and phones on their side (block.js's phone() is the same query) */
+@media (max-width: 900px), (max-height: 520px) and (max-width: 1180px) {
+  /* one row: the logo, Menu and Try it free; Menu opens the sheet under the bar with the faces and the switches */
+  :root { --barh: 52px; --gx: 10px; --top: 26px; --bot: 74px; --H: max(220px, calc(100dvh - var(--barh) - var(--top) - var(--bot))); }
+  .bar { gap: 8px; padding: 0 10px; }
+  .bar > .sheet-btn { display: inline-flex; align-items: center; margin-left: auto; min-height: 38px; padding: 0 12px; cursor: pointer;
+    background: var(--bar-btn); border: 1px solid var(--bar-btn-line); color: var(--bar-ink); font-size: 15px; font-weight: 700; }
+  .bar > .sheet-btn[aria-expanded="true"] { background: var(--bar-btn-on); color: #000; }
+  .bar > .try { padding: 7px 12px; font-size: 15px; }
+  .bar > .sheet {
+    display: none; position: fixed; top: var(--barh); left: 0; right: 0; max-height: calc(100dvh - var(--barh)); overflow-y: auto; overscroll-behavior: contain;
+    padding: 10px 10px 14px; background: var(--bar); border-bottom: 1px solid var(--bar-line); box-shadow: 0 10px 0 rgba(0, 0, 0, .45);
+  }
+  .bar > .sheet.open { display: grid; gap: 12px; }
+  .bar .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 4px; }
+  .bar .menu a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 17px; border-color: var(--bar-btn-line); }
+  .bar .bar-r { margin-left: 0; flex-wrap: wrap; gap: 8px; }
+  .bar .find { display: inline-flex; align-items: center; }
+  .bar .find kbd { display: none; }   /* phones and tablets have no Ctrl K */
+  .bar .snd, .bar .acct { min-height: 40px; font-size: 15px; }
+  .bar .acct { padding: 4px 8px; }
+  .acct-pop { top: calc(var(--barh) + 4px); }
+  :root { --rim-y: 18px; --rim-x: 8px; }
+  .block > .face > .in { padding: 16px 14px 20px; }
+  :where(.face > .in) h1 { font-size: 29px; }
+  .lede { font-size: 17px; }
+  .stage > .foot { font-size: 12.5px; gap: 0 10px; top: calc(var(--top) + var(--H) + 6px); }
+  .stage > .foot nav { gap: 0 12px; }
+  .stage > .foot span { margin-left: 0; font-size: 12px; }
+}
+@media (max-width: 560px) { :root { --bot: 88px; } }
+@media (max-width: 380px) {
+  .bar { gap: 6px; padding: 0 8px; }
+  .bar > .logo { font-size: 16px; letter-spacing: -.3px; }
+  .bar > .sheet-btn { padding: 0 10px; }
+  .bar > .try { padding: 7px 9px; }
+}
+/* a short phone: the top shows less, and the label line (said again in Help and the legal pages) gives way */
+@media (max-height: 640px) and (max-width: 1180px) {
+  :root { --top: 18px; --bot: 30px; }   /* the block.js sum still gives the links the room they take */
+  :root { --rim-y: 14px; --rim-x: 8px; }
+  .block > .face > .in { padding: 10px 12px 12px; }
+  .stage > .foot span { display: none; }
+}
+/* a phone on its side: the block as tall as it can be */
+@media (max-height: 520px) and (min-width: 480px) and (max-width: 1180px) {
+  :root { --barh: 46px; --top: 12px; --bot: 30px; }
+  .bar > .sheet-btn { min-height: 32px; }
+  .bar > .try { padding: 5px 10px; }
+  .bar .menu a { min-height: 40px; }
+}

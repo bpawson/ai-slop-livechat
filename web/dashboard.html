@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<title>Community · AI Slop Livechat</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/integrations.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="grain dash-page" data-foot-edge="names" data-foot-real="realSara mod_dani" data-foot-more="yt_regular canyon_enjoyer discord_dan">
+<main id="main" class="wrap" tabindex="-1">
+  <div id="gate" hidden style="padding-top:40px"></div>
+  <div id="dash" class="dash" hidden>
+    <nav class="dash-nav" aria-label="Community sections">
+      <p class="dash-eyebrow" aria-hidden="true">Community</p>
+      <a href="#comments" data-sec="comments" class="area-real"><span class="nav-ico"><span data-icon="chat"></span></span><span class="nav-t">Comments</span> <span class="badge nav-count" id="nav-pending" hidden></span></a>
+      <a href="#integrations" data-sec="integrations" class="area-export"><span class="nav-ico"><span data-icon="link"></span></span><span class="nav-t">Integrations</span></a>
+      <a href="#profile" data-sec="profile" class="area-real"><span class="nav-ico"><span data-icon="globe"></span></span><span class="nav-t">Drop page</span> <span class="nav-dirty" data-dirty-for="profile" hidden>unsaved</span></a>
+      <a href="#posts" data-sec="posts" class="area-ai"><span class="nav-ico"><span data-icon="zap"></span></span><span class="nav-t">Posts</span> <span class="nav-dirty" data-dirty-for="post" hidden>unsaved</span></a>
+      <a href="#jobs" data-sec="jobs" class="area-export"><span class="nav-ico"><span data-icon="film"></span></span><span class="nav-t">Videos</span></a>
+    </nav>
+    <div class="dash-main">
+      <div id="setup-nudge" hidden></div>
+      <div id="flash" class="notice ok" role="status" hidden style="margin-bottom:14px"></div>
+
+      <!-- comments -->
+      <section id="sec-comments" class="area-real" data-section hidden aria-labelledby="h-comments">
+        <div class="section-head">
+          <div class="sec-title"><span class="icon-tile bubble"><span data-icon="chat"></span></span><h1 id="h-comments">Comments</h1></div>
+          <button class="btn sm ghost" type="button" id="cm-keys" aria-haspopup="dialog" aria-keyshortcuts="Shift+?">Keyboard shortcuts <kbd aria-hidden="true">?</kbd></button>
+        </div>
+        <p class="muted sec-lede">Approve what viewers send. Approved viewer comments join your chat with a ✅.</p>
+        <div class="stat-chips cq-stats" id="cq-stats" hidden></div>
+
+        <div class="cq-filters" role="search" aria-label="Filter comments">
+          <div class="seg cq-status" role="group" aria-label="Status" id="cm-status">
+            <button type="button" data-status="pending" aria-pressed="true">Pending <span class="cq-n" data-count="pending"></span></button>
+            <button type="button" data-status="approved" aria-pressed="false">Approved <span class="cq-n" data-count="approved"></span></button>
+            <button type="button" data-status="rejected" aria-pressed="false">Rejected <span class="cq-n" data-count="rejected"></span></button>
+            <button type="button" data-status="all" aria-pressed="false">All <span class="cq-n" data-count="all"></span></button>
+          </div>
+          <div class="cq-fields">
+            <div class="field cq-q">
+              <label for="cm-q">Search <span class="hint">name or text</span></label>
+              <input type="search" id="cm-q" autocomplete="off" spellcheck="false" placeholder="e.g. boss fight" aria-keyshortcuts="/">
+            </div>
+            <div class="field">
+              <label for="cm-source">Source</label>
+              <select id="cm-source">
+                <option value="">All sources</option><option value="dropbox">Drop page</option><option value="discord">Discord</option>
+                <option value="youtube">YouTube</option><option value="paste">Paste / CSV</option><option value="webhook">Webhook</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cm-post">Post</label>
+              <select id="cm-post"><option value="">All posts</option></select>
+            </div>
+            <label class="check cq-unused"><input type="checkbox" id="cm-unused"> Not used in a video yet <span class="cq-n" id="cm-unused-n"></span></label>
+            <button class="btn sm ghost" type="button" id="cm-clear" hidden>Clear filters</button>
+          </div>
+        </div>
+
+        <div class="card list-card cq" id="cm-card">
+          <div class="cq-bar" id="cm-bar">
+            <label class="check cq-all"><input type="checkbox" id="cm-all"> <span id="cm-all-label">Select all</span></label>
+            <span class="small muted cq-shown" id="cm-shown"></span>
+            <div class="cq-bulk" id="cm-bulk" role="group" aria-label="Bulk actions for selected comments" hidden>
+              <span class="cq-selcount" id="cm-selcount"></span>
+              <button class="btn sm primary" type="button" data-bulk="approve" aria-keyshortcuts="A">Approve</button>
+              <button class="btn sm" type="button" data-bulk="reject" aria-keyshortcuts="R">Reject</button>
+              <button class="btn sm danger" type="button" data-bulk="delete" aria-keyshortcuts="Delete">Delete</button>
+              <button class="btn sm ghost" type="button" id="cm-unselect" aria-keyshortcuts="Escape">Clear selection</button>
+            </div>
+          </div>
+          <div id="cm-body"></div>
+        </div>
+        <div class="row cq-foot">
+          <button class="btn sm" type="button" id="cm-more" hidden>Load more</button>
+        </div>
+      </section>
+
+      <!-- integrations -->
+      <section id="sec-integrations" class="area-export" data-section hidden aria-labelledby="h-integrations">
+        <div class="section-head"><div class="sec-title"><span class="icon-tile bubble"><span data-icon="link"></span></span><h1 id="h-integrations">Integrations</h1></div></div>
+        <p class="muted sec-lede">Bring in comments from where your viewers already talk. Nothing reaches a video until you approve it.</p>
+        <div class="int-grid" id="int-grid"></div>
+        <div class="int-blocked" id="int-blocked" hidden></div>
+        <p class="small muted int-more"><span data-icon="code"></span><span>Want the details? <a href="/help/technical/#discord">Technical setup</a></span></p>
+      </section>
+
+      <!-- profile -->
+      <section id="sec-profile" class="area-real" data-section hidden aria-labelledby="h-profile">
+        <div class="section-head"><div class="sec-title"><span class="icon-tile bubble"><span data-icon="globe"></span></span><h1 id="h-profile">Drop page</h1></div><a class="btn sm" id="pf-view" href="#" target="_blank" rel="noopener" hidden>View page <span data-icon="external"></span><span class="sr-only">(opens in a new tab)</span></a></div>
+        <div class="pf-hero">
+          <p class="muted sec-lede">A link-in-bio page where viewers leave comments. No signup for them.</p>
+          <span class="pf-art" id="pf-art"></span>
+        </div>
+        <div class="card pf-link-card" id="pf-link-card" hidden style="margin-bottom:14px">
+          <label for="pf-link"><span data-icon="link"></span> Your link</label>
+          <div class="copy-row" style="margin-top:6px"><input type="text" id="pf-link" readonly><button class="btn" type="button" id="pf-copy">Copy link</button></div>
+        </div>
+        <form class="card" id="pf-form" novalidate aria-labelledby="h-profile">
+          <div class="grid2">
+            <div class="field">
+              <label for="pf-handle">Handle <span class="req" aria-hidden="true">required</span></label>
+              <input type="text" id="pf-handle" required minlength="3" maxlength="30" pattern="[a-z0-9_\-]{3,30}" autocapitalize="off" autocomplete="off" spellcheck="false" aria-describedby="pf-handle-hint pf-handle-err">
+              <p class="hint" id="pf-handle-hint">3 to 30 characters: lowercase letters, numbers, - and _. Your page lives at /c/<span id="pf-handle-echo">handle</span>.</p>
+              <p class="field-err" id="pf-handle-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pf-name">Display name <span class="hint">optional</span></label>
+              <input type="text" id="pf-name" maxlength="40" autocomplete="nickname">
+            </div>
+          </div>
+          <div class="field">
+            <label for="pf-bio">Bio <span class="hint">optional</span></label>
+            <textarea id="pf-bio" maxlength="300" aria-describedby="pf-bio-count"></textarea>
+            <p class="hint counter" id="pf-bio-count">0 of 300 characters</p>
+          </div>
+          <div class="grid2">
+            <div class="field">
+              <label for="pf-avatar">Avatar image URL <span class="hint">optional</span></label>
+              <input type="url" id="pf-avatar" placeholder="https://…" inputmode="url" autocomplete="off" aria-describedby="pf-avatar-hint pf-avatar-err">
+              <p class="hint" id="pf-avatar-hint">Must start with https://</p>
+              <p class="field-err" id="pf-avatar-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pf-color">Avatar colour <span class="hint">used when there's no image</span></label>
+              <input type="color" id="pf-color" value="#5bfd28" class="color-input">
+            </div>
+          </div>
+          <fieldset class="pf-switches">
+            <legend class="sr-only">Page options</legend>
+            <label class="check"><input type="checkbox" id="pf-open" checked> Drop page open (accepting comments)</label>
+            <label class="check"><input type="checkbox" id="pf-show"> Show approved comments on the page</label>
+          </fieldset>
+          <div class="row">
+            <button class="btn accent" type="submit" id="pf-save">Save</button>
+            <button class="btn ghost" type="button" id="pf-reset" hidden>Discard changes</button>
+            <span class="save-state small" id="pf-state" role="status"></span>
+          </div>
+        </form>
+      </section>
+
+      <!-- posts -->
+      <section id="sec-posts" class="area-ai" data-section hidden aria-labelledby="h-posts">
+        <div class="section-head"><div class="sec-title"><span class="icon-tile bubble"><span data-icon="zap"></span></span><h1 id="h-posts">Posts</h1></div></div>
+        <p class="muted sec-lede">Tease your next video. The best guesses from viewers can show up in its chat.</p>
+        <form class="card stack post-form" id="post-form" novalidate style="margin-bottom:16px" aria-labelledby="post-form-title">
+          <h2 class="form-title" id="post-form-title">New post</h2>
+          <div class="field" style="margin:0">
+            <label for="post-title">Title <span class="req" aria-hidden="true">required</span></label>
+            <input type="text" id="post-title" maxlength="100" required aria-describedby="post-title-err" placeholder="New video Friday: the amusement park run">
+            <p class="field-err" id="post-title-err" hidden></p>
+          </div>
+          <div class="field" style="margin:0">
+            <label for="post-body">Text <span class="hint">optional</span></label>
+            <textarea id="post-body" maxlength="1000" aria-describedby="post-count" placeholder="Drop your predictions. The best ones end up in the chat ✅"></textarea>
+            <p class="hint counter" id="post-count">0 of 1000 characters</p>
+          </div>
+          <label class="check"><input type="checkbox" id="post-open" checked> Open for comments</label>
+          <div class="row">
+            <button class="btn accent" type="submit" id="post-save">Publish post</button>
+            <button class="btn ghost" type="button" id="post-cancel" hidden>Cancel edit</button>
+            <span class="save-state small" id="post-state" role="status"></span>
+          </div>
+        </form>
+        <h2 class="sr-only" id="post-list-h">Your posts</h2>
+        <div class="card list-card" id="post-list" aria-labelledby="post-list-h"></div>
+      </section>
+
+      <!-- jobs -->
+      <section id="sec-jobs" class="area-export" data-section hidden aria-labelledby="h-jobs">
+        <div class="section-head"><div class="sec-title"><span class="icon-tile bubble"><span data-icon="film"></span></span><h1 id="h-jobs">Videos</h1></div><a class="btn primary sm" href="/app.html"><span data-icon="plus"></span>New video</a></div>
+        <p class="muted sec-lede">Kept 30 days. Open one to restyle, export or publish it.</p>
+        <div class="card list-card" id="jobs-host"></div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<dialog id="dlg-keys" aria-labelledby="dlg-keys-h">
+  <div class="dlg-head"><h2 id="dlg-keys-h">Comment shortcuts</h2><form method="dialog"><button class="btn ghost sm icon-btn" value="close" aria-label="Close"><span data-icon="close"></span></button></form></div>
+  <div class="dlg-body">
+    <table class="table keys-table">
+      <caption class="sr-only">Keyboard shortcuts for comments</caption>
+      <thead><tr><th scope="col">Key</th><th scope="col">Action</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>J</kbd> / <kbd>K</kbd></td><td>Next / previous comment</td></tr>
+        <tr><td><kbd>X</kbd></td><td>Select or unselect the current comment</td></tr>
+        <tr><td><kbd>Shift</kbd> + <kbd>X</kbd> or Shift-click</td><td>Select a range</td></tr>
+        <tr><td><kbd>A</kbd></td><td>Approve selected (or the current comment)</td></tr>
+        <tr><td><kbd>R</kbd></td><td>Reject selected (or the current comment)</td></tr>
+        <tr><td><kbd>Delete</kbd></td><td>Delete selected (or the current comment)</td></tr>
+        <tr><td><kbd>U</kbd> or <kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Undo the last action (for a few seconds)</td></tr>
+        <tr><td><kbd>/</kbd></td><td>Search comments</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Clear the selection</td></tr>
+        <tr><td><kbd>?</kbd></td><td>Show this list</td></tr>
+      </tbody>
+    </table>
+    <p class="small muted" style="margin-top:12px">Shortcuts work while you're on this page and not typing in a field.</p>
+    <label class="check"><input type="checkbox" id="keys-on" checked> Single-key shortcuts on</label>
+  </div>
+  <form method="dialog" class="dlg-foot"><button class="btn primary" value="close" id="keys-close">Close</button></form>
+</dialog>
+
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

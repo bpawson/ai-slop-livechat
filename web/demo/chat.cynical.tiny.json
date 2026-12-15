@@ -1,0 +1,1066 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "cynical",
+ "label": "Cynical",
+ "duration": 300.606009,
+ "seed": 4281268968,
+ "accent": "#9aa4b2",
+ "settings": {
+  "style": "cynical",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.7,
+  "wordiness": 0.35,
+  "helpfulness": 0.35,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "a bossy “coach” npc-ing the streamer into perfectly timed zone control, right up until the ferris wheel proves they didn’t “keep going” correctly",
+  "nicknames": [
+   "shotgun goblin",
+   "stephanie’s puppet",
+   "zone commander"
+  ],
+  "bits": [
+   {
+    "bit": "stephanie shield cracks",
+    "start": 10,
+    "callbacks": [
+     22,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "spam “found someone, stephanie” after shield cracks"
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "count shield crack xp like it’s lottery tickets every time"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "clip chant “how did that miss” whenever bullets whiff"
+     }
+    ]
+   },
+   {
+    "bit": "keep going dont stop",
+    "start": 46,
+    "callbacks": [
+     59,
+     64
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "type “move 50 meters” like it’s instruction fanfiction"
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "respond “no delay go” when streamer stops to think"
+     },
+     {
+      "m": 64,
+      "t": 258.0,
+      "do": "job interview energy: “do you want center of storm?”"
+     }
+    ]
+   },
+   {
+    "bit": "exact rotation therapy",
+    "start": 55,
+    "callbacks": [
+     60
+    ],
+    "beats": [
+     {
+      "m": 55,
+      "t": 222.0,
+      "do": "arrest the streamer for hesitation: “turn left immediately”"
+     },
+     {
+      "m": 60,
+      "t": 242.0,
+      "do": "when no enemies appear, chant “hold your position” anyway"
+     }
+    ]
+   },
+   {
+    "bit": "ferris wheel regret",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "call it: “is that good?” before the answer arrives"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "final boss: nobody fought, everyone tumbled down"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "stephanie shield pop"
+   },
+   {
+    "m": 33,
+    "t": 134.0,
+    "tag": "the how did that miss"
+   },
+   {
+    "m": 39,
+    "t": 158.0,
+    "tag": "almost died lore"
+   },
+   {
+    "m": 56,
+    "t": 226.0,
+    "tag": "the 90 degree obedience"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "hold position, vibes"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel time waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "i’m riding a ferris wheel. is that good? no. get off. stay grounded. keep going. (do not stop.)",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "get off that ferris wheel. stay grounded. keep- keep— (nope, too late)"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "do they rush the two up front or get clapped quietly?",
+    "resolve": 4,
+    "resolve_t": 18.0,
+    "outcome": "they rush and double eliminates"
+   },
+   {
+    "m": 68,
+    "t": 274.0,
+    "ask": "do they take the high ground again or send it now?",
+    "resolve": 70,
+    "resolve_t": 282.0,
+    "outcome": "they ride a ferris wheel instead"
+   }
+  ],
+  "cast": [
+   {
+    "user": "grey.account",
+    "stance": "over it, but impressed",
+    "catchphrase": "zone control or bust",
+    "pal": "averageAnalyst",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "averageAnalyst",
+    "stance": "ironically supportive",
+    "catchphrase": "callouts hit different",
+    "pal": "lateCritic",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "lateCritic",
+    "stance": "armchair pro explains basics",
+    "catchphrase": "high ground wins games",
+    "pal": "beigeObserver",
+    "pal_type": "rival",
+    "bet": {
+     "m": 25,
+     "t": 102.0,
+     "text": "boss ahead, they will push and regret it",
+     "resolve": 65,
+     "resolve_t": 262.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "late_enjoyer57",
+    "stance": "deadpan critic",
+    "catchphrase": "keep going, do it",
+    "pal": "xJakex",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "beigeObserver",
+    "stance": "stats nerd",
+    "catchphrase": "+xp noises only",
+    "pal": "KaiTTV",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "beigeViewer",
+    "stance": "bored lurker",
+    "catchphrase": "show me the rotation",
+    "pal": "grey.account",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 62,
+     "t": 250.0,
+     "text": "they'll keep rotating till 4 left, no fighting",
+     "resolve": 70,
+     "resolve_t": 282.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "KaiTTV",
+    "stance": "nostalgic for better streams",
+    "catchphrase": "ferris wheel = throw",
+    "pal": "lateCritic",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   }
+  ],
+  "presence": {
+   "KaiTTV": [
+    118.99,
+    null
+   ],
+   "lateCritic": [
+    66.87,
+    null
+   ],
+   "late_enjoyer57": [
+    0.0,
+    257.42
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "KaiTTV",
+   "lateCritic"
+  ],
+  "exits": [
+   "late_enjoyer57"
+  ],
+  "quirks": {
+   "beigeObserver": "nopunct|terse",
+   "lateCritic": "nopunct",
+   "late_enjoyer57": "nopunct|wordy",
+   "grey.account": "lower",
+   "beigeViewer": "sig:🙂",
+   "KaiTTV": "sig:👏",
+   "averageAnalyst": "nopunct",
+   "xJakex": "nopunct"
+  }
+ },
+ "crowd": [
+  {
+   "name": "beigeObserver",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "stats nerd",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "lateCritic",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "armchair pro who explains basics",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "xJakex",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "counts every mistake",
+   "weight": 0.2102
+  },
+  {
+   "name": "late_enjoyer57",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "deadpan critic",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "grey.account",
+   "role": "mod",
+   "avatar": "#2196f3",
+   "persona": "mod who is also over it",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "beigeViewer",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "bored lurker",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "KaiTTV",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "nostalgic for better streams",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "averageAnalyst",
+   "role": "member",
+   "avatar": "#00bcd4",
+   "persona": "ironically supportive",
+   "weight": 1.0,
+   "regular": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 5.627,
+   "user": "beigeObserver",
+   "text": "here again",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.207,
+   "user": "beigeViewer",
+   "text": "early. as always",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.267,
+   "user": "grey.account",
+   "text": "hi. i guess",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 9.091,
+   "user": "beigeObserver",
+   "text": "wow",
+   "kind": "filler"
+  },
+  {
+   "t": 10.091,
+   "user": "beigeObserver",
+   "text": "0%, generously",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 15.359,
+   "user": "averageAnalyst",
+   "text": "coach mode",
+   "kind": "ai"
+  },
+  {
+   "t": 18.691,
+   "user": "late_enjoyer57",
+   "text": "sneaking with a shotgun is brave math",
+   "kind": "ai"
+  },
+  {
+   "t": 21.845,
+   "user": "beigeObserver",
+   "text": "double elimination +xp noises only",
+   "kind": "ai"
+  },
+  {
+   "t": 22.894,
+   "user": "beigeObserver",
+   "text": "👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 23.136,
+   "user": "beigeViewer",
+   "text": "clip 0:16. fine.",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 23.633,
+   "user": "late_enjoyer57",
+   "text": "👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 24.278,
+   "user": "averageAnalyst",
+   "text": "clip 0:16, for the record",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.017,
+   "user": "xJakex",
+   "text": "loot time 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 27.356,
+   "user": "grey.account",
+   "text": "@beigeObserver zone control or bust, nice twofer",
+   "kind": "ai",
+   "reply_to": "beigeObserver",
+   "tag": "callback"
+  },
+  {
+   "t": 30.297,
+   "user": "averageAnalyst",
+   "text": "sure loot time riveting",
+   "kind": "ai"
+  },
+  {
+   "t": 32.181,
+   "user": "late_enjoyer57",
+   "text": "@grey.account fair",
+   "kind": "filler",
+   "reply_to": "grey.account"
+  },
+  {
+   "t": 37.652,
+   "user": "late_enjoyer57",
+   "text": "moving in town like it matters",
+   "kind": "ai"
+  },
+  {
+   "t": 39.526,
+   "user": "beigeViewer",
+   "text": "blue umbrella, chest, then LEVEL UP! show me the rotation 🙂",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 42.232,
+   "user": "beigeObserver",
+   "text": "+xp noises only stinger spotted",
+   "kind": "ai"
+  },
+  {
+   "t": 43.972,
+   "user": "grey.account",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 47.945,
+   "user": "beigeObserver",
+   "text": "fine",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 49.077,
+   "user": "grey.account",
+   "text": "stephanie’s puppet",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 49.833,
+   "user": "averageAnalyst",
+   "text": "was that good statistically? yes",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 54.022,
+   "user": "grey.account",
+   "text": "zone control or bust",
+   "kind": "ai"
+  },
+  {
+   "t": 54.082,
+   "user": "xJakex",
+   "text": "174 shield cracked then you said it twice like a spell",
+   "kind": "ai"
+  },
+  {
+   "t": 62.761,
+   "user": "beigeViewer",
+   "text": "zero build peak content",
+   "kind": "ai"
+  },
+  {
+   "t": 67.17,
+   "user": "lateCritic",
+   "text": "just got here. is it good yet",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 72.021,
+   "user": "lateCritic",
+   "text": "thrilling",
+   "kind": "filler"
+  },
+  {
+   "t": 72.598,
+   "user": "beigeViewer",
+   "text": "@lateCritic kept the rifle, nice",
+   "kind": "ai",
+   "reply_to": "lateCritic"
+  },
+  {
+   "t": 78.18,
+   "user": "beigeViewer",
+   "text": "show me the rotation 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 84.522,
+   "user": "averageAnalyst",
+   "text": "elimination assist hilltop engagement exactly as instructed callouts hit different",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 92.242,
+   "user": "xJakex",
+   "text": "missed again blue stays blue",
+   "kind": "ai"
+  },
+  {
+   "t": 93.815,
+   "user": "averageAnalyst",
+   "text": "👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.887,
+   "user": "lateCritic",
+   "text": "as expected arid canyon blue spotted now please actually track",
+   "kind": "ai"
+  },
+  {
+   "t": 95.552,
+   "user": "averageAnalyst",
+   "text": "damage 12 hero math engaged",
+   "kind": "ai"
+  },
+  {
+   "t": 96.176,
+   "user": "xJakex",
+   "text": "clip 1:28. fine.",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 102.996,
+   "user": "beigeViewer",
+   "text": "zone commander moment, i got it 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 110.455,
+   "user": "lateCritic",
+   "text": "boss ahead they push and regret it classic",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 111.422,
+   "user": "beigeObserver",
+   "text": "+xp noises only",
+   "kind": "ai"
+  },
+  {
+   "t": 112.629,
+   "user": "grey.account",
+   "text": "stephanie says: zone control or bust",
+   "kind": "ai"
+  },
+  {
+   "t": 112.838,
+   "user": "beigeObserver",
+   "text": "still thinking about 0:16, sadly",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 116.811,
+   "user": "averageAnalyst",
+   "text": "@grey.account source?",
+   "kind": "filler",
+   "reply_to": "grey.account"
+  },
+  {
+   "t": 117.811,
+   "user": "averageAnalyst",
+   "text": "this will end well",
+   "kind": "filler"
+  },
+  {
+   "t": 118.83,
+   "user": "averageAnalyst",
+   "text": "peak content yes shoot them 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 119.29,
+   "user": "KaiTTV",
+   "text": "what did i miss",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 132.884,
+   "user": "beigeObserver",
+   "text": "sightline checks",
+   "kind": "ai"
+  },
+  {
+   "t": 133.698,
+   "user": "lateCritic",
+   "text": "@KaiTTV you missed push shield nearly popped then lore boss regret",
+   "kind": "ai",
+   "reply_to": "KaiTTV"
+  },
+  {
+   "t": 134.189,
+   "user": "averageAnalyst",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 134.668,
+   "user": "xJakex",
+   "text": "classic engage note reload punished still chase like it owes you",
+   "kind": "ai"
+  },
+  {
+   "t": 134.848,
+   "user": "beigeViewer",
+   "text": "still here for some reason",
+   "kind": "filler"
+  },
+  {
+   "t": 135.295,
+   "user": "grey.account",
+   "text": "👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.881,
+   "user": "lateCritic",
+   "text": "@xJakex no.",
+   "kind": "filler",
+   "reply_to": "xJakex"
+  },
+  {
+   "t": 139.312,
+   "user": "KaiTTV",
+   "text": "high ground yikes",
+   "kind": "ai"
+  },
+  {
+   "t": 139.372,
+   "user": "averageAnalyst",
+   "text": "clip 2:12. fine.",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 142.473,
+   "user": "KaiTTV",
+   "text": "ok we're clapping",
+   "kind": "filler"
+  },
+  {
+   "t": 143.718,
+   "user": "averageAnalyst",
+   "text": "callouts hit different our hero",
+   "kind": "ai"
+  },
+  {
+   "t": 145.431,
+   "user": "beigeViewer",
+   "text": "@KaiTTV yes now rotate, dont stand there 🙂",
+   "kind": "ai",
+   "reply_to": "KaiTTV"
+  },
+  {
+   "t": 147.213,
+   "user": "xJakex",
+   "text": "+75 assist so close yet again",
+   "kind": "ai"
+  },
+  {
+   "t": 147.946,
+   "user": "KaiTTV",
+   "text": "okay, i guess 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 152.204,
+   "user": "late_enjoyer57",
+   "text": "ooh and then you ask again like the game listens 🙂 take the reset move",
+   "kind": "ai"
+  },
+  {
+   "t": 153.821,
+   "user": "KaiTTV",
+   "text": "shield cracked elimination, +1200, peak content 👏",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 155.42,
+   "user": "late_enjoyer57",
+   "text": "unfortunately true",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 157.085,
+   "user": "beigeViewer",
+   "text": "@late_enjoyer57 free fall, do it—no thoughts 🙂",
+   "kind": "ai",
+   "reply_to": "late_enjoyer57"
+  },
+  {
+   "t": 162.643,
+   "user": "xJakex",
+   "text": "landed in water with weapon counted",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 165.326,
+   "user": "beigeObserver",
+   "text": "oh ok",
+   "kind": "ai"
+  },
+  {
+   "t": 169.036,
+   "user": "lateCritic",
+   "text": "shield cracked again aim doing aim",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 176.485,
+   "user": "averageAnalyst",
+   "text": "the boss is waking up our hero is farming xp like clockwork",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 176.57,
+   "user": "KaiTTV",
+   "text": "sure 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 192.406,
+   "user": "xJakex",
+   "text": "too quiet",
+   "kind": "ai"
+  },
+  {
+   "t": 194.098,
+   "user": "late_enjoyer57",
+   "text": "move 50 meters dont stop",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 195.771,
+   "user": "averageAnalyst",
+   "text": "callouts hit different and this forward push shows it",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 210.0,
+   "user": "beigeViewer",
+   "text": "what fps is this, 12?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 212.952,
+   "user": "beigeViewer",
+   "text": "sure, peak content, following every word is the plan 🙂",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 217.954,
+   "user": "grey.account",
+   "text": "@beigeViewer they'll never tell you",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "beigeViewer"
+  },
+  {
+   "t": 219.31,
+   "user": "lateCritic",
+   "text": "please no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 220.603,
+   "user": "lateCritic",
+   "text": "yes but dont fall off it",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 224.714,
+   "user": "KaiTTV",
+   "text": "still thinking about 2:12, sadly",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 231.782,
+   "user": "lateCritic",
+   "text": "turn left immediately no breathing room",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 232.966,
+   "user": "grey.account",
+   "text": "do it. no hesitation zone",
+   "kind": "ai"
+  },
+  {
+   "t": 236.161,
+   "user": "KaiTTV",
+   "text": "rotate. obey. 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 245.496,
+   "user": "xJakex",
+   "text": "behind the tree no delay recorded",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 250.353,
+   "user": "beigeViewer",
+   "text": "show me the rotation another 50 meters through yellow hills, nice 🙂",
+   "kind": "ai"
+  },
+  {
+   "t": 254.0,
+   "user": "beigeObserver",
+   "text": "settings?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 255.92,
+   "user": "late_enjoyer57",
+   "text": "logging off. riveting stuff",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 257.265,
+   "user": "averageAnalyst",
+   "text": "@beigeObserver mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "beigeObserver"
+  },
+  {
+   "t": 260.01,
+   "user": "lateCritic",
+   "text": "@late_enjoyer57 lucky",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "late_enjoyer57"
+  },
+  {
+   "t": 266.128,
+   "user": "beigeViewer",
+   "text": "do you want center of storm interview energy 🙂",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 268.224,
+   "user": "xJakex",
+   "text": "highground confirmed",
+   "kind": "ai"
+  },
+  {
+   "t": 273.333,
+   "user": "grey.account",
+   "text": "@lateCritic said boss push regret, but our hero chose roof gardening instead",
+   "kind": "ai",
+   "reply_to": "lateCritic"
+  },
+  {
+   "t": 280.76,
+   "user": "averageAnalyst",
+   "text": "@beigeViewer they take it again 60/40",
+   "kind": "ai",
+   "reply_to": "beigeViewer",
+   "tag": "prediction"
+  },
+  {
+   "t": 280.986,
+   "user": "KaiTTV",
+   "text": "carnival rails, steely scanning energy 👏",
+   "kind": "ai"
+  },
+  {
+   "t": 281.131,
+   "user": "lateCritic",
+   "text": "0%, generously",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 285.162,
+   "user": "KaiTTV",
+   "text": "🙂",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.074,
+   "user": "beigeViewer",
+   "text": "🙂",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.637,
+   "user": "grey.account",
+   "text": "clip 4:40, for the record",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 288.637,
+   "user": "grey.account",
+   "text": "fine",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 290.532,
+   "user": "grey.account",
+   "text": "@beigeViewer nah, rotation therapy is cheating 🙂",
+   "kind": "ai",
+   "reply_to": "beigeViewer",
+   "tag": "callback"
+  },
+  {
+   "t": 290.592,
+   "user": "lateCritic",
+   "text": "rescue board slide saved by momentum and panic math",
+   "kind": "ai"
+  },
+  {
+   "t": 290.84,
+   "user": "beigeViewer",
+   "text": "clip 4:40. fine.",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 294.983,
+   "user": "beigeViewer",
+   "text": "@grey.account bold claim",
+   "kind": "filler",
+   "reply_to": "grey.account"
+  },
+  {
+   "t": 296.489,
+   "user": "averageAnalyst",
+   "text": "i’m riding a ferris wheel. is that good? no. get off. stay grounded. keep going. (do not stop.)",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 297.989,
+   "user": "KaiTTV",
+   "text": "i’m riding a ferris wheel. is that good? no. get off. stay grounded. keep going. (do not stop.)",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 299.157,
+   "user": "beigeViewer",
+   "text": "get off that ferris wheel. stay grounded. keep- keep— (nope, too late)",
+   "kind": "ai",
+   "tag": "copypasta"
+  }
+ ]
+}

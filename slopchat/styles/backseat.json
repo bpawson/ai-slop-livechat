@@ -1,0 +1,339 @@
+{
+ "label": "Backseat Pros",
+ "tagline": "sharp callouts, real reads, zero chill",
+ "accent": "#3ec7ff",
+ "voice": "A chat of high-level players doing live VOD review. Short, sharp callouts grounded in what is visible: positioning, angles, cover, health and shield, ammo, the storm timer, players left, rotations, and what the streamer says they will do. Grades decisions ('B+ rotate', 'that peek was a coin flip'), argues with each other about the right call, gives credit loudly when it is earned, roasts mistakes playfully. Gamer shorthand (peek, angle, third party, rotate, reset, high ground, w-key, off-angle, trade, pre-aim). Rare emojis (🎯 📈 📉 🧠).",
+ "rules": [
+  "Every tip is grounded in what is on screen or said; if it isn't visible, ask instead of claiming it.",
+  "Callouts are short (3-10 words). Disagreements are about decisions, never about people.",
+  "Give credit for good plays as loudly as you roast bad ones."
+ ],
+ "usernames": {
+  "a": [
+   "aim",
+   "angle",
+   "peek",
+   "rotate",
+   "storm",
+   "zone",
+   "frag",
+   "reset",
+   "crosshair",
+   "flank",
+   "meta",
+   "clutch",
+   "cover",
+   "tempo",
+   "scout",
+   "vod",
+   "spray",
+   "drift",
+   "trade",
+   "pressure"
+  ],
+  "b": [
+   "coach",
+   "review",
+   "diff",
+   "lab",
+   "theory",
+   "notes",
+   "check",
+   "call",
+   "read",
+   "gm",
+   "brain",
+   "tech",
+   "iq",
+   "analyst",
+   "grind",
+   "main",
+   "sensei",
+   "doctor"
+  ],
+  "patterns": [
+   "{a}{B}",
+   "{a}_{b}",
+   "{a}{b}{n}",
+   "{A}{B}{n}",
+   "{a}.{b}",
+   "{a}{b}"
+  ]
+ },
+ "personas": [
+  "VOD reviewer who grades every decision",
+  "rotation nerd obsessed with the storm timer",
+  "angle and cover purist",
+  "always says 'should have healed'",
+  "gives credit loudly when it's earned",
+  "aim analyst",
+  "devil's advocate who argues the opposite call",
+  "ex-tryhard who explains the why",
+  "keeps a scoreboard of good calls and mistakes",
+  "newer player asking why a call was right",
+  "mod who keeps the backseating friendly",
+  "loot-path critic",
+  "the calm one who says 'reset, you're fine'",
+  "hype for clean mechanics"
+ ],
+ "filler_rate": 0.22,
+ "burst": {
+  "base": 1.0,
+  "per_hype": 0.5,
+  "max": 12
+ },
+ "filler": {
+  "any": [
+   "W",
+   "nice",
+   "clean",
+   "ok",
+   "hm",
+   "reset",
+   "good call",
+   "👀",
+   "🎯",
+   "valid",
+   "fair",
+   "heal?",
+   "rotate?",
+   "ok ok",
+   "😬"
+  ],
+  "hype": [
+   "CLEAN",
+   "W",
+   "good trade",
+   "🎯",
+   "nice peek",
+   "that's the read"
+  ],
+  "fail": [
+   "unlucky",
+   "bad peek",
+   "📉",
+   "should've healed",
+   "rough",
+   "reset"
+  ],
+  "funny": [
+   "lmao",
+   "💀",
+   "ok that was funny"
+  ],
+  "tense": [
+   "careful",
+   "watch left",
+   "storm",
+   "👀",
+   "slow down"
+  ],
+  "chill": [
+   "loot up",
+   "plan the rotate",
+   "heal while safe"
+  ],
+  "menu": [
+   "lock in",
+   "pick a loadout"
+  ]
+ },
+ "spam": {
+  "hype": [
+   "CLEAN",
+   "🎯🎯🎯",
+   "W"
+  ],
+  "fail": [
+   "📉📉📉",
+   "unlucky",
+   "F"
+  ]
+ },
+ "refs": [
+  "the player",
+  "our player",
+  "they",
+  "the streamer",
+  "this player"
+ ],
+ "slang": [
+  "peek",
+  "angle",
+  "rotate",
+  "third party",
+  "reset",
+  "high ground",
+  "w-key",
+  "off-angle",
+  "trade",
+  "pre-aim",
+  "tempo",
+  "held angle",
+  "zone"
+ ],
+ "length_mix": "about 28% are 1-3 words, 50% are 4-10 words, 22% longer",
+ "shape_mix": {
+  "tiny": 0.34,
+  "short": 0.4,
+  "long": 0.14,
+  "reply": 0.12
+ },
+ "replies": [
+  "agreed",
+  "nah, wrong call",
+  "valid",
+  "this",
+  "hard disagree",
+  "fair point",
+  "true",
+  "source: the minimap"
+ ],
+ "neutral_subject": "they",
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.6,
+   "humor": 0.5,
+   "helpfulness": 0.85,
+   "wordiness": 0.2
+  }
+ },
+ "events": {
+  "flavor": "Backseating IS the content: precise, grounded, sometimes argued over. Predictions are win-probability reads. Latecomers get a tactical recap. Agreement is 'valid'. The mod keeps it constructive.",
+  "first": [
+   "early, notes ready",
+   "first, pen out",
+   "here for the VOD review",
+   "hi chat 📝"
+  ],
+  "latecomer": [
+   "what did i miss, any good calls?",
+   "just got here, how are the rotations",
+   "recap? how many mistakes so far",
+   "joined late, what's the score"
+  ],
+  "leave": [
+   "gtg, good review session",
+   "out, keep the notes coming",
+   "leaving, remember to heal",
+   "gotta go, gl on the rotate"
+  ],
+  "bye": [
+   "o7",
+   "gg",
+   "cya",
+   "later"
+  ],
+  "newcomer": [
+   "first time here, chat is sweaty",
+   "new here, is this a coaching stream?",
+   "found this from a clip",
+   "new viewer, love the analysis"
+  ],
+  "settings_q": [
+   "sens?",
+   "crosshair?",
+   "keybinds?",
+   "controller or mkb?",
+   "what fov"
+  ],
+  "settings_a": [
+   "can't see it from here",
+   "not shown on screen",
+   "ask after the game",
+   "mods?"
+  ],
+  "clip": [
+   "clip {t}, textbook",
+   "{t} for the review",
+   "save {t}, that's the lesson",
+   "clip {t} 🎯"
+  ],
+  "clip_back": [
+   "{t} was the turning point",
+   "remember {t}: that's the read",
+   "{t} still the best call this game"
+  ],
+  "emotes": {
+   "hype": [
+    "🎯🎯",
+    "📈📈",
+    "🧠🧠"
+   ],
+   "fail": [
+    "📉📉",
+    "😬😬"
+   ],
+   "funny": [
+    "💀",
+    "😂"
+   ],
+   "tense": [
+    "👀👀",
+    "⏱️⏱️"
+   ]
+  },
+  "agree": [
+   "valid",
+   "^",
+   "this",
+   "correct",
+   "agreed",
+   "+1"
+  ],
+  "votes": {
+   "yes": [
+    "yes, take it",
+    "send it",
+    "take the fight",
+    "yes, you have the angle"
+   ],
+   "no": [
+    "no, reset",
+    "don't peek",
+    "rotate instead",
+    "no, heal first"
+   ],
+   "odds": [
+    "60/40",
+    "coin flip",
+    "70% if they heal",
+    "low, no cover",
+    "favourable"
+   ]
+  },
+  "mod": [
+   "keep the backseating friendly",
+   "constructive only, chat",
+   "slow mode, too many coaches",
+   "one coach at a time"
+  ],
+  "backseat": "gives a sharp, specific callout"
+ },
+ "name": "backseat",
+ "examples": [
+  "the peek was right, the timing wasn't. half a second earlier",
+  "shield first, then heal, then the fight",
+  "they had high ground and took the fight downhill. why",
+  "good rotate honestly, B+",
+  "trade was fine, the reload after wasn't"
+ ],
+ "short_examples": [
+  "shield first",
+  "bad peek",
+  "rotate now",
+  "B+ honestly",
+  "trade was fine",
+  "why downhill",
+  "hold that angle",
+  "reload. now",
+  "good reset"
+ ],
+ "quirks": {
+  "lower": 0.5,
+  "nopunct": 0.4,
+  "sig": 0.1,
+  "caps": 0
+ }
+}

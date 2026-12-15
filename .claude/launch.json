@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "npm --prefix site run build >/dev/null && cd server && APP_ENV=dev exec ../.venv/bin/uvicorn app.main:app --port 8000"
+      ],
+      "port": 8000
+    }
+  ]
+}

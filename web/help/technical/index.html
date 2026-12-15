@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<title>Technical setup · Help · AI Slop Livechat</title>
+<meta name="description" content="Every detail for power users: Discord scopes and commands, YouTube import quotas, the webhook API, CSV format, Premiere chat replays, crowds and chat settings, the chat.json format, overlay settings, green-screen keying, the Python CLI, plan limits and the data flow.">
+<!-- Absolute URLs use the placeholder origin https://aisloplivechat.com: run tools/set_site_origin.py before launch.
+     This page used to live at /docs/ (the server 301s it here; every section id is unchanged, so old deep links still land). -->
+<link rel="canonical" href="/help/technical/">
+<meta name="theme-color" content="#0d120e">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Slop Livechat">
+<meta property="og:title" content="Technical setup · AI Slop Livechat help">
+<meta property="og:description" content="Discord, YouTube import, webhooks, CSV, Premiere replays, chat settings, chat.json, overlay settings, green screen, the CLI, plan limits and data flow.">
+<meta property="og:url" content="https://aisloplivechat.com/help/technical/">
+<meta property="og:image" content="https://aisloplivechat.com/assets/og/og-help.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Slop Livechat help: short answers on sign-in, minutes, crowds, exports and real viewers.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/pages.css">
+<link rel="stylesheet" href="/css/public.css">
+<link rel="stylesheet" href="/help/technical/technical.css">
+</head>
+<body class="grain dx-page" data-nav="/help/technical/">
+<main id="main" tabindex="-1">
+  <section class="band help-hero dx-hero-band" aria-labelledby="dx-title" data-edge="thread" data-edge-ask="discord" data-edge-at="foot" data-edge-q="can I hook this up to Discord?" data-edge-who="captain_clutch sportscaster">
+    <div class="band-inner">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/help/">Help</a></li><li><span aria-current="page">Technical setup</span></li></ol></nav>
+      <h1 id="dx-title">Technical setup</h1>
+      <p class="lead-1">Everything <a href="/start/">Easy setup</a> does for you, written out: scopes, formats, limits, commands and where your data goes.</p>
+      <form class="help-search" role="search" id="dx-search-form">
+        <label for="dx-q" class="sr-only">Search the technical setup</label>
+        <svg class="ico search-ico" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg>
+        <input type="search" id="dx-q" name="q" placeholder="Search: webhook, quota, chat.json, Premiere, green screen…" autocomplete="off" spellcheck="false" aria-describedby="dx-count">
+      </form>
+      <p class="small muted dx-count" id="dx-count" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <div class="band-inner dx-wrap">
+  <div class="doc">
+    <nav class="toc" aria-label="On this page">
+      <b>On this page</b>
+      <a href="#how-it-flows">How it all fits</a>
+      <a href="#discord">Discord</a>
+      <a href="#youtube">YouTube import</a>
+      <a href="#webhook">Webhook API</a>
+      <a href="#paste">Paste &amp; CSV</a>
+      <a href="#premiere">Premiere chat replay</a>
+      <a href="#chat-settings">Chat settings</a>
+      <a href="#chat-json">chat.json format</a>
+      <a href="#overlay">Overlay settings</a>
+      <a href="#green-screen">Green screen</a>
+      <a href="#cli">Python CLI</a>
+      <a href="#limits">Plan limits</a>
+      <a href="#privacy">Privacy &amp; data flow</a>
+    </nav>
+
+    <div class="prose dx-body" id="dx-body">
+
+    <!-- ================================================================ overview -->
+    <section class="dx-sec" id="how-it-flows" aria-labelledby="h-flow">
+      <h2 id="h-flow">How it all fits</h2>
+      <p>Your video never leaves your computer. The browser sends small samples (frames and audio) to make the chat, viewers' comments wait in a queue until you approve them, and every export is drawn in your browser.</p>
+      <figure class="dx-figure">
+        <svg class="dx-diagram" viewBox="0 0 760 330" role="img" aria-labelledby="flow-title flow-desc">
+          <title id="flow-title">Data flow</title>
+          <desc id="flow-desc">Your browser keeps the video and sends sampled frames and audio to the AI Slop Livechat server, which asks OpenAI to describe them and write the chat, then sends back chat.json. Viewers' comments from the drop page, Discord, YouTube import, paste and webhooks go through moderation into Community → Comments; only comments you approve are woven into a chat. Exports are rendered in your browser.</desc>
+          <defs>
+            <marker id="dx-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="dx-d-arrow"/></marker>
+          </defs>
+          <!-- browser -->
+          <rect x="10" y="20" width="220" height="150" rx="16" class="dx-d-box dx-d-you"/>
+          <text x="120" y="50" class="dx-d-h">Your browser</text>
+          <text x="120" y="76" class="dx-d-t">video stays here</text>
+          <text x="120" y="98" class="dx-d-t">preview + editing</text>
+          <text x="120" y="120" class="dx-d-t">MP4 / green-screen</text>
+          <text x="120" y="142" class="dx-d-t">exports drawn locally</text>
+          <!-- server -->
+          <rect x="300" y="20" width="200" height="150" rx="16" class="dx-d-box dx-d-us"/>
+          <text x="400" y="50" class="dx-d-h">Our server</text>
+          <text x="400" y="76" class="dx-d-t">frames + audio deleted</text>
+          <text x="400" y="96" class="dx-d-t">right after analysis</text>
+          <text x="400" y="120" class="dx-d-t">chat.json kept 30 days</text>
+          <text x="400" y="142" class="dx-d-t">your Comments</text>
+          <!-- openai -->
+          <rect x="570" y="20" width="180" height="150" rx="16" class="dx-d-box"/>
+          <text x="660" y="50" class="dx-d-h">OpenAI</text>
+          <text x="660" y="76" class="dx-d-t">describes frames,</text>
+          <text x="660" y="96" class="dx-d-t">transcribes audio,</text>
+          <text x="660" y="116" class="dx-d-t">writes the chat,</text>
+          <text x="660" y="136" class="dx-d-t">checks comments</text>
+          <!-- viewers -->
+          <rect x="300" y="230" width="200" height="86" rx="16" class="dx-d-box dx-d-them"/>
+          <text x="400" y="258" class="dx-d-h">Your viewers</text>
+          <text x="400" y="282" class="dx-d-t">drop page · Discord · YouTube</text>
+          <text x="400" y="302" class="dx-d-t">paste · webhook · Premiere</text>
+          <!-- arrows -->
+          <path d="M232 70 H296" class="dx-d-line" marker-end="url(#dx-arrow)"/>
+          <text x="264" y="62" class="dx-d-s">samples</text>
+          <path d="M296 120 H234" class="dx-d-line" marker-end="url(#dx-arrow)"/>
+          <text x="264" y="112" class="dx-d-s">chat.json</text>
+          <path d="M502 95 H566" class="dx-d-line dx-d-both" marker-start="url(#dx-arrow)" marker-end="url(#dx-arrow)"/>
+          <path d="M400 228 V174" class="dx-d-line" marker-end="url(#dx-arrow)"/>
+          <text x="408" y="206" class="dx-d-s dx-d-left">moderated, then you approve</text>
+        </svg>
+        <figcaption class="small muted">Nothing a viewer sends shows up in a video until you approve it in <a href="/dashboard.html#comments">Community → Comments</a>.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ================================================================ Discord -->
+    <section class="dx-sec" id="discord" aria-labelledby="h-discord">
+      <h2 id="h-discord">Discord</h2>
+      <p>Members send comments with <code>/slop</code> from your server. It runs on Discord's HTTP interactions: <b>no bot user joins your server and it asks for no permissions</b>. Creator and Pro plans.</p>
+
+      <p>Setting it up, click by click: <a href="/help/#discord">Help → Discord</a>. This section is the reference.</p>
+
+      <h3 id="discord-install">What the install asks Discord for</h3>
+      <div class="table-wrap"><table>
+        <caption>What the install asks Discord for</caption>
+        <thead><tr><th scope="col">Scope</th><th scope="col">Why</th><th scope="col">Kept?</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>applications.commands</code></th><td>Adds the slash commands to the server you pick.</td><td>Commands stay until you remove the app.</td></tr>
+          <tr><th scope="row"><code>guilds</code></th><td>Read once to confirm you own or manage the server you picked, and to get its name for Community.</td><td>No. The access token is used once and thrown away; we never keep a list of your servers.</td></tr>
+        </tbody>
+      </table></div>
+      <p>No <code>bot</code> scope, no permissions integer, no message reading. The link between your account and the server is stored as the server ID; who linked it is stored only as a one-way hash.</p>
+
+      <h3 id="discord-code">Link codes</h3>
+      <p>For linking by hand (or when one-click isn't switched on for this site): the app must already be in the server. A code works once, for 10 minutes, and a new code cancels the old one. The command needs Manage Server:</p>
+      <pre><code>/slop-link code:ABCD-EFGH this_channel_only:True</code></pre>
+      <p><code>this_channel_only</code> is optional: with it, <code>/slop</code> only works in the channel you ran it in.</p>
+
+      <h3 id="discord-commands">Commands</h3>
+      <div class="table-wrap"><table>
+        <caption>Slash commands and who can use them</caption>
+        <thead><tr><th scope="col">Command</th><th scope="col">What it does</th><th scope="col">Who</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>/slop message:&lt;text&gt; [post]</code></th><td>Sends a comment (max 180 characters) to your Comments, optionally as a reply to one of your posts. The reply is only visible to the sender and tells them their display name and message may appear in your videos with a ✅.</td><td>Everyone</td></tr>
+          <tr><th scope="row"><code>/slop-teaser</code></th><td>Shows your newest open post (privately).</td><td>Everyone</td></tr>
+          <tr><th scope="row"><code>/slop-link code:&lt;code&gt; [this_channel_only]</code></th><td>Links the server to your account.</td><td>Manage Server</td></tr>
+          <tr><th scope="row"><code>/slop-channel where:here|anywhere</code></th><td>Limits <code>/slop</code> to the current channel, or lets it work everywhere.</td><td>Manage Server</td></tr>
+          <tr><th scope="row"><code>/slop-unlink</code></th><td>Disconnects the server.</td><td>Manage Server</td></tr>
+        </tbody>
+      </table></div>
+      <p>Rules: one server per creator (linking another one moves the link) and one creator per server. Your drop box must be open. Limits: 3 comments per 10 minutes and 40 a day per member, 120 per 10 minutes per server. Every comment is moderated, then waits for your approval. You can also restrict the channel or unlink from <a href="/dashboard.html#integrations">Community → Integrations</a>.</p>
+
+      <h3 id="discord-troubleshooting">Troubleshooting</h3>
+      <dl class="dx-faq">
+        <dt>"We couldn't tell which server you picked" or "Something went wrong linking Discord"</dt>
+        <dd>Press <b>Add to Discord</b> again and pick the server on Discord's screen. If it keeps happening, use the link code instead.</dd>
+        <dt>"That took a little too long"</dt>
+        <dd>The one-click link is valid for 10 minutes and works once. Start again.</dd>
+        <dt>"That server is linked to another creator"</dt>
+        <dd>A server manager runs <code>/slop-unlink</code> in that server (or the other creator unlinks it), then you link again.</dd>
+        <dt>The commands don't show up</dt>
+        <dd>Check that the app is in the server (Server Settings → Integrations) and that members have the <b>Use Application Commands</b> permission in the channel. Discord can take a minute to show new commands; restarting the Discord app helps.</dd>
+        <dt><code>/slop</code> says it only works in one channel</dt>
+        <dd>Channel restriction is on. Run <code>/slop-channel where:anywhere</code>, or switch it off in Integrations.</dd>
+        <dt>"This creator's drop box is closed right now"</dt>
+        <dd>Open it in Community → Drop page, or with the switch in <a href="/start/#community">easy setup</a>.</dd>
+        <dt>"Slow down a little"</dt>
+        <dd>That member hit 3 comments per 10 minutes (or 40 a day). It resets by itself.</dd>
+      </dl>
+    </section>
+
+    <!-- ================================================================ YouTube -->
+    <section class="dx-sec" id="youtube" aria-labelledby="h-youtube">
+      <h2 id="h-youtube">YouTube comment import</h2>
+      <p>Pull the comments from one of your videos into your Comments. Only YouTube's official Data API v3 is used; nothing is scraped. Creator and Pro plans.</p>
+      <ul>
+        <li>Takes a video, Short or live URL, or its 11-character ID (<a href="/help/#youtube-import">how to import</a>).</li>
+        <li>Up to <b>500</b> top-level comments per import, most relevant first (<code>commentThreads.list</code>, 100 per page). Replies aren't imported.</li>
+        <li>Comments over 180 characters are skipped. Importing the same video again skips comments you already have.</li>
+        <li>The author's display name is used (leading <code>@</code> dropped). Their channel ID is kept only as a one-way hash, so you can block them.</li>
+      </ul>
+      <div class="table-wrap"><table>
+        <caption>YouTube limits</caption>
+        <thead><tr><th scope="col">Limit</th><th scope="col">Value</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Imports per creator</th><td>10 an hour, 30 a day</td></tr>
+          <tr><th scope="row">Quota cost</th><td>1 unit per 100 comments (a full 500-comment import costs 5 units)</td></tr>
+          <tr><th scope="row">Site-wide daily quota</th><td>Shared by everyone; when it runs out, imports pause until midnight Pacific time</td></tr>
+          <tr><th scope="row">Channel lookup (easy setup)</th><td>2–3 units per lookup, cached for an hour; 12 lookups an hour per account</td></tr>
+          <tr><th scope="row">Retention</th><td>Imported YouTube comments are deleted after 30 days, approved or not (YouTube API policy)</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>Channel lookup.</b> In easy setup, your channel URL or @handle is looked up with <code>channels.list</code> (plus the newest item of your uploads playlist with <code>playlistItems.list</code>) to fill in your page name, picture and latest video. Only the channel and video IDs are saved with your setup progress; titles are never stored.</p>
+      <p><b>Errors.</b> "Comments are turned off" and "private / members-only" come from YouTube. "Today's limit" means the site's daily quota is spent: try tomorrow.</p>
+    </section>
+
+    <!-- ================================================================ Webhook -->
+    <section class="dx-sec" id="webhook" aria-labelledby="h-webhook">
+      <h2 id="h-webhook">Webhook API</h2>
+      <p>Anything that can send an HTTP POST with JSON can add comments: forms, bots, Zapier, Make, n8n or your own code. Creator and Pro plans. Setting it up: <a href="/help/#webhook">Help → webhook</a>.</p>
+      <p>The URL is the only credential: it's shown once and only a hash is stored. No cookies or headers beyond <code>Content-Type</code> are needed. A rotated or revoked URL answers <code>404</code>.</p>
+      <h3 id="webhook-format">Request</h3>
+      <div class="table-wrap"><table>
+        <caption>Webhook body fields (one object, or a list of up to 50)</caption>
+        <thead><tr><th scope="col">Field</th><th scope="col">Type</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>text</code> (or <code>message</code>)</th><td>string, required</td><td>Up to 180 characters after cleaning.</td></tr>
+          <tr><th scope="row"><code>name</code></th><td>string</td><td>Shown as the chatter name (cleaned, max 22). Default <code>viewer</code>.</td></tr>
+          <tr><th scope="row"><code>post_id</code></th><td>number</td><td>Tag it as a reply to one of your open posts.</td></tr>
+          <tr><th scope="row"><code>id</code></th><td>string</td><td>Your own ID (max 200 chars). Makes retries safe: the same ID is never imported twice.</td></tr>
+        </tbody>
+      </table></div>
+      <pre><code>curl -X POST 'https://aisloplivechat.com/api/integrations/webhook/slopwh_YOUR_SECRET' \
+  -H 'Content-Type: application/json' \
+  -d '[{"name": "viewer123", "text": "you will fall off the bridge", "id": "row-17"}]'</code></pre>
+      <h3 id="webhook-response">Response</h3>
+      <pre><code>{"ok": true, "received": 1, "imported": 1, "flagged": 0, "duplicates": 0, "skipped": 0,
+ "skip_reasons": {}}</code></pre>
+      <p><code>skip_reasons</code> can include <code>too_long</code>, <code>empty</code>, <code>queue_full</code> and <code>blocked_author</code>. Status codes: <code>403</code> drop box or post closed, <code>404</code> unknown URL, <code>413</code> body over 64 KB or more than 50 items, <code>422</code> bad JSON, <code>429</code> rate limit, <code>503</code> moderation briefly unavailable (retry later).</p>
+      <p>Limits: 120 requests an hour and 2,000 comments a day per creator.</p>
+      <h3 id="webhook-tools">No-code tools</h3>
+      <div class="table-wrap"><table>
+        <caption>Setting up the webhook in automation tools</caption>
+        <thead><tr><th scope="col">Tool</th><th scope="col">Step</th><th scope="col">Settings</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Zapier</th><td>Webhooks by Zapier → POST</td><td>URL: your webhook URL · Payload type: JSON · Data: <code>name</code>, <code>text</code> (map from your trigger, e.g. a Google Form answer) · optional <code>id</code></td></tr>
+          <tr><th scope="row">Make</th><td>HTTP → Make a request</td><td>Method POST · Body type: Raw · Content type: JSON · Request content: <code>{"name": "…", "text": "…"}</code></td></tr>
+          <tr><th scope="row">n8n</th><td>HTTP Request node</td><td>Method POST · Send Body · Body Content Type: JSON · fields <code>name</code>, <code>text</code></td></tr>
+        </tbody>
+      </table></div>
+      <pre><code>// n8n "Code" node or any JavaScript runtime
+await fetch(WEBHOOK_URL, {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ name: "form_fan", text: "make the next one a horror game", id: "typeform-8812" }),
+});</code></pre>
+    </section>
+
+    <!-- ================================================================ Paste / CSV -->
+    <section class="dx-sec" id="paste" aria-labelledby="h-paste">
+      <h2 id="h-paste">Paste &amp; CSV</h2>
+      <p>Every plan. Community → Integrations → Paste or CSV. Up to 500 lines per import, 30 imports an hour; files are read in your browser and sent as text.</p>
+      <p><b>Lines:</b> one comment per line, as <code>name: message</code> or just <code>message</code> (named <code>viewer</code>).</p>
+      <pre><code>xX_sniper_Xx: you are NOT landing that jump
+the bridge again?? 💀
+mod_dave: chat be nice</code></pre>
+      <p><b>CSV:</b> a header row with a <code>message</code>, <code>text</code> or <code>comment</code> column, plus an optional <code>name</code>, <code>author</code> or <code>user</code> column. Headerless two-column files are read as <code>name,message</code>.</p>
+      <pre><code>name,message
+form_fan,"make the next one a horror game"
+viewer42,"rate my setup"</code></pre>
+    </section>
+
+    <!-- ================================================================ Premiere -->
+    <section class="dx-sec" id="premiere" aria-labelledby="h-premiere">
+      <h2 id="h-premiere">Premiere &amp; live chat replay</h2>
+      <p>If your video premiered or streamed on YouTube, its real chat replay can be woven into the AI chat at the exact times people wrote it. You need the replay as a <code>*.live_chat.json</code> file.</p>
+      <p>One way to get it is <a href="https://github.com/yt-dlp/yt-dlp" rel="noopener">yt-dlp</a>, a free, open-source command-line tool. Only download chat from videos you own or have permission to use:</p>
+      <pre><code>yt-dlp --skip-download --write-subs --sub-langs live_chat "https://www.youtube.com/watch?v=VIDEO_ID"</code></pre>
+      <p>It saves <code>Title [VIDEO_ID].live_chat.json</code> next to where you ran it. Attaching it: <a href="/help/#premiere-replay">Help → Premiere chat</a>. Every plan.</p>
+      <ul>
+        <li><b>Offset</b> shifts the replay onto your video: use a negative number to skip a countdown (for example <code>-120</code> for a 2-minute one).</li>
+        <li>Files up to 20 MB, 20 uploads an hour. Over 5,000 messages are sampled evenly down to 5,000. Moderation-flagged messages and ones outside the video are dropped.</li>
+        <li>Replay messages fill the per-chat real-comment cap after your drop-box comments (see <a href="#limits">plan limits</a>).</li>
+      </ul>
+    </section>
+
+    <!-- ================================================================ Chat settings -->
+    <section class="dx-sec" id="chat-settings" aria-labelledby="h-chatsettings">
+      <h2 id="h-chatsettings">Crowds &amp; chat settings</h2>
+      <p>The Chat tab in Make sets these for each video; the <a href="#cli">CLI</a> takes them as <code>--set chat.KEY=VALUE</code>. They apply to the next chat you make or restyle. What the controls do, in plain words: <a href="/help/#chat-room">Help → setting the room</a>.</p>
+
+      <h3 id="crowd-rooms">Crowds and their starting room</h3>
+      <p>Each crowd starts from its own room: these values are used for any of <code>audience</code>, <code>regulars</code>, <code>humor</code>, <code>helpfulness</code> and <code>wordiness</code> you don't set yourself, and Make shows them as the starting values. What each crowd is like: <a href="/help/#which-crowd">Help → which crowd</a>.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-crowd-rooms"><table>
+        <caption id="cap-crowd-rooms">Crowds and their starting room</caption>
+        <thead><tr><th scope="col">Crowd</th><th scope="col">Name</th><th scope="col">Audience</th><th scope="col">Regulars</th><th scope="col">Humour</th><th scope="col">Helpfulness</th><th scope="col">Line length</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>brainrot</code></th><td>Brain-rot</td><td><code>medium</code></td><td>0.4</td><td>0.8</td><td>0.15</td><td>0.25</td></tr>
+          <tr><th scope="row"><code>dynamic</code></th><td>Dynamic</td><td><code>medium</code></td><td>0.5</td><td>0.6</td><td>0.35</td><td>0.25</td></tr>
+          <tr><th scope="row"><code>cynical</code></th><td>Cynical</td><td><code>medium</code></td><td>0.7</td><td>0.7</td><td>0.35</td><td>0.35</td></tr>
+          <tr><th scope="row"><code>devotional</code></th><td>Devotional</td><td><code>medium</code></td><td>0.8</td><td>0.55</td><td>0.2</td><td>0.25</td></tr>
+          <tr><th scope="row"><code>wholesome</code></th><td>Wholesome</td><td><code>medium</code></td><td>0.85</td><td>0.5</td><td>0.45</td><td>0.25</td></tr>
+          <tr><th scope="row"><code>sportscaster</code></th><td>Sports-caster</td><td><code>medium</code></td><td>0.45</td><td>0.65</td><td>0.4</td><td>0.25</td></tr>
+          <tr><th scope="row"><code>backseat</code></th><td>Backseat Pros</td><td><code>medium</code></td><td>0.6</td><td>0.5</td><td>0.85</td><td>0.2</td></tr>
+          <tr><th scope="row"><code>studyhall</code></th><td>Study Hall</td><td><code>small</code></td><td>0.75</td><td>0.4</td><td>0.9</td><td>0.35</td></tr>
+        </tbody>
+      </table></div>
+      <p>Precedence, lowest first: the engine's defaults, the crowd's room, a config file (CLI), then what you set.</p>
+
+      <h3 id="chat-keys">Settings</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-chat-keys"><table>
+        <caption id="cap-chat-keys">Chat settings and their defaults</caption>
+        <thead><tr><th scope="col">Key</th><th scope="col">Default</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>audience</code></th><td>the crowd's room (else <code>medium</code>)</td><td>How busy chat is: <code>tiny</code>, <code>small</code>, <code>medium</code>, <code>big</code> or <code>huge</code> (<a href="#chat-audience">audience presets</a>), or a viewer count such as <code>500</code>, interpolated between them. Sets the message rate, how many different people chat, the share of filler and the size of spam walls. Make: The room → Audience.</td></tr>
+          <tr><th scope="row"><code>regulars</code></th><td>the crowd's room (else 0.5)</td><td>0 to 1. 1 = a tight community: regulars with names, memory, rivalries and inside jokes. 0 = strangers: "first time here" and one-line drive-bys. 0.66 and up counts as tight, 0.33 and below as strangers. Make: The room → Regulars.</td></tr>
+          <tr><th scope="row"><code>humor</code></th><td>the crowd's room (else 0.6)</td><td>0 to 1. Share of lines that try to be funny, from about 25% at 0 to about 75% at 1; also how many running bits and "^" chains under punchlines. Make: The room → Humour.</td></tr>
+          <tr><th scope="row"><code>wordiness</code></th><td>the crowd's room (else 0.25)</td><td>0 to 1. Line length: 0 = short and snappy like a real chat (most lines about 24 characters), 0.25 = about 30, 1 = roomier, wittier jokes (about 42, longer than any real chat). Make: The room → Line length.</td></tr>
+          <tr><th scope="row"><code>helpfulness</code></th><td>the crowd's room (else 0.3)</td><td>0 to 1. Grounded tips, reads and answers, only from what's on screen or said: about 4% + 30% × the value of all lines. Below 0.15 chat isn't there to help (the odd tip is a joke). Make: Advanced → Helpfulness.</td></tr>
+          <tr><th scope="row"><code>callbacks</code></th><td>true</td><td>Lore, running bits (setup → escalation → payoff), copypasta and "2:13" flashbacks. Make: Advanced → Running jokes &amp; lore.</td></tr>
+          <tr><th scope="row"><code>arcs</code></th><td>true</td><td>A cast of regulars with a stance, a catchphrase, a rival or a bestie, a bet that resolves, and doubter-to-believer turns. Make: Advanced → Regulars with storylines.</td></tr>
+          <tr><th scope="row"><code>events</code></th><td><code>all</code></td><td>Which chat moments happen: <code>all</code>, <code>none</code> or a comma list of <a href="#chat-events">event names</a>; <code>-name</code> removes one (<code>all,-mod</code>). Make: Advanced → Chat moments.</td></tr>
+          <tr><th scope="row"><code>language</code></th><td><code>auto</code></td><td><code>auto</code> = the language spoken in the video, else English. Or a code: <code>en</code> English, <code>es</code> Spanish, <code>pt</code> Portuguese, <code>fr</code> French, <code>de</code> German, <code>it</code> Italian, <code>nl</code> Dutch, <code>pl</code> Polish, <code>tr</code> Turkish, <code>id</code> Indonesian, <code>tl</code> Filipino, <code>sv</code> Swedish, <code>da</code> Danish, <code>no</code> Norwegian, <code>fi</code> Finnish, <code>ro</code> Romanian, <code>cs</code> Czech, <code>hu</code> Hungarian, <code>vi</code> Vietnamese. Latin-script only (what the overlay fonts draw); any other code falls back to English. Make: Advanced → Language.</td></tr>
+          <tr><th scope="row"><code>safety</code></th><td><code>standard</code></td><td>The safety filter: <code>standard</code> or <code>strict</code> (<a href="#chat-safety">what each blocks</a>). Make: Advanced → Safety.</td></tr>
+          <tr><th scope="row"><code>names</code></th><td><code>anyone</code></td><td>Who chat can name: <code>anyone</code> in the video, or <code>creator_only</code> (only you; anyone else you name, such as a teammate or a coach, becomes "your teammate" or "the coach", in the chat and in the stored plan). Make: Advanced → Who chat can name.</td></tr>
+          <tr><th scope="row"><code>crowd_size</code></th><td>30</td><td>Chatters at <code>medium</code> (5–60); other audiences scale it (<code>tiny</code> ×0.27, <code>huge</code> ×2). No longer in Make: Audience replaced the Crowd size slider.</td></tr>
+          <tr><th scope="row"><code>density</code></th><td>1.0</td><td>Multiplier on AI-written lines (0.2–3), on top of the audience. Make: Pace → Chat speed.</td></tr>
+          <tr><th scope="row"><code>filler</code></th><td>1.0</td><td>Multiplier on short local filler lines (0–3), on top of the audience. Make: Pace → Filler.</td></tr>
+          <tr><th scope="row"><code>reaction_delay</code></th><td>1.4</td><td>Median seconds from a moment to a chatter starting to type (0–10). Make: Pace → Reaction delay.</td></tr>
+          <tr><th scope="row"><code>typing_cps</code></th><td>7</td><td>Median typing speed, characters per second (2–20). Make: Pace → Typing speed.</td></tr>
+          <tr><th scope="row"><code>stream_delay</code></th><td>0</td><td>Extra constant lag in seconds, like a real stream's latency (0–10). Make: Pace → Stream delay.</td></tr>
+          <tr><th scope="row"><code>spam_waves</code></th><td>true</td><td>Emote and W spam on big moments.</td></tr>
+          <tr><th scope="row"><code>streamer</code></th><td>(empty)</td><td>What chat calls you, up to 40 characters; empty = "bro".</td></tr>
+          <tr><th scope="row"><code>pronouns</code></th><td>(empty)</td><td>For example <code>he/him</code>, up to 20 characters; empty = chat avoids gendered words.</td></tr>
+          <tr><th scope="row"><code>extra</code></th><td>(empty)</td><td>Extra instructions for the chat writer, up to 300 characters (moderated).</td></tr>
+          <tr><th scope="row"><code>seed</code></th><td>0</td><td>0 = derived from the video, so reruns are stable.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Analysis settings are fixed once a video is analysed: <code>analysis.context</code> (what the video is, up to 120 characters) and <code>analysis.interval</code> (3–10 seconds between snapshots, default 4). On the site only the keys above can be set (the AI models can't); through the API an unknown key or an unknown choice is refused (<code>422</code>) and numbers are clamped to their range.</p>
+
+      <h3 id="chat-audience">Audience presets</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-chat-audience"><table>
+        <caption id="cap-chat-audience">Audience presets</caption>
+        <thead><tr><th scope="col">Audience</th><th scope="col">Viewers</th><th scope="col">Chatters</th><th scope="col">What it's like</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>tiny</code></th><td>~8</td><td>8</td><td>Calm, talks to you by name, no spam walls.</td></tr>
+          <tr><th scope="row"><code>small</code></th><td>~40</td><td>15</td><td>Less filler, more replies to each other, small spam waves.</td></tr>
+          <tr><th scope="row"><code>medium</code></th><td>~200</td><td>30</td><td>The classic engine.</td></tr>
+          <tr><th scope="row"><code>big</code></th><td>~2,000</td><td>45</td><td>Fast and short, with more filler and bigger spam waves.</td></tr>
+          <tr><th scope="row"><code>huge</code></th><td>~20,000</td><td>60</td><td>Fast, short and loud: spam walls drown the peaks.</td></tr>
+        </tbody>
+      </table></div>
+      <p>A viewer count such as <code>500</code> falls between two presets and is interpolated. <code>crowd_size</code>, <code>density</code> and <code>filler</code> still work as multipliers on top.</p>
+
+      <h3 id="chat-events">Chat moments (<code>events</code>)</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-chat-events"><table>
+        <caption id="cap-chat-events">Event names</caption>
+        <thead><tr><th scope="col">Name</th><th scope="col">What happens</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>first</code></th><td>"first" and "hi chat" at the start.</td></tr>
+          <tr><th scope="row"><code>latecomers</code></th><td>Someone arrives late, asks "what did I miss?" and chat recaps.</td></tr>
+          <tr><th scope="row"><code>leavers</code></th><td>"gtg" goodbyes.</td></tr>
+          <tr><th scope="row"><code>polls</code></th><td>Chat polls and predictions that resolve later.</td></tr>
+          <tr><th scope="row"><code>questions</code></th><td>Chat answers questions you put to chat, with yes/no vote waves.</td></tr>
+          <tr><th scope="row"><code>backseat</code></th><td>Backseat calls and tips.</td></tr>
+          <tr><th scope="row"><code>settings</code></th><td>Someone asks for your sens or the song, and someone answers.</td></tr>
+          <tr><th scope="row"><code>clips</code></th><td>"clip that 2:13".</td></tr>
+          <tr><th scope="row"><code>emotes</code></th><td>Emote walls on big moments.</td></tr>
+          <tr><th scope="row"><code>agree</code></th><td>"^" chains under a good punchline.</td></tr>
+          <tr><th scope="row"><code>threads</code></th><td>Side arguments between rivals and besties.</td></tr>
+          <tr><th scope="row"><code>mod</code></th><td>The mod calms the spam.</td></tr>
+          <tr><th scope="row"><code>copypasta</code></th><td>A copypasta pasted by several people, with mutations.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3 id="chat-safety">Safety filter (<code>safety</code>)</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-chat-safety"><table>
+        <caption id="cap-chat-safety">Safety levels</caption>
+        <thead><tr><th scope="col">Level</th><th scope="col">What it keeps out</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>standard</code></th><td>Hate, sexual content, self-harm, harassment, threats, doxxing (personal details), links, impersonation and lines that leak the AI's instructions. Some swearing is allowed: roughly Twitch AutoMod level 2–3. The default.</td></tr>
+          <tr><th scope="row"><code>strict</code></th><td>Everything <code>standard</code> keeps out, plus swearing, innuendo, drugs or drinking, and "kms"-style jokes. For young audiences.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The filter is a word and pattern check that runs with the engine over the written chat (no extra AI call). When it drops lines, chat.json says how many (<code>safety.dropped</code>).</p>
+    </section>
+
+    <!-- ================================================================ chat.json -->
+    <section class="dx-sec" id="chat-json" aria-labelledby="h-chatjson">
+      <h2 id="h-chatjson">chat.json format</h2>
+      <p>Every chat is plain, timestamped data. Download it from the Export tab in Make (or <code>GET /api/jobs/{id}/chat.json</code>) to keep it or drive your own renderer.</p>
+      <pre><code>{
+  "version": 1,
+  "engine": 2,
+  "style": "brainrot",
+  "label": "Brain-rot",
+  "accent": "#a3ff12",
+  "duration": 300.6,
+  "ai_label": "AI SLOP LIVECHAT",
+  "crowd": [
+    {"name": "lowkey.boss", "role": "viewer", "avatar": "#ff5722", "persona": "thinks everything is ohio"},
+    {"name": "mid.diff", "role": "member", "avatar": "#7c4dff"},
+    {"name": "realSara", "role": "real", "avatar": "#ffb300", "source": "discord"}
+  ],
+  "messages": [
+    {"t": 4.667, "user": "lowkey.boss", "text": "i see em", "kind": "ai"},
+    {"t": 6.9, "user": "mid.diff", "text": "@lowkey.boss you see em every game", "kind": "ai", "reply_to": "lowkey.boss", "tag": "punchline"},
+    {"t": 12.1, "user": "realSara", "text": "you will fall off the bridge", "kind": "real", "source": "discord"}
+  ],
+  "pinned": [{"t_start": 30, "t_end": 45, "user": "you", "text": "new video Friday"}]
+}</code></pre>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-chat-json"><table>
+        <caption id="cap-chat-json">Fields in chat.json</caption>
+        <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>version</code>, <code>engine</code></th><td><code>version</code> is the file format (still 1). <code>engine</code> is 2 for chats written by the current engine; older chats don't have it.</td></tr>
+          <tr><th scope="row"><code>settings</code></th><td>The chat settings this chat was written with: the crowd's room plus your changes (<a href="#chat-keys">chat settings</a>).</td></tr>
+          <tr><th scope="row"><code>messages[].t</code></th><td>Seconds from the start of the video when the message appears.</td></tr>
+          <tr><th scope="row"><code>messages[].kind</code></th><td><code>ai</code> written by the AI · <code>filler</code> short local reactions · <code>spam</code> emote waves on big moments · <code>real</code> an approved viewer (draw a ✅) · <code>creator</code> you, added in the editor.</td></tr>
+          <tr><th scope="row"><code>messages[].reply_to</code></th><td>Optional. The chatter this message answers. The text already starts with <code>@name</code>, so draw it as it is.</td></tr>
+          <tr><th scope="row"><code>messages[].tag</code></th><td>Optional. What the line is doing. From the chat writer: <code>punchline</code>, <code>callback</code>, <code>answer</code>, <code>tip</code>, <code>prediction</code>. From <a href="#chat-events">chat moments</a>: <code>first</code>, <code>latecomer</code>, <code>newcomer</code>, <code>leave</code>, <code>copypasta</code>, <code>vote</code>, <code>emotes</code>, <code>agree</code>, <code>clip</code>, <code>settings</code>, <code>mod</code>. Safe to ignore when drawing.</td></tr>
+          <tr><th scope="row"><code>crowd[].role</code></th><td><code>viewer</code>, <code>member</code>, <code>mod</code>, <code>real</code> or <code>creator</code>. <code>avatar</code> is a <code>#rrggbb</code> colour.</td></tr>
+          <tr><th scope="row"><code>crowd[].persona</code></th><td>Optional. A short description of the chatter.</td></tr>
+          <tr><th scope="row"><code>crowd[].weight</code></th><td>Optional. How often the chatter talks compared with the others.</td></tr>
+          <tr><th scope="row"><code>source</code></th><td>On real viewers: <code>dropbox</code>, <code>discord</code>, <code>youtube</code>, <code>paste</code>, <code>webhook</code> or <code>replay</code>.</td></tr>
+          <tr><th scope="row"><code>pinned</code></th><td>Up to 20 pinned lines shown as a 📌 bar while <code>t_start ≤ t &lt; t_end</code>.</td></tr>
+          <tr><th scope="row"><code>plan</code></th><td>The engine's plan for the whole video (<a href="#chat-json-plan">below</a>).</td></tr>
+          <tr><th scope="row"><code>language</code></th><td>Only when the chat isn't in English: its language code, for example <code>es</code>.</td></tr>
+          <tr><th scope="row"><code>safety</code></th><td>Only when the <a href="#chat-safety">safety filter</a> dropped lines: <code>{"dropped": n}</code>.</td></tr>
+          <tr><th scope="row"><code>job_id</code>, <code>generation</code></th><td>Added by the server: which video and which version of its chat. It also adds <code>ai_label</code> and, on versions saved in the chat editor, <code>edited_from</code> (the version they started from) and <code>edits</code>.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Everything engine 2 added is optional: older chats don't have it, and a renderer that ignores it keeps working. The chat editor keeps <code>reply_to</code>, <code>tag</code> and <code>source</code> when you save.</p>
+      <p>Names and texts are viewer-supplied plain text: always render them as text (never as HTML). Text is at most 180 characters, names 22.</p>
+
+      <h3 id="chat-json-plan">The plan</h3>
+      <p>Written once per chat, before any lines (<code>plan.version</code> is 2). <code>m</code> is a moment of the analysis (by index) and <code>t</code> its time in seconds; <code>resolve</code> / <code>resolve_t</code> are where something pays off (<code>resolve_t</code> is <code>null</code> if it never does). With <code>callbacks</code> off, <code>bits</code>, <code>lore</code> and <code>copypasta</code> stay empty.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-chat-json-plan"><table>
+        <caption id="cap-chat-json-plan">Fields in plan</caption>
+        <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>language</code>, <code>premise</code></th><td>The chat's language, and chat's one-sentence take on the whole video.</td></tr>
+          <tr><th scope="row"><code>nicknames</code></th><td>Up to 3 nicknames chat gives you.</td></tr>
+          <tr><th scope="row"><code>bits[]</code></th><td>Running bits: <code>{bit, start, callbacks, beats: [{m, t, do}]}</code>. The beats set the joke up, build it and pay it off.</td></tr>
+          <tr><th scope="row"><code>lore[]</code></th><td><code>{m, t, tag}</code>: moments chat brings up again later; <code>tag</code> is the short name chat gives the moment.</td></tr>
+          <tr><th scope="row"><code>copypasta</code></th><td><code>{m, t, text, mutations: [{m, t, text}]}</code>, or <code>null</code>.</td></tr>
+          <tr><th scope="row"><code>polls[]</code></th><td><code>{m, t, ask, resolve, resolve_t, outcome}</code>.</td></tr>
+          <tr><th scope="row"><code>cast[]</code></th><td>Regulars with a storyline: <code>{user, stance, catchphrase, pal, pal_type, bet, turn}</code>. <code>pal_type</code> is <code>rival</code> or <code>bestie</code>; <code>bet</code> is <code>{m, t, text, resolve, resolve_t, right}</code>; <code>turn</code> is <code>{m, t, to}</code> (when their stance flips, and to what, like a doubter coming round) or <code>null</code>.</td></tr>
+          <tr><th scope="row"><code>presence</code>, <code>entrances</code>, <code>exits</code></th><td><code>presence</code> is <code>{name: [arrive_t, leave_t or null]}</code>; <code>entrances</code> lists who arrives late ("what did I miss?"), <code>exits</code> who leaves early.</td></tr>
+          <tr><th scope="row"><code>quirks</code></th><td><code>{name: quirk}</code>: how someone types all video: <code>lower</code>, <code>nopunct</code>, <code>caps</code>, or <code>sig:</code> plus the emoji they sign with.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <!-- ================================================================ Overlay -->
+    <section class="dx-sec" id="overlay" aria-labelledby="h-overlay">
+      <h2 id="h-overlay">Overlay settings</h2>
+      <p>The Look tab in Make sets these; the <a href="#cli">CLI</a> takes them as <code>--set overlay.KEY=VALUE</code>. Sizes are fractions of the video frame unless noted. A <b>look</b> (skin) sets several at once; any key you set yourself wins.</p>
+      <div class="table-wrap"><table>
+        <caption>Overlay settings and their defaults</caption>
+        <thead><tr><th scope="col">Key</th><th scope="col">Default</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>skin</code></th><td><code>replay</code></td><td>The look preset (table below).</td></tr>
+          <tr><th scope="row"><code>layout</code></th><td><code>auto</code></td><td><code>auto</code> (vertical videos get the vertical layout), <code>landscape</code> or <code>portrait</code>.</td></tr>
+          <tr><th scope="row"><code>side</code></th><td><code>right</code></td><td><code>right</code> or <code>left</code>.</td></tr>
+          <tr><th scope="row"><code>width</code></th><td>0.23</td><td>Panel width.</td></tr>
+          <tr><th scope="row"><code>top</code> / <code>bottom</code></th><td>0.29 / 0.80</td><td>Panel's top and bottom edges (below a top-right minimap, above a bottom HUD).</td></tr>
+          <tr><th scope="row"><code>margin</code></th><td>0.012</td><td>Gap from the side of the frame.</td></tr>
+          <tr><th scope="row"><code>font_scale</code></th><td>1.0</td><td>Scales all text.</td></tr>
+          <tr><th scope="row"><code>opacity</code></th><td>0.72</td><td>Panel background opacity (0 = no panel).</td></tr>
+          <tr><th scope="row"><code>panel_color</code></th><td><code>#0e0e12</code></td><td>Panel colour.</td></tr>
+          <tr><th scope="row"><code>radius</code></th><td>14</td><td>Corner radius, px at 1080p.</td></tr>
+          <tr><th scope="row"><code>header</code></th><td>true</td><td>Lit header strip (the AI label is always drawn).</td></tr>
+          <tr><th scope="row"><code>font</code></th><td><code>noto</code></td><td><code>noto</code>, <code>inter</code>, <code>nunito</code>, <code>mono</code>, <code>pixel</code> or <code>comic</code>.</td></tr>
+          <tr><th scope="row"><code>name_weight</code> / <code>text_weight</code></th><td>500 / 400</td><td>Font weights.</td></tr>
+          <tr><th scope="row"><code>text_size</code></th><td>21</td><td>Text size, px at 1080p before <code>font_scale</code>.</td></tr>
+          <tr><th scope="row"><code>line_height</code></th><td>1.38</td><td>Line spacing.</td></tr>
+          <tr><th scope="row"><code>text_color</code></th><td><code>#f1f1f1</code></td><td>Message colour.</td></tr>
+          <tr><th scope="row"><code>name_colors</code></th><td><code>role</code></td><td><code>role</code> (grey viewers, magenta members, blue mods), <code>vivid</code> (a colour per chatter) or a <code>#rrggbb</code>.</td></tr>
+          <tr><th scope="row"><code>colon</code></th><td>false</td><td>Show <code>name: message</code>.</td></tr>
+          <tr><th scope="row"><code>avatars</code> / <code>badges</code> / <code>timestamps</code></th><td>true / true / false</td><td>Toggle avatars, role badges and times.</td></tr>
+          <tr><th scope="row"><code>bubbles</code></th><td>false</td><td>Each message in its own pill (<code>bubble_color</code> <code>#000000</code>, <code>bubble_opacity</code> 0.45).</td></tr>
+          <tr><th scope="row"><code>outline</code></th><td>0</td><td>Text outline width (px at 1080p, <code>outline_color</code> <code>#000000</code>), for panel-less looks.</td></tr>
+          <tr><th scope="row"><code>fade_top</code></th><td>true</td><td>Oldest lines fade out at the top.</td></tr>
+          <tr><th scope="row"><code>animate</code> / <code>anim</code> / <code>anim_ms</code></th><td>true / <code>scroll</code> / 140</td><td>New-line animation: <code>scroll</code> or <code>fade</code>, and its length.</td></tr>
+          <tr><th scope="row"><code>sublabel</code></th><td>(crowd name)</td><td>Small text under the label. The <b>AI SLOP LIVECHAT</b> label itself can't be removed (larger on Free).</td></tr>
+          <tr><th scope="row"><code>fps</code></th><td>30</td><td>Overlay frame rate (your video keeps its own).</td></tr>
+        </tbody>
+      </table></div>
+      <div class="table-wrap"><table>
+        <caption>Looks (skins)</caption>
+        <thead><tr><th scope="col">Look</th><th scope="col">Name</th><th scope="col">Style</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>replay</code></th><td>Replay</td><td>Clean dark replay panel with avatars</td></tr>
+          <tr><th scope="row"><code>purple</code></th><td>Purple Stream</td><td>Compact, a colour per chatter, name: message</td></tr>
+          <tr><th scope="row"><code>bubbles</code></th><td>Bubbles</td><td>Each message in its own pill, like phone live streams</td></tr>
+          <tr><th scope="row"><code>floating</code></th><td>Floating</td><td>No panel, outlined text straight on the video</td></tr>
+          <tr><th scope="row"><code>daylight</code></th><td>Daylight</td><td>Light panel for bright games</td></tr>
+          <tr><th scope="row"><code>terminal</code></th><td>Terminal</td><td>Green monospace with timestamps</td></tr>
+          <tr><th scope="row"><code>arcade</code></th><td>Arcade</td><td>Pixel font, retro colours</td></tr>
+          <tr><th scope="row"><code>comic</code></th><td>Comic</td><td>White speech bubbles, comic lettering</td></tr>
+        </tbody>
+      </table></div>
+      <p>The 12 "What are you making?" presets (in Easy setup and the Style tab in Make) set the placement, a crowd and a look for a game's default HUD. Placement guides per game are in the <a href="/help/#placement">help center</a>.</p>
+    </section>
+
+    <!-- ================================================================ Green screen -->
+    <section class="dx-sec" id="green-screen" aria-labelledby="h-green">
+      <h2 id="h-green">Green-screen keying</h2>
+      <p>The green-screen export (Creator and Pro) is only the chat panel on solid <code>#00FF00</code>, at a constant 30 fps, the same length as the range you export, at your video's resolution. Tick <b>Solid panel</b> for the cleanest key.</p>
+      <p>Keying it in CapCut, Premiere Pro, DaVinci Resolve, Final Cut Pro or OBS, step by step, with fixes for green edges: <a href="/help/#greenscreen-editors">Help → green-screen overlay</a>.</p>
+    </section>
+
+    <!-- ================================================================ CLI -->
+    <section class="dx-sec" id="cli" aria-labelledby="h-cli">
+      <h2 id="h-cli">Python CLI (power users)</h2>
+      <p>The same engine runs on your own machine with your own OpenAI key. Needs Python 3.11+, Pillow and ffmpeg; the key comes from <code>OPENAI_API_KEY</code> or <code>~/.openai-key</code>. You pay OpenAI directly: about $0.015 per video-minute for the first crowd, all in (analysis, story and chat), then about $0.005 per video-minute for each extra crowd (about $0.025 per 5 minutes). The chat writer is <code>gpt-5.4-nano</code>, which won our blind tests.</p>
+      <pre><code>python3 -m slopchat analyze my_clip.mp4 --set "analysis.context=Fortnite gameplay"
+python3 -m slopchat sample my_clip.mp4 --start 120 --duration 30
+python3 -m slopchat still my_clip.mp4 --at 150
+python3 -m slopchat render my_clip.mp4 --start 120 --duration 30
+python3 -m slopchat render my_clip.mp4 --style devotional
+python3 -m slopchat generate my_clip.mp4 --style studyhall --set chat.audience=tiny --set chat.safety=strict
+python3 -m slopchat generate my_clip.mp4 --comments drop_page.json
+python3 -m slopchat generate my_clip.mp4 --comments premiere.live_chat.json --comments-offset -120
+python3 -m slopchat render my_clip.mp4 --set overlay.skin=floating --set overlay.font=comic
+python3 -m slopchat styles
+python3 -m slopchat settings --style cynical</code></pre>
+      <div class="table-wrap"><table>
+        <caption>CLI commands</caption>
+        <thead><tr><th scope="col">Command</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>analyze</code></th><td>Samples frames and transcribes audio into <code>moments.json</code> (cached; <code>--force</code> redoes it).</td></tr>
+          <tr><th scope="row"><code>generate</code></th><td>Writes <code>chat.&lt;style&gt;.json</code>. <code>--comments FILE</code> weaves in real messages: our JSON (<code>[{name, text, t?}]</code>), <code>name: text</code> lines, or a <code>*.live_chat.json</code> replay; <code>--comments-offset</code> shifts timed ones.</td></tr>
+          <tr><th scope="row"><code>sample</code></th><td>Prints the chat for a time window, to read the vibe.</td></tr>
+          <tr><th scope="row"><code>still</code></th><td>One frame with the overlay (<code>--at</code> seconds), to judge the look.</td></tr>
+          <tr><th scope="row"><code>render</code></th><td>Burns the chat into a copy of the video (<code>--start</code>/<code>--duration</code> for a preview, <code>-o</code> output).</td></tr>
+          <tr><th scope="row"><code>styles</code> / <code>settings</code></th><td>Lists the crowds / prints the effective settings.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Every command takes <code>--config file.toml</code>, <code>--set SECTION.KEY=VALUE</code> (repeatable) and <code>--style NAME</code> (the crowd ids are in <a href="#crowd-rooms">crowds and their starting room</a>). All tunables are documented in <code>slopchat.example.toml</code>; the chat ones are also in <a href="#chat-keys">chat settings</a>. Analysis is cached per video in <code>workspace/</code>, so trying another crowd only re-runs the chat step.</p>
+    </section>
+
+    <!-- ================================================================ Limits -->
+    <section class="dx-sec" id="limits" aria-labelledby="h-limits">
+      <h2 id="h-limits">Plan limits</h2>
+      <p>Every plan limit (minutes, longest video, export quality, crowds and custom crowds, real comments per chat, comment sources, watch pages, videos processing at once, the label size) is in <a href="/pricing.html#compare">the comparison on Pricing</a>, kept in one place so it's always current. The per-source limits (Discord, YouTube, webhook, paste, Premiere) are in their sections above.</p>
+    </section>
+
+    <!-- ================================================================ Privacy -->
+    <section class="dx-sec" id="privacy" aria-labelledby="h-privacy">
+      <h2 id="h-privacy">Privacy &amp; data flow</h2>
+      <div class="table-wrap"><table>
+        <caption>What we keep, and for how long</caption>
+        <thead><tr><th scope="col">Data</th><th scope="col">Where it goes</th><th scope="col">Kept</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Your video file</th><td>Stays in your browser</td><td>Never uploaded</td></tr>
+          <tr><th scope="row">Sampled frames (512 px JPEG) + audio (mono, 16 kHz)</th><td>Our server → OpenAI for analysis</td><td>Deleted right after analysis</td></tr>
+          <tr><th scope="row">Analysis + chat.json</th><td>Our server</td><td>30 days (watch pages keep their own copy until you unpublish)</td></tr>
+          <tr><th scope="row">Viewer comments</th><td>Moderated by OpenAI, then Community → Comments</td><td>Rejected: 30 days. Pending: 90 days. Used in a chat: 90 days after use. Approved but unused: 12 months. YouTube imports: 30 days whatever their status. Or until you delete them or your account.</td></tr>
+          <tr><th scope="row">Viewer network address</th><td>One-way hash only</td><td>30 days</td></tr>
+          <tr><th scope="row">Discord user / YouTube channel IDs</th><td>One-way hash only (limits, blocking)</td><td>Hash cleared after 30 days, once you have decided on the comment</td></tr>
+          <tr><th scope="row">Discord OAuth token</th><td>Used once to confirm your server</td><td>Never stored</td></tr>
+          <tr><th scope="row">Webhook URL</th><td>Only a hash is stored</td><td>Until you rotate or revoke it</td></tr>
+          <tr><th scope="row">Easy setup progress</th><td>Your account (and this browser)</td><td>Until you delete your account</td></tr>
+        </tbody>
+      </table></div>
+      <p>Download or delete everything from <a href="/account/">Account</a>. Full policy: <a href="/legal/privacy.html">Privacy Policy</a>. We don't sell data and don't train AI models on your content.</p>
+    </section>
+
+    </div>
+  </div>
+  <p id="dx-empty" class="empty" hidden>Nothing matches that. Try fewer words, or search <a href="/help/">Help</a>.</p>
+  </div>
+</main>
+<script type="module" src="/js/page.js"></script>
+<script type="module" src="/help/technical/technical.js"></script>
+</body>
+</html>

@@ -1,0 +1,4517 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "studyhall",
+ "label": "Study Hall",
+ "duration": 300.606009,
+ "seed": 227154101,
+ "accent": "#ffb347",
+ "settings": {
+  "style": "studyhall",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "huge",
+  "regulars": 0.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.4,
+  "wordiness": 0.35,
+  "helpfulness": 0.9,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "A zero-build coach-voice is running the show so hard the player treats every rotation like an assignment—right up until they choose the ferris wheel and immediately regret it.",
+  "nicknames": [
+   "Shotgun Sprinter",
+   "Zone-Commander",
+   "Ferris Wheel Regretter"
+  ],
+  "bits": [
+   {
+    "bit": "Zone Control Chant",
+    "start": 15,
+    "callbacks": [
+     33,
+     43
+    ],
+    "beats": [
+     {
+      "m": 15,
+      "t": 62.0,
+      "do": "chat repeats: “We control this zone, take them out.”"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "chat adds “Stephanie,” every time shield cracks pop."
+     },
+     {
+      "m": 43,
+      "t": 174.0,
+      "do": "chat mocks: “Always one step ahead of the enemy” like a quiz answer."
+     }
+    ]
+   },
+   {
+    "bit": "Keep Going, Do Not Stop",
+    "start": 46,
+    "callbacks": [
+     57
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "count it: “Do not stop” becomes the group’s chant."
+     },
+     {
+      "m": 57,
+      "t": 230.0,
+      "do": "chat shouts “exactly 90 degrees” like choreography class."
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel Regret Ledger",
+    "start": 70,
+    "callbacks": [
+     73
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "chat calls it: “Is that good?” starts the panic."
+     },
+     {
+      "m": 73,
+      "t": 294.0,
+      "do": "“Get off that ferris wheel” gets a celebratory roast."
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "wood platform double"
+   },
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Found someone, STEPHANIE"
+   },
+   {
+    "m": 15,
+    "t": 62.0,
+    "tag": "We control this zone"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "How did that miss"
+   },
+   {
+    "m": 33,
+    "t": 134.0,
+    "tag": "Shield cracking mantra"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "Ferris wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“I’m riding a ferris wheel. Is that good?” “No, that’s a waste of time.” Chat: *immediately updates the plan*—GET OFF. STAY GROUNDED.",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“Get off that ferris wheel.” Chat: “That’s the answer. That’s the whole lesson.”"
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“There’s only nine people left.” Chat: “Yeah, because you stopped to ride anxiety.”"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "Do we take the shotgun sneak or turn and rotate?",
+    "resolve": 4,
+    "resolve_t": 18.0,
+    "outcome": "They commit, then double-eliminate near the tree and pink truck."
+   },
+   {
+    "m": 72,
+    "t": 290.0,
+    "ask": "Next play: ferris wheel timeout or instant grounded rotation?",
+    "resolve": 74,
+    "resolve_t": 298.0,
+    "outcome": "They get off; now on the ground near the ferris wheel."
+   }
+  ],
+  "cast": [
+   {
+    "user": "syllabus_nerd8311",
+    "stance": "lore keeper",
+    "catchphrase": "notes, no panic",
+    "pal": "PencilNerd",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 49,
+     "t": 198.0,
+     "text": "You’ll follow the words… 100%… right?",
+     "resolve": 70,
+     "resolve_t": 282.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "PencilNerd",
+    "stance": "believer",
+    "catchphrase": "this is zone control",
+    "pal": "notes.scholar",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 0,
+     "t": 2.0,
+     "text": "Double shotgun win? That’s momentum.",
+     "resolve": 5,
+     "resolve_t": 22.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "essayTaker",
+    "stance": "backseater",
+    "catchphrase": "wait go back, chief",
+    "pal": "study_owl2015",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": {
+     "m": 71,
+     "t": 286.0,
+     "to": "doubter→backseater"
+    }
+   }
+  ],
+  "presence": {
+   "essayTaker": [
+    73.85,
+    null
+   ],
+   "PencilNerd": [
+    0.0,
+    234.56
+   ],
+   "zoeyt67": [
+    76.58,
+    null
+   ],
+   "xColex": [
+    14.02,
+    null
+   ],
+   "kai_fn": [
+    123.88,
+    null
+   ],
+   "RubyTTV": [
+    160.56,
+    null
+   ],
+   "xNoahx": [
+    150.75,
+    null
+   ],
+   "lily_vibes": [
+    53.1,
+    null
+   ],
+   "realFinn": [
+    50.57,
+    null
+   ],
+   "Jay_2009": [
+    110.79,
+    null
+   ],
+   "ben2012": [
+    106.24,
+    null
+   ],
+   "Quinn_9099": [
+    41.58,
+    null
+   ],
+   "Ivy_88": [
+    85.24,
+    null
+   ],
+   "omar_lol": [
+    3.7,
+    null
+   ],
+   "itsElla": [
+    178.54,
+    null
+   ],
+   "jayzz2011": [
+    119.61,
+    null
+   ],
+   "jade_irl": [
+    139.44,
+    null
+   ],
+   "JayTTV": [
+    91.16,
+    null
+   ],
+   "KitTTV": [
+    42.96,
+    null
+   ],
+   "dani2k2009": [
+    65.5,
+    null
+   ],
+   "flashcardreader420": [
+    43.67,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "essayTaker"
+  ],
+  "exits": [
+   "PencilNerd"
+  ],
+  "quirks": {
+   "syllabus_nerd8311": "sig:☕",
+   "PencilNerd": "sig:✏|wordy",
+   "essayTaker": "lower",
+   "notes.scholar": "sig:👀|terse",
+   "marginclub67": "nopunct|noemoji|terse",
+   "IndexFan": "sig:☕|terse",
+   "lecturescholar2012": "lower",
+   "index.reader": "sig:✏",
+   "library_learner67": "sig:📝",
+   "study_owl2015": "sig:👀",
+   "labFan": "sig:📝|terse",
+   "footnote_buddy69420": "nopunct|noemoji",
+   "marginGroup": "sig:📚|terse",
+   "study_keeper420": "sig:📝",
+   "MidtermTaker": "lower|noemoji",
+   "flashcardClub": "lower",
+   "footnotekid1337": "sig:📚",
+   "essay.kid": "lower|wordy",
+   "coffee_buddy2012": "lower",
+   "flashcard_keeper2012": "sig:✏|terse",
+   "lectureReader": "nopunct|wordy",
+   "theory_squad2012": "nopunct",
+   "coffeestudent2015": "lower",
+   "theory.student": "lower|wordy",
+   "coffeeclub2012": "lower|terse",
+   "study_reader": "sig:👀",
+   "dani2k2009": "lower",
+   "KitTTV": "sig:😬|terse",
+   "JayTTV": "sig:📝",
+   "Quinn_9099": "sig:😬",
+   "lily_vibes": "lower",
+   "RubyTTV": "lower|wordy",
+   "kai_fn": "sig:✏",
+   "zoeyt67": "lower|wordy"
+  }
+ },
+ "crowd": [
+  {
+   "name": "MidtermTaker",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "turns the lesson into a mnemonic",
+   "weight": 0.4009
+  },
+  {
+   "name": "marginclub67",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "coffee-fuelled crammer",
+   "weight": 0.5809
+  },
+  {
+   "name": "essayTaker",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "takes notes out loud",
+   "weight": 0.3536,
+   "regular": true
+  },
+  {
+   "name": "syllabusGroup",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "timestamp keeper for the key parts",
+   "weight": 0.347
+  },
+  {
+   "name": "JayTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "answers other chatters with the creator's words",
+   "weight": 0.2768
+  },
+  {
+   "name": "study_keeper420",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "connects it to something they learned before",
+   "weight": 0.4104
+  },
+  {
+   "name": "flashcard.fan",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "shy student finally asking",
+   "weight": 0.3104
+  },
+  {
+   "name": "marginGroup",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "paraphrases to check understanding",
+   "weight": 0.4208
+  },
+  {
+   "name": "jade_irl",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "asks 'wait, go back' a lot",
+   "weight": 0.2746
+  },
+  {
+   "name": "IndexFan",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "the one who already read ahead",
+   "weight": 0.5462
+  },
+  {
+   "name": "coffeeclub2012",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "turns the lesson into a mnemonic",
+   "weight": 0.2905
+  },
+  {
+   "name": "zoeyt67",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "asks if it's on the test",
+   "weight": 0.2511
+  },
+  {
+   "name": "footnotekid1337",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "coffee-fuelled crammer",
+   "weight": 0.3843
+  },
+  {
+   "name": "Quinn_9099",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "turns the lesson into a mnemonic",
+   "weight": 0.2653
+  },
+  {
+   "name": "coffeestudent2015",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "turns the lesson into a mnemonic",
+   "weight": 0.3287
+  },
+  {
+   "name": "chapterTaker",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "answers other chatters with the creator's words",
+   "weight": 0.3072
+  },
+  {
+   "name": "xColex",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "timestamp keeper for the key parts",
+   "weight": 0.2526
+  },
+  {
+   "name": "essay.kid",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "the one who already read ahead",
+   "weight": 0.377
+  },
+  {
+   "name": "essay_learner2011",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "paraphrases to check understanding",
+   "weight": 0.2957
+  },
+  {
+   "name": "footnote_club1337",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "the one who already read ahead",
+   "weight": 0.3173
+  },
+  {
+   "name": "flashcard_keeper2012",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "asks 'wait, go back' a lot",
+   "weight": 0.3522
+  },
+  {
+   "name": "PencilNerd",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "connects it to something they learned before",
+   "weight": 0.5946,
+   "regular": true
+  },
+  {
+   "name": "pencil_fan2012",
+   "role": "member",
+   "avatar": "#607d8b",
+   "persona": "asks if it's on the test",
+   "weight": 0.2983
+  },
+  {
+   "name": "KitTTV",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "shy student finally asking",
+   "weight": 0.2788
+  },
+  {
+   "name": "theory.student",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "connects it to something they learned before",
+   "weight": 0.2929
+  },
+  {
+   "name": "flashcardClub",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "takes notes out loud",
+   "weight": 0.3923
+  },
+  {
+   "name": "MidtermFan",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "draws diagrams in words",
+   "weight": 0.3138
+  },
+  {
+   "name": "dani2k2009",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "draws diagrams in words",
+   "weight": 0.2811
+  },
+  {
+   "name": "kai_fn",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "asks 'wait, go back' a lot",
+   "weight": 0.2541
+  },
+  {
+   "name": "notes.learner",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "shy student finally asking",
+   "weight": 0.3638
+  },
+  {
+   "name": "quizStudent",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "coffee-fuelled crammer",
+   "weight": 0.3209
+  },
+  {
+   "name": "itsElla",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "asks if it's on the test",
+   "weight": 0.2707
+  },
+  {
+   "name": "RubyTTV",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "answers other chatters with the creator's words",
+   "weight": 0.2555
+  },
+  {
+   "name": "xNoahx",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "shy student finally asking",
+   "weight": 0.2569
+  },
+  {
+   "name": "lecturescholar2012",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "draws diagrams in words",
+   "weight": 0.5186
+  },
+  {
+   "name": "highlighter_squad",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "takes notes out loud",
+   "weight": 0.3249
+  },
+  {
+   "name": "highlighter_club",
+   "role": "member",
+   "avatar": "#009688",
+   "persona": "timestamp keeper for the key parts",
+   "weight": 0.3012
+  },
+  {
+   "name": "pencilgroup2012",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "takes notes out loud",
+   "weight": 0.288
+  },
+  {
+   "name": "pencil.student",
+   "role": "member",
+   "avatar": "#3f51b5",
+   "persona": "connects it to something they learned before",
+   "weight": 0.3331
+  },
+  {
+   "name": "jayzz2011",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "timestamp keeper for the key parts",
+   "weight": 0.2727
+  },
+  {
+   "name": "study_owl2015",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "asks 'wait, go back' a lot",
+   "weight": 0.4597
+  },
+  {
+   "name": "labFan",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "timestamp keeper for the key parts",
+   "weight": 0.4452
+  },
+  {
+   "name": "lectureReader",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "asks if it's on the test",
+   "weight": 0.3421
+  },
+  {
+   "name": "omar_lol",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "paraphrases to check understanding",
+   "weight": 0.2689
+  },
+  {
+   "name": "Jay_2009",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "coffee-fuelled crammer",
+   "weight": 0.2618
+  },
+  {
+   "name": "notes.scholar",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "turns the lesson into a mnemonic",
+   "weight": 0.6902
+  },
+  {
+   "name": "coffee_buddy2012",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "answers other chatters with the creator's words",
+   "weight": 0.3578
+  },
+  {
+   "name": "study_reader",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "coffee-fuelled crammer",
+   "weight": 0.2855
+  },
+  {
+   "name": "realFinn",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "the one who already read ahead",
+   "weight": 0.2602
+  },
+  {
+   "name": "Ivy_88",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "connects it to something they learned before",
+   "weight": 0.2671
+  },
+  {
+   "name": "TheoryOwl",
+   "role": "member",
+   "avatar": "#673ab7",
+   "persona": "draws diagrams in words",
+   "weight": 0.3702
+  },
+  {
+   "name": "footnote_buddy69420",
+   "role": "member",
+   "avatar": "#ff9800",
+   "persona": "asks if it's on the test",
+   "weight": 0.4323
+  },
+  {
+   "name": "ben2012",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "takes notes out loud",
+   "weight": 0.2634
+  },
+  {
+   "name": "flashcardreader420",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "the one who already read ahead",
+   "weight": 0.2832
+  },
+  {
+   "name": "study_fan",
+   "role": "member",
+   "avatar": "#009688",
+   "persona": "asks 'wait, go back' a lot",
+   "weight": 0.3041
+  },
+  {
+   "name": "lily_vibes",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "draws diagrams in words",
+   "weight": 0.2586
+  },
+  {
+   "name": "theory_squad2012",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "paraphrases to check understanding",
+   "weight": 0.3374
+  },
+  {
+   "name": "index.reader",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "shy student finally asking",
+   "weight": 0.4957
+  },
+  {
+   "name": "library_learner67",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "answers other chatters with the creator's words",
+   "weight": 0.4764
+  },
+  {
+   "name": "syllabus_nerd8311",
+   "role": "mod",
+   "avatar": "#795548",
+   "persona": "mod who keeps chat on topic",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "libraryClub",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leo.irl",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ari285",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "MiaTTV",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "flashcard.nerd",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "essay_reader",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "highlighter.buddy",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "index_kid2009",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsNoah",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "noah69420",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "MayaTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xLeox",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "NotesSquad",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rowan1337",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "syllabusOwl",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xRubyx",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realBen",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xAshx",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "index_scholar2012",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "study_student",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ash_2012",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "essaybuddy420",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsMax",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "flashcardStudent",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "highlighter.group",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leo.lol",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "midtermkeeper69420",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "novaofficial420",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SkyTTV",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "maya1337",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realMason",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "luca.plays",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ChapterNerd",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "pencil.squad",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "QuizScholar",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "highlighter_fan",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Tess_69420",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "coffeeSquad",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "remy_fn",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LectureTaker",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "JulesTTV",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ninazz2011",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lab_owl2012",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "highlighter_student",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "KaiTTV",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "marginOwl",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theory_taker",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SyllabusLearner",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LibraryNerd",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "notesbuddy34",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "highlighterkeeper2015",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xSamx",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "chapterClub",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ethan_gaming",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "TheoryClub",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "pencil_keeper",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "coffee.reader",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kit2015",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realSam",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "flashcardGroup",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LabNerd",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "study_nerd69420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "librarysquad420",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "quizGroup",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ella2015",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ivy.gaming",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "essay.keeper",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "labGroup",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "chapter_reader2015",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "nina97",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "midtermScholar",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsZoe",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "essay.owl",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sara2012",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "alex.x",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "RioTTV",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ethan_fn",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "midterm_student",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "finnx2011",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "syllabus.reader",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theoryKid",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "midtermLearner",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "flashcard.scholar",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xArix",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "highlighter.scholar",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "zoe420",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "midterm.kid",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "marginTaker",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "QuizNerd",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LabSquad",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rio_plays",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "MidtermGroup",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "JadeTTV",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "marginFan",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LectureBuddy",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsQuinn",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realDani",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "FootnoteGroup",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "flashcard.owl",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "NinaTTV",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "pencil.buddy",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xAvax",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "TessTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realLuca",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realAsh",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sam.vibes",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "EssayFan",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jaylol2009",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Kai_2015",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "QuizKid",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realJules",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "alex1337",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "OmarTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mason.fn",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ethan_2012",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sky_official",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "coffeeKeeper",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "pencilScholar",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LectureSquad",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "QuizFan",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "labtaker2015",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsFinn",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "marginReader",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realIvy",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "library_fan",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lily2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lecture_kid420",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "index_group2012",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "cole.plays",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "luca_fn",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "notes.club",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Ava_1337",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "TheoTTV",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "footnote_owl",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "noah.fn",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "QuinnTTV",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ruby23",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "LibraryOwl",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 1.02,
+   "user": "PencilNerd",
+   "text": "hi class",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 1.118,
+   "user": "libraryClub",
+   "text": "review time",
+   "kind": "filler"
+  },
+  {
+   "t": 2.876,
+   "user": "libraryClub",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 6.349,
+   "user": "footnote_buddy69420",
+   "text": "first, notebook open 📝",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.736,
+   "user": "PencilNerd",
+   "text": "momentum! ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 7.184,
+   "user": "QuinnTTV",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 7.378,
+   "user": "TheoTTV",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 8.378,
+   "user": "TheoTTV",
+   "text": "i'm guessing yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 10.47,
+   "user": "noah.fn",
+   "text": "pop quiz: 60% yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 10.574,
+   "user": "flashcardClub",
+   "text": "okay i’m going behavior activated ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 11.531,
+   "user": "marginclub67",
+   "text": "either sneak shotgun or rotate?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 12.189,
+   "user": "footnote_owl",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.392,
+   "user": "Ava_1337",
+   "text": "pop quiz: 60% yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 13.708,
+   "user": "notes.scholar",
+   "text": "sneak up 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 14.967,
+   "user": "leo.irl",
+   "text": "👀",
+   "kind": "filler"
+  },
+  {
+   "t": 16.353,
+   "user": "labFan",
+   "text": "coach” at 00:14 noted ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 16.444,
+   "user": "PencilNerd",
+   "text": "use shotgun, sneak up, momentum train ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 18.823,
+   "user": "highlighter_fan",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 18.945,
+   "user": "notes.learner",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 19.166,
+   "user": "Tess_69420",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 19.226,
+   "user": "LectureTaker",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 19.546,
+   "user": "alex1337",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.668,
+   "user": "sky_official",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.734,
+   "user": "mason.fn",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.944,
+   "user": "coffeeSquad",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 20.121,
+   "user": "leo.irl",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 20.345,
+   "user": "marginclub67",
+   "text": "📝",
+   "kind": "filler"
+  },
+  {
+   "t": 20.489,
+   "user": "syllabusGroup",
+   "text": "here i go coach o7 shotgun sync ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 20.593,
+   "user": "study_fan",
+   "text": "timestamp 0:16 for the notes",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 20.87,
+   "user": "JulesTTV",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 20.93,
+   "user": "remy_fn",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 21.06,
+   "user": "labFan",
+   "text": "lesson paid immediately ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 21.387,
+   "user": "omar_lol",
+   "text": "double delete 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 21.525,
+   "user": "syllabus_nerd8311",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.845,
+   "user": "footnotekid1337",
+   "text": "is this on the test lol ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 22.246,
+   "user": "OmarTTV",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.751,
+   "user": "study_fan",
+   "text": "snag the road angle then close, shotgun first vibe ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 22.991,
+   "user": "Ethan_2012",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 23.313,
+   "user": "PencilNerd",
+   "text": "that poll resolve: shotgun sneak was right ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 23.823,
+   "user": "notes.scholar",
+   "text": "@footnotekid1337 good question",
+   "kind": "filler",
+   "reply_to": "footnotekid1337"
+  },
+  {
+   "t": 24.151,
+   "user": "index.reader",
+   "text": "power enhanced ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 24.235,
+   "user": "syllabus_nerd8311",
+   "text": "notes, no panic ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 24.719,
+   "user": "flashcardClub",
+   "text": "timestamp 0:16 for the notes",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.048,
+   "user": "IndexFan",
+   "text": "@syllabusGroup two targets, hill peek, no panic ☕",
+   "kind": "ai",
+   "tag": "tip",
+   "reply_to": "syllabusGroup"
+  },
+  {
+   "t": 27.918,
+   "user": "syllabus_nerd8311",
+   "text": "slow mode, take notes",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 28.38,
+   "user": "notes.scholar",
+   "text": "SEARCH 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 28.467,
+   "user": "marginclub67",
+   "text": "told you double shotgun win momentum",
+   "kind": "ai"
+  },
+  {
+   "t": 29.155,
+   "user": "ari285",
+   "text": "first time here, is this a class?",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 29.868,
+   "user": "study_keeper420",
+   "text": "@IndexFan yes, they said that",
+   "kind": "filler",
+   "reply_to": "IndexFan"
+  },
+  {
+   "t": 32.239,
+   "user": "flashcardClub",
+   "text": "blue umbrella loot = instant zone control ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 33.108,
+   "user": "quizStudent",
+   "text": "chest on a table outside—office hours routing ✏",
+   "kind": "ai"
+  },
+  {
+   "t": 33.586,
+   "user": "PencilNerd",
+   "text": "called it at 0:02, double shotgun momentum ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 35.713,
+   "user": "highlighter_club",
+   "text": "@flashcardClub level up like it’s a midterm pop quiz ☕",
+   "kind": "ai",
+   "reply_to": "flashcardClub"
+  },
+  {
+   "t": 38.418,
+   "user": "labFan",
+   "text": "green-roof glide 📝",
+   "kind": "ai"
+  },
+  {
+   "t": 38.574,
+   "user": "index.reader",
+   "text": "go next where the blue feels safe, i think ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 39.757,
+   "user": "ari285",
+   "text": "ohh",
+   "kind": "filler"
+  },
+  {
+   "t": 41.013,
+   "user": "MiaTTV",
+   "text": "🤓",
+   "kind": "filler"
+  },
+  {
+   "t": 42.823,
+   "user": "coffeeSquad",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 43.051,
+   "user": "theory_taker",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.111,
+   "user": "highlighterkeeper2015",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.247,
+   "user": "Tess_69420",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.373,
+   "user": "SyllabusLearner",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.461,
+   "user": "marginOwl",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.521,
+   "user": "notesbuddy34",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.62,
+   "user": "xSamx",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 43.68,
+   "user": "chapterClub",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.74,
+   "user": "Quinn_9099",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.8,
+   "user": "ninazz2011",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 43.975,
+   "user": "JulesTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 44.035,
+   "user": "IndexFan",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 44.095,
+   "user": "LibraryNerd",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 44.155,
+   "user": "lab_owl2012",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 44.215,
+   "user": "highlighter_student",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 45.035,
+   "user": "IndexFan",
+   "text": "174 delete ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 45.095,
+   "user": "KaiTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 45.155,
+   "user": "study_reader",
+   "text": "stinger on the ground, loot check ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 45.215,
+   "user": "PencilNerd",
+   "text": "noting: moving through town, keep options open ✏️",
+   "kind": "ai"
+  },
+  {
+   "t": 45.686,
+   "user": "notes.scholar",
+   "text": "shield cracked 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 46.234,
+   "user": "theory_squad2012",
+   "text": "stinger + brick building cover… thats a clean next trade ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 46.298,
+   "user": "PencilNerd",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 46.607,
+   "user": "IndexFan",
+   "text": "@PencilNerd i think they meant the first one",
+   "kind": "filler",
+   "reply_to": "PencilNerd"
+  },
+  {
+   "t": 47.611,
+   "user": "lecturescholar2012",
+   "text": "okay, okay, i got them—stephanie moment ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 48.646,
+   "user": "footnotekid1337",
+   "text": "same question",
+   "kind": "filler"
+  },
+  {
+   "t": 48.915,
+   "user": "library_fan",
+   "text": "i'd say no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 49.581,
+   "user": "marginGroup",
+   "text": "corner peek 📚",
+   "kind": "ai"
+  },
+  {
+   "t": 49.939,
+   "user": "footnote_buddy69420",
+   "text": "was that on the test or what",
+   "kind": "ai"
+  },
+  {
+   "t": 50.408,
+   "user": "lily2011",
+   "text": "not yet",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 51.073,
+   "user": "notes.scholar",
+   "text": "no?",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 52.284,
+   "user": "syllabus_nerd8311",
+   "text": "notes, no panic—amari canyon bridge fight momentum ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 55.547,
+   "user": "labFan",
+   "text": "00:50 shield broken chest → 800 XP 📝",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 55.852,
+   "user": "marginclub67",
+   "text": "next storm phase",
+   "kind": "ai"
+  },
+  {
+   "t": 55.912,
+   "user": "PencilNerd",
+   "text": "@notes.scholar noting: free shield, free momentum 📝",
+   "kind": "ai",
+   "reply_to": "notes.scholar"
+  },
+  {
+   "t": 57.486,
+   "user": "footnote_buddy69420",
+   "text": "@labFan noted",
+   "kind": "filler",
+   "reply_to": "labFan"
+  },
+  {
+   "t": 58.233,
+   "user": "lectureReader",
+   "text": "yes—weapon ready + corner timing dont overstay ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 60.698,
+   "user": "footnotekid1337",
+   "text": "cliff + kill feed = free info 📚",
+   "kind": "ai"
+  },
+  {
+   "t": 61.736,
+   "user": "library_learner67",
+   "text": "@notes.scholar it's zero build, keep moving ☕",
+   "kind": "ai",
+   "reply_to": "notes.scholar",
+   "tag": "answer"
+  },
+  {
+   "t": 62.722,
+   "user": "PencilNerd",
+   "text": "launch pad = reposition + timing check ✏️",
+   "kind": "ai"
+  },
+  {
+   "t": 63.34,
+   "user": "labFan",
+   "text": "+75 noted 📝",
+   "kind": "ai"
+  },
+  {
+   "t": 64.166,
+   "user": "flashcard.nerd",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 65.101,
+   "user": "study_owl2015",
+   "text": "wait go back that zipline route 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 66.1,
+   "user": "flashcard.nerd",
+   "text": "recap?",
+   "kind": "filler"
+  },
+  {
+   "t": 67.33,
+   "user": "IndexFan",
+   "text": "not panic 📚",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 68.176,
+   "user": "essay_reader",
+   "text": "found this while studying",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 68.236,
+   "user": "marginGroup",
+   "text": "so if you see movement 📚",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 69.66,
+   "user": "PencilNerd",
+   "text": "hilltop peek = instant zone control ✏️",
+   "kind": "ai"
+  },
+  {
+   "t": 73.049,
+   "user": "notes.scholar",
+   "text": "hunting rifle 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 74.15,
+   "user": "essayTaker",
+   "text": "what chapter are we on",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 74.907,
+   "user": "dani2k2009",
+   "text": "@notes.scholar yes, they said that",
+   "kind": "filler",
+   "reply_to": "notes.scholar"
+  },
+  {
+   "t": 77.706,
+   "user": "library_learner67",
+   "text": "@omar_lol yes keep it, range > guessing ✏️",
+   "kind": "ai",
+   "reply_to": "omar_lol",
+   "tag": "answer"
+  },
+  {
+   "t": 78.953,
+   "user": "flashcardClub",
+   "text": "writing that down",
+   "kind": "filler"
+  },
+  {
+   "t": 82.071,
+   "user": "notes.scholar",
+   "text": "demon sprite 📝",
+   "kind": "ai"
+  },
+  {
+   "t": 83.407,
+   "user": "marginclub67",
+   "text": "blue target",
+   "kind": "ai"
+  },
+  {
+   "t": 85.758,
+   "user": "index.reader",
+   "text": "wait wait",
+   "kind": "filler"
+  },
+  {
+   "t": 85.978,
+   "user": "study_owl2015",
+   "text": "wait go back, desert camo? where are they 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 87.685,
+   "user": "flashcardClub",
+   "text": "arid canyon pinged, aim discipline incoming 🤓",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 88.1,
+   "user": "highlighter_club",
+   "text": "miss city 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 89.307,
+   "user": "highlighter.buddy",
+   "text": "new here, taking notes already",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 89.675,
+   "user": "lecturescholar2012",
+   "text": "missing shots while moving; read the angle first 💡",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 90.076,
+   "user": "TheoryClub",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 90.136,
+   "user": "flashcardGroup",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 90.196,
+   "user": "essay_reader",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 90.256,
+   "user": "essayTaker",
+   "text": "wait what you missed: took loot, shields up, then moved to keep control—basic midterm flow ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 90.597,
+   "user": "realSam",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 90.657,
+   "user": "pencil_keeper",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 90.717,
+   "user": "ethan_gaming",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 90.918,
+   "user": "coffee.reader",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 90.978,
+   "user": "index_kid2009",
+   "text": "OHHH",
+   "kind": "filler"
+  },
+  {
+   "t": 91.055,
+   "user": "kit2015",
+   "text": "💡💡💡",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.055,
+   "user": "kit2015",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 92.207,
+   "user": "pencilScholar",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.267,
+   "user": "coffeestudent2015",
+   "text": "@essayTaker noted",
+   "kind": "filler",
+   "reply_to": "essayTaker"
+  },
+  {
+   "t": 93.956,
+   "user": "flashcardGroup",
+   "text": "💡💡💡",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.327,
+   "user": "LectureSquad",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.387,
+   "user": "itsNoah",
+   "text": "noted!!",
+   "kind": "filler"
+  },
+  {
+   "t": 94.447,
+   "user": "notes.scholar",
+   "text": "charging proof 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 94.507,
+   "user": "highlighter.buddy",
+   "text": "💡💡💡",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.567,
+   "user": "study_reader",
+   "text": "1:28: rewatch this",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 94.627,
+   "user": "coffeeKeeper",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.687,
+   "user": "LabNerd",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 94.747,
+   "user": "labFan",
+   "text": "1:30 shield cracked 📝",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 94.807,
+   "user": "highlighter_squad",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 94.967,
+   "user": "quizGroup",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 95.11,
+   "user": "librarysquad420",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 95.17,
+   "user": "ethan_gaming",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 95.324,
+   "user": "index.reader",
+   "text": "12 damage?",
+   "kind": "ai"
+  },
+  {
+   "t": 95.469,
+   "user": "ella2015",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 96.426,
+   "user": "ivy.gaming",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 96.486,
+   "user": "study_nerd69420",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 97.457,
+   "user": "essay.kid",
+   "text": "wait is this the part where we stop? no ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 97.791,
+   "user": "marginGroup",
+   "text": "damage applied 📚",
+   "kind": "ai"
+  },
+  {
+   "t": 97.894,
+   "user": "syllabus_nerd8311",
+   "text": "slow mode, take notes",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 98.109,
+   "user": "flashcard_keeper2012",
+   "text": "how did that miss? ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 98.476,
+   "user": "noah69420",
+   "text": "hmm",
+   "kind": "filler"
+  },
+  {
+   "t": 98.927,
+   "user": "MayaTTV",
+   "text": "new student here 📝",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 98.992,
+   "user": "syllabus_nerd8311",
+   "text": "notes, no panic—crack confirmed, keep going ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 102.198,
+   "user": "notes.scholar",
+   "text": "got them 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 102.453,
+   "user": "flashcardreader420",
+   "text": "pop quiz: do we beam again or rotate?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 103.005,
+   "user": "labFan",
+   "text": "01:38: “okay 📝",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 103.065,
+   "user": "xLeox",
+   "text": "👀",
+   "kind": "filler"
+  },
+  {
+   "t": 106.802,
+   "user": "lecturescholar2012",
+   "text": "@labFan noted",
+   "kind": "filler",
+   "reply_to": "labFan"
+  },
+  {
+   "t": 108.743,
+   "user": "IndexFan",
+   "text": "boss time ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 109.028,
+   "user": "NotesSquad",
+   "text": "💡",
+   "kind": "filler"
+  },
+  {
+   "t": 110.164,
+   "user": "PencilNerd",
+   "text": "we’re moving up, zone stays ours ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 113.555,
+   "user": "footnote_club1337",
+   "text": "yes take boss, pop quiz incoming? get it ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 114.686,
+   "user": "essay.keeper",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 114.875,
+   "user": "labGroup",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 115.012,
+   "user": "realSam",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 115.072,
+   "user": "syllabus_nerd8311",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 115.132,
+   "user": "coffee_buddy2012",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 115.192,
+   "user": "library_learner67",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 115.252,
+   "user": "index_kid2009",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 115.328,
+   "user": "rowan1337",
+   "text": "that's the move",
+   "kind": "filler"
+  },
+  {
+   "t": 115.468,
+   "user": "chapter_reader2015",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 115.541,
+   "user": "midtermScholar",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 116.055,
+   "user": "pencil_keeper",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 116.15,
+   "user": "ella2015",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 116.434,
+   "user": "study_keeper420",
+   "text": "cautious sand steps = keep control, no panic ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 116.494,
+   "user": "nina97",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 116.579,
+   "user": "librarysquad420",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 116.821,
+   "user": "xLeox",
+   "text": "ok ok",
+   "kind": "filler"
+  },
+  {
+   "t": 116.985,
+   "user": "MidtermTaker",
+   "text": "black hood!",
+   "kind": "ai"
+  },
+  {
+   "t": 117.95,
+   "user": "quizGroup",
+   "text": "yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 118.029,
+   "user": "ivy.gaming",
+   "text": "yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 118.529,
+   "user": "NotesSquad",
+   "text": "go back?",
+   "kind": "filler"
+  },
+  {
+   "t": 118.957,
+   "user": "index_group2012",
+   "text": "yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 119.932,
+   "user": "MayaTTV",
+   "text": "this is the hard part",
+   "kind": "filler"
+  },
+  {
+   "t": 120.182,
+   "user": "lecture_kid420",
+   "text": "i think yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 121.604,
+   "user": "syllabusOwl",
+   "text": "noted",
+   "kind": "filler"
+  },
+  {
+   "t": 122.26,
+   "user": "essay.keeper",
+   "text": "agree, yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 123.099,
+   "user": "PencilNerd",
+   "text": "this is zone control, close range wins ✏️",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 123.159,
+   "user": "flashcardClub",
+   "text": "engage decisive ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 124.255,
+   "user": "notes.scholar",
+   "text": "finish them 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 124.315,
+   "user": "highlighter_squad",
+   "text": "they asked “should i shoot”; chat says yes ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 124.375,
+   "user": "xColex",
+   "text": "reloading while chasing = don’t lose contact ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 125.465,
+   "user": "marginGroup",
+   "text": "crouch reload = reset aim before scanning 📚",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 126.24,
+   "user": "study_owl2015",
+   "text": "almost died 😳",
+   "kind": "ai"
+  },
+  {
+   "t": 126.709,
+   "user": "essay.kid",
+   "text": "they said: “i have to go”—same energy, focus",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 126.792,
+   "user": "lectureReader",
+   "text": "okay shoot—reduce distance then commit 📝",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 128.023,
+   "user": "xRubyx",
+   "text": "🤓",
+   "kind": "filler"
+  },
+  {
+   "t": 130.783,
+   "user": "notes.scholar",
+   "text": "high ground? 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 132.455,
+   "user": "realBen",
+   "text": "💡💡",
+   "kind": "filler"
+  },
+  {
+   "t": 132.602,
+   "user": "IndexFan",
+   "text": "rotate for angles ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 133.12,
+   "user": "essayTaker",
+   "text": "aiming—don’t peek too wide",
+   "kind": "ai"
+  },
+  {
+   "t": 133.234,
+   "user": "xRubyx",
+   "text": "OHHH",
+   "kind": "filler"
+  },
+  {
+   "t": 133.861,
+   "user": "xArix",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 134.165,
+   "user": "RioTTV",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.225,
+   "user": "itsZoe",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.285,
+   "user": "chapterTaker",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.345,
+   "user": "midtermScholar",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.445,
+   "user": "Ivy_88",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.505,
+   "user": "midtermLearner",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.565,
+   "user": "syllabus.reader",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 134.625,
+   "user": "sara2012",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.725,
+   "user": "essayTaker",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.881,
+   "user": "finnx2011",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 134.941,
+   "user": "theoryKid",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 135.068,
+   "user": "QuizFan",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 135.144,
+   "user": "flashcard.scholar",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 135.223,
+   "user": "ethan_fn",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 135.706,
+   "user": "lecturescholar2012",
+   "text": "noted, that was a near-miss on this sandy southeast run",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 135.766,
+   "user": "alex.x",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 136.029,
+   "user": "nina97",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 136.089,
+   "user": "syllabusGroup",
+   "text": "@essayTaker so high ground first, questions later?",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "essayTaker"
+  },
+  {
+   "t": 136.15,
+   "user": "midterm_student",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 136.349,
+   "user": "JayTTV",
+   "text": "💡💡💡",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.789,
+   "user": "essay.owl",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 137.307,
+   "user": "syllabus_nerd8311",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 137.511,
+   "user": "zoe420",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 137.571,
+   "user": "PencilNerd",
+   "text": "@footnote_buddy69420 this ^",
+   "kind": "filler",
+   "reply_to": "footnote_buddy69420"
+  },
+  {
+   "t": 137.631,
+   "user": "QuizNerd",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 137.691,
+   "user": "footnotekid1337",
+   "text": "cram time now, what’s the next play 📚",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 137.751,
+   "user": "JayTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 137.811,
+   "user": "ethan_fn",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 137.871,
+   "user": "realBen",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.17,
+   "user": "itsZoe",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 138.23,
+   "user": "midterm.kid",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 138.337,
+   "user": "marginTaker",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 138.397,
+   "user": "highlighter.scholar",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 139.083,
+   "user": "rowan1337",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 139.325,
+   "user": "marginGroup",
+   "text": "@notes.scholar what now after tag?",
+   "kind": "ai",
+   "reply_to": "notes.scholar"
+  },
+  {
+   "t": 139.658,
+   "user": "dani2k2009",
+   "text": "timestamp 2:12 for the notes",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 139.742,
+   "user": "IndexFan",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.903,
+   "user": "labtaker2015",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 140.068,
+   "user": "flashcardClub",
+   "text": "another target spotted",
+   "kind": "ai"
+  },
+  {
+   "t": 142.886,
+   "user": "pencil_fan2012",
+   "text": "we control this zone, push the next",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 143.368,
+   "user": "marginclub67",
+   "text": "+75",
+   "kind": "ai"
+  },
+  {
+   "t": 144.426,
+   "user": "xAshx",
+   "text": "ohh",
+   "kind": "filler"
+  },
+  {
+   "t": 145.934,
+   "user": "highlighter.scholar",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 146.469,
+   "user": "study_owl2015",
+   "text": "wait go back, do we swing or stay?",
+   "kind": "ai"
+  },
+  {
+   "t": 146.529,
+   "user": "TessTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 146.792,
+   "user": "NinaTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 146.902,
+   "user": "xAvax",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.004,
+   "user": "LectureBuddy",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.064,
+   "user": "RioTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.124,
+   "user": "LabSquad",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.184,
+   "user": "rio_plays",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 147.244,
+   "user": "essay.kid",
+   "text": "elimination assist means keep pressure",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 147.394,
+   "user": "realDani",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.455,
+   "user": "FootnoteGroup",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.554,
+   "user": "marginFan",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.614,
+   "user": "syllabus.reader",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 147.674,
+   "user": "syllabusOwl",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 148.009,
+   "user": "midterm_student",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 148.069,
+   "user": "midterm.kid",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 148.129,
+   "user": "JadeTTV",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 148.189,
+   "user": "MidtermGroup",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 148.547,
+   "user": "PencilNerd",
+   "text": "this is zone control, take the next angle ✏",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 148.614,
+   "user": "marginTaker",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 148.814,
+   "user": "flashcard.owl",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 148.947,
+   "user": "itsQuinn",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 149.865,
+   "user": "index_scholar2012",
+   "text": "interesting",
+   "kind": "filler"
+  },
+  {
+   "t": 149.925,
+   "user": "pencil.buddy",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 150.145,
+   "user": "xAshx",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 150.472,
+   "user": "labFan",
+   "text": "enemy down 📝",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 150.535,
+   "user": "marginclub67",
+   "text": "rescue board time",
+   "kind": "ai"
+  },
+  {
+   "t": 150.631,
+   "user": "notes.scholar",
+   "text": "+1200 elimination 👀",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 151.821,
+   "user": "syllabus_nerd8311",
+   "text": "notes no panic ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 152.547,
+   "user": "lecturescholar2012",
+   "text": "@labFan the teacher said “okay” 😭 momentum secured",
+   "kind": "ai",
+   "reply_to": "labFan",
+   "tag": "punchline"
+  },
+  {
+   "t": 155.681,
+   "user": "index.reader",
+   "text": "0:16 was the main lesson",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 156.561,
+   "user": "IndexFan",
+   "text": "ENTER FREE FALL 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 156.856,
+   "user": "study_student",
+   "text": "hmm",
+   "kind": "filler"
+  },
+  {
+   "t": 158.532,
+   "user": "MidtermTaker",
+   "text": "okay = accept the zone win, then keep pressing for eliminations",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 158.898,
+   "user": "marginGroup",
+   "text": "then re-aim from cover 📚",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 159.216,
+   "user": "essayTaker",
+   "text": "@IndexFan free fall near rock = calculated chaos 📚",
+   "kind": "ai",
+   "reply_to": "IndexFan",
+   "tag": "punchline"
+  },
+  {
+   "t": 161.589,
+   "user": "omar_lol",
+   "text": "@MidtermTaker +1",
+   "kind": "filler",
+   "reply_to": "MidtermTaker"
+  },
+  {
+   "t": 162.885,
+   "user": "footnote_buddy69420",
+   "text": "landing by water is that the move?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 164.101,
+   "user": "Ash_2012",
+   "text": "💡💡",
+   "kind": "filler"
+  },
+  {
+   "t": 166.164,
+   "user": "xAvax",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 166.572,
+   "user": "ben2012",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 166.632,
+   "user": "TessTTV",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 166.692,
+   "user": "essaybuddy420",
+   "text": "💡",
+   "kind": "filler"
+  },
+  {
+   "t": 166.752,
+   "user": "jayzz2011",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 166.812,
+   "user": "realDani",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 166.872,
+   "user": "JadeTTV",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 166.932,
+   "user": "jaylol2009",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 166.992,
+   "user": "sam.vibes",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 167.052,
+   "user": "labFan",
+   "text": "2:42 set-up shot near rocky hill 📝",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 167.112,
+   "user": "notes.scholar",
+   "text": "+800 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 167.172,
+   "user": "QuizKid",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 167.232,
+   "user": "flashcardreader420",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 167.449,
+   "user": "lecturescholar2012",
+   "text": "shooting → shield breaks → xp pops 📚",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 167.699,
+   "user": "pencil.buddy",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 167.999,
+   "user": "realLuca",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 168.219,
+   "user": "realJules",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 168.418,
+   "user": "Kai_2015",
+   "text": "💡💡💡",
+   "kind": "spam"
+  },
+  {
+   "t": 168.709,
+   "user": "coffee_buddy2012",
+   "text": "bang shield cracked ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 169.241,
+   "user": "PencilNerd",
+   "text": "aiming over rocky hill = do it clean ✏",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 169.474,
+   "user": "realAsh",
+   "text": "OHHH",
+   "kind": "spam"
+  },
+  {
+   "t": 169.696,
+   "user": "EssayFan",
+   "text": "📝📝📝",
+   "kind": "spam"
+  },
+  {
+   "t": 171.405,
+   "user": "syllabusGroup",
+   "text": "@PencilNerd the teacher said “Oh, okay” 😬 like who’s there",
+   "kind": "ai",
+   "reply_to": "PencilNerd",
+   "tag": "punchline"
+  },
+  {
+   "t": 171.939,
+   "user": "xNoahx",
+   "text": "we control this zone, take them (again) ✏",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 172.428,
+   "user": "essay.kid",
+   "text": "@lecturescholar2012 this is like a lecture slide: shield cracked, points added",
+   "kind": "ai",
+   "reply_to": "lecturescholar2012"
+  },
+  {
+   "t": 173.043,
+   "user": "syllabus_nerd8311",
+   "text": "let's keep chat on topic 📚",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 173.512,
+   "user": "MidtermTaker",
+   "text": "zone control chant still working, chat remember",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 174.531,
+   "user": "Ash_2012",
+   "text": "makes sense",
+   "kind": "filler"
+  },
+  {
+   "t": 176.18,
+   "user": "notes.learner",
+   "text": "@syllabusGroup oh okay sounds like a trap ping 📝",
+   "kind": "ai",
+   "reply_to": "syllabusGroup"
+  },
+  {
+   "t": 176.554,
+   "user": "flashcard.fan",
+   "text": "near water, reload and breathe ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 178.0,
+   "user": "IndexFan",
+   "text": "what's the setup?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 178.361,
+   "user": "notes.scholar",
+   "text": "zone chant ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 178.421,
+   "user": "essay.kid",
+   "text": "@flashcard.fan good question",
+   "kind": "filler",
+   "reply_to": "flashcard.fan"
+  },
+  {
+   "t": 179.203,
+   "user": "footnote_buddy69420",
+   "text": "1:28 was the main lesson",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 180.525,
+   "user": "syllabus_nerd8311",
+   "text": "@notes.scholar always one step ahead like a quiz answer lol ☕",
+   "kind": "ai",
+   "reply_to": "notes.scholar",
+   "tag": "punchline"
+  },
+  {
+   "t": 181.915,
+   "user": "essayTaker",
+   "text": "enemy crouched beside you; reload near the water and reposition fast",
+   "kind": "ai"
+  },
+  {
+   "t": 182.675,
+   "user": "itsMax",
+   "text": "hmm",
+   "kind": "filler"
+  },
+  {
+   "t": 182.759,
+   "user": "marginclub67",
+   "text": "xp off barrel slipped tho",
+   "kind": "ai"
+  },
+  {
+   "t": 183.09,
+   "user": "syllabus_nerd8311",
+   "text": "@IndexFan good question for office hours",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "IndexFan"
+  },
+  {
+   "t": 184.788,
+   "user": "flashcardStudent",
+   "text": "👀",
+   "kind": "filler"
+  },
+  {
+   "t": 189.418,
+   "user": "index.reader",
+   "text": "forward? ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 189.97,
+   "user": "lecturescholar2012",
+   "text": "storm can’t catch you ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 191.746,
+   "user": "highlighter.group",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 192.811,
+   "user": "index.reader",
+   "text": "2:12 was the main lesson",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 193.208,
+   "user": "study_keeper420",
+   "text": "palm beach pivot ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 193.569,
+   "user": "Quinn_9099",
+   "text": "do not stop… say it with me ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 193.827,
+   "user": "PencilNerd",
+   "text": "@index.reader forward man, always one step ahead ☕",
+   "kind": "ai",
+   "reply_to": "index.reader",
+   "tag": "answer"
+  },
+  {
+   "t": 195.547,
+   "user": "footnote_buddy69420",
+   "text": "@Quinn_9099 do not stop on the test?",
+   "kind": "ai",
+   "reply_to": "Quinn_9099",
+   "tag": "punchline"
+  },
+  {
+   "t": 195.607,
+   "user": "notes.scholar",
+   "text": "sinister strip 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 196.215,
+   "user": "labFan",
+   "text": "enemy nearby 📝",
+   "kind": "ai"
+  },
+  {
+   "t": 198.904,
+   "user": "flashcardClub",
+   "text": "you got help? okay ok—then forward again ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 201.287,
+   "user": "footnote_buddy69420",
+   "text": "@flashcardClub i think they meant the first one",
+   "kind": "filler",
+   "reply_to": "flashcardClub"
+  },
+  {
+   "t": 205.193,
+   "user": "highlighter.group",
+   "text": "💡",
+   "kind": "filler"
+  },
+  {
+   "t": 209.18,
+   "user": "syllabus_nerd8311",
+   "text": "follow every word… right? 100% ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 209.776,
+   "user": "marginclub67",
+   "text": "we win",
+   "kind": "ai"
+  },
+  {
+   "t": 212.866,
+   "user": "PencilNerd",
+   "text": "Zone control chant: listen, then sprint ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 213.53,
+   "user": "leo.lol",
+   "text": "first time here, is this a class?",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 213.98,
+   "user": "essayTaker",
+   "text": "move forward 100m, no excuses",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 215.169,
+   "user": "midtermkeeper69420",
+   "text": "☕",
+   "kind": "filler"
+  },
+  {
+   "t": 215.333,
+   "user": "labFan",
+   "text": "no hesitation 📝",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 215.649,
+   "user": "notes.scholar",
+   "text": "@PencilNerd noted",
+   "kind": "filler",
+   "reply_to": "PencilNerd"
+  },
+  {
+   "t": 216.113,
+   "user": "realFinn",
+   "text": "left? wait👀",
+   "kind": "ai"
+  },
+  {
+   "t": 218.583,
+   "user": "leo.lol",
+   "text": "i think yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 218.873,
+   "user": "theory_squad2012",
+   "text": "@labFan this ^",
+   "kind": "filler",
+   "reply_to": "labFan"
+  },
+  {
+   "t": 219.069,
+   "user": "cole.plays",
+   "text": "yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 220.371,
+   "user": "luca_fn",
+   "text": "agree, yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 221.038,
+   "user": "notes.club",
+   "text": "i'd say no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 221.419,
+   "user": "novaofficial420",
+   "text": "ohh",
+   "kind": "filler"
+  },
+  {
+   "t": 224.323,
+   "user": "SkyTTV",
+   "text": "👀",
+   "kind": "filler"
+  },
+  {
+   "t": 224.383,
+   "user": "maya1337",
+   "text": "🤓",
+   "kind": "filler"
+  },
+  {
+   "t": 224.888,
+   "user": "essayTaker",
+   "text": "colorful town + weapon ready, keep that momentum ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 225.672,
+   "user": "study_keeper420",
+   "text": "pine trees + cliff edge, keep it moving ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 228.7,
+   "user": "notes.scholar",
+   "text": "pink house 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 230.266,
+   "user": "PencilNerd",
+   "text": "hit marker, turn left ASAP—no stalling ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 230.471,
+   "user": "labFan",
+   "text": "prep rotate left 90 👀",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 230.804,
+   "user": "IndexFan",
+   "text": "@study_keeper420 yep, correct steering, Stephanie 😄",
+   "kind": "ai",
+   "reply_to": "study_keeper420"
+  },
+  {
+   "t": 231.786,
+   "user": "study_owl2015",
+   "text": "90 degrees no hesitation, do it now 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 233.06,
+   "user": "PencilNerd",
+   "text": "leaving for my actual class",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 237.361,
+   "user": "coffee_buddy2012",
+   "text": "yellow hills ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 237.421,
+   "user": "marginclub67",
+   "text": "exactly 90",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 237.83,
+   "user": "IndexFan",
+   "text": "like choreography class ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 238.683,
+   "user": "syllabus_nerd8311",
+   "text": "once you hit the marker you turn left immediately, quick like choreography ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 241.362,
+   "user": "labFan",
+   "text": "Frosted Flakes ☕",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 242.742,
+   "user": "highlighter_squad",
+   "text": "@footnote_buddy69420 good question",
+   "kind": "filler",
+   "reply_to": "footnote_buddy69420"
+  },
+  {
+   "t": 243.759,
+   "user": "marginGroup",
+   "text": "@syllabus_nerd8311 go, that-that's done ☕",
+   "kind": "ai",
+   "reply_to": "syllabus_nerd8311",
+   "tag": "answer"
+  },
+  {
+   "t": 244.112,
+   "user": "itsElla",
+   "text": "yellow hill ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 244.223,
+   "user": "xColex",
+   "text": "the teacher wants no delay—Stephanie does it now, 90 exact, period ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 252.642,
+   "user": "IndexFan",
+   "text": "no enemies yet ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 259.81,
+   "user": "marginGroup",
+   "text": "move only when told 📚",
+   "kind": "ai"
+  },
+  {
+   "t": 262.0,
+   "user": "highlighter_club",
+   "text": "what's the setup?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 262.412,
+   "user": "notes.scholar",
+   "text": "scan then rotate next circle 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 264.697,
+   "user": "omar_lol",
+   "text": "center of storm? pop quiz: why not ☕",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 268.395,
+   "user": "syllabus_nerd8311",
+   "text": "take high ground, force a push onward ☕",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 268.858,
+   "user": "coffee_buddy2012",
+   "text": "@highlighter_club not covered yet",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "highlighter_club"
+  },
+  {
+   "t": 270.738,
+   "user": "essayTaker",
+   "text": "high ground now, scanning like finals ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 273.354,
+   "user": "labFan",
+   "text": "rails check ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 278.192,
+   "user": "pencilgroup2012",
+   "text": "colorful area below, but we keep scanning from rails ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 278.447,
+   "user": "realMason",
+   "text": "👀",
+   "kind": "filler"
+  },
+  {
+   "t": 278.945,
+   "user": "luca.plays",
+   "text": "new student here 📝",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 281.243,
+   "user": "ChapterNerd",
+   "text": "new here, taking notes already",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 281.436,
+   "user": "Quinn_9099",
+   "text": "rescue board drop ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 283.068,
+   "user": "realIvy",
+   "text": "📝📝",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.879,
+   "user": "xColex",
+   "text": "4:40 is the key part 📝",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 284.939,
+   "user": "itsFinn",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.547,
+   "user": "marginReader",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.77,
+   "user": "realMason",
+   "text": "🤓🤓",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.304,
+   "user": "theory_squad2012",
+   "text": "slide down but dont lose height vibes ☕",
+   "kind": "ai"
+  },
+  {
+   "t": 286.381,
+   "user": "luca.plays",
+   "text": "hmm",
+   "kind": "filler"
+  },
+  {
+   "t": 287.421,
+   "user": "ChapterNerd",
+   "text": "💡💡💡",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 289.816,
+   "user": "footnote_buddy69420",
+   "text": "whaaaat “ferris wheel” is the strat?? chapter?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 291.68,
+   "user": "syllabus_nerd8311",
+   "text": "3:18 called it — ferris wheel ☕",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 292.188,
+   "user": "essayTaker",
+   "text": "waste of time 📝",
+   "kind": "ai"
+  },
+  {
+   "t": 295.192,
+   "user": "itsFinn",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 295.27,
+   "user": "realIvy",
+   "text": "pop quiz: 60% yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 295.563,
+   "user": "pencil.squad",
+   "text": "found this while studying",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 297.275,
+   "user": "LibraryOwl",
+   "text": "i'm guessing yes",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 298.861,
+   "user": "ruby23",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 299.738,
+   "user": "QuizScholar",
+   "text": "📝",
+   "kind": "filler"
+  },
+  {
+   "t": 299.798,
+   "user": "study_fan",
+   "text": "ferris timeout or grounded rotate? 👀",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 299.862,
+   "user": "ruby23",
+   "text": "50/50, need more info",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 300.193,
+   "user": "Jay_2009",
+   "text": "9 left fr",
+   "kind": "ai"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+---
+// The Account face: the cards account.js fills in, and the delete dialog. Signed out, the sign-in form instead.
+import './forms.css';
+---
+<div class="account kit">
+  <header class="ahead">
+    <h1>Account</h1>
+    <p class="small" data-email></p>
+    <a class="tocom" href="/community/" data-signed-in hidden>Community: your viewers' comments, posts and videos</a>
+    <div data-lists data-signed-in hidden></div>
+  </header>
+  <p class="small" data-loading>Loading your account...</p>
+  <div class="note" role="status" data-flash hidden></div>
+  <div class="gate" data-gate hidden></div>
+
+  <div data-body hidden>
+    <nav class="toc" aria-label="Account sections">
+      <a href="#plan">Your minutes</a><a href="#usage">Usage</a><a href="#referrals" data-toc-ref hidden>Invite creators</a><a href="#data">Your data</a><a href="#signin">Sign-in</a>
+    </nav>
+    <div class="grid">
+      <div class="col">
+        <section id="plan" class="card" aria-labelledby="h-plan">
+          <h2 id="h-plan">Your minutes</h2>
+          <div data-plan></div>
+        </section>
+        <section id="referrals" class="card" aria-labelledby="h-ref" hidden>
+          <h2 id="h-ref">Invite creators, get minutes</h2>
+          <div data-ref></div>
+        </section>
+      </div>
+      <div class="col">
+        <section id="usage" class="card" aria-labelledby="h-usage">
+          <h2 id="h-usage">Usage</h2>
+          <p class="small"><span data-used30></span> Every minute in and out of your balance. A chat that fails gives its minutes back by itself. Your videos and their watch pages: <a href="/community/#jobs">Community, Videos</a>.</p>
+          <div class="tablewrap ledger" data-ledger></div>
+        </section>
+        <div class="pair">
+          <section id="data" class="card" aria-labelledby="h-data">
+            <h2 id="h-data">Your data</h2>
+            <p>Everything we hold about your account, as one JSON file. Your videos never left your device, so they aren't in it.</p>
+            <button type="button" class="pick" data-export>Download my data</button>
+            <p class="small after">How long we keep things: <a href="/legal/privacy/">Privacy Policy</a>.</p>
+          </section>
+          <section id="signin" class="card" aria-labelledby="h-signin">
+            <h2 id="h-signin">Sign-in</h2>
+            <dl class="kv" data-kv></dl>
+            <p class="small">No password: every sign-in is a one-time email link. To move to a different email, <a href="/help/#contact">contact us</a>.</p>
+            <button type="button" class="pick" data-signout>Sign out</button>
+          </section>
+        </div>
+        <section id="delete" class="card" aria-labelledby="h-delete">
+          <h2 id="h-delete">Delete account</h2>
+          <p>Deletes your videos' analyses and chats, custom crowds, drop page, watch pages and comments right away. Minutes you haven't used are lost, bought ones too. It can't be undone.</p>
+          <button type="button" class="pick danger" data-delete-open>Delete my account...</button>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="kit box" aria-labelledby="del-h" data-delete-dlg>
+    <form novalidate data-delete-form>
+      <h2 id="del-h">Delete your account?</h2>
+      <p>This happens straight away:</p>
+      <ul class="small">
+        <li>Your remaining minutes are gone, bought ones too. They aren't refunded by themselves (see <a href="/legal/refunds/">refunds</a>).</li>
+        <li>Video analyses, chats, custom crowds, your drop page, watch pages, posts and viewer comments are deleted.</li>
+        <li>You're signed out everywhere.</li>
+      </ul>
+      <p class="small">We keep only what tax law needs (payment and usage records, without your email). Signing up again later with the same email starts a new account without free minutes.</p>
+      <p class="small">First: <button type="button" class="linkish" data-delete-export>download your data</button>.</p>
+      <div class="field">
+        <label for="del-email">Type your email, <b class="mono" data-delete-email></b>, to confirm</label>
+        <input type="email" id="del-email" autocomplete="off" spellcheck="false" autocapitalize="off" required aria-describedby="del-err" data-delete-input />
+        <p class="err" id="del-err" hidden data-delete-err></p>
+      </div>
+      <div class="row">
+        <button type="button" class="pick" data-delete-keep>Keep my account</button>
+        <button type="submit" class="go danger" data-delete-go>Delete my account</button>
+      </div>
+    </form>
+  </dialog>
+</div>
+
+<style>
+  .ahead { display: flex; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; }
+  .ahead p { margin: 0; }
+  .tocom { margin-left: auto; }
+  .toc a { display: inline-flex; align-items: center; min-height: 28px; }
+  .toc { display: flex; flex-wrap: wrap; gap: 0 16px; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 3px solid var(--ink); font-size: 16px; font-weight: 700; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 14px; align-items: start; }
+  .col, .pair { display: grid; gap: 14px; align-content: start; }
+  .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .grid .card { display: grid; gap: 10px; align-content: start; }
+  .grid .card > :global(*) { margin: 0; }
+  .card h2 { font-size: 20px; }
+  .card .pick, .card .go { justify-self: start; text-decoration: none; }
+  .after { margin-top: 4px; }
+  .ledger :global(.list) { max-height: 300px; overflow-y: auto; }
+  .ledger :global(.wallbox) { display: grid; gap: 8px; }
+  .ledger :global(.wall) { display: block; width: 100%; height: 120px; border-bottom: 3px solid var(--ink); touch-action: pan-y; cursor: ew-resize; }
+  .ledger :global(.floor) { height: 40px; border-bottom: 3px solid var(--ink); }
+  .ledger :global(.wallrow) { display: grid; gap: 4px; }
+  .ledger :global(.wallrow label) { font-weight: 700; font-size: 15.5px; }
+  .ledger :global(#usage-pick) { height: 24px; margin: 0; }
+  .ledger :global(.wallbox p) { margin: 0; }
+  .ledger :global(.say) { font-size: 15.5px; font-weight: 700; min-height: 2.9em; }
+  .ledger :global(.say a) { font-weight: 700; white-space: nowrap; }
+  .ledger :global(input[type=range]) { width: 100%; accent-color: var(--ink); }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 16px; }
+  .kv :global(dt) { font-weight: 700; }
+  .kv :global(dd) { margin: 0; overflow-wrap: anywhere; }
+  .mono { font-family: var(--mono); }
+  .linkish { all: unset; cursor: pointer; text-decoration: underline; }
+  .linkish:focus-visible { outline: 3px solid var(--yellow); }
+  .account :global(.mins) { display: flex; align-items: baseline; gap: 10px; }
+  .account :global(.mins b) { font-size: 58px; line-height: 1; letter-spacing: -1.5px; }
+  .account :global(.mins span) { font-size: 18px; font-weight: 700; }
+  .account :global(.soon) { font-weight: 700; }
+  .account :global(.meter) { display: grid; gap: 8px; margin: 8px 0 12px; }
+  .account :global(.piles) { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: end; gap: 6px 12px; }
+  .account :global(.piles li) { display: grid; gap: 4px; max-width: 100%; }
+  .account :global(.piles .pl) { font-size: 14.5px; }
+  .account :global(.piles .pl b) { font-size: 16px; }
+  .account :global(.bricks) { display: flex; flex-wrap: wrap; gap: 3px; }
+  .account :global(.brick) { width: 26px; height: 15px; background: var(--concrete) var(--concrete-tex) 0 0 / 120px; box-shadow: inset 0 1px 0 var(--edge-lit), inset 0 -2px 0 var(--edge-dark); transition: transform .25s, opacity .25s; }
+  .account :global(.brick.taken) { transform: translateY(-5px); box-shadow: inset 0 0 0 2px var(--yellow), inset 0 -2px 0 var(--edge-dark); }
+  .account :global(.meter input[type=range]) { width: 100%; accent-color: var(--ink); }
+  .account :global(.meter .say) { font-size: 15.5px; font-weight: 700; }
+  @media (prefers-reduced-motion: reduce) { .account :global(.brick) { transition: none; } }
+  .account :global(.planline) { font-size: 17px; margin: 6px 0 10px; }
+  .account :global(.limits) { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .account :global(.limits li) { display: grid; padding: 6px 10px; background: var(--ink); color: var(--on-ink); font-size: 14px; }
+  .account :global(.limits b) { font-size: 18px; color: var(--yellow); }
+  .account :global([data-plan] .row) { margin-top: 10px; }
+  .account :global(.stats) { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15.5px; }
+  @media (max-width: 1100px) { .grid, .pair { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .account :global(.mins b) { font-size: 46px; } }
+</style>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { mountAccount } from './account.js';
+  import { markBar } from './session.js';
+  onFace('account', (el) => { markBar(); return mountAccount(el); });
+</script>

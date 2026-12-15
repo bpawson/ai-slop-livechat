@@ -1,0 +1,16 @@
+{
+ "$comment": "Plugins' picker, \"What are you putting it in?\": the apps people arrive with, in the order they ask about them. Each opens one or more rows of plugins.json (the one home of every how: its steps, films, Do it and reference live there, never here) and, when a row has more than one film, which film is this app's. 'lead' is the one line over the how.",
+ "title": "What are you putting it in?",
+ "apps": [
+  { "id": "obs", "label": "OBS", "lead": "The chat over your recording, in OBS.", "rows": ["obs"], "film": "obs" },
+  { "id": "editor", "label": "A video editor", "lead": "The chat keyed over your edit: CapCut, Premiere Pro, Resolve, Final Cut.", "rows": ["green"], "film": "editor" },
+  { "id": "youtube", "label": "YouTube", "lead": "Your video up on YouTube, and its comments back into your chat.", "rows": ["mp4", "watch", "youtube", "premiere"] },
+  { "id": "shorts", "label": "Shorts or TikTok", "lead": "A 9:16 cut of your best bit, the chat placed for phones.", "rows": ["shorts"] },
+  { "id": "discord", "label": "Discord", "lead": "Your server's members send comments with /slop.", "rows": ["discord"] },
+  { "id": "phone", "label": "Your viewers' phones", "lead": "A page in your bio where viewers leave a comment, then it lands in the chat.", "rows": ["drop", "inchat"] },
+  { "id": "sheet", "label": "A spreadsheet", "lead": "Comments pasted in, one a line, or a CSV.", "rows": ["paste"] },
+  { "id": "form", "label": "A form or a bot", "lead": "Anything that can send to a web address: Zapier, Make, n8n, your own code.", "rows": ["webhook"] },
+  { "id": "player", "label": "Your own player", "lead": "Every message with its time, for your own player or tools.", "rows": ["json"] },
+  { "id": "terminal", "label": "A terminal", "lead": "Our chat writer on your own computer, with your own OpenAI key.", "rows": ["cli"] }
+ ]
+}

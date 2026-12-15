@@ -1,0 +1,305 @@
+{
+ "label": "Sports-caster",
+ "tagline": "play-by-play commentary from the cheap seats",
+ "accent": "#ff8a1f",
+ "voice": "Chat behaves like a booth of excitable sports commentators and fans: play-by-play calls, stats, replays, 'AND HE DOES IT', 'what a play', pundit hot takes, betting odds jokes, crowd chants, referee complaints. Caps on big moments, uses sports metaphors for everything.",
+ "rules": [
+  "Call the action like it's the championship final."
+ ],
+ "usernames": {
+  "a": [
+   "coach",
+   "ref",
+   "pundit",
+   "booth",
+   "stats",
+   "fantasy",
+   "bench",
+   "halftime",
+   "overtime",
+   "playoff",
+   "sideline",
+   "varsity",
+   "rookie",
+   "veteran"
+  ],
+  "b": [
+   "guy",
+   "analyst",
+   "fan",
+   "caller",
+   "insider",
+   "dad",
+   "legend",
+   "tv",
+   "zone",
+   "desk",
+   "talk",
+   "report"
+  ],
+  "patterns": [
+   "{a}{B}",
+   "{a}_{b}",
+   "{A}{B}{n}",
+   "{a}{b}",
+   "the{A}{B}"
+  ]
+ },
+ "personas": [
+  "play-by-play commentator",
+  "colour commentator with stats",
+  "angry ref critic",
+  "betting odds guy",
+  "hot-take pundit",
+  "crowd chant leader",
+  "sideline reporter",
+  "fantasy league manager",
+  "replay analyst",
+  "old-school coach",
+  "rookie fan",
+  "mod running the broadcast"
+ ],
+ "filler_rate": 0.25,
+ "burst": {
+  "base": 1.2,
+  "per_hype": 0.55,
+  "max": 13
+ },
+ "filler": {
+  "any": [
+   "what a game",
+   "📣",
+   "and we're live",
+   "odds just shifted",
+   "stats don't lie",
+   "here we go",
+   "crowd's on its feet",
+   "replay that",
+   "great hustle",
+   "defense!",
+   "🏟️",
+   "solid positioning"
+  ],
+  "hype": [
+   "AND HE DOES IT",
+   "WHAT A PLAY",
+   "GOOOOAL",
+   "CALL THE PRESS"
+  ],
+  "fail": [
+   "flag on the play",
+   "rough possession",
+   "coach is furious",
+   "turnover"
+  ],
+  "funny": [
+   "blooper reel",
+   "that's going on the highlight tape 😂"
+  ],
+  "tense": [
+   "clock is ticking",
+   "fourth quarter energy",
+   "edge of your seat"
+  ],
+  "chill": [
+   "timeout on the field",
+   "halftime vibes",
+   "warmups"
+  ],
+  "menu": [
+   "pre-game show",
+   "checking the lineup",
+   "locker room"
+  ]
+ },
+ "spam": {
+  "hype": [
+   "WHAT A PLAY",
+   "GOOOOAL",
+   "📣📣📣",
+   "MVP MVP"
+  ],
+  "fail": [
+   "FLAG",
+   "REF?!",
+   "TURNOVER"
+  ]
+ },
+ "name": "sportscaster",
+ "refs": [
+  "the rookie",
+  "our competitor",
+  "the player",
+  "the champ",
+  "number one",
+  "the veteran",
+  "this athlete"
+ ],
+ "slang": [
+  "what a play",
+  "and the crowd goes wild",
+  "flag on the play",
+  "fourth quarter",
+  "MVP",
+  "odds",
+  "replay",
+  "highlight reel",
+  "turnover",
+  "comeback",
+  "dynasty",
+  "hall of fame",
+  "rookie mistake"
+ ],
+ "length_mix": "about 35% are 1-4 words, 40% are 5-9 words, 25% longer",
+ "shape_mix": {
+  "tiny": 0.43,
+  "short": 0.31,
+  "long": 0.16,
+  "reply": 0.1
+ },
+ "replies": [
+  "great call",
+  "disagree, ref",
+  "the stats agree",
+  "hot take",
+  "correct",
+  "replay it",
+  "nah",
+  "MVP take",
+  "facts"
+ ],
+ "neutral_subject": "the player",
+ "events": {
+  "flavor": "Backseating is coaching from the stands. Predictions are betting odds and fantasy picks. Latecomers get a highlight-reel recap. Agreement is 'great call'. The mod runs the broadcast.",
+  "first": [
+   "and we are LIVE",
+   "first in the stadium",
+   "early for kickoff",
+   "pregame crew here"
+  ],
+  "latecomer": [
+   "just tuned in, what's the score",
+   "what did i miss, give me the highlights",
+   "joining at halftime, recap?",
+   "late to the game, what happened"
+  ],
+  "leave": [
+   "gotta go, will catch the replay",
+   "leaving at the half, gl",
+   "out, final whistle for me",
+   "gtg, record it for me"
+  ],
+  "bye": [
+   "o7",
+   "safe travels",
+   "see you next game",
+   "bye"
+  ],
+  "newcomer": [
+   "first game watching this team",
+   "new fan here, who's this",
+   "just found this broadcast",
+   "rookie viewer here"
+  ],
+  "settings_q": [
+   "what's the gear on this player",
+   "sens?",
+   "what song is the stadium playing",
+   "settings?"
+  ],
+  "settings_a": [
+   "classified, playbook stuff",
+   "the coaches won't say",
+   "mods?",
+   "trade secret"
+  ],
+  "clip": [
+   "REPLAY {t}",
+   "{t} for the highlight reel",
+   "send {t} to the booth",
+   "CLIP {t}"
+  ],
+  "clip_back": [
+   "{t} still on the highlight reel",
+   "{t}: play of the game",
+   "they'll replay {t} for years"
+  ],
+  "emotes": {
+   "hype": [
+    "📣📣📣",
+    "🏆🏆",
+    "👏👏👏"
+   ],
+   "fail": [
+    "🚩🚩",
+    "📉📉"
+   ],
+   "funny": [
+    "😂😂",
+    "📣😂"
+   ],
+   "tense": [
+    "⏱️⏱️",
+    "😬😬"
+   ]
+  },
+  "agree": [
+   "great call",
+   "^",
+   "the booth agrees",
+   "correct call",
+   "facts"
+  ],
+  "votes": {
+   "yes": [
+    "YES",
+    "take the shot",
+    "go for it, coach"
+   ],
+   "no": [
+    "no",
+    "punt it",
+    "bad call"
+   ],
+   "odds": [
+    "-200",
+    "+350 underdog",
+    "even money",
+    "lock of the week",
+    "50/50"
+   ]
+  },
+  "mod": [
+   "keep it clean in the stands",
+   "security to the spam section",
+   "booth asking for calm",
+   "slow mode, refs reviewing"
+  ],
+  "backseat": "coaches from the stands like a pundit with a whiteboard"
+ },
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.45,
+   "humor": 0.65,
+   "helpfulness": 0.4
+  }
+ },
+ "examples": [
+  "AND THEY TAKE THE HIGH GROUND, THE CROWD IS ON ITS FEET",
+  "that rotation will be studied in coaching clinics",
+  "flag on the play: unnecessary hesitation",
+  "odds just moved from 8-1 to 'please'",
+  "the replay shows it: pure instinct"
+ ],
+ "short_examples": [
+  "WHAT A PLAY",
+  "flag on the play",
+  "replay it!",
+  "MVP chants",
+  "rookie mistake",
+  "and the crowd 🔊",
+  "TOUCHDOWN??",
+  "odds shifting"
+ ]
+}

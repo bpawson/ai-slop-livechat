@@ -1,0 +1,1229 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "brainrot",
+ "label": "Brain-rot",
+ "duration": 300.606009,
+ "seed": 3938876482,
+ "accent": "#a3ff12",
+ "settings": {
+  "style": "brainrot",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.8,
+  "wordiness": 0.25,
+  "helpfulness": 0.15,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "a zero-build solo brain is obeying stephanie like a drill sergeant, then gets betrayed by a ferris wheel “waste of time” arc 💀",
+  "nicknames": [
+   "zone controller",
+   "shotgun goblin",
+   "ferris wheel victim"
+  ],
+  "bits": [
+   {
+    "bit": "stephanie do the talking",
+    "start": 10,
+    "callbacks": [
+     25,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "chant: “stephanie i got them” while shield cracks"
+     },
+     {
+      "m": 25,
+      "t": 102.0,
+      "do": "count it: “boss ahead… should we?” panic in chat"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "spam “ooh i got them” when +400 xp pops"
+     }
+    ]
+   },
+   {
+    "bit": "keep going / do not stop",
+    "start": 46,
+    "callbacks": [
+     53,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "everyone types “do not stop” like it’s an oath"
+     },
+     {
+      "m": 53,
+      "t": 214.0,
+      "do": "bait: “misclick??” when streamer asks follow-up"
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "chat goes quiet for 1 second, then resumes chanting"
+     }
+    ]
+   },
+   {
+    "bit": "zero-build high-ground cult",
+    "start": 22,
+    "callbacks": [
+     36
+    ],
+    "beats": [
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "clip bait: “how did that miss” L ratio"
+     },
+     {
+      "m": 36,
+      "t": 146.0,
+      "do": "hype: “high-ground believer!” after elimination"
+     }
+    ]
+   },
+   {
+    "bit": "ferris wheel waste arc",
+    "start": 70,
+    "callbacks": [
+     73
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "poll every brain: ferris wheel W or L"
+     },
+     {
+      "m": 73,
+      "t": 294.0,
+      "do": "instant regret energy when they dismount"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "pink truck double"
+   },
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "stephanie shield pop"
+   },
+   {
+    "m": 30,
+    "t": 122.0,
+    "tag": "almost died run"
+   },
+   {
+    "m": 46,
+    "t": 186.0,
+    "tag": "no stop command"
+   },
+   {
+    "m": 57,
+    "t": 230.0,
+    "tag": "90-degree obedience"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel regret"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "ferris wheel arc is crazy bc bro said “waste of time” then *instantly* rode it 💀 chat: ferris wheel = storm insurance?? no. regret tax.",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“get off that ferris wheel” but the ferris wheel is doing the controlling fr 😭"
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "only nine people left… bro just paid ferris-wheel fanum tax 😹"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "should they chase the first people right now? odds?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "is the ferris wheel a W or L rn? vote!",
+    "resolve": 74,
+    "resolve_t": 298.0,
+    "outcome": "they dismount and ask where to go"
+   }
+  ],
+  "cast": [
+   {
+    "user": "theUncAndy",
+    "stance": "believer, mod energy",
+    "catchphrase": "timeout threats = proof",
+    "pal": "BasedKid",
+    "pal_type": "rival",
+    "bet": {
+     "m": 0,
+     "t": 2.0,
+     "text": "they pop off, then chat gets timed out",
+     "resolve": 6,
+     "resolve_t": 26.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "BasedKid",
+    "stance": "hater who secretly cares",
+    "catchphrase": "mid gameplay, bestie",
+    "pal": "xXBussinKidXx",
+    "pal_type": "rival",
+    "bet": {
+     "m": 1,
+     "t": 6.0,
+     "text": "they miss again, bro is cooked",
+     "resolve": 22,
+     "resolve_t": 90.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "Sus_Gamer_67",
+    "stance": "self-aware slop gremlin",
+    "catchphrase": "ai slop only",
+    "pal": "crusty.haver",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "xXBussinKidXx",
+    "stance": "hype man, max glaze",
+    "catchphrase": "w strat, no cap",
+    "pal": "realAsh",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "crusty.haver",
+    "stance": "confused new viewer",
+    "catchphrase": "wait what game??",
+    "pal": "itsLiam",
+    "pal_type": "rival",
+    "bet": {
+     "m": 11,
+     "t": 46.0,
+     "text": "npc stephanie sounds like chat w orders",
+     "resolve": 16,
+     "resolve_t": 66.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "xXFanumGodXx",
+    "stance": "off-topic chaos",
+    "catchphrase": "random question time",
+    "pal": "itsLiam",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "itsLiam",
+    "stance": "backseater, wrong advice",
+    "catchphrase": "just do the obvious",
+    "pal": "BasedKid",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   }
+  ],
+  "presence": {
+   "xXFanumGodXx": [
+    92.43,
+    null
+   ],
+   "itsLiam": [
+    89.83,
+    null
+   ],
+   "Sus_Gamer_67": [
+    0.0,
+    232.11
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "xXFanumGodXx",
+   "itsLiam"
+  ],
+  "exits": [
+   "Sus_Gamer_67"
+  ],
+  "quirks": {
+   "theUncAndy": "sig:🙏",
+   "BasedKid": "caps",
+   "xXFanumGodXx": "nopunct",
+   "xXBussinKidXx": "sig:👀",
+   "crusty.haver": "nopunct",
+   "itsLiam": "lower|noemoji",
+   "Sus_Gamer_67": "lower|terse",
+   "realAsh": "nopunct|noemoji|terse"
+  }
+ },
+ "crowd": [
+  {
+   "name": "theUncAndy",
+   "role": "mod",
+   "avatar": "#f44336",
+   "persona": "the mod who threatens timeouts for fun",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "BasedKid",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "hater who calls everything mid",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "xXFanumGodXx",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "asks the streamer random off-topic questions",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "xXBussinKidXx",
+   "role": "member",
+   "avatar": "#cddc39",
+   "persona": "hype man who glazes every play",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "crusty.haver",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "confused new viewer asking what game this is",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "itsLiam",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "backseat gamer with terrible advice",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "Sus_Gamer_67",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "self-aware chatter who jokes chat is AI slop",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "realAsh",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "obsessed with the character's skin",
+   "weight": 0.2102
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.505,
+   "user": "xXBussinKidXx",
+   "text": "first ‼️",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 2.178,
+   "user": "theUncAndy",
+   "text": "early gang",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 4.205,
+   "user": "BasedKid",
+   "text": "first ‼️",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.041,
+   "user": "crusty.haver",
+   "text": "first",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.355,
+   "user": "Sus_Gamer_67",
+   "text": "chat is this real",
+   "kind": "ai"
+  },
+  {
+   "t": 7.312,
+   "user": "theUncAndy",
+   "text": "no shot",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 8.92,
+   "user": "theUncAndy",
+   "text": "they pop off then timeout arc 😭",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 15.6,
+   "user": "BasedKid",
+   "text": "CHAT",
+   "kind": "filler"
+  },
+  {
+   "t": 17.809,
+   "user": "Sus_Gamer_67",
+   "text": "just do the obvious fr bro",
+   "kind": "ai"
+  },
+  {
+   "t": 18.809,
+   "user": "Sus_Gamer_67",
+   "text": "+1000 aura",
+   "kind": "filler"
+  },
+  {
+   "t": 18.869,
+   "user": "realAsh",
+   "text": "double clapped",
+   "kind": "ai"
+  },
+  {
+   "t": 19.721,
+   "user": "xXBussinKidXx",
+   "text": "here i go coach???? locked in sigma 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 21.233,
+   "user": "Sus_Gamer_67",
+   "text": "CLIP 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 21.959,
+   "user": "xXBussinKidXx",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.374,
+   "user": "BasedKid",
+   "text": "they miss again, bro is cooked, shotgun goblin mission failed fr",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 26.285,
+   "user": "theUncAndy",
+   "text": "0:16 CLIPPED",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 26.645,
+   "user": "xXBussinKidXx",
+   "text": "@BasedKid W strat, no cap 👀",
+   "kind": "ai",
+   "reply_to": "BasedKid",
+   "tag": "prediction"
+  },
+  {
+   "t": 27.244,
+   "user": "BasedKid",
+   "text": "that DOUBLE ELIMINATED text feel personal, shotgun aura farming unlocked",
+   "kind": "ai"
+  },
+  {
+   "t": 27.458,
+   "user": "Sus_Gamer_67",
+   "text": "@theUncAndy timeout gang 😭",
+   "kind": "ai",
+   "reply_to": "theUncAndy"
+  },
+  {
+   "t": 35.38,
+   "user": "BasedKid",
+   "text": "W, BLUE UMBRELLA BLESS 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 40.277,
+   "user": "theUncAndy",
+   "text": "W",
+   "kind": "filler"
+  },
+  {
+   "t": 40.691,
+   "user": "xXBussinKidXx",
+   "text": "W",
+   "kind": "spam"
+  },
+  {
+   "t": 41.691,
+   "user": "xXBussinKidXx",
+   "text": "@BasedKid town sprint = goated path rn 👀",
+   "kind": "ai",
+   "reply_to": "BasedKid"
+  },
+  {
+   "t": 41.751,
+   "user": "crusty.haver",
+   "text": "POWER ENHANCED and you still sound surprised 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 45.63,
+   "user": "BasedKid",
+   "text": "bro found the Stinger and still moving like it’s a tour",
+   "kind": "ai"
+  },
+  {
+   "t": 48.013,
+   "user": "xXBussinKidXx",
+   "text": "174 and shield crackedddd W strat no cap 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 48.468,
+   "user": "Sus_Gamer_67",
+   "text": "yes 🗿",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 48.935,
+   "user": "theUncAndy",
+   "text": "stephanie i got them",
+   "kind": "ai"
+  },
+  {
+   "t": 50.962,
+   "user": "crusty.haver",
+   "text": "npc stephanie sounds real 💀",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 51.408,
+   "user": "Sus_Gamer_67",
+   "text": "@theUncAndy you summoned stephanie fr fr chat",
+   "kind": "ai",
+   "reply_to": "theUncAndy",
+   "tag": "punchline"
+  },
+  {
+   "t": 59.879,
+   "user": "xXBussinKidXx",
+   "text": "800 xp just to flex, bro ate that chest like it owed rent",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 62.216,
+   "user": "BasedKid",
+   "text": "ZIPLINE BRAIN ACTIVATED",
+   "kind": "ai"
+  },
+  {
+   "t": 67.587,
+   "user": "crusty.haver",
+   "text": "lowkey chill",
+   "kind": "filler"
+  },
+  {
+   "t": 73.171,
+   "user": "xXBussinKidXx",
+   "text": "@crusty.haver npc stephanie w orders still cooking… i take back the bet 😭",
+   "kind": "ai",
+   "reply_to": "crusty.haver",
+   "tag": "callback"
+  },
+  {
+   "t": 74.414,
+   "user": "Sus_Gamer_67",
+   "text": "pick it up. easy.",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 78.732,
+   "user": "theUncAndy",
+   "text": "stephanie potion stack secured 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 86.053,
+   "user": "Sus_Gamer_67",
+   "text": "demon sprite movin",
+   "kind": "ai"
+  },
+  {
+   "t": 90.13,
+   "user": "itsLiam",
+   "text": "yo what happened 😭",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 92.358,
+   "user": "BasedKid",
+   "text": "nah the crosshair is jealous bro, we swung and missed again 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 92.73,
+   "user": "xXFanumGodXx",
+   "text": "chat catch me up",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 94.01,
+   "user": "Sus_Gamer_67",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 95.288,
+   "user": "xXBussinKidXx",
+   "text": "CLIP 1:28",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 97.013,
+   "user": "BasedKid",
+   "text": "chat relax i meant to pressure, not hit 😭",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 97.825,
+   "user": "Sus_Gamer_67",
+   "text": "vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 101.523,
+   "user": "xXBussinKidXx",
+   "text": "yeah we missed first, then shield cracked for real 👀",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 103.31,
+   "user": "BasedKid",
+   "text": "LOCKED IN 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 103.37,
+   "user": "theUncAndy",
+   "text": "😬",
+   "kind": "filler"
+  },
+  {
+   "t": 105.981,
+   "user": "xXBussinKidXx",
+   "text": "bro said stephanie i got them 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 109.796,
+   "user": "crusty.haver",
+   "text": "bro walking like storm owes rent 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 110.284,
+   "user": "itsLiam",
+   "text": "get boss, obviously bro is not him",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 114.886,
+   "user": "Sus_Gamer_67",
+   "text": "ai slop only",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 123.319,
+   "user": "BasedKid",
+   "text": "black-hooded? close range? it’s giving bro is cooked but we push 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 124.709,
+   "user": "itsLiam",
+   "text": "rewatching 0:16 rn 😭",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 124.769,
+   "user": "xXFanumGodXx",
+   "text": "stephanie drop the alarm",
+   "kind": "ai"
+  },
+  {
+   "t": 126.297,
+   "user": "itsLiam",
+   "text": "bro almost went offline",
+   "kind": "ai"
+  },
+  {
+   "t": 127.04,
+   "user": "theUncAndy",
+   "text": "@BasedKid shoot, then reload, then pretend you planned it",
+   "kind": "ai",
+   "reply_to": "BasedKid"
+  },
+  {
+   "t": 130.654,
+   "user": "realAsh",
+   "text": "finish them off before reload completes ohio",
+   "kind": "ai"
+  },
+  {
+   "t": 132.488,
+   "user": "Sus_Gamer_67",
+   "text": "aimed. cooked.",
+   "kind": "ai"
+  },
+  {
+   "t": 137.908,
+   "user": "BasedKid",
+   "text": "OKAY SO WHAT NOW??",
+   "kind": "ai"
+  },
+  {
+   "t": 139.142,
+   "user": "crusty.haver",
+   "text": "‼️‼️‼️",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.202,
+   "user": "xXFanumGodXx",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.262,
+   "user": "xXBussinKidXx",
+   "text": "CLIP IT 2:12 ‼️",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 140.262,
+   "user": "xXBussinKidXx",
+   "text": "ooh i got them 👀",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 140.322,
+   "user": "itsLiam",
+   "text": "🔥🔥🔥",
+   "kind": "spam"
+  },
+  {
+   "t": 140.61,
+   "user": "Sus_Gamer_67",
+   "text": "2:12 clip or im leaving",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 141.499,
+   "user": "realAsh",
+   "text": "high ground era is goated",
+   "kind": "ai"
+  },
+  {
+   "t": 141.631,
+   "user": "theUncAndy",
+   "text": "open container = plus resources W, now don’t panic with high ground 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 141.999,
+   "user": "BasedKid",
+   "text": "+75 ATE",
+   "kind": "ai"
+  },
+  {
+   "t": 143.188,
+   "user": "itsLiam",
+   "text": "@xXBussinKidXx stephanie do the talking fr fr",
+   "kind": "ai",
+   "reply_to": "xXBussinKidXx"
+  },
+  {
+   "t": 145.072,
+   "user": "crusty.haver",
+   "text": "wait another person already??",
+   "kind": "ai"
+  },
+  {
+   "t": 145.928,
+   "user": "xXBussinKidXx",
+   "text": "w bussin 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 146.672,
+   "user": "theUncAndy",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 147.553,
+   "user": "itsLiam",
+   "text": "now finish it blud, stop dancing",
+   "kind": "ai"
+  },
+  {
+   "t": 149.023,
+   "user": "xXFanumGodXx",
+   "text": "@realAsh power eliminated?? chat we cooking or just witnessing chaos",
+   "kind": "ai",
+   "reply_to": "realAsh"
+  },
+  {
+   "t": 152.12,
+   "user": "BasedKid",
+   "text": "🗿",
+   "kind": "filler"
+  },
+  {
+   "t": 154.0,
+   "user": "crusty.haver",
+   "text": "what song is this",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 155.475,
+   "user": "Sus_Gamer_67",
+   "text": "free fall 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 156.507,
+   "user": "crusty.haver",
+   "text": "wait what game?? rescue board lore??",
+   "kind": "ai"
+  },
+  {
+   "t": 159.998,
+   "user": "xXBussinKidXx",
+   "text": "@crusty.haver bro never tells 💀",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "crusty.haver"
+  },
+  {
+   "t": 163.396,
+   "user": "xXBussinKidXx",
+   "text": "shield cracked elimination?! okay ok ok this is mogged gameplay fr fr 👀",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 164.029,
+   "user": "BasedKid",
+   "text": "bro landed like a rockstar, keep the weapon up",
+   "kind": "ai"
+  },
+  {
+   "t": 165.184,
+   "user": "theUncAndy",
+   "text": "@xXBussinKidXx theUncAndy was wrong before, prove it again unc 🙏",
+   "kind": "ai",
+   "reply_to": "xXBussinKidXx"
+  },
+  {
+   "t": 170.424,
+   "user": "xXFanumGodXx",
+   "text": "oh okay bro AIM ON POINT??",
+   "kind": "ai"
+  },
+  {
+   "t": 170.955,
+   "user": "BasedKid",
+   "text": "WATER ANGLE?? 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 171.723,
+   "user": "theUncAndy",
+   "text": "okay ok, no more near-death, we chilling now 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 179.564,
+   "user": "theUncAndy",
+   "text": "okay i'll take it 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 191.045,
+   "user": "itsLiam",
+   "text": "reloading. forward. free xp, slippin barrel",
+   "kind": "ai"
+  },
+  {
+   "t": 191.105,
+   "user": "xXBussinKidXx",
+   "text": "do not stop",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 191.933,
+   "user": "crusty.haver",
+   "text": "1:28 >>>",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 196.183,
+   "user": "Sus_Gamer_67",
+   "text": "we got none 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 199.566,
+   "user": "crusty.haver",
+   "text": "dont",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 200.051,
+   "user": "itsLiam",
+   "text": "hill time, right?? l incoming",
+   "kind": "ai"
+  },
+  {
+   "t": 207.427,
+   "user": "theUncAndy",
+   "text": "no excuses 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 210.0,
+   "user": "xXFanumGodXx",
+   "text": "sens??",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 213.111,
+   "user": "theUncAndy",
+   "text": "@xXFanumGodXx mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "xXFanumGodXx"
+  },
+  {
+   "t": 215.0,
+   "user": "BasedKid",
+   "text": "we win bc chat listened… finally",
+   "kind": "ai"
+  },
+  {
+   "t": 216.028,
+   "user": "Sus_Gamer_67",
+   "text": "ai slop only",
+   "kind": "ai"
+  },
+  {
+   "t": 220.552,
+   "user": "crusty.haver",
+   "text": "color buildings locked in",
+   "kind": "ai"
+  },
+  {
+   "t": 221.725,
+   "user": "xXFanumGodXx",
+   "text": "stephanie interrogation?? ask again bro is NOT HIM 💀",
+   "kind": "ai"
+  },
+  {
+   "t": 223.042,
+   "user": "theUncAndy",
+   "text": "@crusty.haver W take",
+   "kind": "filler",
+   "reply_to": "crusty.haver"
+  },
+  {
+   "t": 230.61,
+   "user": "Sus_Gamer_67",
+   "text": "gtg mom said bed 💀",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 235.436,
+   "user": "xXFanumGodXx",
+   "text": "@Sus_Gamer_67 W viewer leaving",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "Sus_Gamer_67"
+  },
+  {
+   "t": 238.149,
+   "user": "xXBussinKidXx",
+   "text": "locked in, no delay fr fr 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 240.074,
+   "user": "itsLiam",
+   "text": "2:12 still living in my head",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 244.134,
+   "user": "theUncAndy",
+   "text": "another 50 through the yellow trees, like npc motivation 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 248.63,
+   "user": "xXFanumGodXx",
+   "text": "keep goinggg do not stop",
+   "kind": "ai"
+  },
+  {
+   "t": 248.861,
+   "user": "crusty.haver",
+   "text": "npc stephanie time unc?",
+   "kind": "ai"
+  },
+  {
+   "t": 250.384,
+   "user": "theUncAndy",
+   "text": "hold it 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 260.11,
+   "user": "itsLiam",
+   "text": "bro if it’s empty, just rotate faster than chat’s decisions",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 260.865,
+   "user": "BasedKid",
+   "text": "NO STOP TILL VICTORY, FR FR",
+   "kind": "ai"
+  },
+  {
+   "t": 263.816,
+   "user": "xXBussinKidXx",
+   "text": "center storm? W strat 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 264.454,
+   "user": "itsLiam",
+   "text": "yes 🗿",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 269.403,
+   "user": "xXBussinKidXx",
+   "text": "goated",
+   "kind": "filler"
+  },
+  {
+   "t": 271.485,
+   "user": "BasedKid",
+   "text": "high ground only, bro is NOT HIM",
+   "kind": "ai"
+  },
+  {
+   "t": 272.153,
+   "user": "xXFanumGodXx",
+   "text": "mirror structure? thats fanum tax time",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 274.729,
+   "user": "BasedKid",
+   "text": "@xXFanumGodXx L take",
+   "kind": "filler",
+   "reply_to": "xXFanumGodXx"
+  },
+  {
+   "t": 279.15,
+   "user": "itsLiam",
+   "text": "stephanie said hold",
+   "kind": "ai"
+  },
+  {
+   "t": 282.204,
+   "user": "xXBussinKidXx",
+   "text": "look at those colorful rails, bro scanning like it’s a museum tour",
+   "kind": "ai"
+  },
+  {
+   "t": 284.369,
+   "user": "xXBussinKidXx",
+   "text": "😹😹",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 288.787,
+   "user": "BasedKid",
+   "text": "CLIP 4:40",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 289.911,
+   "user": "BasedKid",
+   "text": "100% trust",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 290.849,
+   "user": "xXFanumGodXx",
+   "text": "ferris wheel arc poll W or L? chat dont gas it up",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 292.817,
+   "user": "crusty.haver",
+   "text": "ferris wheel arc is crazy bc bro said “waste of time” then *instantly* rode it 💀 chat: ferris wheel = storm insurance?? no. regret tax.",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 293.817,
+   "user": "crusty.haver",
+   "text": "@xXFanumGodXx waste of time copypasta already cooked 😭",
+   "kind": "ai",
+   "reply_to": "xXFanumGodXx",
+   "tag": "punchline"
+  },
+  {
+   "t": 294.317,
+   "user": "BasedKid",
+   "text": "ferris wheel arc is crazy bc bro said “waste of time” then *instantly* rode it 💀 chat: ferris wheel = storm insurance?? no. regret tax.",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 294.821,
+   "user": "theUncAndy",
+   "text": "ferris wheel zen 😭",
+   "kind": "ai"
+  },
+  {
+   "t": 297.903,
+   "user": "itsLiam",
+   "text": "“get off that ferris wheel” but the ferris wheel is doing the controlling fr 😭",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 299.889,
+   "user": "theUncAndy",
+   "text": "nah lil bro instant L regret",
+   "kind": "ai",
+   "tag": "punchline"
+  }
+ ]
+}

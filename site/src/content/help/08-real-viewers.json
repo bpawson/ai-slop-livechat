@@ -1,0 +1,33 @@
+{
+ "id": "real-viewers",
+ "title": "Real viewers & moderation",
+ "articles": [
+  {
+   "id": "drop-page",
+   "q": "How does the drop page work?",
+   "html": "<p>Your own page at <code>/c/yourhandle</code> where viewers leave a name and a comment, with no sign-up. You approve what goes in. <a href=\"/plugins/#drop\">Show me</a>, or <a href=\"/plugins/#demo-h\">try it as a viewer</a>.</p>"
+  },
+  {
+   "id": "moderation",
+   "q": "How is moderation handled?",
+   "html": "<p>Every message passes an automatic moderation filter first; flagged ones never reach you. Everything else waits in your queue as <b>pending</b>. Nothing appears in a video unless you approve it, and you can reject or delete anything at any time. Spam is slowed down by rate limits and a small check the viewer's browser does without them noticing.</p>"
+  },
+  {
+   "id": "real-placement",
+   "q": "Where do real comments land in the chat?",
+   "html": "<p>Each approved comment is matched to the moment it fits: a prediction about a clutch lands right after the clutch; generic hype lands near the start. Up to {{freeReal}} real comments go into one chat on Free, {{packReal}} {{lock}}. Used comments are marked so they aren't repeated in your next video unless you choose them.</p>\n<p>More waiting than fit? In Make step 2, pick the first to come in or the most-liked, and slide how many go in. Likes come from YouTube and from a paste's likes column; comments without likes (drop page, Discord) count after every liked one, newest first. The rest wait for the next video.</p>",
+   "show": "real-pick"
+  },
+  {
+   "id": "shout-out",
+   "q": "How do viewers find out they made it in?",
+   "show": "shout",
+   "html": "<p>Once the chat is written, Make step 5 (and the video in Community, under Videos) has a comment ready for YouTube: every real viewer in the chat with their moment, like <code>0:42 dan: bet you get a shotgun kill</code>. Copy it, paste it under the video and pin it; YouTube turns each time into a link to that moment. YouTube doesn't let apps post or pin comments, so that part is yours. A watch page lists them too, each with a share card.</p>"
+  },
+  {
+   "id": "viewer-privacy",
+   "q": "What do viewers agree to?",
+   "html": "<p>The drop page tells them their name and message may appear in your videos with a ✅ badge and not to share personal information. We store only the name, message and time; their network address only as a one-way hash, deleted after 30 days. Viewers can ask us to remove a comment via <a href=\"#contact\">contact</a>.</p>"
+  }
+ ]
+}

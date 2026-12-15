@@ -1,0 +1,95 @@
+---
+// The Sign in face: the email form (signin.js), what an emailed link's error means, and the two ways in for
+// someone new. A signed-in visitor sees who they are instead, with the way out.
+import './forms.css';
+import offer from '../../content/offer.json';
+---
+<div class="si kit">
+  <div class="si-main">
+    <h1>Sign in</h1>
+    <p class="lede">We email you a link. Click it and you're in. No password, ever.</p>
+    <div class="note bad" role="alert" data-error hidden></div>
+    <div class="note" role="status" data-note hidden></div>
+    <div data-slot><p class="small">Checking whether you're signed in...</p></div>
+    <ol class="steps" aria-label="How it works">
+      <li><b>1</b>Put your email in. New here? That makes your free account.</li>
+      <li><b>2</b>Open the email and click the link. It works once, for 15 minutes.</li>
+      <li><b>3</b>You're in. Next time, the same thing.</li>
+    </ol>
+  </div>
+  <aside class="si-side" aria-label="New here">
+    <section class="card">
+      <h2>New here?</h2>
+      <p>The same form makes your free account: {offer.inline}. Then Make sets up the rest: your crowd, your drop page and where viewers' comments come from.</p>
+      <a class="go yellow" href="/make/">Set up in Make</a>
+    </section>
+    <section class="card">
+      <h2>Just looking?</h2>
+      <p>The demo runs the whole tool in your browser with our clip. No account, nothing sent.</p>
+      <a class="pick" href="/make/?demo=1&amp;sample=1">Try the demo</a>
+    </section>
+  </aside>
+</div>
+
+<style>
+  .si { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 26px; max-width: 1020px; }
+  .si-side { display: grid; gap: 14px; align-content: start; padding-top: 4px; }
+  .si-side p { font-size: 16px; }
+  .si :global(.signin) { max-width: 520px; padding: 18px 20px; }
+  .si :global(.signin h2) { font-size: 21px; }
+  .si :global(.tips summary) { cursor: pointer; font-weight: 700; }
+  .si :global(.tips ul) { margin: 8px 0 0; padding-left: 20px; font-size: 15.5px; }
+  .si :global(.who) { max-width: 520px; display: grid; gap: 10px; }
+  .pick { display: inline-block; text-decoration: none; }
+  .steps { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 6px; max-width: 520px; font-size: 16px; }
+  .steps li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: baseline; }
+  .steps b { min-width: 24px; padding: 0 4px; text-align: center; background: var(--ink); color: var(--yellow); }
+  @media (max-width: 900px) { .si { grid-template-columns: 1fr; gap: 18px; } }
+</style>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { signInForm, loginError } from './signin.js';
+  import { getMe, signOut, safeNext, markBar } from './session.js';
+  import { h } from './ui.js';
+  import offer from '../../content/offer.json';
+
+  onFace('signin', (el) => {
+    const qs = new URLSearchParams(location.search);
+    const next = safeNext(qs.get('next'));
+    const slot = /** @type {HTMLElement} */ (el.querySelector('[data-slot]'));
+    const err = /** @type {HTMLElement} */ (el.querySelector('[data-error]'));
+    const note = /** @type {HTMLElement} */ (el.querySelector('[data-note]'));
+    let form = /** @type {{ stop: () => void } | null} */ (null), gone = false;
+    markBar();
+
+    const bad = loginError(qs.get('login_error')); // our words for the server's known messages, never the address's
+    if (bad) { err.replaceChildren(h('b', {}, bad.said), ' ', bad.todo); err.hidden = false; }
+    if (qs.get('signed_out')) { note.textContent = "You're signed out on this browser."; note.hidden = false; }
+    if (qs.get('deleted')) { note.textContent = 'Your account was deleted and you’re signed out. Thanks for trying AI Slop Livechat.'; note.hidden = false; }
+
+    (async () => {
+      let me = null;
+      try { me = await getMe(); } catch { /* offline: still show the form */ }
+      if (gone) return;
+      if (me && qs.has('next')) { location.replace(next); return; }
+      if (me) {
+        slot.replaceChildren(h('section', { class: 'who card' },
+          h('h2', {}, "You're signed in"),
+          h('p', {}, 'As ', h('b', {}, me.user?.email || ''), '.'),
+          h('div', { class: 'row' }, h('a', { class: 'go', href: '/make/' }, 'Make a chat'), h('a', { class: 'pick', href: '/community/' }, 'Community'),
+            h('a', { class: 'pick', href: '/account/' }, 'Account'),
+            h('button', { type: 'button', class: 'pick', onclick: signOut }, 'Sign out'))));
+        return;
+      }
+      const f = signInForm({ next, title: '', focus: !bad && document.activeElement === document.body });
+      form = f;
+      // came from a Buy button: say which pack this sign-in is for
+      const buy = (() => { try { return new URL(next, location.origin).searchParams.get('buy'); } catch { return null; } })();
+      const pack = offer.packs.find((p) => p.id === buy);
+      const forPack = pack ? [h('p', { class: 'note' }, `Sign in to buy the ${pack.name}: ${pack.minutes} minutes for $${pack.usd}. After the link, you go straight to paying.`)] : [];
+      slot.replaceChildren(...forPack, f.el);
+    })();
+    return () => { gone = true; form?.stop(); };
+  });
+</script>

@@ -1,0 +1,22 @@
+{
+ "id": "workspace-tools",
+ "title": "Editor, Shorts & watch pages",
+ "articles": [
+  {
+   "id": "chat-editor",
+   "q": "Can I edit what chat says?",
+   "html": "<p>Yes. Step 4 of Make, <b>Fix anything</b>, lists the messages around the playhead. Fix a line, swap the chatter, delete, nudge timing by half a second, pin a message (shown as a 📌 bar), or add your own lines as the creator with a 🎥 badge. Undo and redo work as you'd expect, and <b>Save edits</b> stores a new version. Saving is free.</p>\n<p><b>Redo this part</b> rewrites 2 seconds to 2 minutes of chat in the same crowd, from the saved analysis. It costs a quarter of the window's length in minutes (refunded if it fails). Real viewers' messages can be moved or pinned but never rewritten.</p>",
+   "show": "lines"
+  },
+  {
+   "id": "shorts",
+   "q": "How do I make Shorts with the chat on?",
+   "html": "<p>Pick Shorts in step 5 once you have a chat: it suggests the best moments as 15 to 60 second vertical clips. <a href=\"/plugins/#shorts\">Show me</a>.</p>"
+  },
+  {
+   "id": "watch-pages",
+   "q": "What is a watch-with-chat page?",
+   "html": "<p>A public page at <code>/w/your-page</code> where viewers watch your video, played from your own YouTube upload, with the AI chat replaying in sync beside it or over it. No render and no re-upload. In Make, once your chat is ready, publish it with the YouTube link and an optional title. If you added an intro before uploading, set the chat offset (for example 12 seconds).</p>\n<p>You can have {{freePages}} page live on Free and {{packPages}} {{lock}}. The page keeps its own copy of the chat, so it stays up after the 30-day job retention until you unpublish it. The AI label is always shown. <a href=\"/plugins/#watch\">Show me</a>.</p>"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+/* The Make face's frame: the head with the steps bar, the notice line, the preview beside (or over) the step,
+   the Back / Next bar, the small controls every step uses, and the dialogs. Colours: src/styles/base.css only.
+   The face's panel (.in) is fixed: .mk fills it and scrolls inside itself, the preview always in view. */
+
+.mk {
+  height: 100%; display: flex; flex-direction: column; gap: 8px; min-height: 0;
+  container: mk / inline-size; font-size: 16px; line-height: 1.4;
+}
+.mk[data-drop] { outline: 4px dashed var(--ink); outline-offset: -4px; }
+
+/* ---------- the head: the name, the five steps, help ---------- */
+.mk-head { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
+.mk .mk-head h1 { font-size: 26px; margin: 0; letter-spacing: -.4px; white-space: nowrap; }
+.mk-bar { flex: 1 1 auto; min-width: 0; }
+.mk-bar ol { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
+.mk-bar li { flex: 1 1 auto; min-width: 0; } /* a longer name gets the room it needs, so none is cut short */
+.mk-bar button {
+  width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 0 7px; cursor: pointer; text-align: left;
+  padding: 4px 8px; background: var(--btn); border: 1px solid var(--btn-line); border-bottom-width: 3px; color: var(--ink); font-weight: 700; white-space: nowrap;
+}
+.mk-bar button:hover { background: var(--btn-hover); }
+.mk-bar b { grid-row: span 2; align-self: center; background: var(--ink); color: var(--yellow); padding: 0 6px; }
+.mk-bar small { grid-column: 2; font-weight: 400; font-size: 12.5px; line-height: 1.1; color: var(--ink-3); min-height: 1.1em; }
+.mk-bar-name { overflow: hidden; text-overflow: ellipsis; }
+.mk-bar-short { display: none; }
+.mk-bar [aria-current="step"] { background: var(--yellow); border-color: var(--yellow-d); }
+.mk-bar [data-state="done"] small::before { content: "✓ "; }
+.mk-tools { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 15px; white-space: nowrap; }
+.mk small { font-size: max(12px, .85em); }
+.mk .fr { font-size: 12px; }
+.mk input[type="file"] { max-width: 100%; }
+.mk kbd { font-size: 13px; background: var(--ink); color: var(--on-ink); padding: 0 5px; }
+
+/* while the account is checked: in the panel's margin above the head, so nothing moves when it goes */
+.mk { position: relative; }
+.mk .mk-loading { position: absolute; right: 0; bottom: 100%; margin: 0 0 2px; font-size: 13px; line-height: 1.3; white-space: nowrap; color: var(--ink-2); }
+
+/* ---------- the notice line: what just happened, with Undo ---------- */
+.mk-note {
+  display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 12px;
+  background: var(--ink); color: var(--on-ink); border-left: 6px solid var(--yellow); font-size: 15.5px;
+}
+.mk-note > span { flex: 1; }
+.mk-note[data-kind="warn"] { background: var(--yellow); color: #000; border-left-color: var(--ink); }
+.mk-note[data-kind="bad"] { font-weight: 700; }
+.mk-note .mk-btn { padding: 2px 10px; }
+.mk-note .mk-x { color: inherit; }
+
+/* ---------- the body: preview + step ---------- */
+.mk-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(340px, 1fr); gap: 16px; }
+.mk-side { min-height: 0; display: flex; flex-direction: column; }
+.mk-pane {
+  /* position: anything placed inside it (the labels only screen readers get) stays inside it, so the face itself
+     never gets something to scroll and the whole tool can't slide up under a click or a Tab */
+  position: relative; flex: 1; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; padding: 2px 12px 14px 2px;
+  scrollbar-color: var(--scroll) transparent;
+}
+.mk-stepnav { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 3px solid var(--ink); position: relative; }
+.mk-below { order: -1; background: var(--ink); color: var(--on-ink); font-size: 12.5px; font-weight: 700; padding: 2px 8px; white-space: nowrap; pointer-events: none; }
+.mk-stepnav [data-back] { order: -2; }
+.mk-stepnav [data-next] { margin-left: auto; }
+.mk-tour { background: var(--ink); color: var(--on-ink); padding: 10px 12px; margin-bottom: 8px; border-left: 6px solid var(--yellow); }
+.mk-tour p { margin: 0 0 6px; }
+.mk-tour .mk-btn { color: var(--ink); }
+[data-tour-spot], [data-lit] { outline: 4px solid var(--yellow); outline-offset: 3px; }
+
+/* the preview: video, the chat drawn over it, the timeline. Stays in view through all five steps. */
+.mk-preview { min-height: 0; display: flex; flex-direction: column; gap: 6px; }
+.mk-preview > * { flex: none; }
+.mk-preview > .mk-screen { position: relative; background: #000; border: 2px solid #000; aspect-ratio: 16 / 9; flex: 0 1 auto; min-height: 140px; }
+.mk-screen video, .mk-screen canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.mk-screen canvas { pointer-events: none; }
+.mk-tag, .mk-livetag { position: absolute; top: 8px; left: 8px; font-size: 13px; font-weight: 700; padding: 2px 7px; pointer-events: none; }
+.mk-tag { background: var(--paint); color: var(--ink); }
+.mk-livetag { background: var(--yellow); color: #000; left: auto; right: 8px; }
+.mk-fileline { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0; }
+.mk-fileline span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mk-timeline canvas { display: block; width: 100%; height: 46px; cursor: pointer; border: 2px solid #000; }
+.mk-legend { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 3px 8px; font-size: 13px; background: var(--chat); color: var(--chat-ink); }
+.mk-legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 5px; vertical-align: -1px; background: var(--card-line); }
+.mk-legend .k-hot::before { background: var(--yellow); }
+.mk-legend .k-real::before { background: var(--chat-ink); width: 3px; }
+.mk-legend .k-pin::before { background: none; height: 0; border-top: 4px dashed var(--paint); vertical-align: 3px; }
+.mk-legend .k-star::before { display: none; }
+.mk-jokes { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 4px 0 0; font-size: 14px; }
+.mk-jk-h { white-space: nowrap; }
+
+/* ---------- the small controls every step uses ---------- */
+.mk-btn {
+  display: inline-block; cursor: pointer; text-decoration: none; font-weight: 700; font-size: 15px; padding: 6px 12px;
+  background: var(--btn); border: 1px solid var(--btn-line); border-bottom-width: 3px; color: var(--ink);
+}
+.mk-btn:hover { background: var(--btn-hover); }
+.mk-btn.sm { font-size: 14px; padding: 4px 9px; min-height: 28px; }
+.mk-btn.dark { background: var(--ink); color: var(--on-ink); border-color: #000; }
+.mk-btn:disabled, .go:disabled, .pick:disabled { opacity: .5; cursor: not-allowed; }
+.mk-link { background: none; border: 0; padding: 3px 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.mk-x { background: none; border: 0; cursor: pointer; font-size: 22px; line-height: 1; min-width: 30px; min-height: 30px; padding: 0 4px; color: var(--ink); }
+.mk-chip { font-size: 14px; padding: 4px 9px; min-height: 28px; }
+.mk-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.mk .small { font-size: 14.5px; }
+.mk-eff { font-size: 14px; color: var(--ink-2); margin: 2px 0 0; }
+.mk-errline { background: var(--ink); color: var(--yellow); font-weight: 700; padding: 4px 8px; font-size: 14.5px; }
+.mk-lockt { font-style: normal; font-size: 12px; font-weight: 700; background: var(--ink); color: var(--on-ink); padding: 1px 5px; margin-left: 6px; vertical-align: 1px; }
+.mk-lockt::before { content: "🔒 "; }
+.mk fieldset { border: 0; padding: 0; margin: 0 0 14px; min-width: 0; }
+.mk legend { font-weight: 700; padding: 0; margin-bottom: 6px; font-size: 16.5px; }
+.mk-field { display: grid; gap: 3px; margin: 0 0 10px; }
+.mk-field label { font-weight: 700; font-size: 15px; }
+.mk input[type="text"], .mk input[type="email"], .mk input[type="url"], .mk input[type="number"], .mk input[type="search"], .mk select, .mk textarea {
+  background: var(--btn-hover); border: 1px solid var(--btn-line); border-bottom-width: 2px; padding: 5px 8px; font-size: 15.5px; min-width: 0; max-width: 100%;
+}
+.mk input[type="number"] { width: 7em; }
+.mk input:focus-visible, .mk select:focus-visible, .mk textarea:focus-visible { outline: 3px solid var(--yellow); outline-offset: 0; border-color: var(--ink); }
+.mk [aria-invalid="true"] { border-color: var(--ink); border-width: 2px 2px 3px; }
+.mk input[type="range"] { width: 100%; height: 26px; accent-color: var(--ink); }
+.mk input[type="checkbox"], .mk input[type="radio"] { accent-color: var(--ink); width: 24px; height: 24px; margin: 0; flex: none; }
+.mk input[type="color"] { width: 48px; height: 30px; padding: 1px; border: 1px solid var(--btn-line); background: var(--btn); }
+.mk-check { display: flex; gap: 8px; align-items: flex-start; margin: 0 0 8px; }
+.mk-check input { margin-top: 0; }
+.mk-check.inline { display: inline-flex; margin: 0; align-items: center; }
+.mk-check.inline input { margin: 0; }
+.mk-opt { display: flex; gap: 8px; align-items: flex-start; padding: 7px 9px; margin: 0 0 5px; background: var(--card); border: 1px solid var(--card-line); cursor: pointer; }
+.mk-opt input { margin-top: 0; }
+.mk-opt:has(input:checked) { border-color: var(--ink); box-shadow: inset 4px 0 0 var(--ink); }
+.mk-opt:has(input:disabled) { opacity: .6; cursor: not-allowed; }
+/* a row of radios as pressable buttons */
+.mk-seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.mk-seg legend { flex-basis: 100%; }
+.mk-seg > label { position: relative; }
+.mk-seg > label input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; cursor: pointer; }
+.mk-seg > label span { display: block; padding: 5px 11px; background: var(--btn); border: 1px solid var(--btn-line); border-bottom-width: 3px; font-weight: 700; font-size: 15px; }
+.mk-seg > label input:checked + span { background: var(--ink); color: var(--on-ink); border-color: #000; }
+.mk-seg > label input:focus-visible + span { outline: 3px solid var(--yellow); outline-offset: 1px; }
+.mk-seg > label input:disabled + span { opacity: .5; }
+.mk-seg small { font-weight: 400; }
+.mk-seg .mk-eff { flex-basis: 100%; }
+/* a slider with its value and what it does */
+.mk-slider { margin: 0 0 12px; }
+.mk-sl-head { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; }
+.mk-sl-head label { font-weight: 700; }
+.mk-out { font-variant-numeric: tabular-nums; }
+.mk-ends { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--ink-3); }
+/* "More options": one click under the first pass */
+.mk-more { margin: 4px 0 14px; border-top: 1px solid var(--rule); }
+.mk-more > summary { cursor: pointer; padding: 8px 0; min-height: 40px; font-weight: 700; list-style-position: inside; }
+.mk-more > summary span { font-weight: 400; font-size: 14px; color: var(--ink-3); margin-left: 6px; }
+.mk-more[open] > summary { margin-bottom: 6px; }
+.mk-more h3 { font-size: 16.5px; margin: 14px 0 8px; }
+
+/* ---------- dialogs ---------- */
+.mk-dlg {
+  max-width: min(640px, calc(100vw - 24px)); width: 100%; max-height: calc(100dvh - 24px); padding: 18px 20px;
+  background: var(--paint); color: var(--ink); border: 2px solid #000; box-shadow: 0 10px 0 var(--ink);
+}
+.mk-dlg::backdrop { background: var(--floor); }
+.mk-dlg h2 { font-size: 22px; margin: 0 0 10px; }
+.mk-dlg h3 { font-size: 16.5px; margin: 12px 0 4px; }
+.mk-keylist { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; }
+.mk-keylist dd { margin: 0; }
+
+/* a face too narrow for the name, the five steps and help on one line: the name and help on top, the steps under */
+@container mk (max-width: 1140px) {
+  .mk-bar { flex-basis: 100%; order: 2; }
+  .mk-tools { margin-left: auto; }
+}
+
+/* ---------- narrow faces (768 and phones): the preview on top, the step under it ---------- */
+@container mk (max-width: 720px) {
+  .mk .mk-head h1 { font-size: 20px; }
+  .mk-head { gap: 6px; }
+  .mk-bar { flex-basis: 100%; order: 2; }
+  .mk-bar button { padding: 5px 6px; gap: 0 5px; min-height: 36px; }
+  .mk-bar small { display: none; }
+  .mk-bar b { grid-row: auto; }
+  .mk-bar button:not([aria-current]) .mk-bar-name { display: none; }
+  .mk-bar button:not([aria-current]) .mk-bar-short { display: block; overflow: hidden; text-overflow: ellipsis; }
+  .mk-bar li { flex: 1 1 0; }
+  .mk-bar li:has([aria-current]) { flex: 0 1 auto; } /* the step you're on keeps its whole name; the others share the rest */
+  .mk-tools { margin-left: auto; font-size: 14px; }
+  .mk-body { display: flex; flex-direction: column; gap: 8px; }
+  .mk-preview { flex: none; gap: 4px; }
+  .mk-preview > .mk-screen { flex: none; width: 100%; max-width: calc(26dvh * 16 / 9); align-self: center; min-height: 0; }
+  /* a short phone: the video and the timeline give the step more room */
+  @media (max-height: 900px) {
+    .mk-preview > .mk-screen { max-width: calc(19dvh * 16 / 9); }
+    .mk-legend { display: none; }
+    .mk-timeline canvas { height: 28px; }
+    .mk-step h2 { margin-bottom: 4px; }
+  }
+  .mk-legend { gap: 0 8px; font-size: 12px; padding: 2px 6px; }
+  .mk-timeline canvas { height: 34px; }
+  .mk-side { flex: 1; }
+  .mk-pane { padding-right: 4px; }
+  .mk-stepnav { padding-top: 6px; }
+  .mk-stepnav button { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mk-stepnav [data-back] span { display: none; }
+  .mk-stepnav [data-back] { flex: none; }
+  .mk-stepnav [data-next] { max-width: 74%; }
+  .mk-stepnav [data-back][hidden] + [data-next] { max-width: 100%; } /* step 1 has no Back: Next takes the room */
+  /* no room for the words beside Back and Next: the step fades out at the bottom instead, so nothing sits over it */
+  .mk-below { display: none; }
+  .mk-side:has(.mk-below:not([hidden])) .mk-pane { mask-image: linear-gradient(#000 calc(100% - 36px), transparent); }
+  /* only what this step needs under the video: the file line on step 1, the running jokes on 3 and 4 */
+  .mk:not([data-step="1"]) .mk-fileline { display: none; }
+  .mk-fileline > span { font-size: 13px; }
+  .mk-jokes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .mk:is([data-step="1"], [data-step="2"], [data-step="5"]) .mk-jokes { display: none; }
+}
+@media (pointer: coarse) {
+  .mk-btn, .go, .pick, .mk-bar button, .mk-seg > label span { min-height: 44px; }
+  .mk-btn.sm, .mk-chip { min-height: 40px; }
+  .mk-x { min-width: 44px; min-height: 44px; }
+}
+/* a short window (a phone on its side, a small phone): the head is one line, the name and each step's notes only
+   for screen readers, so the step under (or beside) the video keeps real room */
+@media (max-height: 600px) {
+  .mk { gap: 6px; }
+  .mk .mk-head h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .mk-bar small { display: none; }
+  .mk-bar b { grid-row: auto; }
+  .mk-bar button { min-height: 40px; padding: 4px 6px; }
+  .mk-step h2 { font-size: 18px; margin-bottom: 4px; }
+  .mk-step h2 b { font-size: 17px; }
+  .mk-stepnav { padding-top: 5px; }
+  .mk-stepnav :is(.go, .mk-btn) { min-height: 40px; padding-block: 6px; }
+  /* wide and short (a phone on its side): the head on one line, the video beside the step instead of over it, the
+     video taking the height that's left (letterboxed) */
+  @container mk (min-width: 480px) {
+    .mk-head { flex-wrap: nowrap; }
+    .mk-bar { order: 0; flex-basis: auto; }
+    .mk-bar button:not([aria-current]) .mk-bar-name { display: none; }
+    .mk-bar button:not([aria-current]) .mk-bar-short { display: block; overflow: hidden; text-overflow: ellipsis; }
+    .mk-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 12px; }
+    .mk-preview > .mk-screen { flex: 1 1 0; min-height: 96px; max-width: none; aspect-ratio: auto; }
+    .mk-legend { display: none; }
+    .mk-timeline canvas { height: 28px; }
+    .mk-jokes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    /* as on a narrow face: only what this step needs under the video */
+    .mk:not([data-step="1"]) .mk-fileline { display: none; }
+    .mk:is([data-step="1"], [data-step="2"], [data-step="5"]) .mk-jokes { display: none; }
+  }
+  @container mk (min-width: 480px) and (max-width: 640px) {
+    .mk-bar button:not([aria-current]) .mk-bar-short { display: none; }
+    .mk-bar button:not([aria-current]) { justify-content: center; grid-template-columns: auto; }
+  }
+}
+@container mk (max-width: 480px) {
+  [data-keys-open] { display: none; } /* a phone has no keyboard */
+  .mk-bar button:not([aria-current]) .mk-bar-short { display: none; }
+  .mk-bar button:not([aria-current]) { justify-content: center; grid-template-columns: auto; }
+  .mk-tools { font-size: 14px; }
+  .mk-jokes .mk-chip { white-space: nowrap; }
+}
+/* the smallest phones: the step you're on by its short name too, so the other four stay big enough to press */
+@container mk (max-width: 300px) {
+  .mk-bar [aria-current] .mk-bar-name { display: none; }
+  .mk-bar [aria-current] .mk-bar-short { display: block; }
+}

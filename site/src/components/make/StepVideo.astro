@@ -1,0 +1,52 @@
+---
+// Step 1, your video: which video, what it is, and (under More options) how it's watched. The first-time
+// questions (Easy setup) start from here. src/tool/video.js runs it.
+import { CONTENT_PRESETS } from '../../tool/words.js';
+---
+<section class="mk-step" id="step-1" data-step="1" aria-labelledby="mk-h1">
+  <h2 id="mk-h1" tabindex="-1"><b>1</b> Your video</h2>
+  <p class="mk-setupline" data-first-line hidden id="spot-setup" data-spot="setup">
+    <span><span data-first-text>New here?</span> <button type="button" class="mk-link" data-tour>Show me around</button>, or answer 5 questions: <button type="button" class="mk-link" data-setup-open>Easy setup</button>.</span>
+    <button type="button" class="mk-x" data-first-hide aria-label="Hide this line">×</button>
+  </p>
+
+  <fieldset class="mk-src" id="spot-source" data-spot="source">
+    <legend>Which video?</legend>
+    <label class="mk-opt"><input type="radio" name="mk-src" value="sample" checked /> <span><b>Our clip</b> 45 seconds of Fortnite, nobody talking. Its sample chat plays with no account.</span></label>
+    <label class="mk-opt"><input type="radio" name="mk-src" value="file" /> <span><b>Your own video</b> MP4, MOV, MKV or WebM.</span></label>
+    <p class="mk-pick">
+      <label class="mk-btn" for="mk-file">Pick your video</label>
+      <input type="file" id="mk-file" class="mk-file" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,.mkv,.mov" data-file />
+      <span class="small" data-file-name>or drop it anywhere on this face</span>
+    </p>
+    <p class="small">It stays on your computer. Only snapshots and the sound are sent, and nothing is charged until step 3.</p>
+  </fieldset>
+
+  <div class="mk-before" data-before hidden id="spot-before" data-spot="before">
+    <label for="mk-before">A video you made before</label>
+    <select id="mk-before" data-before-list></select>
+    <p class="small" data-before-note></p>
+  </div>
+
+  <fieldset class="mk-what" aria-describedby="mk-what-note" id="spot-what" data-spot="what">
+    <legend>What is it?</legend>
+    <div class="mk-presets">
+      {CONTENT_PRESETS.map((p) => (
+        <button type="button" class="mk-preset" data-preset={p.id} aria-pressed="false">{p.name}</button>
+      ))}
+    </div>
+    <p class="small" id="mk-what-note" data-what-note>Each one tells it what it's watching, puts the chat clear of that game's HUD and suggests a crowd.</p>
+  </fieldset>
+
+  <details class="mk-more" data-more="1" id="spot-more-1" data-spot="more-1">
+    <summary>More options <span>your own words, how often it looks, sound</span></summary>
+    <p class="mk-lock" data-locked hidden>Fixed for this video: it has already been watched. Start a new video to change these.</p>
+    <p class="mk-field" id="spot-describe" data-spot="describe">
+      <label for="mk-context">Describe it in your own words</label>
+      <input type="text" id="mk-context" maxlength="120" data-context aria-describedby="mk-context-n" />
+      <span class="small" id="mk-context-n">What the AI is told it's watching. Up to 120 characters.</span>
+    </p>
+    <div data-interval id="spot-interval" data-spot="interval"></div>
+    <label class="mk-check" id="spot-listen" data-spot="listen"><input type="checkbox" data-listen checked /> <span><b>Listen to what's said</b> Turn it off for music-only or silent videos: then only the picture is sent.</span></label>
+  </details>
+</section>
