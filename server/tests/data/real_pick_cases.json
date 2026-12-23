@@ -1,0 +1,24 @@
+{
+  "$comment": "Which queued comments go into a chat, read by both sides: server/tests/test_community.py checks community.select_real against it, site/tests/unit/shoutouts.test.js checks site/src/lib/realpick.js (the ?demo=1 backend). Each case: the creator's comments (id, likes or null, status, used), the real options Make sends, the plan's cap, and the ids that go in, in order. Comments without likes come after every liked one, newest first.",
+  "comments": [
+    { "id": 1, "likes": 5 },
+    { "id": 2, "likes": null },
+    { "id": 3, "likes": 50 },
+    { "id": 4, "likes": 5 },
+    { "id": 5, "likes": null },
+    { "id": 6, "likes": 0 },
+    { "id": 7, "likes": 900, "status": "pending" },
+    { "id": 8, "likes": 700, "used": true },
+    { "id": 9, "likes": null, "status": "rejected" }
+  ],
+  "cases": [
+    { "why": "the oldest first, up to the plan's cap", "opts": { "source": "unused", "order": "oldest" }, "cap": 3, "ids": [1, 2, 3] },
+    { "why": "a chat made before there was an order: the oldest first", "opts": { "source": "unused" }, "cap": 10, "ids": [1, 2, 3, 4, 5, 6] },
+    { "why": "the most-liked first; equal likes newest first; no likes after 0 likes, newest first", "opts": { "source": "unused", "order": "liked" }, "cap": 10, "ids": [3, 4, 1, 6, 5, 2] },
+    { "why": "only the top 2", "opts": { "source": "unused", "order": "liked", "count": 2 }, "cap": 10, "ids": [3, 4] },
+    { "why": "more asked for than the plan lets in: the plan's cap", "opts": { "source": "unused", "order": "liked", "count": 50 }, "cap": 3, "ids": [3, 4, 1] },
+    { "why": "a used comment comes back when you pick a post, pending and rejected ones never", "opts": { "source": "post", "post_id": 1, "order": "liked" }, "cap": 10, "ids": [8, 3, 4, 1, 6, 5, 2] },
+    { "why": "the oldest, but only 1", "opts": { "source": "unused", "order": "oldest", "count": 1 }, "cap": 10, "ids": [1] },
+    { "why": "none: nothing from the queue", "opts": { "source": "none", "replay": true }, "cap": 10, "ids": [] }
+  ]
+}

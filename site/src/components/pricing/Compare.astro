@@ -1,0 +1,169 @@
+---
+// Free and a pack, side by side, as things: push the lever from Free to a pack and what a pack adds drops into its
+// slots (crowds, pages, comments as blocks, the longest video as a length, the export as a frame). Each row says its
+// value in words too, so the lever is readable as text; "Show as a list" swaps in the plain table with both columns.
+// Rows and words come from src/content/offer.json (compare), held to the server by tests/unit/offer.test.js.
+import offer from '../../content/offer.json';
+
+type Show = { kind: string; free?: unknown; pack?: unknown; max?: number; unit?: string };
+type Row = { what: string; free: string; pack: string; show: Show };
+const ROWS = offer.compare as Row[];
+const n = (v: unknown) => Number(v) || 0;
+const list = (v: unknown) => (Array.isArray(v) ? (v as string[]) : []);
+---
+<section class="compare" id="compare" aria-labelledby="compare-h" data-compare data-side="pack">
+  <div class="top">
+    <h2 id="compare-h">Free and a pack, side by side</h2>
+    <fieldset class="lever">
+      <legend class="vh">Show what comes with</legend>
+      <label><input type="radio" name="side" value="free" data-side-pick />Free</label>
+      <label><input type="radio" name="side" value="pack" checked data-side-pick />With a pack</label>
+    </fieldset>
+    <button type="button" class="pick" aria-pressed="false" data-as-list>Show as a list</button>
+  </div>
+
+  <ul class="rows" data-rows>
+    {ROWS.map((r) => {
+      const s = r.show;
+      return (
+        <li class={`row k-${s.kind}`}>
+          <p class="what"><b>{r.what}</b> <span class="val" data-free={r.free} data-pack={r.pack}>{r.pack}</span></p>
+          <div class="thing" aria-hidden="true">
+            {s.kind === 'towers' && <a class="up" href="#cost" tabindex="-1">The towers above</a>}
+            {s.kind === 'count' && (
+              <span class="blocks">{Array.from({ length: n(s.max) }, (_, i) => <i class:list={[{ base: i < n(s.free) }]} style={`--i:${i - n(s.free)}`} />)}</span>
+            )}
+            {s.kind === 'bar' && (
+              <span class="track" style={`--free:${n(s.free) / n(s.max)}`}><i /><em class="f">{n(s.free)} {s.unit}</em><em class="p">{n(s.pack)} {s.unit}</em></span>
+            )}
+            {s.kind === 'frame' && (
+              <span class="frames"><span class="fr-big"><em>{String(s.pack)}</em></span><span class="fr-small"><em>{String(s.free)}</em></span></span>
+            )}
+            {s.kind === 'yes' && <span class="green"><i /></span>}
+            {s.kind === 'label' && (
+              <span class="chat"><i class="line" /><i class="line s" /><b class="tag">AI SLOP LIVECHAT</b><span class="dots"><i /><i /><i /></span></span>
+            )}
+            {s.kind === 'chips' && (
+              <span class="chips">{list(s.free).map((c) => <i class="base">{c}</i>)}{list(s.pack).map((c, i) => <i style={`--i:${i}`}>{c}</i>)}</span>
+            )}
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+
+  <div class="scroll" tabindex="0" role="region" aria-label="The list, Free and a pack" data-list hidden>
+    <table>
+      <thead><tr><th scope="col"><span class="vh">What</span></th><th scope="col">Free</th><th scope="col">With a pack</th></tr></thead>
+      <tbody>{ROWS.map((r) => <tr><th scope="row">{r.what}</th><td>{r.free}</td><td>{r.pack}</td></tr>)}</tbody>
+    </table>
+  </div>
+</section>
+
+<script>
+  import { onFace } from '../block/faces.js';
+
+  // the lever lights a side; the list switch swaps the things for the plain table (and back)
+  onFace('pricing', (face) => {
+    const el = /** @type {HTMLElement} */ (face.querySelector('[data-compare]'));
+    const rows = /** @type {HTMLElement} */ (el.querySelector('[data-rows]'));
+    const table = /** @type {HTMLElement} */ (el.querySelector('[data-list]'));
+    const asList = /** @type {HTMLButtonElement} */ (el.querySelector('[data-as-list]'));
+    const vals = /** @type {HTMLElement[]} */ ([...el.querySelectorAll('.val')]);
+    const set = (/** @type {string} */ side) => {
+      el.dataset.side = side;
+      vals.forEach((v) => { v.textContent = (side === 'free' ? v.dataset.free : v.dataset.pack) || ''; });
+    };
+    const onPick = (/** @type {Event} */ e) => { const t = /** @type {HTMLInputElement} */ (e.target); if (t.matches('[data-side-pick]')) set(t.value); };
+    const onList = () => {
+      const on = asList.getAttribute('aria-pressed') !== 'true';
+      asList.setAttribute('aria-pressed', String(on));
+      asList.textContent = on ? 'Show as things' : 'Show as a list';
+      table.hidden = !on; rows.hidden = on;
+      el.classList.toggle('listed', on);
+    };
+    el.addEventListener('change', onPick);
+    asList.addEventListener('click', onList);
+    set(/** @type {HTMLInputElement} */ (el.querySelector('[data-side-pick]:checked')).value);
+    return () => { el.removeEventListener('change', onPick); asList.removeEventListener('click', onList); };
+  });
+</script>
+
+<style>
+  .compare { scroll-margin-top: 10px; --drop: drop; --t: .3s ease; }
+  :global(html[data-move="less"]) .compare { --drop: none; --t: 0s; }
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 10px; }
+  h2 { font-size: 21px; margin: 0 auto 0 0; }
+  /* the lever: a heavy two-way switch, the lit side is black */
+  .lever { border: 0; padding: 3px; margin: 0; display: inline-flex; background: var(--concrete); box-shadow: inset 0 2px 0 var(--edge-dark), inset 0 -1px 0 var(--edge-lit); }
+  .lever label { position: relative; padding: 8px 16px; font-weight: 700; font-size: 16px; cursor: pointer; color: var(--ink); background: var(--btn); border-bottom: 3px solid var(--btn-line); }
+  .lever label + label { margin-left: 3px; }
+  .lever input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .lever label:has(:checked) { background: var(--yellow); color: #000; border-bottom-color: var(--yellow-d); }
+  .lever label:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 1px; z-index: 1; }
+
+  .rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; }
+  .rows[hidden] { display: none; }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 4px 12px; align-items: center; padding: 9px 0; border-top: 2px solid var(--ink); min-width: 0; }
+  .what { margin: 0; font-size: 15.5px; min-width: 0; }
+  .what b { display: block; }
+  .val { display: block; color: var(--ink-2); }
+  .thing { min-width: 0; display: flex; align-items: center; min-height: 34px; }
+
+  /* blocks: lit (concrete) or an empty slot; the pack's ones drop in when the lever goes to a pack */
+  .blocks { display: flex; flex-wrap: wrap; gap: 3px; }
+  .blocks i { width: 16px; height: 12px; border: 1px dashed var(--slot-line); box-sizing: border-box; }
+  .blocks i.base, [data-side="pack"] .blocks i { background: var(--ink); border: 0; border-bottom: 3px solid var(--concrete); }
+  [data-side="pack"] .blocks i:not(.base) { animation: var(--drop) .32s cubic-bezier(.3, 1.4, .5, 1) both; animation-delay: calc(var(--i) * 22ms); }
+  @keyframes drop { from { transform: translateY(-14px); opacity: 0; } }
+
+  .track { position: relative; display: block; width: 100%; height: 14px; background: repeating-linear-gradient(90deg, var(--code) 0 calc(100% / 9 - 2px), transparent 0 calc(100% / 9)); border: 1px solid var(--slot-line); margin-bottom: 18px; }
+  .track i { position: absolute; inset: 0 auto 0 0; width: calc(var(--free) * 100%); background: var(--ink); transition: width var(--t); }
+  [data-side="pack"] .track i { width: 100%; }
+  .track em { position: absolute; top: 16px; font-style: normal; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .track .f { left: 0; }
+  .track .p { right: 0; }
+  [data-side="free"] .track .p, [data-side="pack"] .track .f { color: var(--ink-2); font-weight: 400; }
+
+  .frames { position: relative; display: block; width: 120px; aspect-ratio: 16 / 9; }
+  .frames > span { position: absolute; left: 0; bottom: 0; border: 2px solid var(--ink); display: flex; align-items: flex-end; justify-content: flex-end; transition: background var(--t); }
+  .frames .fr-big { width: 100%; height: 100%; border-style: dashed; align-items: flex-start; }
+  .frames .fr-small { width: 66.7%; height: 66.7%; background: var(--ink); color: var(--on-ink); }
+  [data-side="pack"] .frames .fr-big { border-style: solid; background: var(--ink); color: var(--on-ink); }
+  [data-side="pack"] .frames .fr-small { background: transparent; border-color: var(--concrete); color: var(--concrete); }
+  .frames em { font-style: normal; font-size: 12px; font-weight: 700; padding: 0 3px; }
+  [data-side="free"] .frames .fr-big em { color: var(--ink-2); }
+
+  .green i { display: block; width: 52px; height: 30px; border: 1px dashed var(--slot-line); }
+  [data-side="pack"] .green i { background: #00b140; border: 2px solid var(--ink); animation: var(--drop) .3s cubic-bezier(.3, 1.4, .5, 1) both; }
+
+  .chat { position: relative; display: block; width: 130px; height: 46px; background: var(--chat); padding: 6px 7px; box-sizing: border-box; }
+  .chat .line { display: block; height: 4px; width: 70%; background: var(--chat-dim); margin-bottom: 5px; }
+  .chat .line.s { width: 45%; }
+  .chat .tag { position: absolute; right: 5px; bottom: 5px; background: var(--yellow); color: #000; font-size: 9px; line-height: 1; padding: 4px 5px; transition: font-size var(--t), padding var(--t); }
+  [data-side="pack"] .chat .tag { font-size: 6px; padding: 2px 3px; }
+  .chat .dots { position: absolute; left: 7px; bottom: 6px; display: flex; gap: 3px; opacity: 0; transition: opacity var(--t); }
+  .chat .dots i { width: 7px; height: 7px; background: var(--on-ink); }
+  .chat .dots i:nth-child(2) { background: var(--yellow); }
+  .chat .dots i:nth-child(3) { background: var(--mod); }
+  [data-side="pack"] .chat .dots { opacity: 1; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chips i { font-style: normal; font-size: 12.5px; font-weight: 700; padding: 3px 6px; border: 1px dashed var(--slot-line); color: var(--ink-2); }
+  .chips i.base, [data-side="pack"] .chips i { background: var(--ink); color: var(--on-ink); border: 1px solid #000; }
+  [data-side="pack"] .chips i:not(.base) { animation: var(--drop) .32s cubic-bezier(.3, 1.4, .5, 1) both; animation-delay: calc(var(--i) * 50ms); }
+
+  .up { display: inline-block; min-height: 24px; padding-block: 3px; font-size: 14.5px; font-weight: 700; color: var(--ink); }
+
+  table { min-width: 520px; font-size: 15.5px; }
+  th, td { padding: 6px 10px; }
+  tbody th { width: 26%; }
+
+
+  @media (max-width: 900px) { .rows { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 420px) {
+    .row { grid-template-columns: minmax(0, 1fr); }
+    .blocks i { width: 13px; height: 10px; }
+    .lever label { padding: 8px 12px; }
+  }
+</style>

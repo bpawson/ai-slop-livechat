@@ -1,0 +1,51 @@
+{
+ "id": "getting-started",
+ "title": "Getting started",
+ "articles": [
+  {
+   "id": "what-is-it",
+   "q": "What is AI Slop Livechat?",
+   "html": "<p>A tool that writes a fake, openly-AI live chat for a video you already recorded, and shows it down the side like a stream's chat replay. It reacts to what happens on screen and what you say, with real chat timing. You preview it, restyle it, and export it as a video, a green-screen overlay, vertical Shorts or a chat.json file, or share it on a watch page.</p>\n<p>Every overlay carries an <b>AI SLOP LIVECHAT</b> label that can't be removed. The only real messages are ones your viewers send you, and those carry a ✅. The <a href=\"/\">home page</a> shows it running on a sample clip.</p>"
+  },
+  {
+   "id": "first-chat",
+   "q": "How do I make my first chat?",
+   "html": "<ol>\n<li><a href=\"/make/\">Make</a> has the sample clip in already. Drop in your own video instead (step 1, <b>Your video</b>), and say what it is, for example \"Minecraft survival\".</li>\n<li>Pick a crowd (step 2, <b>Who's watching</b>).</li>\n<li>Press <b>Write the chat</b> (step 3). About a minute later, for a five-minute video, the chat plays over your video. Pick a look and a spot while it plays.</li>\n<li>Fix any line you don't like (step 4, <b>Fix anything</b>).</li>\n<li>Get it out (step 5): your video with the chat on, just the chat on green, Shorts, a watch page or chat.json.</li>\n</ol>\n<p>Writing a chat for your own video needs a free account: <a href=\"/signin/\">sign in</a> with your email (we send a one-time link; new accounts get {{freeMinutes}} free minutes, once). The five steps are on the <a href=\"/\">home page</a> too.</p>",
+   "show": "tour"
+  },
+  {
+   "id": "demo",
+   "q": "Can I try it without an account?",
+   "html": "<p>Yes. <a href=\"/make/\">The demo</a> opens Make with a sample gameplay clip and pre-made chats for every crowd. You can restyle, place the panel and even export (the exports use the sample chat until you write one). Nothing is sent to our server. You can load your own video too, but the demo's chats were written for the sample clip, so they won't match what happens in yours. Writing a real one needs a (free) account.</p>",
+   "show": "source"
+  },
+  {
+   "id": "what-videos",
+   "q": "What kind of videos work?",
+   "html": "<p>Any recording: gameplay VODs, Shorts and TikToks, just-chatting, IRL, tutorials, podcasts and reaction videos. MP4 (H.264 + AAC) is the safest format; MOV, MKV and WebM usually work too.</p>\n<p>Length per video: up to {{freeLongest}} minutes on Free, {{packLongest}} {{lock}}. Vertical video is fine: use the <b>Vertical / Shorts</b> placement preset.</p>\n<p>Tell it what the video is in the \"What is the video?\" box. It helps the AI read the frames (\"Valorant ranked\", \"baking bread\").</p>",
+   "show": "what"
+  },
+  {
+   "id": "is-it-real",
+   "q": "Is the chat real? Can I say it is?",
+   "html": "<p>No, and no. It's AI-written, the overlay says so, and you shouldn't present it as a real audience. Use it as a bit, a format, a vibe. When you post, follow your platform's AI-disclosure rules (see <a href=\"#ai-disclosure\">labelling it as AI</a>).</p>"
+  },
+  {
+   "id": "crowds-vs-looks",
+   "q": "What's the difference between a crowd and a look?",
+   "html": "<p>The <b>crowd</b> is who's in chat and what they say. Changing it writes a new chat. To watch all eight on one clip: <a href=\"/crowds/\">Crowds</a>.</p>\n<p>The <b>look</b> is how the chat is drawn: one of eight looks, plus fonts, colours, size and where it sits. Changing it is instant and free: <a href=\"/make/#spot-style\">Style the chat</a>.</p>\n<p>Free has 3 crowds ({{freeCrowds}}); bought minutes have all 8, plus up to 3 of your own. You can also tune a crowd before it writes: <a href=\"#chat-room\">setting the room</a>.</p>",
+   "show": "looks"
+  },
+  {
+   "id": "custom-crowds",
+   "q": "Can I write my own crowd?",
+   "html": "<p>Yes, {{lock}} (up to 3 of your own). In Make, in step 2, Who's watching, open <b>Custom styles</b> and create one:</p>\n<ol>\n<li>Give it a name and the small panel sub-label.</li>\n<li>Pick the preset it's <b>based on</b> and an accent colour.</li>\n<li>Describe the <b>voice</b>: how this chat talks (10 to 800 characters).</li>\n<li>Add up to 8 rules (one per line) and a few filler messages (comma separated, like <i>arr, W, ahoy</i>).</li>\n</ol>\n<p>The same AI writes it as the eight crowds, and it's checked for anything nasty when you save it. Pick it like any other crowd.</p>",
+   "show": "own-crowd"
+  },
+  {
+   "id": "turns",
+   "q": "The page turns round and grinds. Can I calm that down?",
+   "html": "<p>Yes. The bar has two switches, and both are remembered in this browser. <b>Sound</b> mutes the grind (it only ever plays after you click, tap or press a key, never on its own). <b>Motion</b> picks the full turn or a short, gentle one; if your device asks for less motion, it starts on the gentle one. With less motion, clips and films also wait for you to press play.</p><p>Scrolling on past the end of a page turns to the next one (the label under the page says which). The arrow keys, a sideways swipe and the menu turn it too, and <kbd>Ctrl</kbd> <kbd>K</kbd> goes straight to anything.</p>"
+  }
+ ]
+}

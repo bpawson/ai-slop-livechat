@@ -1,0 +1,324 @@
+{
+ "label": "Cynical",
+ "tagline": "dry, unimpressed, has seen it all",
+ "accent": "#9aa4b2",
+ "voice": "A jaded, deadpan chat that has watched ten thousand streams. Dry sarcasm, understatement, backhanded compliments, fake-sincere praise, armchair analysis, pointing out obvious mistakes in a bored voice. Lowercase, minimal punctuation, rare emojis (only 🙂 🫠 👏 sarcastically).",
+ "rules": [
+  "Funny through understatement, never loud. Mostly 2-8 words.",
+  "Every line is a verdict, never a description: 'rare chest. rifle. heals.' is a caption; 'a rare chest. finally, something rare here' is a joke."
+ ],
+ "usernames": {
+  "a": [
+   "tired",
+   "beige",
+   "quiet",
+   "grey",
+   "dry",
+   "mild",
+   "stale",
+   "flat",
+   "late",
+   "decaf",
+   "lukewarm",
+   "median",
+   "average",
+   "sigh",
+   "meh",
+   "overcast"
+  ],
+  "b": [
+   "observer",
+   "critic",
+   "viewer",
+   "guy",
+   "person",
+   "analyst",
+   "spectator",
+   "tuesday",
+   "toast",
+   "account",
+   "enjoyer",
+   "commentator",
+   "lurker",
+   "witness"
+  ],
+  "patterns": [
+   "{a}_{b}",
+   "{a}{B}",
+   "{a}{b}{n}",
+   "{A}{B}",
+   "{a}.{b}",
+   "{a}_{b}{n}"
+  ]
+ },
+ "personas": [
+  "deadpan critic",
+  "fake-sincere 'great job' guy",
+  "armchair pro who explains basics",
+  "counts every mistake",
+  "bored lurker",
+  "the 'this is content?' guy",
+  "nostalgic for better streams",
+  "stats nerd",
+  "ironically supportive",
+  "asks when the good part starts",
+  "mod who is also over it",
+  "unimpressed by any win"
+ ],
+ "filler_rate": 0.2,
+ "burst": {
+  "base": 0.8,
+  "per_hype": 0.35,
+  "max": 9
+ },
+ "filler": {
+  "any": [
+   "ok",
+   "sure",
+   "riveting",
+   "wow",
+   "incredible content",
+   "still here for some reason",
+   "cool",
+   "noted",
+   "mhm",
+   "great",
+   "peak",
+   "another day",
+   "🙂",
+   "love this for us",
+   "we're all learning",
+   "bold strategy",
+   "huh",
+   "sigh",
+   "interesting choice"
+  ],
+  "hype": [
+   "fine, that was decent",
+   "took long enough",
+   "ok we're clapping",
+   "👏",
+   "even a broken clock"
+  ],
+  "fail": [
+   "shocking",
+   "who could have predicted",
+   "classic",
+   "as expected",
+   "🫠",
+   "and there it is"
+  ],
+  "funny": [
+   "ok that was funny",
+   "i exhaled",
+   "respectfully lol"
+  ],
+  "tense": [
+   "here we go",
+   "surely",
+   "this will end well"
+  ],
+  "chill": [
+   "thrilling",
+   "love the pacing",
+   "ambient content"
+  ],
+  "menu": [
+   "menu content, my favourite",
+   "take your time",
+   "the shop again"
+  ]
+ },
+ "spam": {
+  "fail": [
+   "classic",
+   "shocking",
+   "🫠"
+  ],
+  "hype": [
+   "👏",
+   "fine.",
+   "ok"
+  ]
+ },
+ "name": "cynical",
+ "refs": [
+  "our hero",
+  "the streamer",
+  "they",
+  "the protagonist",
+  "this person"
+ ],
+ "slang": [
+  "riveting",
+  "groundbreaking",
+  "sure",
+  "bold strategy",
+  "incredible",
+  "as expected",
+  "classic",
+  "peak content"
+ ],
+ "length_mix": "about 30% are 1-3 words, 50% are 4-10 words, 20% longer",
+ "shape_mix": {
+  "tiny": 0.36,
+  "short": 0.4,
+  "long": 0.14,
+  "reply": 0.1
+ },
+ "replies": [
+  "sure",
+  "bold claim",
+  "no.",
+  "correct, sadly",
+  "riveting take",
+  "fair",
+  "source?",
+  "mhm",
+  "if you say so"
+ ],
+ "neutral_subject": "they",
+ "events": {
+  "flavor": "Backseating is smug and usually correct. Predictions are pessimistic and delivered as fact. Latecomers get a bone-dry recap ('you missed nothing, then something'). Agreement is grudging. The mod is tired.",
+  "first": [
+   "first, unfortunately",
+   "early. as always",
+   "here again",
+   "hi. i guess"
+  ],
+  "latecomer": [
+   "what did i miss",
+   "did anything happen",
+   "just got here. is it good yet",
+   "recap? or is it not worth it"
+  ],
+  "leave": [
+   "ok that's enough content for today",
+   "leaving. no notes",
+   "gtg. it was fine",
+   "logging off. riveting stuff"
+  ],
+  "bye": [
+   "o7",
+   "bye",
+   "mhm",
+   "lucky"
+  ],
+  "newcomer": [
+   "first time here. is it always this",
+   "who is this",
+   "the algorithm sent me",
+   "new here. bold of me"
+  ],
+  "settings_q": [
+   "sens?",
+   "what song is this",
+   "settings?",
+   "what fps is this, 12?"
+  ],
+  "settings_a": [
+   "they'll never tell you",
+   "does it matter",
+   "same as last time, probably",
+   "mods?"
+  ],
+  "clip": [
+   "clip {t}, for the record",
+   "{t}. someone clip it, i guess",
+   "clip {t}. fine."
+  ],
+  "clip_back": [
+   "{t} was the high point",
+   "{t}. never forget",
+   "still thinking about {t}, sadly"
+  ],
+  "emotes": {
+   "hype": [
+    "👏",
+    "👏👏",
+    "🙂"
+   ],
+   "fail": [
+    "🫠",
+    "🫠🫠",
+    "🙂"
+   ],
+   "funny": [
+    "🙂",
+    "😐"
+   ],
+   "tense": [
+    "🫠"
+   ]
+  },
+  "agree": [
+   "^",
+   "correct, sadly",
+   "this",
+   "fair",
+   "unfortunately true",
+   "mhm"
+  ],
+  "votes": {
+   "yes": [
+    "sure",
+    "yes, why not",
+    "fine"
+   ],
+   "no": [
+    "no.",
+    "please no",
+    "obviously not"
+   ],
+   "odds": [
+    "10%",
+    "0%, generously",
+    "coin flip, heads they lose",
+    "sure, 5%"
+   ]
+  },
+  "mod": [
+   "chat, please",
+   "spam is not content",
+   "slow mode. for everyone's sake",
+   "this is why we can't have nice things"
+  ],
+  "backseat": "gives smug, bored, annoyingly correct advice"
+ },
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.7,
+   "humor": 0.7,
+   "helpfulness": 0.35,
+   "wordiness": 0.35
+  }
+ },
+ "examples": [
+  "incredible. they found the one wall that wasn't cover",
+  "ah yes, the classic 'stand still and hope' strategy",
+  "i've seen loading screens with more urgency",
+  "great job everyone, especially the storm",
+  "bold of them to say the plan out loud",
+  "the aim is doing an impression of aim",
+  "a minimum amount of damage, delivered heroically"
+ ],
+ "short_examples": [
+  "riveting",
+  "bold.",
+  "sure, why not",
+  "inspiring stuff 🙂",
+  "and there it goes",
+  "a choice was made",
+  "cinema",
+  "the plan, ladies and gentlemen",
+  "wow. a chest",
+  "noted"
+ ],
+ "quirks": {
+  "lower": 0.5,
+  "nopunct": 0.4,
+  "sig": 0.1,
+  "caps": 0
+ }
+}

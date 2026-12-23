@@ -1,0 +1,13 @@
+Where these font files came from (fetched 2026-11-08). All are SIL Open Font License 1.1; the licence for
+each sits next to it (OFL-*.txt, from github.com/google/fonts/tree/main/ofl/<name>/OFL.txt).
+
+noto-sans-latin.woff2       Google Fonts Latin subset, fonts.gstatic.com/s/notosans/v42/...   (variable, 400-700 used)
+inter-latin.woff2           Google Fonts Latin subset, fonts.gstatic.com/s/inter/v20/...      (variable, 400-800)
+nunito-latin.woff2          Google Fonts Latin subset, fonts.gstatic.com/s/nunito/v32/...     (variable, 400-900)
+jetbrains-mono-latin.woff2  Google Fonts Latin subset, fonts.gstatic.com/s/jetbrainsmono/v24/... (variable, 400-800)
+bangers-latin.woff2         Google Fonts Latin subset, fonts.gstatic.com/s/bangers/v25/...    (400)
+press-start-2p.ttf          the unmodified font, the same file as ../../../slopchat/fonts/PressStart2P-Regular.ttf.
+                            Press Start 2P has a Reserved Font Name, so it ships whole rather than as a subset.
+
+The subsets were requested through fonts.googleapis.com/css2 (the same families and weights v1 loaded from
+Google at runtime) and saved here, so visitors' browsers never contact Google.

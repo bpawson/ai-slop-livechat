@@ -1,0 +1,5 @@
+{
+ "id": "tech-green-screen",
+ "title": "Green-screen keying",
+ "html": "<p>The green-screen export ({{lock}}) is only the chat panel on solid <code>#00FF00</code>, at a constant 30 fps, the same length as the range you export, at your video's resolution. Tick <b>Solid panel</b> for the cleanest key.</p>\n<p>Keying it in CapCut, Premiere Pro, DaVinci Resolve, Final Cut Pro or OBS, step by step, with fixes for green edges: <a href=\"/help/#greenscreen-editors\">Help → green-screen overlay</a>.</p>"
+}

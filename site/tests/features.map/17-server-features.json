@@ -1,0 +1,27 @@
+{
+ "section": "Server features",
+ "features": {
+  "Magic-link sign-in": "outside:server/app/auth.py",
+  "Minute credits": "outside:server/app/credits.py",
+  "Stripe billing": "outside:server/app/billing.py",
+  "Job worker": ["outside:server/app/worker.py", "outside:server/app/jobs.py"],
+  "Community drop box": "outside:server/app/community.py",
+  "Discord /slop command": ["outside:server/app/discord.py", "outside:server/app/discord_oauth.py"],
+  "YouTube comment import": "outside:server/app/youtube.py",
+  "Paste and CSV import": "outside:server/app/integrations.py",
+  "Webhook intake": "outside:server/app/integrations.py",
+  "Chat editor routes": "outside:server/app/editor.py",
+  "Watch pages": ["outside:server/app/watch.py", "outside:server/app/pages.py"],
+  "Referrals": "outside:server/app/referrals.py",
+  "Account export and delete": "outside:server/app/account.py",
+  "Admin stats": ["outside:server/app/admin.py", "outside:server/app/admin_stats.py"],
+  "Nightly backups": "outside:server/app/backup.py",
+  "Owner alerts": "outside:server/app/alerts.py",
+  "Waitlist (module only, not in README status table)": "outside:server/app/waitlist.py",
+  "Email sign-in rate limit (module only, not in README status table)": "outside:server/app/ratelimit.py",
+  "Engine: 8 crowds and 8 looks": ["outside:slopchat/styles", "outside:slopchat/skins.json"],
+  "Engine: real-comment weaving": "outside:slopchat/community.py",
+  "Engine: Premiere replay import": "outside:slopchat/community.py",
+  "Engine: windowed redo and pins": ["outside:server/app/editor.py", "outside:slopchat/generate.py", "outside:slopchat/render.py"]
+ }
+}

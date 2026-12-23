@@ -1,0 +1,41 @@
+{
+ "id": "minutes",
+ "title": "Minutes and paying",
+ "articles": [
+  {
+   "id": "what-is-a-minute",
+   "q": "What counts as a minute?",
+   "html": "<p>One minute of your video is one minute, with 2 crowds included; looks, fixes and exports never cost any. Every counting rule is in <a href=\"/pricing/#how-minutes\">How minutes work</a> on Pricing.</p>"
+  },
+  {
+   "id": "plans",
+   "q": "What do Free and the minute packs include?",
+   "html": "<p>Free is {{freeMinutes}} minutes, once. The packs are {{packs}}, paid once, and they never expire. Everything each one gets, side by side: <a href=\"/pricing/#compare\">Free and a pack</a>.</p>"
+  },
+  {
+   "id": "rollover",
+   "q": "Do minutes expire?",
+   "html": "<p>No: pack minutes never expire, and free minutes don't either. Which minutes go first, and the referral bonus: <a href=\"/pricing/#how-minutes\">How minutes work</a>.</p>"
+  },
+  {
+   "id": "upgrade-cancel",
+   "q": "How do I buy minutes?",
+   "html": "<p>Press <b>Buy</b> on a pack on <a href=\"/pricing/\">Pricing</a> and pay on Stripe's page. The minutes arrive a few seconds later and the receipt comes by email.</p>"
+  },
+  {
+   "id": "refunds",
+   "q": "Refunds",
+   "html": "<p>A chat that fails on our side gives its minutes back by itself. Minutes you haven't used can be refunded within 30 days of buying; used ones can't. How to ask: the <a href=\"/legal/refunds/\">refund policy</a>.</p>"
+  },
+  {
+   "id": "zero-free",
+   "q": "Why does my new account have 0 free minutes?",
+   "html": "<p>Free minutes come once per real inbox, and only to a limited number of new accounts per network each week. Why, and what counts as the same inbox: <a href=\"/pricing/#how-minutes\">How minutes work</a>. If you think it's a mistake, <a href=\"#contact-us\">ask a human</a>.</p>"
+  },
+  {
+   "id": "referrals",
+   "q": "How do referrals work?",
+   "html": "<p>Your account page has a personal link. When someone signs up with it and makes their first payment (a pack), you get {{inviterBonus}} bonus minutes and they get {{inviteeBonus}}. Bonus minutes last 12 months. Signing up alone doesn't earn anything, your own other addresses don't count, and there's a monthly cap on rewards. If the qualifying payment is refunded, the unused bonus minutes are removed.</p>"
+  }
+ ]
+}

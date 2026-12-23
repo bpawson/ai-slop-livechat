@@ -1,0 +1,75 @@
+/* Style the chat (step 3) and the chat you can push around on the preview. src/tool/look*.js run them. */
+
+.mk-style { margin: 14px 0 0; padding-top: 10px; border-top: 3px solid var(--ink); }
+.mk-style:focus { outline: none; }
+.mk-style:focus-visible, .mk-style[data-lit] { outline: 4px solid var(--yellow); outline-offset: 3px; }
+.mk-style > h3 { font-size: 21px; margin: 0 0 2px; }
+.mk-style > .small { margin: 0 0 10px; }
+.mk-style h4 { font-size: 16.5px; margin: 14px 0 6px; }
+.mk-style .mk-looks legend { font-weight: 700; font-size: 16.5px; }
+.mk-style .mk-more h4 { margin-top: 16px; }
+
+/* Match my video and your looks, side by side where there's room */
+.mk-yours { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0 18px; }
+.mk-yours h4 { margin-top: 12px; }
+.mk-yours .small { margin: 0 0 6px; }
+.mk-swatches { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0; }
+.mk-swatch { width: 34px; height: 34px; padding: 0; border: 2px solid #000; cursor: pointer; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .5); }
+.mk-swatch[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 2px; }
+.mk-swatch:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+.mk-mine-list { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.mk-mine-list:empty { display: none; }
+.mk-mine-list li { display: flex; }
+.mk-mine-use { display: flex; align-items: center; gap: 6px; max-width: 220px; }
+.mk-mine-use span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mk-mine-chip { display: inline-grid; place-items: center; width: 22px; height: 18px; border: 1px solid #000; font: 700 11px/1 Arial, sans-serif; flex: none; }
+.mk-mine-use[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); border-color: #000; }
+.mk-mine-del { border-left: 0; padding-inline: 8px; }
+.mk-mine-save label { display: block; font-weight: 700; font-size: 14.5px; margin-bottom: 2px; }
+.mk-mine-save .mk-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.mk-mine-save input { flex: 1 1 140px; min-width: 0; }
+
+.mk-place-read { margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+
+.mk-label-cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0 12px; margin: 8px 0 4px; align-items: end; }
+.mk-label-cols > :nth-last-child(-n + 2) { grid-column: 1 / -1; }
+.mk-label-say { margin: 0; }
+.mk-label-cols[data-locked] input { cursor: not-allowed; }
+
+/* the chat on the preview: drag it, pull an edge or a corner, or use the keys */
+.mk-grab { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.mk-grab-box { position: absolute; pointer-events: auto; cursor: grab; touch-action: none; outline: 2px dashed transparent; outline-offset: -1px; }
+.mk-grab-box:hover, .mk-grab-box:focus-visible, .mk-grab-box[data-dragging], .mk[data-step="3"] .mk-grab-box {
+  outline-color: var(--yellow); box-shadow: 0 0 0 1px #000, inset 0 0 0 1px #000; }
+.mk-grab-box:focus { outline-style: solid; }
+.mk-grab-box[data-dragging] { cursor: grabbing; }
+.mk-grip { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; background: var(--yellow); border: 2px solid #000; opacity: 0; }
+.mk-grip::after { content: ""; position: absolute; inset: -9px; } /* a finger-sized place to grab */
+.mk-grab-box:hover .mk-grip, .mk-grab-box:focus-visible .mk-grip, .mk-grab-box[data-dragging] .mk-grip, .mk[data-step="3"] .mk-grip { opacity: 1; }
+.mk-grip[data-grip="t"] { left: 50%; top: 0; cursor: ns-resize; }
+.mk-grip[data-grip="b"] { left: 50%; top: 100%; cursor: ns-resize; }
+.mk-grip[data-grip="l"] { left: 0; top: 50%; cursor: ew-resize; }
+.mk-grip[data-grip="r"] { left: 100%; top: 50%; cursor: ew-resize; }
+.mk-grip[data-grip="tl"] { left: 0; top: 0; cursor: nwse-resize; }
+.mk-grip[data-grip="br"] { left: 100%; top: 100%; cursor: nwse-resize; }
+.mk-grip[data-grip="tr"] { left: 100%; top: 0; cursor: nesw-resize; }
+.mk-grip[data-grip="bl"] { left: 0; top: 100%; cursor: nesw-resize; }
+.mk-grab-read { position: absolute; left: 50%; bottom: calc(100% + 8px); translate: -50% 0; width: max-content; max-width: 260px;
+  background: var(--yellow); color: #000; border: 2px solid #000; font: 700 12.5px/1.25 Arial, sans-serif; padding: 2px 6px;
+  pointer-events: none; opacity: 0; font-variant-numeric: tabular-nums; }
+.mk-grab-box[data-low] .mk-grab-read { bottom: auto; top: calc(100% + 8px); }
+.mk-grab-box[data-dragging] .mk-grab-read, .mk-grab-box:focus-visible .mk-grab-read { opacity: 1; }
+@media (pointer: coarse) {
+  .mk-grip { width: 16px; height: 16px; margin: -8px 0 0 -8px; }
+}
+
+/* the way in, on the video itself (not on step 3: you're there) */
+.mk-style-open { position: absolute; top: 8px; right: 8px; z-index: 1; background: var(--ink); color: var(--on-ink); border: 2px solid #000;
+  border-bottom: 3px solid var(--yellow); font: 700 13.5px/1.2 Arial, sans-serif; padding: 3px 8px; cursor: pointer; }
+.mk-style-open:hover { background: #000; }
+.mk-style-open:focus-visible { outline: 3px solid var(--yellow); outline-offset: 1px; }
+.mk[data-step="3"] .mk-style-open { display: none; }
+@container mk (max-width: 480px) {
+  .mk-style-open { top: 36px; font-size: 12.5px; padding: 2px 6px; } /* under the sample tag, which fills the top */
+}

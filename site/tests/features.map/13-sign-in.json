@@ -1,0 +1,13 @@
+{
+ "section": "Sign in",
+ "features": {
+  "Easy setup button": "src/components/account/SignInFace.astro",
+  "Try the demo link": "src/components/account/SignInFace.astro",
+  "Sign-in form (shared)": "src/components/account/signin.js",
+  "Next page after sign-in (?next=)": ["src/components/account/SignInFace.astro", "src/components/account/session.js"],
+  "Sign-in error from a link (?login_error=)": "src/components/account/SignInFace.astro",
+  "Signed-out note (?signed_out=)": "src/components/account/SignInFace.astro",
+  "Account deleted note (?deleted=)": "src/components/account/SignInFace.astro",
+  "Other-device Continue step": ["outside:server/app/auth.py", "src/components/account/signin.js"]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "privacy",
+ "title": "Privacy & data",
+ "articles": [
+  {
+   "id": "video-upload",
+   "q": "Does my video get uploaded?",
+   "html": "<p>No. Your browser extracts a small 512 px snapshot every few seconds and a low-quality mono audio track, and only those are sent. They're deleted right after analysis. Exports are made on your computer.</p>"
+  },
+  {
+   "id": "retention",
+   "q": "What do you keep, and for how long?",
+   "html": "<ul>\n<li>Snapshots and audio: deleted after analysis (at most 24 hours if it fails).</li>\n<li>The analysis and generated chats: 30 days, so you can restyle cheaply.</li>\n<li>Your account, usage and billing records: while your account exists, and billing records as tax law requires.</li>\n<li>Viewer comments: 30 days after rejection, 90 days after use, up to 12 months if approved but unused.</li>\n</ul>\n<p>We don't sell data and don't use your content to train AI models. Every data flow, hash and token: <a href=\"/help/#tech-privacy\">the technical setup</a>. The legal version: <a href=\"/legal/privacy/\">Privacy Policy</a>.</p>"
+  },
+  {
+   "id": "export-data",
+   "q": "How do I download my data?",
+   "html": "<p><a href=\"/account/\">Account</a> → <b>Download my data</b>. You get a JSON file with your profile, minutes and usage, video jobs and settings, custom styles, saved looks, creator page, posts and viewer comments.</p>"
+  },
+  {
+   "id": "delete-account",
+   "q": "How do I delete my account?",
+   "html": "<p><a href=\"/account/\">Account</a> → <b>Delete my account</b>, then type your email to confirm. It's immediate: your content is deleted, unused minutes are lost and you're signed out everywhere. We keep only anonymised billing records that tax law requires. Download your data first if you want a copy.</p>"
+  },
+  {
+   "id": "ai-disclosure",
+   "q": "Do I need to label my video as AI? Is it allowed on YouTube?",
+   "html": "<p>Yes, when the chat could pass for real people, and when unsure, disclose. The big platforms ask you to disclose AI-made content like this:</p>\n<ul>\n<li><b>YouTube:</b> in the upload's Details, answer <b>Yes</b> under <b>Altered content</b> when the chat could pass for real people.</li>\n<li><b>TikTok:</b> under More options, turn on the <b>AI-generated content</b> label.</li>\n<li><b>Everywhere else:</b> follow that platform's AI rules. \"Chat is AI-generated\" in the description helps.</li>\n</ul>\n<p>The on-screen AI SLOP LIVECHAT label stays on either way, and you shouldn't present the chat as a real audience.</p>"
+  }
+ ]
+}

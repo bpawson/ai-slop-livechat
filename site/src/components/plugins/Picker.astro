@@ -1,0 +1,59 @@
+---
+// "What are you putting it in?": pick the app you already use and get its how (film, three steps, Do it). Apps that
+// take more than one route (YouTube) get a second row of choices. Without the script every how shows, one after
+// another; with it, one at a time. /plugins/#<row> opens that row's app.
+import { apps, hows, title } from './apps.js';
+import { icon, isWord, row } from '../faces/plugins.js';
+import How from './How.astro';
+
+const first = apps[0];
+---
+<section class="picker" aria-labelledby="pick-h" data-picker data-apps={JSON.stringify(apps.map(({ id, rows, film }) => ({ id, rows, film })))}>
+  <h2 id="pick-h">{title}</h2>
+  <div class="apps" role="group" aria-labelledby="pick-h" data-keys>
+    {apps.map((a) => (
+      <button type="button" class="pick" data-app={a.id} aria-pressed={a.id === first.id ? 'true' : 'false'} aria-controls="pick-how">
+        {!isWord(a.rows[0]) && <img src={icon(a.rows[0])} alt="" width="20" height="20" />}{a.label}
+      </button>
+    ))}
+  </div>
+
+  <div class="panel" id="pick-how" data-panel-how>
+    {apps.map((a) => (
+      <div class="lead" data-lead={a.id} hidden={a.id !== first.id}>
+        <p>{a.lead}</p>
+        {a.rows.length > 1 && (
+          <div class="routes" role="group" aria-label={`${a.label}: which part`} data-keys>
+            {a.rows.map((id, i) => <button type="button" class="pick" data-route={id} aria-pressed={i === 0 ? 'true' : 'false'}>{row(id).name}</button>)}
+          </div>
+        )}
+      </div>
+    ))}
+    {hows.map((r) => <How row={r} />)}
+  </div>
+</section>
+
+<script>
+  import "./picker.js";
+</script>
+
+<style>
+  .picker { margin: 0 0 26px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  .apps { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .apps .pick { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; min-height: 40px; padding: 6px 12px; }
+  .apps img { width: 20px; height: 20px; display: block; }
+  .apps .pick[aria-pressed='true'] img { background: var(--btn); outline: 2px solid var(--btn); }
+  .panel { background: var(--card); border: 1px solid var(--card-line); padding: 14px 16px; display: grid; gap: 12px; }
+  .lead[hidden] { display: none; }
+  .lead p { margin: 0; font-size: 18px; font-weight: 700; }
+  .routes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .routes .pick { font-size: 15px; min-height: 34px; padding: 4px 10px; }
+
+  @media (max-width: 560px) {
+    .apps { gap: 5px; }
+    .apps .pick { font-size: 15px; min-height: 36px; padding: 4px 9px; gap: 5px; }
+    .apps img { width: 18px; height: 18px; }
+    .panel { padding: 12px 10px; }
+  }
+</style>

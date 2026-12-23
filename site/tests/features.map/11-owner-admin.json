@@ -1,0 +1,21 @@
+{
+ "section": "Owner admin",
+ "features": {
+  "Sign in link (signed out)": "src/components/account/AdminFace.astro",
+  "Auto-refresh every minute switch": ["src/components/account/admin.js", "src/components/account/AdminFace.astro"],
+  "Refresh now button": "src/components/account/admin.js",
+  "Pause free generations switch": ["src/components/account/admin.js", "src/components/account/AdminFace.astro"],
+  "Pause all generations switch (danger)": ["src/components/account/admin.js", "src/components/account/AdminFace.astro"],
+  "Economy mode switch": ["src/components/account/admin.js", "src/components/account/AdminFace.astro"],
+  "Send test alert button": "src/components/account/admin.js",
+  "Back up now button": "src/components/account/admin.js",
+  "Copy waitlist emails button": "src/components/account/admin.js",
+  "Stat cards: users, paying, MRR, revenue, margin, spend, minutes, worker": "src/components/account/admin.js",
+  "Daily table: sign-ups, jobs, spend, revenue": "src/components/account/admin.js",
+  "Jobs, costs and sales tables": "src/components/account/admin.js",
+  "Comments and watch pages tables": "src/components/account/admin.js",
+  "Errors table (7 days)": "src/components/account/admin.js",
+  "Sign-ups, waitlist, backups and alerts status": "src/components/account/admin.js",
+  "Access check": "src/components/account/admin.js"
+ }
+}

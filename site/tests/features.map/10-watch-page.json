@@ -1,0 +1,31 @@
+{
+ "section": "Watch page",
+ "features": {
+  "Home logo link": "src/components/block/Block.astro",
+  "Open on YouTube link": ["src/components/viewer/WatchFace.astro", "src/components/viewer/watch.js"],
+  "Try it free link": ["src/components/viewer/WatchFace.astro", "src/components/viewer/watch.js"],
+  "Creator link": ["src/components/viewer/WatchFace.astro", "src/components/viewer/watch.js"],
+  "Want to be in the next video? link": ["src/components/viewer/WatchFace.astro", "src/components/viewer/watch.js"],
+  "Chat over the video checkbox": "src/components/viewer/watch.js",
+  "Read chat as text (details)": "src/components/viewer/watch.js",
+  "Read new messages aloud checkbox": "src/components/viewer/watch.js",
+  "Chat hype map buttons": "src/components/viewer/hypemap.js",
+  "Hype map keyboard arrows": "src/components/viewer/hypemap.js",
+  "Hype map click": "src/components/viewer/hypemap.js",
+  "Real comment share cards": ["src/components/viewer/watch.js", "src/components/viewer/card.js"],
+  "Share card: Share button": ["src/components/viewer/watch.js", "src/components/viewer/card.js"],
+  "Share card: Save image link": ["src/components/viewer/watch.js", "src/components/viewer/card.js"],
+  "Share card: Copy link button": ["src/components/viewer/watch.js", "src/components/viewer/card.js"],
+  "Share card: close button": ["src/components/viewer/watch.js", "src/components/viewer/card.js"],
+  "Share card: click on backdrop": ["src/components/viewer/watch.js", "src/components/viewer/card.js"],
+  "Watch page: video player": "src/components/viewer/player.js",
+  "Watch page: player error messages": "src/components/viewer/player.js",
+  "Chat starts when you press play": ["src/components/viewer/watch.js", "src/components/viewer/player.js"],
+  "Watch page: layout switch by screen width": "src/components/viewer/watch.js",
+  "Watch page: ?s= or /w/{slug}": ["src/components/viewer/watch.js", "src/pages/w/index.astro", "outside:server/app/watch.py"],
+  "Watch page: ?demo=1": ["src/components/viewer/watch.js", "src/lib/demo/community.js"],
+  "Watch page: ?t=": ["src/components/viewer/hype.js", "src/components/viewer/player.js"],
+  "Watch page: ?layout=overlay (demo)": "src/components/viewer/watch.js",
+  "Watch page: ?debug=1 (local dev only)": "src/components/viewer/watch.js"
+ }
+}

@@ -1,0 +1,79 @@
+---
+// One plugin's how, the only one on the site: its film in the app it plugs into, its three steps, Do it (the
+// exact place you do it) and its technical reference on Help. A how with no film yet shows its name stamped on a
+// concrete plate where the film would be: the steps are the whole how, and nothing promises a film.
+import { filmsOf, icon, isWord } from '../faces/plugins.js';
+import type { Row } from '../faces/plugins.js';
+import Code from '../faces/Code.astro';
+import offer from '../../content/offer.json';
+
+interface Props { row: Row }
+const { row: r } = Astro.props;
+const films = filmsOf(r);
+const shot = films.filter((f) => f.src);
+const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
+/** notes about the old recordings: the films say that now */
+const RECORDING = /recorded|record it/;
+/** a film's line, once: its own full stop is dropped before the caption adds one */
+const line = (t: string) => cap(t).replace(/\.$/, '');
+---
+<article class="how" id={r.id} data-how={r.id} aria-labelledby={`how-${r.id}`} class:list={[{ filmed: shot.length }]}>
+  <div class="films">
+    {shot.map((f) => (
+      <figure class="film" data-film-id={f.id}>
+        <video src={f.src} poster={f.poster} muted loop playsinline preload="none" aria-label={`${f.title}: ${f.what}`}></video>
+        <figcaption><button type="button" data-film aria-label={`Pause the ${f.title} film`}>pause</button> <span><b>{f.title}</b>. {line(f.what)}.</span></figcaption>
+      </figure>
+    ))}
+    <div class="plate" aria-hidden="true">
+      {isWord(r.id) ? <span class="tl">{r.name.split(' ')[0]}</span> : <img src={icon(r.id)} alt="" width="40" height="40" />}
+      <b>{r.name}</b>
+      <span class="n">{r.steps.length} steps</span>
+    </div>
+  </div>
+  <div class="words">
+    <h3 id={`how-${r.id}`}>{r.name} {r.paid === true ? <em>{offer.tag}</em> : <em class="free">FREE</em>}</h3>
+    {r.status && !RECORDING.test(r.status) && <p class="status">{cap(r.status)}.</p>}
+    <ol class="steps">{r.steps.map((s) => <li>{s}</li>)}</ol>
+    {r.code && <Code code={r.code} label={`${r.name}: example`} />}
+    {r.long && <details><summary>More</summary><p>{r.long}</p></details>}
+    <p class="links">
+      {r.do && <a class="go" href={r.do}>Do it</a>}
+      {r.ref && <a href={`/help/#${r.ref}`}>The technical reference</a>}
+    </p>
+  </div>
+</article>
+
+<style>
+  .how { display: grid; gap: 14px 22px; scroll-margin-top: 12px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: start; }
+  .how.filmed { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+  .how[hidden] { display: none; }
+  .how.filmed .plate { display: none; }
+  /* no film: the plugin's name stamped on a slab of the block, where the film would be */
+  .plate { display: grid; justify-items: start; align-content: end; gap: 6px; aspect-ratio: 16 / 9; padding: 16px 18px; background: var(--concrete) var(--concrete-tex) 0 0 / 260px; box-shadow: inset 0 3px 0 var(--edge-lit), inset 0 -5px 0 var(--edge-dark), inset 0 0 0 1px var(--edge-dark-2); }
+  .plate img { width: 40px; height: 40px; background: var(--btn); padding: 4px; box-shadow: 0 0 0 1px var(--ink); }
+  .plate .tl { font-size: 15px; font-weight: 700; background: var(--ink); color: var(--on-ink); padding: 4px 8px; }
+  .plate b { font-size: 26px; line-height: 1.1; color: var(--ink); text-shadow: 0 1px 0 var(--edge-lit); }
+  .plate .n { font-size: 14px; font-weight: 700; background: var(--yellow); color: #000; padding: 1px 7px; }
+  .film { margin: 0; background: var(--chat); }
+  .film[hidden] { display: none; }
+  .film video { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; background: var(--chat); }
+  .film figcaption { color: var(--chat-ink); font-size: 14.5px; padding: 8px 10px; display: flex; gap: 10px; align-items: baseline; }
+  .film button { flex: none; font-size: 14px; font-weight: 700; min-width: 58px; min-height: 30px; padding: 2px 8px; cursor: pointer; background: var(--btn); border: 1px solid var(--btn-line); color: var(--ink); }
+  .film button:hover { background: var(--btn-hover); }
+  h3 { font-size: 19px; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+  em { font-style: normal; font-size: 12.5px; font-weight: 700; background: var(--ink); color: var(--on-ink); padding: 1px 6px; }
+  em.free { background: var(--yellow); color: #000; }
+  .status { color: var(--ink-2); font-style: italic; font-size: 15px; margin: 0 0 8px; }
+  .steps { list-style: none; counter-reset: s; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+  .steps li { counter-increment: s; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 10px; font-size: 16px; line-height: 1.42; }
+  .steps li::before { content: counter(s); background: var(--ink); color: var(--yellow); font-weight: 700; text-align: center; height: 28px; line-height: 28px; }
+  details { margin: 0 0 10px; }
+  details summary { cursor: pointer; font-size: 14.5px; font-weight: 700; padding: 4px 0; }
+  details p { font-size: 15px; margin: 4px 0 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 4px 0 0; }
+  .links .go { font-size: 16px; padding: 9px 18px; }
+  .links a:not(.go) { font-size: 15px; display: inline-flex; align-items: center; min-height: 28px; }
+
+  @media (max-width: 900px) { .how, .how.filmed { grid-template-columns: 1fr; } .plate { aspect-ratio: auto; min-height: 120px; } }
+</style>

@@ -1,0 +1,14 @@
+---
+// Terms, privacy and refunds, rendered from the one copy of the words (server/legal/*.md) onto a face.
+import Block from '../../components/block/Block.astro';
+import Legal from '../../components/faces/Legal.astro';
+
+export function getStaticPaths() {
+  return ['terms', 'privacy', 'refunds'].map((doc) => ({ params: { doc } }));
+}
+const TITLES: Record<string, string> = { terms: 'Terms', privacy: 'Privacy', refunds: 'Refunds' };
+const { doc } = Astro.params as { doc: string };
+---
+<Block face="legal" title={`${TITLES[doc]} · AI Slop Livechat`} description={`AI Slop Livechat: ${TITLES[doc].toLowerCase()}.`}>
+  <Legal doc={doc} />
+</Block>

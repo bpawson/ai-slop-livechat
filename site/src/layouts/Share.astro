@@ -1,0 +1,33 @@
+---
+// A link to the page pasted into a chat app: its title, words and share picture (content/share.json, painted by
+// tools/og/render.mjs into public/og/). Link previews don't run JavaScript and need absolute links, so they start
+// from the site's own address (astro.config.mjs `site`: the build's APP_URL, else offer.json's domain). The server
+// writes the drop page's again with the creator's own words (server/app/pages.py share_meta), and a watch page's
+// with its video.
+import share from '../content/share.json';
+
+interface Props { face: string; title: string; description?: string }
+const { face, title, description = share.description } = Astro.props;
+const pictures: Record<string, { big: string }> = share.pictures;
+const id = face in pictures ? face : 'home';
+const origin = (Astro.site as URL).origin;
+const image = `${origin}/og/${id}.jpg`;
+const alt = `"${pictures[id].big.replace(/\n/g, ' ')}" on a concrete cinder block, with the yellow AI SLOP LIVECHAT label.`;
+// the missing page has no address of its own
+const url = face === 'missing' ? undefined : origin + Astro.url.pathname;
+---
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AI Slop Livechat" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+{url && <meta property="og:url" content={url} />}
+<meta property="og:image" content={image} />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={alt} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={alt} />

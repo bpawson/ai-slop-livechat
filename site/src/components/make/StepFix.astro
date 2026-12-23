@@ -1,0 +1,69 @@
+---
+// Step 4, fix anything: every line in sync with the video, each with Edit / Earlier / Later / Pin / Delete; your
+// own line at the playhead; pins and when they stop; a part rewritten. Saving is free. src/tool/edit/ runs it.
+---
+<section class="mk-step" id="step-4" data-step="4" aria-labelledby="mk-h4" hidden>
+  <h2 id="mk-h4" tabindex="-1"><b>4</b> Fix anything</h2>
+  <div class="mk-empty" data-fix-empty>
+    <p data-fix-empty-text>Nothing to fix yet: write the chat in step 3 first.</p>
+    <p><button type="button" class="mk-btn" data-go-step="3">Go to step 3</button></p>
+  </div>
+  <div class="mk-fix" data-fix hidden>
+    <div class="mk-fixbar" id="spot-save" data-spot="save">
+      <span class="small" data-fix-count></span>
+      <span class="mk-save" data-save-state></span>
+      <button type="button" class="mk-btn sm" data-undo aria-keyshortcuts="Control+Z">Undo</button>
+      <button type="button" class="mk-btn sm" data-redo aria-keyshortcuts="Control+Shift+Z">Redo</button>
+      <button type="button" class="mk-btn sm dark" data-save aria-keyshortcuts="Control+S">Save edits</button>
+      <label class="mk-check inline"><input type="checkbox" data-autosave /> <span>Autosave</span></label>
+      <span class="mk-eff">Saving is free: each save is a new version, and Autosave saves 4 seconds after you stop.</span>
+    </div>
+    <div class="mk-fixtools" id="spot-find" data-spot="find">
+      <label class="vh" for="mk-find">Find a line or a chatter</label>
+      <input type="search" id="mk-find" maxlength="60" placeholder="Find a line or a chatter" data-find aria-describedby="mk-found" />
+      <span class="small" id="mk-found" data-found aria-live="polite"></span>
+      <label class="mk-check inline"><input type="checkbox" data-follow checked /> <span>Follow the video</span></label>
+      <span class="mk-eff">The list keeps to the playhead while it plays; turn it off to stay where you are.</span>
+    </div>
+    <details class="mk-keys" id="spot-keys" data-spot="keys">
+      <summary>Keyboard tips</summary>
+      <p class="small" id="mk-list-help">Up and down move between lines (the video follows), Enter edits, Delete deletes, P pins, [ and ] move a line half a second. Tab reaches a line's buttons.</p>
+    </details>
+    <div class="mk-busy" data-fix-busy hidden role="status"></div>
+    <div class="mk-lines" role="list" id="spot-lines" data-spot="lines" aria-label="Chat lines" aria-describedby="mk-list-help" data-lines data-keys></div>
+    <p class="small" data-lines-none hidden></p>
+
+    <form class="mk-add" data-add id="spot-add-line" data-spot="add-line">
+      <h3>Add your own line <span class="small" data-add-at></span></h3>
+      <p class="mk-row">
+        <label class="vh" for="mk-who">Type as</label>
+        <select id="mk-who" data-who></select>
+        <label class="vh" for="mk-myname">Your name in chat</label>
+        <input type="text" id="mk-myname" maxlength="16" placeholder="your name in chat" autocomplete="nickname" data-myname />
+      </p>
+      <p class="mk-row">
+        <label class="vh" for="mk-line">The line</label>
+        <input type="text" id="mk-line" maxlength="180" placeholder="Type a line" data-line aria-describedby="mk-add-n" />
+        <button type="submit" class="mk-btn dark">Add</button>
+      </p>
+      <p class="small" id="mk-add-n">It goes in at the playhead (key N). Your own lines get a 🎥.</p>
+    </form>
+
+    <details class="mk-more" data-pins-box id="spot-pins" data-spot="pins">
+      <summary>Pinned lines <span data-pin-n>0</span></summary>
+      <div data-pins></div>
+    </details>
+
+    <details class="mk-more" data-redo-box id="spot-rewrite" data-spot="rewrite">
+      <summary>Have a part rewritten</summary>
+      <p class="small">The AI rewrites just this stretch, 2 seconds to 2 minutes. Real viewers' comments and your own lines stay.</p>
+      <p class="mk-row">
+        <label class="mk-field">From (seconds) <input type="number" min="0" step="0.5" data-r0 aria-describedby="mk-rnote" /></label>
+        <label class="mk-field">To (seconds) <input type="number" min="0" step="0.5" data-r1 aria-describedby="mk-rnote" /></label>
+        <button type="button" class="mk-btn sm" data-r-near>Playhead ± 15 s</button>
+      </p>
+      <p class="small" id="mk-rnote" data-rnote aria-live="polite"></p>
+      <p><button type="button" class="mk-btn dark" data-r-go>Redo this part</button></p>
+    </details>
+  </div>
+</section>

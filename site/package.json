@@ -1,0 +1,26 @@
+{
+  "name": "ai-slop-livechat-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 4321",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --port 4322",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "check:pages": "node tests/pages/check.mjs",
+    "check:features": "node tests/features.mjs",
+    "check": "npm run typecheck && npm test && npm run check:pages && npm run check:features"
+  },
+  "dependencies": {
+    "astro": "7.4.2",
+    "mediabunny": "1.61.3"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

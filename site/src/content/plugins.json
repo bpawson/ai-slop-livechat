@@ -1,0 +1,302 @@
+{
+ "$comment": "Every connection the product really has, and the one home of each one's how: 3 steps, its films (a film shows once its file is at public/media/plugins/<id>.mp4, poster <id>.jpg; until then a plain 'not filmed yet' line), where to do it, and its technical reference on Help.",
+ "groups": [
+  {
+   "id": "in",
+   "title": "comments get in",
+   "note": "all into one queue (Community, then Comments); nothing goes into a chat until you approve it"
+  },
+  {
+   "id": "lands",
+   "title": "where they land",
+   "note": ""
+  },
+  {
+   "id": "out",
+   "title": "the chat gets out",
+   "note": "all made in your browser"
+  }
+ ],
+ "rows": [
+  {
+   "id": "drop",
+   "group": "in",
+   "name": "Drop page",
+   "what": "Your own page at {{site}}/c/yourname. Viewers leave a name and a comment. Put it in your bio.",
+   "paid": false,
+   "steps": [
+    "In Community, under Drop page, pick a handle and switch the drop box on. Your page is /c/yourhandle: put it in your bio.",
+    "Viewers leave a name and a comment there. No sign-up, and nobody is asked for an email.",
+    "Approve the ones you like in Community, under Comments. In Make step 2, weave them in."
+   ],
+   "films": [
+    "drop"
+   ],
+   "do": "/community/#profile"
+  },
+  {
+   "id": "discord",
+   "group": "in",
+   "name": "Discord /slop",
+   "what": "Add our app to your server and members send comments with /slop. They go to your queue tagged Discord.",
+   "long": "This is the one people ask about, so: either press Add to Discord in Community and pick your server, or add the app yourself and type /slop-link with the code Community shows you. It only adds slash commands: no bot user joins, and it asks for no permissions. After that anyone in the server can type /slop with a message and only they see the answer (\"Sent for review\"). /slop-teaser shows your latest post, /slop-channel keeps it to one channel, /slop-unlink undoes it.",
+   "paid": true,
+   "steps": [
+    "Switch your drop box on, then in Community, under Integrations, press Add to Discord and pick your server (you need Manage Server there).",
+    "Or press Generate code and run /slop-link with it in any channel of that server.",
+    "Members type /slop with a message. It lands in your queue tagged Discord, and only they see the reply."
+   ],
+   "films": [
+    "discord"
+   ],
+   "do": "/community/#integrations",
+   "ref": "tech-discord"
+  },
+  {
+   "id": "youtube",
+   "group": "in",
+   "name": "YouTube comments",
+   "what": "Pulls up to 500 public comments from one of your videos or Shorts into the queue, with their likes.",
+   "paid": true,
+   "steps": [
+    "In Community, under Integrations, paste a link to one of your videos, Shorts or lives (or its 11-character ID).",
+    "Pick the post the comments belong to, if there is one, and import.",
+    "Up to 500 public comments land in your queue as pending, with their likes: approve the ones you want. Import again later to update the likes."
+   ],
+   "films": [
+    "youtube"
+   ],
+   "do": "/community/#integrations",
+   "ref": "tech-youtube"
+  },
+  {
+   "id": "webhook",
+   "group": "in",
+   "name": "Webhook",
+   "what": "A private address anything can post comments to: a form, a newsletter, Zapier, Make, n8n, a bot.",
+   "code": "POST /api/integrations/webhook/slopwh_...\n{\"name\": \"form_fan\", \"text\": \"hi from the newsletter form\"}",
+   "paid": true,
+   "steps": [
+    "In Community, under Integrations, create a webhook address. It is shown once: copy it and keep it like a password.",
+    "In Zapier, Make, n8n or your own code, send each comment to it as JSON with a name and a text.",
+    "The comments land in your queue. Rotate or revoke the address any time, and the old one stops at once."
+   ],
+   "films": [
+    "webhook"
+   ],
+   "do": "/community/#integrations",
+   "ref": "tech-webhook"
+  },
+  {
+   "id": "paste",
+   "group": "in",
+   "name": "Paste or CSV",
+   "what": "Paste comments from anywhere, one per line (name: message), or a CSV. Up to 500.",
+   "paid": false,
+   "steps": [
+    "In Community, under Integrations, open Paste or CSV.",
+    "Paste comments one per line as name: message, or choose a CSV file (a likes column comes too). Up to 500 at a time.",
+    "Import them. They land as pending for you to approve."
+   ],
+   "films": [
+    "paste"
+   ],
+   "do": "/community/#integrations",
+   "ref": "tech-paste"
+  },
+  {
+   "id": "premiere",
+   "group": "in",
+   "name": "Premiere chat replay",
+   "what": "Your YouTube Premiere's real chat, each line at the second it was sent, mixed in with the AI. Works on Free too, where it counts toward the 10 real messages in a chat.",
+   "code": "yt-dlp --write-subs --sub-langs live_chat --skip-download URL",
+   "paid": false,
+   "steps": [
+    "Download the Premiere's chat replay with yt-dlp (the command is below).",
+    "In Make step 2, attach the .live_chat.json under YouTube Premiere chat replay.",
+    "If your video doesn't start where the Premiere did, set Offset: a 2-minute countdown is -120."
+   ],
+   "do": "/make/#spot-premiere",
+   "ref": "tech-premiere"
+  },
+  {
+   "id": "inchat",
+   "group": "lands",
+   "name": "In the chat",
+   "what": "Approved comments and replay lines get woven in at the moment they fit, with a check mark and where they came from. Free puts up to 10 in one chat.",
+   "paid": false,
+   "steps": [
+    "Approve comments in Community, under Comments.",
+    "In Make step 2, choose to weave in approved comments (and attach a Premiere replay if you have one).",
+    "Write the chat. Each one lands at the moment it fits, with a ✅ and where it came from."
+   ],
+   "do": "/make/#spot-real"
+  },
+  {
+   "id": "mp4",
+   "group": "out",
+   "name": "Video with the chat on it",
+   "what": "Your video with the chat drawn in, ready to upload.",
+   "status": "not recorded yet (it needs one of your own videos picked)",
+   "paid": false,
+   "steps": [
+    "Make the chat, then in step 5 pick Your video with the chat on.",
+    "Pick the size and frames a second. It is drawn in your browser, so keep the tab open until it finishes.",
+    "Upload the MP4 wherever you post."
+   ],
+   "films": [
+    "mp4"
+   ],
+   "do": "/make/#spot-mp4"
+  },
+  {
+   "id": "green",
+   "group": "out",
+   "name": "Just the chat, on green",
+   "what": "Only the chat on solid #00FF00, to key over your video in any video editor.",
+   "paid": true,
+   "steps": [
+    "In Make step 5 pick Just the chat, on green, over the same range as your video, with Solid panel ticked.",
+    "Put it on a track above your footage, both starting at the same frame.",
+    "Key out the green with your editor's chroma key."
+   ],
+   "films": [
+    "editor"
+   ],
+   "do": "/make/#spot-green",
+   "ref": "tech-green-screen",
+   "long": "Every editor: CapCut (desktop): select the overlay, Video, Remove BG, Chroma key, pick the green, raise Intensity until it's gone. Premiere Pro: footage on V1, overlay on V2, Effects, Keying, Ultra Key, eyedropper on the green (Setting: Aggressive if a fringe remains). DaVinci Resolve: overlay on Video 2, Effects, OpenFX, 3D Keyer, drag across the green in the Inspector. Final Cut Pro: Effects, Keying, Keyer: it finds the green by itself. A green edge means the key is too tight; see-through text means it is too loose. Keep the overlay at your video's resolution, and give looks without a panel (Floating, Bubbles) an outline."
+  },
+  {
+   "id": "obs",
+   "group": "out",
+   "name": "OBS Studio",
+   "what": "The green chat over your recording in OBS, keyed out as it plays.",
+   "paid": true,
+   "steps": [
+    "Add it. In Make step 5 save Just the chat, on green, over the same range as your video. In OBS, under Sources, press +, pick Media Source and choose that MP4.",
+    "Size it. Right-click the source, Transform, Fit to screen, and keep it above your video in Sources. Start them at the same moment.",
+    "Key it. Right-click it, Filters, then + under Effect Filters, Chroma Key, Key Colour Type Green. OBS's own settings clear it. Record."
+   ],
+   "films": [
+    "obs"
+   ],
+   "long": "A green edge left round the letters: raise Similarity a little. Letters going see-through: lower it. The green chat is an MP4 file, so it goes in as a Media Source; a Browser Source is for web pages.",
+   "do": "/make/#spot-green",
+   "ref": "tech-green-screen"
+  },
+  {
+   "id": "shorts",
+   "group": "out",
+   "name": "Shorts",
+   "what": "A 1080x1920 Short of one of your best bits, the chat placed for phones.",
+   "paid": false,
+   "steps": [
+    "Once you have a chat, pick Shorts in step 5. It suggests the best 3 to 5 moments.",
+    "Adjust the start and end, the crop and a hook caption, and preview it.",
+    "Export the 9:16 MP4 (Chrome or Edge on a computer)."
+   ],
+   "films": [
+    "shorts"
+   ],
+   "do": "/make/#spot-shorts"
+  },
+  {
+   "id": "json",
+   "group": "out",
+   "name": "chat.json",
+   "what": "Every message with its time, name, text and where it came from, for your own player or tools.",
+   "paid": false,
+   "steps": [
+    "In step 5 pick chat.json.",
+    "Every message comes with its time, name, text and where it came from.",
+    "Feed it to your own player or tools, or to the command-line version on your own computer to render it again."
+   ],
+   "do": "/make/#spot-outs",
+   "ref": "tech-chat-json"
+  },
+  {
+   "id": "watch",
+   "group": "out",
+   "name": "Watch page",
+   "what": "Your YouTube video in YouTube's own player with the chat replaying beside it. Nothing to render. One on Free.",
+   "status": "not recorded yet (it needs a real video on YouTube)",
+   "paid": false,
+   "steps": [
+    "Upload your video to YouTube as you always do.",
+    "In Make step 5 pick a watch page, paste the YouTube link and give it a title (set an offset if you added an intro).",
+    "Share /w/your-page. Viewers watch in YouTube's own player with the chat replaying beside it."
+   ],
+   "do": "/make/#spot-watch"
+  },
+  {
+   "id": "cli",
+   "group": "out",
+   "name": "On your own computer",
+   "what": "python3 -m slopchat render my_clip.mp4, with your own OpenAI key.",
+   "status": "works; we didn't record it because a real run costs money",
+   "paid": false,
+   "steps": [
+    "Install Python 3.11 or newer, Pillow and ffmpeg, and put your OpenAI key in OPENAI_API_KEY.",
+    "Run python3 -m slopchat render my_clip.mp4.",
+    "You pay OpenAI directly: about $0.015 a video-minute for the first crowd, $0.005 for each one after."
+   ],
+   "films": [
+    "cli"
+   ],
+   "ref": "tech-cli"
+  }
+ ],
+ "films": [
+  {
+   "id": "obs",
+   "title": "OBS Studio",
+   "what": "the green chat as a Media Source, Chroma Key on, record"
+  },
+  {
+   "id": "editor",
+   "title": "Video editor",
+   "what": "key the green chat over your edit"
+  },
+  {
+   "id": "mp4",
+   "title": "Video with the chat on",
+   "what": "export it: it's a normal video file"
+  },
+  {
+   "id": "shorts",
+   "title": "Shorts",
+   "what": "a 1080x1920 Short, full height"
+  },
+  {
+   "id": "drop",
+   "title": "Drop page, on a phone",
+   "what": "a viewer leaves a comment"
+  },
+  {
+   "id": "webhook",
+   "title": "Webhook, from a terminal",
+   "what": "curl sends one comment to your queue; Zapier, Make, n8n or a form send the same request"
+  },
+  {
+   "id": "paste",
+   "title": "Paste from a spreadsheet",
+   "what": "copy, paste, the queue fills"
+  },
+  {
+   "id": "cli",
+   "title": "On your own computer",
+   "what": "python3 -m slopchat render"
+  },
+  {
+   "id": "discord",
+   "title": "Discord /slop",
+   "what": "a member sends a comment"
+  },
+  {
+   "id": "youtube",
+   "title": "YouTube comments",
+   "what": "comments into your queue"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+---
+// The drop page: its own small block (no menu). The server serves this file at /c/{handle} with the creator's title and
+// share tags written in (server/app/community.py, pages.py); /c/?h={handle} works anywhere there's no such route.
+import Block from '../../components/block/Block.astro';
+import DropFace from '../../components/viewer/DropFace.astro';
+---
+<Block face="drop" menu={false} title="Leave a comment · AI Slop Livechat" description="Leave a comment for this creator. It might show up in their next video.">
+  <DropFace />
+</Block>

@@ -1,0 +1,85 @@
+---
+// Dev only (see astro.config.mjs): proves the moved parts work inside Astro. The chat overlay draws over
+// the sample clip, and the cinder block turns it into the next screen and back. Deliberately unstyled.
+import Base from '../../layouts/Base.astro';
+import ChatOverlay from '../../components/chat/ChatOverlay.astro';
+---
+<Base title="Kitchen sink" description="Dev page: the chat overlay and the cinder block, unstyled.">
+  <meta slot="head" name="robots" content="noindex, nofollow" />
+  <main>
+    <h1>Kitchen sink</h1>
+    <p>Dev only. The parts every look will need, with no look at all.</p>
+
+    <h2>Chat overlay + cinder block</h2>
+    <div class="frame" id="frame">
+      <div class="screen" id="screen-a">
+        <ChatOverlay video="/media/clip.mp4" poster="/media/poster.jpg" chat="/demo/chat.dynamic.json"
+          offset={128} length={45} label="A Fortnite clip with the AI chat drawn on the right" />
+      </div>
+      <div class="screen" id="screen-b" hidden>
+        <p>The other side of the block.</p>
+      </div>
+    </div>
+    <p>
+      <button type="button" data-turn="left">Cinder block (left)</button>
+      <button type="button" data-turn="right">Cinder block (right)</button>
+      <button type="button" id="sound" aria-pressed="false">Sound: off</button>
+    </p>
+    <p role="status" id="fx-status"></p>
+
+    <h2>Extraction (what Make uploads)</h2>
+    <p>Probes the clip with mediabunny, picks frame times (plus extra looks at loud moments), and grabs a few 512px JPEGs by seeking a hidden video.</p>
+    <p><button type="button" id="extract">Extract from the clip</button></p>
+    <p role="status" id="extract-out"></p>
+  </main>
+  <script>
+  // memefx loads on this page only, and only when it's first needed (or the browser is idle).
+  type MemeFx = typeof import('../../effects/memefx/index.js');
+  let fx: Promise<MemeFx> | null = null;
+  const memefx = () => (fx ||= import('../../effects/memefx/index.js'));
+
+  const a = document.getElementById('screen-a')!, b = document.getElementById('screen-b')!;
+  const status = document.getElementById('fx-status')!, soundBtn = document.getElementById('sound')!;
+
+  for (const btn of document.querySelectorAll<HTMLButtonElement>('[data-turn]')) {
+    btn.addEventListener('click', async () => {
+      const { transition } = await memefx();
+      const from = a.hidden ? b : a, to = from === a ? b : a;
+      a.querySelector('video')?.pause();
+      const res = await transition('cinderblock', from, to, { direction: btn.dataset.turn });
+      status.textContent = `${res.name}: ${Math.round(res.total)} ms`;
+    });
+  }
+
+  // the extraction code (and mediabunny with it) loads only when the button is pressed
+  const extractOut = document.getElementById('extract-out')!;
+  document.getElementById('extract')!.addEventListener('click', async () => {
+    extractOut.textContent = 'Working...';
+    try {
+      const [{ probe, adaptiveTimes, frames }, { sampleTimes }] = await Promise.all([import('../../lib/media/index.js'), import('../../lib/jobs.js')]);
+      const file = await (await fetch('/media/clip.mp4')).blob();
+      const info = await probe(file, a.querySelector('video')!);
+      const plan = { timestamps: sampleTimes(info.duration, 4), extra: { max: 3 } };
+      const { times, extra } = await adaptiveTimes(file, info, plan, { duration: info.duration });
+      let n = 0, bytes = 0;
+      for await (const f of frames(file, times.slice(0, 4))) { n++; bytes += f.blob.size; }
+      extractOut.textContent = `${info.width}x${info.height}, ${info.duration.toFixed(1)} s, audio: ${info.hasAudio ? `${info.audioFormat} via ${info.audioPath}` : 'none'}; ` +
+        `${times.length} frame times (${extra} extra); ${n} frames grabbed, ${Math.round(bytes / 1024)} KB of JPEG`;
+    } catch (e) {
+      extractOut.textContent = `Failed: ${(e as Error).message}`;
+    }
+    extractOut.dataset.done = '';
+  });
+
+  const showSound = (on: boolean) => { soundBtn.textContent = on ? 'Sound: on' : 'Sound: off'; soundBtn.setAttribute('aria-pressed', String(on)); };
+  soundBtn.addEventListener('click', async () => { (await memefx()).sound.toggle(); });
+  const idle = window.requestIdleCallback || ((cb: () => void) => setTimeout(cb, 200));
+  idle(() => memefx().then(({ sound }) => { showSound(sound.on); sound.onChange(showSound); }));
+  </script>
+</Base>
+
+<style>
+  .frame { position: relative; max-width: 960px; aspect-ratio: 16 / 9; }
+  .screen { position: absolute; inset: 0; background: #fff; }
+</style>
+

@@ -1,0 +1,1588 @@
+{
+ "version": 1,
+ "style": "cynical",
+ "label": "Cynical",
+ "duration": 300.606009,
+ "seed": 201285060,
+ "accent": "#9aa4b2",
+ "settings": {
+  "style": "cynical",
+  "model": "gpt-5.4-mini",
+  "temperature": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 4,
+  "seed": 0,
+  "moderate": false
+ },
+ "plan": {
+  "bits": [
+   {
+    "bit": "stephanie becomes the unwilling tactical advisor and the chat keeps treating her like the real player",
+    "start": 10,
+    "callbacks": [
+     24,
+     25,
+     26,
+     33,
+     53
+    ]
+   },
+   {
+    "bit": "zero build sermon gets repeated every time the streamer explains basic movement like it’s profound military doctrine",
+    "start": 13,
+    "callbacks": [
+     14,
+     45,
+     46,
+     50,
+     51
+    ]
+   },
+   {
+    "bit": "the chat starts counting high ground sermons every time the streamer climbs, launches, or insists on elevation superiority",
+    "start": 15,
+    "callbacks": [
+     31,
+     34,
+     37,
+     65,
+     68
+    ]
+   },
+   {
+    "bit": "turn left exactly 90 degrees becomes the running obedience test, with chat acting like the streamer is training a very nervous gps",
+    "start": 49,
+    "callbacks": [
+     50,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58
+    ]
+   },
+   {
+    "bit": "the ferris wheel arc becomes the amusement park crime scene where chat roasts the streamer for treating a carnival like a tactical perch",
+    "start": 70,
+    "callbacks": [
+     71,
+     72,
+     73,
+     74
+    ]
+   },
+   {
+    "bit": "the streamer’s internal monologue keeps escalating into command mode and chat starts pretending they’ve been drafted into this inspirational disaster",
+    "start": 44,
+    "callbacks": [
+     45,
+     46,
+     47,
+     60,
+     61,
+     62,
+     63,
+     64,
+     66,
+     68
+    ]
+   }
+  ],
+  "nicknames": [
+   "stephanie's little soldier",
+   "high ground harold",
+   "ferris wheel fred"
+  ]
+ },
+ "crowd": [
+  {
+   "name": "meh_spectator",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "mod who is also over it"
+  },
+  {
+   "name": "SaraTTV",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "fake-sincere 'great job' guy"
+  },
+  {
+   "name": "overcastToast",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "stats nerd"
+  },
+  {
+   "name": "itsJules",
+   "role": "member",
+   "avatar": "#009688",
+   "persona": "bored lurker"
+  },
+  {
+   "name": "flatspectator7806",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "bored lurker"
+  },
+  {
+   "name": "medianCommentator",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "the 'this is content?' guy"
+  },
+  {
+   "name": "averageviewer2011",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "stats nerd"
+  },
+  {
+   "name": "realMason",
+   "role": "member",
+   "avatar": "#ff9800",
+   "persona": "asks when the good part starts"
+  },
+  {
+   "name": "sigh_lurker",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "deadpan critic"
+  },
+  {
+   "name": "xFinnx",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "the 'this is content?' guy"
+  },
+  {
+   "name": "itsMason",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "unimpressed by any win"
+  },
+  {
+   "name": "TessTTV",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "stats nerd"
+  },
+  {
+   "name": "flat.lurker",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "mod who is also over it"
+  },
+  {
+   "name": "realRowan",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "counts every mistake"
+  },
+  {
+   "name": "DryAccount",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "ironically supportive"
+  },
+  {
+   "name": "quietguy1337",
+   "role": "member",
+   "avatar": "#2196f3",
+   "persona": "nostalgic for better streams"
+  },
+  {
+   "name": "lukewarm_enjoyer",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "unimpressed by any win"
+  },
+  {
+   "name": "realMia",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "armchair pro who explains basics"
+  },
+  {
+   "name": "DecafPerson",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "armchair pro who explains basics"
+  },
+  {
+   "name": "LateCritic",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "counts every mistake"
+  },
+  {
+   "name": "overcast.observer",
+   "role": "mod",
+   "avatar": "#009688",
+   "persona": "fake-sincere 'great job' guy"
+  },
+  {
+   "name": "late_guy69420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "fake-sincere 'great job' guy"
+  },
+  {
+   "name": "sighCommentator",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "armchair pro who explains basics"
+  },
+  {
+   "name": "luca.gaming",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "mod who is also over it"
+  },
+  {
+   "name": "decaf_critic349",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "bored lurker"
+  },
+  {
+   "name": "median_observer",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "asks when the good part starts"
+  },
+  {
+   "name": "lukewarm.toast",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "deadpan critic"
+  },
+  {
+   "name": "mild.analyst",
+   "role": "member",
+   "avatar": "#8bc34a",
+   "persona": "nostalgic for better streams"
+  },
+  {
+   "name": "meh_viewer2009",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "ironically supportive"
+  },
+  {
+   "name": "mild_account2009",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "the 'this is content?' guy"
+  }
+ ],
+ "messages": [
+  {
+   "t": 3.387,
+   "user": "realMason",
+   "text": "sure",
+   "kind": "ai"
+  },
+  {
+   "t": 8.834,
+   "user": "median_observer",
+   "text": "riveting",
+   "kind": "ai"
+  },
+  {
+   "t": 9.658,
+   "user": "overcast.observer",
+   "text": "amari canyon advisory board convenes",
+   "kind": "ai"
+  },
+  {
+   "t": 10.148,
+   "user": "LateCritic",
+   "text": "shotgun out, dignity in retreat",
+   "kind": "ai"
+  },
+  {
+   "t": 13.316,
+   "user": "averageviewer2011",
+   "text": "road tracking, no contacts yet",
+   "kind": "ai"
+  },
+  {
+   "t": 16.913,
+   "user": "DecafPerson",
+   "text": "coach is shaking",
+   "kind": "ai"
+  },
+  {
+   "t": 17.24,
+   "user": "quietguy1337",
+   "text": "two silhouettes, classic trouble",
+   "kind": "ai"
+  },
+  {
+   "t": 17.944,
+   "user": "mild_account2009",
+   "text": "fine, that was decent",
+   "kind": "filler"
+  },
+  {
+   "t": 18.301,
+   "user": "flat.lurker",
+   "text": "@DecafPerson source?",
+   "kind": "filler"
+  },
+  {
+   "t": 19.301,
+   "user": "flat.lurker",
+   "text": "even a broken clock",
+   "kind": "filler"
+  },
+  {
+   "t": 19.361,
+   "user": "quietguy1337",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 19.633,
+   "user": "overcastToast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 20.058,
+   "user": "mild_account2009",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 21.795,
+   "user": "meh_spectator",
+   "text": "peak content",
+   "kind": "ai"
+  },
+  {
+   "t": 22.093,
+   "user": "realMason",
+   "text": "that shotgun had a personal grudge",
+   "kind": "ai"
+  },
+  {
+   "t": 22.258,
+   "user": "overcast.observer",
+   "text": "double elim and a level up",
+   "kind": "ai"
+  },
+  {
+   "t": 22.318,
+   "user": "LateCritic",
+   "text": "two vanished, budget problem solved",
+   "kind": "ai"
+  },
+  {
+   "t": 22.782,
+   "user": "late_guy69420",
+   "text": "incredible timing, if those rocks were there to help the enemies",
+   "kind": "ai"
+  },
+  {
+   "t": 24.996,
+   "user": "DecafPerson",
+   "text": "thrilling",
+   "kind": "filler"
+  },
+  {
+   "t": 25.754,
+   "user": "flatspectator7806",
+   "text": "loot on the ground, as expected",
+   "kind": "ai"
+  },
+  {
+   "t": 26.969,
+   "user": "DecafPerson",
+   "text": "@LateCritic source?",
+   "kind": "filler"
+  },
+  {
+   "t": 27.262,
+   "user": "averageviewer2011",
+   "text": "power enhanced after deleting them both",
+   "kind": "ai"
+  },
+  {
+   "t": 28.779,
+   "user": "SaraTTV",
+   "text": "@flatspectator7806 correct, sadly",
+   "kind": "filler"
+  },
+  {
+   "t": 30.514,
+   "user": "quietguy1337",
+   "text": "blue house, expensive box",
+   "kind": "ai"
+  },
+  {
+   "t": 32.324,
+   "user": "averageviewer2011",
+   "text": "@quietguy1337 fair",
+   "kind": "filler"
+  },
+  {
+   "t": 35.918,
+   "user": "flat.lurker",
+   "text": "calm start",
+   "kind": "ai"
+  },
+  {
+   "t": 36.192,
+   "user": "overcastToast",
+   "text": "75 xp for table robbery, bold strategy",
+   "kind": "ai"
+  },
+  {
+   "t": 39.9,
+   "user": "mild.analyst",
+   "text": "amari canyon doing nothing, classic",
+   "kind": "ai"
+  },
+  {
+   "t": 41.533,
+   "user": "LateCritic",
+   "text": "👏",
+   "kind": "filler"
+  },
+  {
+   "t": 41.593,
+   "user": "overcast.observer",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 41.712,
+   "user": "mild_account2009",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 41.815,
+   "user": "quietguy1337",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 42.101,
+   "user": "meh_spectator",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 42.593,
+   "user": "SaraTTV",
+   "text": "ok we're clapping",
+   "kind": "filler"
+  },
+  {
+   "t": 42.941,
+   "user": "overcastToast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 44.891,
+   "user": "late_guy69420",
+   "text": "33 ammo, extremely comforting",
+   "kind": "ai"
+  },
+  {
+   "t": 46.186,
+   "user": "quietguy1337",
+   "text": "no",
+   "kind": "ai"
+  },
+  {
+   "t": 46.537,
+   "user": "sigh_lurker",
+   "text": "bold strategy",
+   "kind": "filler"
+  },
+  {
+   "t": 46.722,
+   "user": "overcast.observer",
+   "text": "surely",
+   "kind": "filler"
+  },
+  {
+   "t": 51.142,
+   "user": "realMia",
+   "text": "174 to the face, clean rooftop angle",
+   "kind": "ai"
+  },
+  {
+   "t": 51.816,
+   "user": "mild_account2009",
+   "text": "green pillar saved the documentary",
+   "kind": "ai"
+  },
+  {
+   "t": 52.462,
+   "user": "late_guy69420",
+   "text": "@quietguy1337 was that good? extremely scientific question",
+   "kind": "ai"
+  },
+  {
+   "t": 52.737,
+   "user": "lukewarm_enjoyer",
+   "text": "love this for us",
+   "kind": "filler"
+  },
+  {
+   "t": 53.133,
+   "user": "overcast.observer",
+   "text": "stephanie is clearly driving now",
+   "kind": "ai"
+  },
+  {
+   "t": 55.352,
+   "user": "DecafPerson",
+   "text": "800 xp off a dock chest, sure",
+   "kind": "ai"
+  },
+  {
+   "t": 55.92,
+   "user": "overcast.observer",
+   "text": "@realMia no.",
+   "kind": "filler"
+  },
+  {
+   "t": 56.707,
+   "user": "realMason",
+   "text": "launched with zero dignity",
+   "kind": "ai"
+  },
+  {
+   "t": 59.293,
+   "user": "medianCommentator",
+   "text": "zero build sermon",
+   "kind": "ai"
+  },
+  {
+   "t": 62.357,
+   "user": "LateCritic",
+   "text": "same lecture, new rope",
+   "kind": "ai"
+  },
+  {
+   "t": 62.673,
+   "user": "overcast.observer",
+   "text": "count 1",
+   "kind": "ai"
+  },
+  {
+   "t": 69.266,
+   "user": "meh_spectator",
+   "text": "as expected",
+   "kind": "ai"
+  },
+  {
+   "t": 71.192,
+   "user": "itsMason",
+   "text": "another rifle they won't use",
+   "kind": "ai"
+  },
+  {
+   "t": 71.786,
+   "user": "lukewarm_enjoyer",
+   "text": "high ground harold returns",
+   "kind": "ai"
+  },
+  {
+   "t": 73.215,
+   "user": "mild_account2009",
+   "text": "@meh_spectator if you say so",
+   "kind": "filler"
+  },
+  {
+   "t": 74.975,
+   "user": "averageviewer2011",
+   "text": "the floating item already won",
+   "kind": "ai"
+  },
+  {
+   "t": 75.357,
+   "user": "flat.lurker",
+   "text": "keep the rifle maybe",
+   "kind": "ai"
+  },
+  {
+   "t": 78.911,
+   "user": "meh_viewer2009",
+   "text": "@overcast.observer fair",
+   "kind": "filler"
+  },
+  {
+   "t": 79.025,
+   "user": "late_guy69420",
+   "text": "medkit before regret",
+   "kind": "ai"
+  },
+  {
+   "t": 79.993,
+   "user": "realRowan",
+   "text": "desert lobby checks out",
+   "kind": "ai"
+  },
+  {
+   "t": 82.63,
+   "user": "overcast.observer",
+   "text": "@realRowan correct, sadly",
+   "kind": "filler"
+  },
+  {
+   "t": 83.022,
+   "user": "quietguy1337",
+   "text": "walking into the oven now",
+   "kind": "ai"
+  },
+  {
+   "t": 86.023,
+   "user": "itsJules",
+   "text": "there they are",
+   "kind": "ai"
+  },
+  {
+   "t": 86.214,
+   "user": "lukewarm_enjoyer",
+   "text": "whiff city",
+   "kind": "ai"
+  },
+  {
+   "t": 88.09,
+   "user": "LateCritic",
+   "text": "noted",
+   "kind": "filler"
+  },
+  {
+   "t": 89.09,
+   "user": "LateCritic",
+   "text": "behind cover, miracle work",
+   "kind": "ai"
+  },
+  {
+   "t": 90.711,
+   "user": "overcastToast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 90.933,
+   "user": "lukewarm_enjoyer",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 91.193,
+   "user": "averageviewer2011",
+   "text": "shield gone",
+   "kind": "ai"
+  },
+  {
+   "t": 91.415,
+   "user": "flat.lurker",
+   "text": "we're all learning",
+   "kind": "filler"
+  },
+  {
+   "t": 91.548,
+   "user": "late_guy69420",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 91.608,
+   "user": "medianCommentator",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 91.904,
+   "user": "DryAccount",
+   "text": "i'm gonna get them indeed",
+   "kind": "ai"
+  },
+  {
+   "t": 92.11,
+   "user": "sigh_lurker",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 93.891,
+   "user": "realRowan",
+   "text": "assault rifle doing impressions",
+   "kind": "ai"
+  },
+  {
+   "t": 93.951,
+   "user": "flatspectator7806",
+   "text": "took long enough",
+   "kind": "filler"
+  },
+  {
+   "t": 95.585,
+   "user": "lukewarm_enjoyer",
+   "text": "interesting choice",
+   "kind": "filler"
+  },
+  {
+   "t": 96.43,
+   "user": "meh_viewer2009",
+   "text": "400 xp for the correction",
+   "kind": "ai"
+  },
+  {
+   "t": 96.693,
+   "user": "overcast.observer",
+   "text": "i see someone, i see someone. groundbreaking reconnaissance. peak content, honestly",
+   "kind": "ai"
+  },
+  {
+   "t": 97.232,
+   "user": "quietguy1337",
+   "text": "lighthouse escape route",
+   "kind": "ai"
+  },
+  {
+   "t": 99.071,
+   "user": "realRowan",
+   "text": "12 damage, heroic minimum",
+   "kind": "ai"
+  },
+  {
+   "t": 100.578,
+   "user": "DecafPerson",
+   "text": "running uphill with a lighthouse behind them, sure",
+   "kind": "ai"
+  },
+  {
+   "t": 104.077,
+   "user": "lukewarm_enjoyer",
+   "text": "incredible",
+   "kind": "ai"
+  },
+  {
+   "t": 105.071,
+   "user": "flat.lurker",
+   "text": "how did that miss? i'm missing, i'm missing. riveting range commentary while the shield evaporates",
+   "kind": "ai"
+  },
+  {
+   "t": 106.063,
+   "user": "median_observer",
+   "text": "here we go",
+   "kind": "filler"
+  },
+  {
+   "t": 107.184,
+   "user": "overcastToast",
+   "text": "stephanie making the calls again",
+   "kind": "ai"
+  },
+  {
+   "t": 112.811,
+   "user": "sighCommentator",
+   "text": "boss check first, obviously",
+   "kind": "ai"
+  },
+  {
+   "t": 112.871,
+   "user": "DryAccount",
+   "text": "high ground harold reporting for duty",
+   "kind": "ai"
+  },
+  {
+   "t": 113.58,
+   "user": "overcastToast",
+   "text": "peak content",
+   "kind": "ai"
+  },
+  {
+   "t": 114.049,
+   "user": "mild_account2009",
+   "text": "👏",
+   "kind": "filler"
+  },
+  {
+   "t": 116.605,
+   "user": "TessTTV",
+   "text": "13 bullets is plenty, apparently",
+   "kind": "ai"
+  },
+  {
+   "t": 116.917,
+   "user": "mild_account2009",
+   "text": "riveting",
+   "kind": "ai"
+  },
+  {
+   "t": 118.95,
+   "user": "itsJules",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 119.01,
+   "user": "lukewarm.toast",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 119.07,
+   "user": "overcast.observer",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 119.13,
+   "user": "overcastToast",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 119.352,
+   "user": "decaf_critic349",
+   "text": "finally, aimless movement with purpose",
+   "kind": "ai"
+  },
+  {
+   "t": 119.791,
+   "user": "realMason",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 120.649,
+   "user": "averageviewer2011",
+   "text": "the purple spray begins, as expected",
+   "kind": "ai"
+  },
+  {
+   "t": 124.154,
+   "user": "overcast.observer",
+   "text": "47 seconds to panic nicely",
+   "kind": "ai"
+  },
+  {
+   "t": 125.346,
+   "user": "DecafPerson",
+   "text": "rescue board, obviously",
+   "kind": "ai"
+  },
+  {
+   "t": 126.284,
+   "user": "meh_spectator",
+   "text": "ambient content",
+   "kind": "filler"
+  },
+  {
+   "t": 126.453,
+   "user": "lukewarm_enjoyer",
+   "text": "our hero remembered the trigger",
+   "kind": "ai"
+  },
+  {
+   "t": 129.199,
+   "user": "late_guy69420",
+   "text": "25 left, still asking",
+   "kind": "ai"
+  },
+  {
+   "t": 130.816,
+   "user": "DryAccount",
+   "text": "engage decisively, then sprint spiritually",
+   "kind": "ai"
+  },
+  {
+   "t": 133.269,
+   "user": "itsJules",
+   "text": "bold strategy",
+   "kind": "ai"
+  },
+  {
+   "t": 133.359,
+   "user": "lukewarm.toast",
+   "text": "this will end well",
+   "kind": "filler"
+  },
+  {
+   "t": 135.75,
+   "user": "medianCommentator",
+   "text": "sand path sniper moment",
+   "kind": "ai"
+  },
+  {
+   "t": 139.433,
+   "user": "LateCritic",
+   "text": "@flatspectator7806 stephanie is carrying again",
+   "kind": "ai"
+  },
+  {
+   "t": 142.537,
+   "user": "overcastToast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 143.141,
+   "user": "averageviewer2011",
+   "text": "👏",
+   "kind": "filler"
+  },
+  {
+   "t": 143.537,
+   "user": "overcastToast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 143.597,
+   "user": "DecafPerson",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 145.778,
+   "user": "DecafPerson",
+   "text": "power charged, one more sermon",
+   "kind": "ai"
+  },
+  {
+   "t": 146.185,
+   "user": "lukewarm.toast",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 146.322,
+   "user": "late_guy69420",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 146.831,
+   "user": "DryAccount",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 146.891,
+   "user": "itsMason",
+   "text": "great job, somehow",
+   "kind": "ai"
+  },
+  {
+   "t": 146.951,
+   "user": "mild_account2009",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 147.349,
+   "user": "overcast.observer",
+   "text": "groundbreaking assist, honestly",
+   "kind": "ai"
+  },
+  {
+   "t": 147.409,
+   "user": "sigh_lurker",
+   "text": "+75 for existing nearby",
+   "kind": "ai"
+  },
+  {
+   "t": 147.704,
+   "user": "quietguy1337",
+   "text": "classic",
+   "kind": "ai"
+  },
+  {
+   "t": 147.842,
+   "user": "LateCritic",
+   "text": "@overcastToast sure",
+   "kind": "filler"
+  },
+  {
+   "t": 149.08,
+   "user": "overcastToast",
+   "text": "36 left now",
+   "kind": "ai"
+  },
+  {
+   "t": 152.008,
+   "user": "overcast.observer",
+   "text": "high ground again",
+   "kind": "ai"
+  },
+  {
+   "t": 155.865,
+   "user": "sigh_lurker",
+   "text": "here we go",
+   "kind": "ai"
+  },
+  {
+   "t": 155.925,
+   "user": "mild.analyst",
+   "text": "another day",
+   "kind": "filler"
+  },
+  {
+   "t": 156.702,
+   "user": "flat.lurker",
+   "text": "hoverboard time",
+   "kind": "ai"
+  },
+  {
+   "t": 159.456,
+   "user": "decaf_critic349",
+   "text": "peak",
+   "kind": "filler"
+  },
+  {
+   "t": 161.594,
+   "user": "overcastToast",
+   "text": "landing looked expensive",
+   "kind": "ai"
+  },
+  {
+   "t": 161.791,
+   "user": "medianCommentator",
+   "text": "33 left already",
+   "kind": "ai"
+  },
+  {
+   "t": 162.313,
+   "user": "overcast.observer",
+   "text": "wow",
+   "kind": "filler"
+  },
+  {
+   "t": 163.734,
+   "user": "itsMason",
+   "text": "enemy in sight",
+   "kind": "ai"
+  },
+  {
+   "t": 164.197,
+   "user": "sigh_lurker",
+   "text": "33 players and nerves",
+   "kind": "ai"
+  },
+  {
+   "t": 166.574,
+   "user": "mild_account2009",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 166.884,
+   "user": "late_guy69420",
+   "text": "oh okay, the fight",
+   "kind": "ai"
+  },
+  {
+   "t": 167.329,
+   "user": "flatspectator7806",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 167.963,
+   "user": "meh_viewer2009",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 168.971,
+   "user": "lukewarm_enjoyer",
+   "text": "+800 xp for a sneeze",
+   "kind": "ai"
+  },
+  {
+   "t": 170.176,
+   "user": "mild_account2009",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 171.176,
+   "user": "mild_account2009",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 171.236,
+   "user": "overcastToast",
+   "text": "👏",
+   "kind": "spam"
+  },
+  {
+   "t": 171.296,
+   "user": "xFinnx",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 171.356,
+   "user": "DecafPerson",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 171.416,
+   "user": "realRowan",
+   "text": "fine.",
+   "kind": "spam"
+  },
+  {
+   "t": 172.416,
+   "user": "realRowan",
+   "text": "@DryAccount mhm",
+   "kind": "filler"
+  },
+  {
+   "t": 172.476,
+   "user": "TessTTV",
+   "text": "storm doing paperwork",
+   "kind": "ai"
+  },
+  {
+   "t": 173.416,
+   "user": "realRowan",
+   "text": "ok",
+   "kind": "spam"
+  },
+  {
+   "t": 173.476,
+   "user": "quietguy1337",
+   "text": "shield cracked",
+   "kind": "ai"
+  },
+  {
+   "t": 173.582,
+   "user": "overcastToast",
+   "text": "reload in the open sure",
+   "kind": "ai"
+  },
+  {
+   "t": 175.913,
+   "user": "realMia",
+   "text": "they reset from height cleanly, which is rare around here. 2 eliminations and still no one trusts the terrain, fair",
+   "kind": "ai"
+  },
+  {
+   "t": 178.319,
+   "user": "DecafPerson",
+   "text": "love the pacing",
+   "kind": "filler"
+  },
+  {
+   "t": 179.498,
+   "user": "DryAccount",
+   "text": "gas station loot arc",
+   "kind": "ai"
+  },
+  {
+   "t": 179.558,
+   "user": "overcast.observer",
+   "text": "incredible timing, one crack and suddenly the riverbank has a job interview. very convincing pressure from our hero",
+   "kind": "ai"
+  },
+  {
+   "t": 186.45,
+   "user": "meh_viewer2009",
+   "text": "enemy got folded and the storm is already sending reminders, incredible timing from everybody involved",
+   "kind": "ai"
+  },
+  {
+   "t": 187.199,
+   "user": "median_observer",
+   "text": "command voice activated",
+   "kind": "ai"
+  },
+  {
+   "t": 187.598,
+   "user": "overcast.observer",
+   "text": "@realMia if you say so",
+   "kind": "filler"
+  },
+  {
+   "t": 188.881,
+   "user": "TessTTV",
+   "text": "jump pad tax",
+   "kind": "ai"
+  },
+  {
+   "t": 192.709,
+   "user": "xFinnx",
+   "text": "beach landing now",
+   "kind": "ai"
+  },
+  {
+   "t": 194.335,
+   "user": "meh_viewer2009",
+   "text": "zero build sermon returns, classic draft notice",
+   "kind": "ai"
+  },
+  {
+   "t": 194.641,
+   "user": "DecafPerson",
+   "text": "forward means forward apparently",
+   "kind": "ai"
+  },
+  {
+   "t": 195.576,
+   "user": "median_observer",
+   "text": "sure",
+   "kind": "ai"
+  },
+  {
+   "t": 195.798,
+   "user": "mild.analyst",
+   "text": "thrilling",
+   "kind": "filler"
+  },
+  {
+   "t": 197.191,
+   "user": "overcastToast",
+   "text": "they said move 50 meters ahead, then added a courtroom of extra verbs for morale",
+   "kind": "ai"
+  },
+  {
+   "t": 198.234,
+   "user": "DryAccount",
+   "text": "still marching somehow",
+   "kind": "ai"
+  },
+  {
+   "t": 198.615,
+   "user": "overcast.observer",
+   "text": "peak content, hill discourse",
+   "kind": "ai"
+  },
+  {
+   "t": 202.327,
+   "user": "overcast.observer",
+   "text": "surely",
+   "kind": "filler"
+  },
+  {
+   "t": 204.758,
+   "user": "realRowan",
+   "text": "90 degrees. obey the gps",
+   "kind": "ai"
+  },
+  {
+   "t": 205.336,
+   "user": "meh_viewer2009",
+   "text": "🙂",
+   "kind": "filler"
+  },
+  {
+   "t": 209.923,
+   "user": "xFinnx",
+   "text": "zero build sermon, but make it left",
+   "kind": "ai"
+  },
+  {
+   "t": 213.078,
+   "user": "mild.analyst",
+   "text": "we win because the hill has a script",
+   "kind": "ai"
+  },
+  {
+   "t": 216.578,
+   "user": "lukewarm.toast",
+   "text": "love this for us",
+   "kind": "filler"
+  },
+  {
+   "t": 217.308,
+   "user": "medianCommentator",
+   "text": "14 left and still narrating geometry",
+   "kind": "ai"
+  },
+  {
+   "t": 218.363,
+   "user": "DecafPerson",
+   "text": "listen mode engaged",
+   "kind": "ai"
+  },
+  {
+   "t": 219.996,
+   "user": "meh_viewer2009",
+   "text": "stephanie finally got promoted",
+   "kind": "ai"
+  },
+  {
+   "t": 221.122,
+   "user": "realRowan",
+   "text": "turn left exactly 90 degrees, obviously",
+   "kind": "ai"
+  },
+  {
+   "t": 221.182,
+   "user": "lukewarm.toast",
+   "text": "@medianCommentator mhm",
+   "kind": "filler"
+  },
+  {
+   "t": 222.957,
+   "user": "overcast.observer",
+   "text": "peak content, tactical advisor arc",
+   "kind": "ai"
+  },
+  {
+   "t": 223.162,
+   "user": "sigh_lurker",
+   "text": "@realRowan source?",
+   "kind": "filler"
+  },
+  {
+   "t": 224.308,
+   "user": "mild.analyst",
+   "text": "as expected",
+   "kind": "ai"
+  },
+  {
+   "t": 227.769,
+   "user": "meh_viewer2009",
+   "text": "bold strategy, no map",
+   "kind": "ai"
+  },
+  {
+   "t": 228.306,
+   "user": "overcast.observer",
+   "text": "keep the settlement in sight",
+   "kind": "ai"
+  },
+  {
+   "t": 230.972,
+   "user": "lukewarm_enjoyer",
+   "text": "100 health, living large",
+   "kind": "ai"
+  },
+  {
+   "t": 235.892,
+   "user": "mild_account2009",
+   "text": "there it is",
+   "kind": "ai"
+  },
+  {
+   "t": 236.892,
+   "user": "mild_account2009",
+   "text": "@lukewarm_enjoyer sure",
+   "kind": "filler"
+  },
+  {
+   "t": 236.952,
+   "user": "LateCritic",
+   "text": "four seconds left and they still get a lecture on geometry. riveting",
+   "kind": "ai"
+  },
+  {
+   "t": 239.071,
+   "user": "late_guy69420",
+   "text": "nice tree",
+   "kind": "ai"
+  },
+  {
+   "t": 240.492,
+   "user": "sighCommentator",
+   "text": "stephanie's little soldier has elite command presence",
+   "kind": "ai"
+  },
+  {
+   "t": 241.619,
+   "user": "overcast.observer",
+   "text": "another fifty meters, very scientific",
+   "kind": "ai"
+  },
+  {
+   "t": 244.377,
+   "user": "quietguy1337",
+   "text": "@overcast.observer sure",
+   "kind": "filler"
+  },
+  {
+   "t": 245.955,
+   "user": "meh_spectator",
+   "text": "classic",
+   "kind": "ai"
+  },
+  {
+   "t": 249.292,
+   "user": "realMia",
+   "text": "weapon ready, no panic",
+   "kind": "ai"
+  },
+  {
+   "t": 249.8,
+   "user": "DecafPerson",
+   "text": "riveting",
+   "kind": "ai"
+  },
+  {
+   "t": 253.509,
+   "user": "meh_viewer2009",
+   "text": "as expected, the bush phase begins",
+   "kind": "ai"
+  },
+  {
+   "t": 255.729,
+   "user": "SaraTTV",
+   "text": "rotate first, ask later",
+   "kind": "ai"
+  },
+  {
+   "t": 256.409,
+   "user": "overcast.observer",
+   "text": "hold position, stare at river",
+   "kind": "ai"
+  },
+  {
+   "t": 257.974,
+   "user": "averageviewer2011",
+   "text": "@meh_viewer2009 fair",
+   "kind": "filler"
+  },
+  {
+   "t": 258.59,
+   "user": "overcast.observer",
+   "text": "noted",
+   "kind": "filler"
+  },
+  {
+   "t": 259.116,
+   "user": "lukewarm_enjoyer",
+   "text": "waiting meta is back",
+   "kind": "ai"
+  },
+  {
+   "t": 259.418,
+   "user": "itsMason",
+   "text": "bold strategy",
+   "kind": "ai"
+  },
+  {
+   "t": 264.366,
+   "user": "meh_viewer2009",
+   "text": "storm center, naturally",
+   "kind": "ai"
+  },
+  {
+   "t": 264.426,
+   "user": "decaf_critic349",
+   "text": "riveting",
+   "kind": "filler"
+  },
+  {
+   "t": 268.971,
+   "user": "realMia",
+   "text": "of course it’s the coaster again",
+   "kind": "ai"
+  },
+  {
+   "t": 270.536,
+   "user": "realMason",
+   "text": "4 kills and 14 left",
+   "kind": "ai"
+  },
+  {
+   "t": 271.491,
+   "user": "flatspectator7806",
+   "text": "high ground sermon count: 1",
+   "kind": "ai"
+  },
+  {
+   "t": 271.732,
+   "user": "xFinnx",
+   "text": "incredible",
+   "kind": "ai"
+  },
+  {
+   "t": 272.122,
+   "user": "overcast.observer",
+   "text": "19 ammo at a circus",
+   "kind": "ai"
+  },
+  {
+   "t": 275.231,
+   "user": "mild_account2009",
+   "text": "wow",
+   "kind": "filler"
+  },
+  {
+   "t": 275.86,
+   "user": "mild.analyst",
+   "text": "cool",
+   "kind": "filler"
+  },
+  {
+   "t": 277.855,
+   "user": "overcast.observer",
+   "text": "11 ammo",
+   "kind": "ai"
+  },
+  {
+   "t": 279.419,
+   "user": "lukewarm_enjoyer",
+   "text": "another high ground sermon",
+   "kind": "ai"
+  },
+  {
+   "t": 280.723,
+   "user": "DecafPerson",
+   "text": "groundbreaking",
+   "kind": "ai"
+  },
+  {
+   "t": 281.25,
+   "user": "medianCommentator",
+   "text": "slide meta now apparently",
+   "kind": "ai"
+  },
+  {
+   "t": 286.882,
+   "user": "quietguy1337",
+   "text": "sure",
+   "kind": "ai"
+  },
+  {
+   "t": 288.827,
+   "user": "overcast.observer",
+   "text": "that ride is doing too much",
+   "kind": "ai"
+  },
+  {
+   "t": 294.403,
+   "user": "sigh_lurker",
+   "text": "waste of time, yes",
+   "kind": "ai"
+  },
+  {
+   "t": 296.228,
+   "user": "realRowan",
+   "text": "@sigh_lurker riveting take",
+   "kind": "filler"
+  }
+ ]
+}

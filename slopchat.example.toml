@@ -1,0 +1,80 @@
+# AI SLOP LIVECHAT settings. Copy to ./slopchat.toml (auto-loaded) or pass --config FILE.
+# Any key can also be set per run:  --set chat.density=1.5  --set overlay.side=left
+# Precedence: built-in defaults < the style's own defaults < this file < --set
+
+[analysis]
+interval = 4.0                 # seconds between sampled frames (lower = sharper reactions, more vision cost)
+context = "Fortnite Battle Royale gameplay recording"   # tell the AI what it's watching
+transcribe = true              # false for silent / music-only videos (saves the Whisper cost)
+frame_width = 512              # px sent to the vision model; small = cheap
+skip_static = 0.025            # frames this similar to the last one reuse its description (0 = off)
+adaptive = true                # a few extra frames around sudden loud sounds (<= +15% images; free audio analysis)
+story = true                   # one cheap text pass: summary, acts, peaks, running motifs, callbacks, quotes
+# story_model = "gpt-5.4-nano"
+# vision_model = "gpt-4.1-mini"
+# transcribe_model = "whisper-1"
+
+[chat]
+# model = "gpt-5.4-nano"        # writer; won blind gpt-4.1-judged A/Bs against gpt-5.4-mini at ~1/3 of the price
+# showrunner_model = ""         # the planning call (lore, bits, regulars); "" = same as model
+style = "brainrot"             # brainrot | dynamic | cynical | devotional | wholesome | sportscaster | backseat
+                               # (Backseat Pros) | studyhall (Study Hall, for tutorials) | path/to/custom.json
+# The room (each crowd has its own defaults; set these to override):
+# audience = "medium"          # tiny (~8 viewers) | small (~40) | medium (~200) | big (~2k) | huge (~20k) | "500"
+#                              # = message rate, unique chatters, free filler share, spam walls drowning peaks
+# regulars = 0.5               # 1 = tight community (names, inside jokes, rivalries); 0 = strangers and drive-bys
+crowd_size = 30                # chatters at audience=medium; other audiences scale it (tiny x0.27 .. huge x2)
+density = 1.0                  # AI-written messages multiplier on top of the audience (0.5 = calmer, 1.5 = busier)
+filler = 1.0                   # free filler ("W", "💀", "chat is this real") multiplier on top of the audience
+# What chat does beyond reacting:
+# callbacks = true             # lore ("2:13 flashbacks"), running bits (setup -> payoff), a copypasta that mutates
+# arcs = true                  # regulars with a stance, a bet that pays off ("told you at 1:12"), a rival, a turn
+# events = "all"               # or a list: first latecomers leavers polls questions backseat settings clips emotes
+#                              # agree threads mod copypasta; "all,-mod" drops one
+# humor = 0.6                  # 0-1: share of lines that go for a joke, number of running bits
+# wordiness = 0.25             # 0-1: line length. 0 = terse real chat (median ~20-28 chars), 0.25 = default
+#                              # (median ~30, as funny as longer lines in a blind A/B), 1 = roomy v2-style jokes
+# helpfulness = 0.3            # 0-1: grounded tips and answers (only from what's on screen or said)
+# language = "auto"            # auto (the analysis's language, else English) | en es pt fr de it nl pl tr id ...
+# safety = "standard"          # standard | strict (young audiences: no swearing or innuendo)
+# names = "anyone"             # anyone | creator_only: other people's names (a teammate the streamer talks to)
+#                              # stay out of the chat and its stored plan; chat calls them "the coach" etc.
+spam_waves = true              # everyone spams the same thing on big moments
+reaction_delay = 1.4           # median seconds before a chatter starts typing
+typing_cps = 7.0               # median typing speed (characters/second)
+stream_delay = 0.0             # constant extra lag, like real stream latency (e.g. 3.0)
+streamer = ""                  # what chat calls you ("bro" if empty)
+pronouns = ""                  # e.g. "he/him"; empty = chat avoids gendered pronouns
+extra = ""                     # extra instructions, e.g. "chat keeps begging for a victory dance"
+moderate = false               # run OpenAI moderation (free) over AI messages
+seed = 0                       # 0 = stable per video; change it for a different crowd
+
+[overlay]
+skin = "replay"                # replay | purple | bubbles | floating | daylight | terminal | arcade | comic
+                               # (a skin sets the look; any key below overrides it)
+layout = "auto"                # auto: vertical videos get a lower-left phone layout | landscape | portrait
+side = "right"                 # right | left
+width = 0.23                   # fraction of the video width
+top = 0.29                     # panel top, fraction of height (0.29 clears Fortnite's minimap)
+bottom = 0.80                  # panel bottom (0.80 clears the ammo/mats HUD)
+font_scale = 1.0
+# Look keys: leave them commented to get the skin's look; uncomment one to override just that part.
+# opacity = 0.72               # panel background (0 = no panel)
+# avatars = true
+# font = "inter"               # noto | inter | nunito | mono | pixel | comic
+# text_size = 21               # px at 1080p
+# text_color = "#f1f1f1"
+# name_colors = "vivid"        # role | vivid (a colour per chatter) | "#rrggbb"
+# colon = true                 # "name: message"
+# timestamps = true
+# panel_color = "#18181b"
+# bubbles = true               # each message in its own pill
+# outline = 3                  # outlined text for panel-less looks (with opacity = 0)
+# animate = true
+# anim = "fade"                # scroll | fade
+label = "AI SLOP LIVECHAT"         # always drawn; the chat is openly AI
+
+[render]
+encoder = "auto"               # auto (GPU if it works) | libx264 | vaapi | nvenc
+crf = 20                       # quality: lower = better/bigger
+audio = "copy"

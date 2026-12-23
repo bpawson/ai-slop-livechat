@@ -1,0 +1,322 @@
+{
+ "label": "Wholesome",
+ "tagline": "the kindest chat on the internet",
+ "accent": "#6fe3a3",
+ "voice": "A warm, encouraging, supportive chat. Celebrates small wins, comforts after losses, asks friendly questions, shares little personal anecdotes, compliments outfits and choices, says hi to each other. Gentle humour. Emojis 🥰 😊 💖 🌸 👏 ☕.",
+ "rules": [
+  "Never mean, never sarcastic. Encouragement after every fail."
+ ],
+ "usernames": {
+  "a": [
+   "sunny",
+   "cozy",
+   "kind",
+   "happy",
+   "little",
+   "soft",
+   "sweet",
+   "comfy",
+   "bright",
+   "warm",
+   "lovely",
+   "gentle",
+   "cheery",
+   "snug"
+  ],
+  "b": [
+   "bear",
+   "bun",
+   "cloud",
+   "muffin",
+   "sprout",
+   "pal",
+   "friend",
+   "otter",
+   "teacup",
+   "daisy",
+   "pancake",
+   "bee",
+   "pup",
+   "star"
+  ],
+  "patterns": [
+   "{a}{B}",
+   "{a}_{b}",
+   "{a}{b}{n}",
+   "{A}{B}",
+   "{a}.{b}"
+  ]
+ },
+ "personas": [
+  "encouraging cheerleader",
+  "grandma who just learned what Fortnite is",
+  "says hi to every chatter",
+  "compliments the outfit",
+  "shares small life updates",
+  "gentle helpful tips",
+  "celebrates tiny wins",
+  "mod spreading good vibes",
+  "asks how the streamer's day was",
+  "sends hugs after losses",
+  "first-time viewer who loves it",
+  "sends tea and snacks emojis"
+ ],
+ "filler_rate": 0.22,
+ "burst": {
+  "base": 0.6,
+  "per_hype": 0.65,
+  "max": 14
+ },
+ "filler": {
+  "any": [
+   "hi everyone 😊",
+   "💖",
+   "love this stream",
+   "you're doing great",
+   "☕",
+   "hope everyone's having a good day",
+   "🥰",
+   "so cozy",
+   "👏",
+   "hello friends",
+   "🌸",
+   "drink some water!",
+   "proud of you"
+  ],
+  "hype": [
+   "YAY 🥳",
+   "so proud!!",
+   "you did it!! 💖",
+   "amazing!!"
+  ],
+  "fail": [
+   "you'll get the next one 💖",
+   "it's ok!!",
+   "sending hugs 🫂",
+   "still proud of you"
+  ],
+  "funny": [
+   "haha 😊",
+   "that made me giggle",
+   "😂💖"
+  ],
+  "tense": [
+   "you got this!!",
+   "believe 💪",
+   "careful friend!"
+  ],
+  "chill": [
+   "so peaceful 🌸",
+   "comfy vibes",
+   "☕☕"
+  ],
+  "menu": [
+   "cute outfit!",
+   "take your time 😊",
+   "ooh pretty"
+  ]
+ },
+ "spam": {
+  "hype": [
+   "💖💖💖",
+   "YAY",
+   "👏👏👏",
+   "YAYYY 🥳",
+   "so proud!!",
+   "you did it!! 💖"
+  ],
+  "fail": [
+   "🫂",
+   "💖",
+   "it's ok!!",
+   "next one 💖",
+   "🫂🫂"
+  ],
+  "funny": [
+   "hehe 💖",
+   "😆😆",
+   "🥹🥹",
+   "giggling 😊"
+  ],
+  "tense": [
+   "you got this!!",
+   "🙏💖",
+   "believe!!",
+   "careful friend 💖"
+  ]
+ },
+ "name": "wholesome",
+ "refs": [
+  "the streamer",
+  "friend",
+  "bestie",
+  "our streamer",
+  "you"
+ ],
+ "slang": [
+  "proud",
+  "cozy",
+  "you got this",
+  "so cute",
+  "hugs",
+  "yay",
+  "sweet",
+  "lovely",
+  "comfy"
+ ],
+ "length_mix": "about 35% are 1-3 words, 45% are 4-8 words, 20% longer",
+ "shape_mix": {
+  "tiny": 0.4,
+  "short": 0.38,
+  "long": 0.1,
+  "reply": 0.12
+ },
+ "replies": [
+  "so true 💖",
+  "aww yes",
+  "agreed!!",
+  "love this",
+  "same 🥰",
+  "hehe yes",
+  "you're sweet",
+  "exactly!"
+ ],
+ "neutral_subject": "they",
+ "events": {
+  "flavor": "Backseating is a gentle, kind tip. Predictions are hopeful. Latecomers get a warm welcome and a kind recap. Agreement is a heart. The mod spreads good vibes.",
+  "first": [
+   "hi everyone 😊",
+   "early, yay",
+   "hi friend!",
+   "good to see everyone 💖",
+   "hello chat ☕"
+  ],
+  "latecomer": [
+   "hi all! what did i miss?",
+   "just got here, how's it going? 😊",
+   "hello! did anything fun happen?",
+   "sorry i'm late, catch me up?"
+  ],
+  "leave": [
+   "have to go, have a lovely day 💖",
+   "bedtime for me, great stream!",
+   "gotta go, you did great!",
+   "leaving, drink water everyone ☕"
+  ],
+  "bye": [
+   "bye bye 💖",
+   "take care!",
+   "see you next time 😊",
+   "byeee"
+  ],
+  "newcomer": [
+   "first time here, this chat is so nice",
+   "new here, hi everyone!",
+   "found this and it's so cozy",
+   "hello from a new viewer 🌸"
+  ],
+  "settings_q": [
+   "what song is this? it's lovely",
+   "what settings do you use?",
+   "is that a controller?"
+  ],
+  "settings_a": [
+   "not sure, but it's a vibe 😊",
+   "maybe ask after the game!",
+   "i wondered too!",
+   "mods might know 💖"
+  ],
+  "clip": [
+   "someone clip {t} 🥰",
+   "{t} deserves a clip",
+   "clip {t} please 💖"
+  ],
+  "clip_back": [
+   "still smiling about {t} 😊",
+   "{t} was so good",
+   "{t} warmed my heart"
+  ],
+  "emotes": {
+   "hype": [
+    "💖💖💖",
+    "👏👏👏",
+    "🥰🥰"
+   ],
+   "fail": [
+    "🫂🫂",
+    "💖",
+    "🌸🌸"
+   ],
+   "funny": [
+    "😆😆",
+    "😊😊"
+   ],
+   "tense": [
+    "🙏💖",
+    "😬💖"
+   ]
+  },
+  "agree": [
+   "so true 💖",
+   "this!",
+   "agreed 😊",
+   "^ yes",
+   "aww yes"
+  ],
+  "votes": {
+   "yes": [
+    "yes!",
+    "go for it 💖",
+    "you got this"
+   ],
+   "no": [
+    "maybe not?",
+    "careful 😊",
+    "i'd skip it"
+   ],
+   "odds": [
+    "100% believe in you",
+    "high chance 😊",
+    "rooting for you"
+   ]
+  },
+  "mod": [
+   "gentle reminder to be kind 💖",
+   "let's keep it cozy, chat",
+   "slow mode for a moment 🌸"
+  ],
+  "backseat": "gives a gentle, kind tip"
+ },
+ "defaults": {
+  "chat": {
+   "audience": "medium",
+   "regulars": 0.85,
+   "humor": 0.5,
+   "helpfulness": 0.45
+  }
+ },
+ "examples": [
+  "proud of you for checking every chest, very thorough 🥰",
+  "the little jump at the end made my day",
+  "you're doing great, the storm is just jealous 💖",
+  "tea break for chat after that one ☕",
+  "that miss was a warm-up and we all know it 😊"
+ ],
+ "short_examples": [
+  "yay!! 🥳",
+  "the little hop 🥹",
+  "proud of that one",
+  "cozy loot run",
+  "hi friend!! ☕",
+  "you've got this 💖",
+  "aww the shield 🫶",
+  "so clean!!",
+  "hugs for the miss 🫂"
+ ],
+ "quirks": {
+  "lower": 0.3,
+  "nopunct": 0.1,
+  "sig": 0.6,
+  "caps": 0
+ }
+}

@@ -1,0 +1,131 @@
+---
+// Step 3, watch it write: the real job against the server (six steps, real snapshots of your video, Cancel), the
+// "ready" box about this chat, and Style the chat: the looks, Match my video, your own looks, where it sits and every
+// part of it, which change the preview straight away (the chat on the preview can be dragged too).
+// src/tool/run.js, think.js, ready.js and look.js (with look-drag.js, look-mine.js and look-more.js) run it.
+import offer from '../../content/offer.json';
+import './look.css';
+const THINK = [
+  ['snap', 'Snapshots', 'on your computer'], ['send', 'Sending', 'snapshots and the sound'], ['watch', 'Watching and listening', 'on the server'],
+  ['story', 'The story', 'the whole video, start to end'], ['cast', 'Casting the room', 'regulars, bets, running jokes'], ['write', 'Writing the chat', 'every line, timed'],
+];
+---
+<section class="mk-step" id="step-3" data-step="3" aria-labelledby="mk-h3" hidden>
+  <h2 id="mk-h3" tabindex="-1"><b>3</b> Watch it write</h2>
+
+  <div class="mk-gate" data-gate hidden id="spot-signin" data-spot="signin">
+    <h3>Writing a chat needs an account</h3>
+    <p>It's free: {offer.inline}. We email you a link that signs you in.</p>
+    <div class="kit" data-signin-slot></div>
+    <p class="small">Or try the whole thing with made-up data first: <a href="?demo=1" data-demo-link>the demo</a>. <span data-gate-setup></span></p>
+  </div>
+
+  <div class="mk-start" data-start>
+    <p data-estimate class="small"></p>
+    <p><button type="button" class="go yellow" data-write>Write the chat</button></p>
+  </div>
+
+  <div class="mk-run" data-run hidden id="spot-think" data-spot="think">
+    <ol class="mk-think" aria-label="What it's doing" tabindex="-1" data-think-list>
+      {THINK.map(([id, label, idle]) => (
+        <li data-think={id} data-state="todo"><b>{label}</b> <span data-think-say>{idle}</span></li>
+      ))}
+    </ol>
+    <div class="mk-shots" data-shots aria-label="Snapshots of your video" role="group"></div>
+    <p class="mk-bar"><progress max="1" value="0" data-progress aria-label="How far along it is"></progress></p>
+    <p class="mk-said" data-said></p>
+    <ul class="mk-finds" data-finds aria-label="What it found"></ul>
+    <p><button type="button" class="mk-btn" data-cancel hidden>Cancel the upload</button></p>
+  </div>
+  <p class="mk-paused" data-paused hidden role="status"></p>
+  <div class="mk-err" data-error hidden role="alert"></div>
+
+  <div class="mk-ready" data-ready hidden id="spot-ready" data-spot="ready">
+    <h3 data-ready-h tabindex="-1">Your chat is ready</h3>
+    <p data-ready-what class="small"></p>
+    <p class="mk-row">
+      <button type="button" class="mk-btn" data-from-start>Play from the start</button>
+      <button type="button" class="mk-btn" data-best>Jump to the best bit</button>
+    </p>
+    <p class="small" data-best-why></p>
+    <div class="mk-versions" data-versions hidden id="spot-versions" data-spot="versions">
+      <h4>Versions</h4>
+      <p class="mk-chips" data-version-chips></p>
+      <p class="small" data-version-note></p>
+    </div>
+    <div class="mk-cast" data-cast hidden id="spot-regulars" data-spot="regulars">
+      <h4>Meet your regulars</h4>
+      <ul data-cast-list></ul>
+    </div>
+  </div>
+
+  <section class="mk-style" id="spot-style" data-spot="style" aria-labelledby="mk-style-h" tabindex="-1">
+    <h3 id="mk-style-h">Style the chat</h3>
+    <p class="small">Drag the chat on the video to move it. Pull an edge or a corner to size it. Every change shows at once and costs nothing.</p>
+
+    <fieldset class="mk-looks" id="spot-looks" data-spot="looks">
+      <legend>Pick a look</legend>
+      <div class="mk-look-grid" data-looks></div>
+    </fieldset>
+
+    <div class="mk-yours">
+      <div class="mk-match" id="spot-match" data-spot="match">
+        <h4>Match my video</h4>
+        <p class="small" data-match-say>Takes the colours from your video's own frames: the panel, the names, the text.</p>
+        <p class="mk-row"><button type="button" class="mk-btn" data-match>Match my video</button>
+          <button type="button" class="mk-btn sm" data-match-again hidden>Mix again</button></p>
+        <div class="mk-swatches" data-swatches role="group" aria-label="Your video's colours: pick one for the names" hidden></div>
+      </div>
+      <div class="mk-mine" id="spot-my-looks" data-spot="my-looks">
+        <h4>Your looks</h4>
+        <ul class="mk-mine-list" data-mine-list aria-label="Your saved looks"></ul>
+        <form class="mk-mine-save" data-mine-save>
+          <label for="mk-mine-name">Name this look</label>
+          <span class="mk-row"><input type="text" id="mk-mine-name" maxlength="30" placeholder="My stream look" autocomplete="off" required />
+            <button type="submit" class="mk-btn sm">Save this look</button></span>
+        </form>
+        <p class="small" data-mine-where>Kept in this browser only. Sign in and they're kept on your account, on any device.</p>
+      </div>
+    </div>
+
+    <div class="mk-place" id="spot-placement" data-spot="placement">
+      <h4>Where it sits</h4>
+      <p class="mk-chips" data-placements></p>
+      <div data-side></div>
+      <p class="small mk-place-read" data-place-read></p>
+    </div>
+
+    <details class="mk-more" data-more="3" id="spot-more-3" data-spot="more-3">
+      <summary>Customise every part <span>exact size and spot, fonts and colours, the label</span></summary>
+      <h4>Exact size and spot</h4>
+      <div data-ov-place></div>
+      <p class="mk-field"><label for="mk-layout">Upright videos</label>
+        <select id="mk-layout" data-ov="layout" aria-describedby="mk-layout-n">
+          <option value="auto">Auto: upright videos get the upright layout</option><option value="landscape">Always the wide layout</option><option value="portrait">Always the upright layout</option>
+        </select><span class="small" id="mk-layout-n">For a 9:16 video the chat moves to the lower middle.</span></p>
+      <label class="mk-check"><input type="checkbox" data-ovc="avatars" /> <span><b>Avatars</b></span></label>
+      <h4>Fonts and colours</h4>
+      <div class="mk-grid2" data-ov-style></div>
+      <div class="mk-checks">
+        <label class="mk-check"><input type="checkbox" data-ovc="bubbles" /> <span><b>Message bubbles</b> every line in its own pill</span></label>
+        <label class="mk-check"><input type="checkbox" data-ovc="colon" /> <span><b>name: message</b></span></label>
+        <label class="mk-check"><input type="checkbox" data-ovc="timestamps" /> <span><b>Timestamps</b></span></label>
+        <label class="mk-check"><input type="checkbox" data-ovc="badges" /> <span><b>Badges</b> mod, member, ✅ real viewer, 🎥 you</span></label>
+        <label class="mk-check"><input type="checkbox" data-ovc="fade_top" /> <span><b>Fade old lines</b> at the top</span></label>
+        <label class="mk-check"><input type="checkbox" data-ovc="header" /> <span><b>Header strip</b> the band with the label</span></label>
+        <label class="mk-check"><input type="checkbox" data-ovc="bold" /> <span><b>Bold names</b></span></label>
+      </div>
+      <div data-ov-sliders></div>
+      <h4>The label</h4>
+      <p class="mk-label" id="spot-label" data-spot="label"><b>AI SLOP LIVECHAT</b> is on every chat and can't be removed: it's how people know the chat is AI. <span data-label-free></span></p>
+      <div class="mk-label-cols" id="spot-label-colours" data-spot="label-colours">
+        <p class="mk-field"><label for="mk-label-plate">Label colour</label><input type="color" id="mk-label-plate" data-lc="label_color" aria-describedby="mk-label-say" /></p>
+        <p class="mk-field"><label for="mk-label-ink">Letter colour</label><input type="color" id="mk-label-ink" data-lc="label_ink" aria-describedby="mk-label-say" /></p>
+        <p class="mk-label-say small" id="mk-label-say" data-lc-say aria-live="polite"></p>
+        <p><button type="button" class="mk-btn sm" data-lc-reset>Back to the yellow label</button></p>
+      </div>
+      <p class="mk-field"><label for="mk-sublabel">Small text under it</label><input type="text" id="mk-sublabel" maxlength="40" data-ov="sublabel" placeholder="the crowd's name" /></p>
+      <p><button type="button" class="mk-btn sm" data-ov-reset>Go back to the default look</button></p>
+    </details>
+  </section>
+</section>

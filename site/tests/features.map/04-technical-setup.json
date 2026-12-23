@@ -1,0 +1,27 @@
+{
+ "section": "Technical setup",
+ "features": {
+  "On-this-page links (13)": "src/components/faces/Help.astro",
+  "Webhook API section": "src/content/help/technical/04-webhook.json",
+  "Premiere chat replay section": "src/content/help/technical/06-premiere.json",
+  "chat.json format section": "src/content/help/technical/08-chat-json.json",
+  "Green-screen keying section": "src/content/help/technical/10-green-screen.json",
+  "Python CLI section": "src/content/help/technical/11-cli.json",
+  "Privacy and data flow section": "src/content/help/technical/13-privacy.json",
+  "Discord section": "src/content/help/technical/02-discord.json",
+  "Paste and CSV section": "src/content/help/technical/05-paste.json",
+  "YouTube comment import section": "src/content/help/technical/03-youtube.json",
+  "Plan limits section": ["src/content/help/technical/12-limits.json", "src/components/faces/Pricing.astro"],
+  "Chat settings section": "src/content/help/technical/07-chat-settings.json",
+  "Code block copy buttons": "src/components/faces/Code.astro",
+  "Code block keyboard focus": ["src/components/faces/Code.astro", "src/components/faces/Help.astro"],
+  "Empty-search message": "src/components/faces/Help.astro",
+  "How it all fits (data flow)": "src/components/faces/Flow.astro",
+  "Overlay settings section": "src/content/help/technical/09-overlay.json",
+  "Search query (?q=)": "src/components/faces/help.js",
+  "Search result count": "src/components/faces/help.js",
+  "Technical search box": "src/components/faces/help.js",
+  "Technical search form (Enter)": "src/components/faces/help.js",
+  "Wide table scroll region": ["src/components/faces/Help.astro", "src/components/block/block.css"]
+ }
+}

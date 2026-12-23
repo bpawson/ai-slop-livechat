@@ -1,0 +1,33 @@
+---
+// Dev page: "You're the streamer" wired to the sample clip the way Home wires it, for building it (/dev/streamer/).
+// ?crowd=<name> picks the crowd.
+import Block from '../../components/block/Block.astro';
+import Clip from '../../components/clip/Clip.astro';
+import Streamer from '../../components/streamer/Streamer.astro';
+---
+<Block face="streamer-dev" title="Streamer (dev) · AI Slop Livechat" description="You're the streamer, for building it.">
+  <h1>You're the streamer (dev)</h1>
+  <div class="dev" data-dev-streamer>
+    <Clip id="dev-clip" />
+    <Streamer />
+  </div>
+</Block>
+
+<script>
+  import { onFace } from '../../components/block/faces.js';
+  import { clip } from '../../components/clip/clip.js';
+  import { streamer } from '../../components/streamer/streamer.js';
+
+  onFace('streamer-dev', (el) => {
+    const root = /** @type {HTMLElement} */ (el.querySelector('[data-dev-streamer]'));
+    const name = new URLSearchParams(location.search).get('crowd') || 'brainrot';
+    const c = clip(/** @type {HTMLElement} */ (root.querySelector('.clip')));
+    c.load(name).catch((e) => console.error('clip chat:', e));
+    const s = streamer(/** @type {HTMLElement} */ (root.querySelector('[data-streamer]')), c, () => name);
+    return () => { s.stop(); c.stop(); };
+  });
+</script>
+
+<style>
+  .dev { max-width: 860px; }
+</style>

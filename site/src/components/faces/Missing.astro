@@ -1,0 +1,33 @@
+---
+// The face for an address that isn't here: search Help, or go somewhere that is.
+import offer from '../../content/offer.json';
+---
+<div class="missing">
+  <h1>That page isn't here</h1>
+  <p class="lede">The address might be old, or mistyped. Search Help, or pick one of these.</p>
+  <form class="search" role="search" action="/help/">
+    <label for="missing-q">Search help</label>
+    <input id="missing-q" name="q" type="search" autocomplete="off" />
+    <button type="submit" class="go">Search</button>
+  </form>
+  <ul class="tiles">
+    <li><a href="/"><b>Home</b><span>what it is, the clip with its chat</span></a></li>
+    <li><a href="/make/" class="yellow"><b>Try it free</b><span>{offer.inline}</span></a></li>
+    <li><a href="/pricing/"><b>Pricing</b><span>Free, and the minute packs</span></a></li>
+    <li><a href="/help/"><b>Help</b><span>answers and the technical setup</span></a></li>
+  </ul>
+</div>
+
+<style>
+  .search { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 0 0 18px; }
+  .search label { font-weight: 700; }
+  .search input { padding: 8px 10px; font-size: 16px; border: 1px solid var(--btn-line); border-bottom-width: 3px; background: var(--btn-hover); width: min(360px, 100%); }
+  .tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; max-width: 980px; }
+  .tiles a { display: grid; gap: 2px; align-content: start; text-decoration: none; padding: 14px; background: var(--card); border: 1px solid var(--card-line); border-bottom-width: 3px; height: 100%; }
+  .tiles a:hover { background: var(--btn-hover); }
+  .tiles a.yellow { background: var(--yellow); border-color: var(--yellow-d); color: #000; }
+  .tiles a.yellow:hover { background: var(--yellow-hi); }
+  .tiles b { font-size: 19px; }
+  .tiles span { font-size: 15px; }
+  @media (max-width: 760px) { .tiles { grid-template-columns: 1fr 1fr; } }
+</style>

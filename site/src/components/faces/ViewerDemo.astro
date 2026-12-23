@@ -1,0 +1,148 @@
+---
+// Be one of the viewers: leave a comment the way the drop page takes one, approve it in the queue, and see it land
+// in the chat with its check mark. All in this page; nothing is sent anywhere.
+import { crowds } from '../clip/lines.js';
+
+const dynamic = crowds().find((c) => c.name === 'dynamic');
+const lines = dynamic?.lines.slice(0, 3) || [];
+---
+<section class="demo" aria-labelledby="demo-h" data-viewer-demo>
+  <h2 id="demo-h">Try it as a viewer</h2>
+  <p class="small">This is how a comment gets from a viewer into your chat. It all happens in this page; nothing is sent anywhere.</p>
+  <div class="cols">
+    <form class="card drop" data-form novalidate>
+      <h3>1. Your drop page</h3>
+      <div class="errs" data-errs role="alert" tabindex="-1" hidden></div>
+      <label for="vd-name">Name</label>
+      <input id="vd-name" name="name" maxlength="22" required autocomplete="off" placeholder="clipfarmer22" aria-describedby="vd-name-err" />
+      <p class="err" id="vd-name-err" data-err-for="name"></p>
+      <label for="vd-text">Comment</label>
+      <textarea id="vd-text" name="text" maxlength="180" required rows="3" placeholder="no way he hit that" aria-describedby="vd-text-err"></textarea>
+      <p class="err" id="vd-text-err" data-err-for="text"></p>
+      <p class="row"><button type="submit" class="go">Send</button> <span class="small" data-left>180 left</span></p>
+      <p class="sent small" role="status" data-sent></p>
+    </form>
+    <div class="card">
+      <h3>2. Your queue</h3>
+      <ul class="queue" data-queue><li class="empty small">Nothing waiting. Send one.</li></ul>
+    </div>
+    <div class="card">
+      <h3>3. In the chat</h3>
+      <ol class="chat" data-chat aria-live="polite">
+        {lines.map((l) => <li><b style={`color:${l.color}`}>{l.user}</b> {l.text}</li>)}
+      </ol>
+      <p class="row"><button type="button" class="pick" data-reset>Start again</button></p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { onFace } from '../block/faces.js';
+
+  onFace('plugins', (face) => {
+    const root = face.querySelector('[data-viewer-demo]');
+    if (!root) return;
+    const form = /** @type {HTMLFormElement} */ (root.querySelector('[data-form]'));
+    const queue = /** @type {HTMLUListElement} */ (root.querySelector('[data-queue]'));
+    const chat = /** @type {HTMLOListElement} */ (root.querySelector('[data-chat]'));
+    const left = /** @type {HTMLElement} */ (root.querySelector('[data-left]'));
+    const sent = /** @type {HTMLElement} */ (root.querySelector('[data-sent]'));
+    const text = /** @type {HTMLTextAreaElement} */ (form.elements.namedItem('text'));
+    const start = { queue: queue.innerHTML, chat: chat.innerHTML };
+
+    const count = () => { left.textContent = `${180 - text.value.length} left`; };
+    text.addEventListener('input', count);
+
+    // what's wrong, said by each field (once it's been left, and while it's fixed) and in a summary on Send
+    const errs = /** @type {HTMLElement} */ (root.querySelector('[data-errs]'));
+    const NAMES = { name: 'Name', text: 'Comment' };
+    const field = (/** @type {'name' | 'text'} */ k) => /** @type {HTMLInputElement | HTMLTextAreaElement} */ (form.elements.namedItem(k));
+    const problem = (/** @type {'name' | 'text'} */ k) => (field(k).value.trim() ? '' : `${NAMES[k]} is empty.`);
+    const mark = (/** @type {'name' | 'text'} */ k) => {
+      const p = problem(k), f = field(k);
+      f.toggleAttribute('aria-invalid', !!p);
+      /** @type {HTMLElement} */ (root.querySelector(`[data-err-for="${k}"]`)).textContent = p;
+      return p;
+    };
+    for (const k of /** @type {const} */ (['name', 'text'])) {
+      field(k).addEventListener('blur', () => mark(k));
+      field(k).addEventListener('input', () => { if (field(k).hasAttribute('aria-invalid')) mark(k); });
+    }
+    errs.addEventListener('click', (e) => {
+      const a = /** @type {HTMLAnchorElement | null} */ (/** @type {Element} */ (e.target).closest('a[data-field]'));
+      if (a) { e.preventDefault(); field(/** @type {'name' | 'text'} */ (a.dataset.field)).focus(); }
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const bad = /** @type {const} */ (['name', 'text']).filter((k) => mark(k));
+      errs.hidden = !bad.length;
+      if (bad.length) {
+        errs.replaceChildren(Object.assign(document.createElement('p'), { textContent: bad.length === 1 ? 'One thing to fix:' : `${bad.length} things to fix:` }),
+          Object.assign(document.createElement('ul'), {}));
+        for (const k of bad) {
+          const li = document.createElement('li');
+          li.append(Object.assign(document.createElement('a'), { href: `#vd-${k}`, textContent: problem(k) }));
+          li.firstElementChild?.setAttribute('data-field', k);
+          errs.querySelector('ul')?.append(li);
+        }
+        errs.focus();
+        return;
+      }
+      const data = new FormData(form), name = String(data.get('name')).trim(), msg = String(data.get('text')).trim();
+      queue.querySelector('.empty')?.remove();
+      const li = document.createElement('li');
+      li.append(Object.assign(document.createElement('b'), { textContent: name }), ` ${msg} `,
+        Object.assign(document.createElement('span'), { className: 'tag', textContent: 'drop page' }));
+      const yes = Object.assign(document.createElement('button'), { type: 'button', className: 'go', textContent: 'Approve' });
+      const no = Object.assign(document.createElement('button'), { type: 'button', className: 'pick', textContent: 'Reject' });
+      yes.setAttribute('aria-label', `Approve ${name}'s comment`); no.setAttribute('aria-label', `Reject ${name}'s comment`);
+      yes.addEventListener('click', () => {
+        const line = document.createElement('li');
+        line.className = 'real';
+        line.append('✅ ', Object.assign(document.createElement('b'), { textContent: name }), ` ${msg}`);
+        chat.append(line);
+        li.remove();
+        if (!queue.children.length) queue.innerHTML = start.queue;
+      });
+      no.addEventListener('click', () => { li.remove(); if (!queue.children.length) queue.innerHTML = start.queue; });
+      li.append(Object.assign(document.createElement('span'), { className: 'acts' }));
+      li.lastElementChild?.append(yes, no);
+      queue.append(li);
+      sent.textContent = 'Sent. It waits in the queue until it\'s approved.';
+      form.reset(); count();
+    });
+    root.querySelector('[data-reset]')?.addEventListener('click', () => {
+      queue.innerHTML = start.queue; chat.innerHTML = start.chat; sent.textContent = ''; form.reset(); count();
+    });
+  });
+</script>
+
+<style>
+  .demo { margin-top: 22px; border-top: 3px solid var(--ink); padding-top: 10px; }
+  h2 { font-size: 18px; margin-bottom: 4px; }
+  .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
+  .card { display: flex; flex-direction: column; gap: 6px; }
+  h3 { font-size: 16px; margin: 0; }
+  label { font-weight: 700; font-size: 15px; }
+  input, textarea { font-weight: 400; padding: 6px 8px; border: 1px solid var(--btn-line); background: var(--btn-hover); resize: vertical; }
+  input[aria-invalid], textarea[aria-invalid] { border: 2px solid var(--bad); }
+  .err { margin: -2px 0 0; min-height: 0; font-size: 14px; font-weight: 700; color: var(--bad); }
+  .err:empty { display: none; }
+  .errs { border-left: 4px solid var(--bad); background: var(--btn-hover); padding: 6px 10px; font-size: 14.5px; }
+  .errs :global(p) { margin: 0 0 2px; font-weight: 700; }
+  .errs :global(ul) { margin: 0; padding-left: 18px; }
+  .errs :global(a) { display: inline-block; padding: 2px 0; }
+  .row { display: flex; gap: 10px; align-items: center; margin: 0; }
+  .sent { margin: 0; min-height: 1.4em; }
+  .queue { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 15px; }
+  .queue li { background: var(--btn-hover); border: 1px solid var(--card-line); padding: 6px 8px; overflow-wrap: anywhere; }
+  .queue li.empty { background: none; border-style: dashed; }
+  .queue :global(.tag) { font-size: 12px; font-weight: 700; background: var(--ink); color: #fff; padding: 0 4px; }
+  .queue :global(.acts) { display: flex; gap: 6px; margin-top: 6px; }
+  .queue :global(.acts button) { font-size: 14px; padding: 3px 10px; }
+  .chat { list-style: none; margin: 0; padding: 8px 10px; background: var(--chat); color: var(--chat-ink); font-size: 14.5px; min-height: 140px; flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
+  .chat li { margin: 2px 0; line-height: 1.3; overflow-wrap: anywhere; }
+  .chat :global(li.real b) { color: var(--yellow); }
+  @media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
+</style>

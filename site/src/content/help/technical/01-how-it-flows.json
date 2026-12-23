@@ -1,0 +1,5 @@
+{
+ "id": "tech-how-it-flows",
+ "title": "How it all fits",
+ "html": "<p>Your video never leaves your computer. The browser sends small samples (frames and audio) to make the chat, viewers' comments wait in a queue until you approve them, and every export is drawn in your browser.</p>\n<!--flow-->"
+}

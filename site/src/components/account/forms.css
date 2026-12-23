@@ -1,0 +1,94 @@
+/* The working parts of the signed-in faces and the viewers' pages: fields, notices, tables, tabs, the status
+   line, the confirm box. All under .kit (each of these faces' root), so once the block has fetched this sheet it
+   never reaches another face. Painted onto the panel: black ink, light buttons, flat safety yellow only for the one
+   thing to do next. Colours: src/styles/base.css. */
+
+.kit .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.kit .stack { display: grid; gap: 12px; align-content: start; }
+
+/* fields */
+.kit .field { display: grid; gap: 4px; margin: 0; }
+.kit .field > label, .kit .lbl { font-weight: 700; font-size: 15.5px; }
+.kit .hint { font-weight: 400; font-size: 14.5px; color: var(--ink-2); }
+.kit .field input:not([type="checkbox"]):not([type="color"]):not([type="file"]), .kit .field textarea, .kit .field select, .kit .copyrow input {
+  width: 100%; min-width: 0; padding: 8px 10px; font-size: 16px; color: var(--ink);
+  background: var(--field); border: 1px solid var(--btn-line); border-bottom-width: 2px; border-radius: 0;
+}
+.kit .field textarea { min-height: 92px; resize: vertical; line-height: 1.4; }
+.kit .shout p { margin: 0; }
+.kit .field input[aria-invalid="true"], .kit .field textarea[aria-invalid="true"] { border-color: var(--bad); box-shadow: inset 4px 0 0 var(--bad); }
+.kit .err { margin: 0; font-size: 14.5px; font-weight: 700; color: var(--bad); }
+.kit .check { display: flex; gap: 8px; align-items: center; font-size: 16px; cursor: pointer; }
+.kit .check input { width: 24px; height: 24px; accent-color: var(--ink); flex: none; }
+.kit .count { font-size: 14px; color: var(--ink-2); justify-self: end; }
+.kit .copyrow { display: flex; gap: 6px; }
+.kit .copyrow button { flex: none; white-space: nowrap; }
+.kit .copyrow input { font-family: var(--mono); font-size: 14.5px; }
+
+/* notices: black for a plain fact, a red rule for a problem, yellow only for "do this" */
+.kit .note { margin: 0 0 12px; padding: 9px 12px; background: var(--ink); color: var(--on-ink); font-size: 15.5px; }
+.kit .note.bad { background: var(--field); color: var(--ink); box-shadow: inset 5px 0 0 var(--bad); border: 1px solid var(--bad); }
+.kit .note.do { background: var(--yellow); color: #000; }
+.kit .note a { color: inherit; }
+
+/* the face's status line: what just happened, and its Undo */
+.kit .status {
+  position: sticky; bottom: -26px; z-index: 4; margin: 14px -30px -26px; padding: 9px 30px;
+  display: flex; gap: 12px; align-items: center; background: var(--ink); color: var(--on-ink); font-size: 15.5px;
+}
+.kit .status[data-kind="bad"] { box-shadow: inset 5px 0 0 var(--bad); }
+.kit .status span { flex: 1; }
+.kit .status .pick { padding: 4px 12px; font-size: 15px; }
+.kit .status .x { background: none; border: 0; color: var(--on-ink); font-size: 22px; line-height: 1; cursor: pointer; padding: 0 4px; }
+
+/* the danger button: black with a red edge, never a red slab */
+.kit .go.danger { box-shadow: inset 0 -3px 0 var(--bad); }
+.kit .pick.danger { color: var(--bad); }
+
+/* tables */
+.kit .tablewrap { overflow-x: auto; }
+.kit .t { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.kit .t th, .kit .t td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.kit .t thead th { font-size: 14px; text-transform: none; color: var(--ink-2); border-bottom: 2px solid var(--ink); }
+.kit .t .n { text-align: right; font-variant-numeric: tabular-nums; }
+.kit .t tbody th { font-weight: 400; }
+.kit .sort { all: unset; cursor: pointer; font-weight: 700; }
+.kit .sort:focus-visible { outline: 3px solid var(--yellow); }
+
+/* tabs: a strip of light buttons, the open one pressed in */
+.kit .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; border-bottom: 3px solid var(--ink); padding-bottom: 8px; }
+.kit .tabs [role="tab"] { cursor: pointer; padding: 7px 13px; font-size: 16px; font-weight: 700; background: var(--btn); border: 1px solid var(--btn-line); border-bottom-width: 3px; color: var(--ink); }
+.kit .tabs [role="tab"]:hover { background: var(--btn-hover); }
+.kit .tabs [role="tab"][aria-selected="true"] { background: var(--ink); color: var(--on-ink); border-color: #000; }
+.kit .tabs .n { display: inline-block; min-width: 20px; margin-left: 6px; padding: 0 5px; font-size: 13px; text-align: center; background: var(--yellow); color: #000; }
+
+/* the confirm box */
+dialog.kit.box { max-width: min(520px, calc(100vw - 32px)); padding: 20px 22px; border: 0; background: var(--paint); color: var(--ink); box-shadow: 0 0 0 1px var(--paint-line), 0 18px 40px var(--floor); }
+dialog.kit.box::backdrop { background: var(--floor); }
+dialog.kit.box h2 { font-size: 21px; margin: 0 0 8px; }
+dialog.kit.box p { margin: 0 0 16px; }
+
+/* a tag on a row: plain words in a box, never colour alone */
+.kit .tag { display: inline-block; padding: 0 6px; font-size: 13px; font-weight: 700; border: 1px solid var(--ink); white-space: nowrap; }
+.kit .tag.ink { background: var(--ink); color: var(--on-ink); }
+
+/* amounts as things, or as a list (phys.js listSwitch marks the face): .things is the drawing, .list the same facts
+   as text, kept for screen readers while the drawing shows; .listonly is there only in the list. The class is
+   doubled so a component's own display never wins over the view. */
+[data-view="list"] .kit .things.things, .kit [data-view="list"] .things.things, [data-view="things"] .kit .listonly.listonly, .kit [data-view="things"] .listonly.listonly { display: none; }
+[data-view="things"] .kit .list.list, .kit [data-view="things"] .list.list { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-view="list"] .kit .kpi.big.big { grid-column: auto; grid-row: auto; }
+.kit .aslist { font-size: 15px; font-weight: 700; white-space: nowrap; }
+.kit .aslist input { width: 24px; height: 24px; }
+
+/* a signed-in face, signed out (signin.js signInGate): what's here, the form, the line for someone new */
+.kit .gatebox { max-width: 560px; }
+.kit .gatebox .signin { padding: 18px 20px; }
+.kit .gatebox .newhere { margin: 12px 0 0; }
+
+/* hidden means hidden, whatever display a class gives it */
+.kit.kit [hidden], .kit[hidden] { display: none; }
+
+@media (max-width: 900px) {
+  .kit .status { bottom: -20px; margin: 12px -14px -20px; padding: 9px 14px; }
+}

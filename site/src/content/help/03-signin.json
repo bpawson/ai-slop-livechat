@@ -1,0 +1,36 @@
+{
+ "id": "signin",
+ "title": "Signing in",
+ "articles": [
+  {
+   "id": "magic-link",
+   "q": "What's a magic link? Where's my password?",
+   "html": "<p>There's no password. When you sign in, we email you a link that works once, for 15 minutes. Clicking it signs that browser in for 30 days. Next time, you do the same thing.</p>\n<p>Sign in and sign up are the same form. If no account exists for your email, clicking the link creates one with {{freeMinutes}} free video-minutes.</p>"
+  },
+  {
+   "id": "no-email",
+   "q": "I didn't get the sign-in email",
+   "html": "<ul>\n<li>Wait a minute. Then check spam, junk, and the Promotions or Updates tabs. Search your inbox for <i>Your AI Slop Livechat sign-in link</i>.</li>\n<li>Check the address for typos. The \"Check your inbox\" screen shows exactly where we sent it.</li>\n<li>Work and school email systems sometimes hold or scan links. A personal address is often faster.</li>\n<li>Press <b>Resend link</b> (available after 30 seconds). Always use the newest email.</li>\n<li>You can request 3 links per 10 minutes per inbox. If you see \"a lot of sign-in emails\", wait 10 minutes.</li>\n<li>Disposable or temporary inboxes are blocked. Use an address you'll keep.</li>\n</ul>"
+  },
+  {
+   "id": "link-expired",
+   "q": "The link says it expired or was already used",
+   "html": "<p>Each link works once and lasts 15 minutes. If you clicked an older email after requesting a new one, or the link was opened twice, request a fresh link on the <a href=\"/signin/\">sign-in page</a>. If you're already signed in, you'll go straight to Make.</p>"
+  },
+  {
+   "id": "other-device",
+   "q": "I opened the link on another device and it shows a \"Continue\" button",
+   "html": "<p>That's on purpose. If a link is opened in a different browser or device from the one that asked for it, we show \"Sign in to AI Slop Livechat as y•••@…?\" with a <b>Continue</b> button instead of signing in automatically. It stops anyone from quietly signing you into <i>their</i> account with a link they sent you.</p>\n<p>If it's your email and you want that device signed in, press Continue. If you wanted the original device signed in, request the link again there and open it there.</p>"
+  },
+  {
+   "id": "stay-signed-in",
+   "q": "How long do I stay signed in? How do I sign out?",
+   "html": "<p>30 days per browser. Sign out from the header or your <a href=\"/account/\">account page</a>. Signing in again from a new device doesn't sign out the others.</p>"
+  },
+  {
+   "id": "change-email",
+   "q": "Can I change my email address?",
+   "html": "<p>Not by yourself yet. <a href=\"#contact\">Contact us</a> from your current address and tell us the new one.</p>"
+  }
+ ]
+}

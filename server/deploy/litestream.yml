@@ -1,0 +1,18 @@
+# /etc/litestream.yml - continuous SQLite replication to S3-compatible storage
+# (Hetzner Object Storage, Backblaze B2, Cloudflare R2, AWS S3 ...).
+# Only the database is replicated: accounts, ledger, billing, comments. Job files are disposable by design.
+#
+# Credentials via environment (e.g. in /etc/default/litestream or the unit's EnvironmentFile):
+#   LITESTREAM_ACCESS_KEY_ID=...
+#   LITESTREAM_SECRET_ACCESS_KEY=...
+dbs:
+  - path: /var/lib/slopchat/app.db
+    replicas:
+      - type: s3
+        bucket: slopchat-backups
+        path: app.db
+        endpoint: https://fsn1.your-objectstorage.com   # Hetzner Object Storage (Falkenstein) - change to yours
+        region: fsn1
+        retention: 720h          # keep 30 days of snapshots + WAL
+        snapshot-interval: 24h
+        sync-interval: 10s

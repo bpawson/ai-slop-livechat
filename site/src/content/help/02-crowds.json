@@ -1,0 +1,47 @@
+{
+ "id": "crowds",
+ "title": "Crowds & chat settings",
+ "articles": [
+  {
+   "id": "which-crowd",
+   "q": "Which crowd should I pick?",
+   "html": "<p>Pick one under <b>Who's in chat?</b> in step 2, Who's watching. You can restyle the same video with another crowd later, without analysing it again. To watch all eight on the same clip, side by side, open <a href=\"/crowds/\">Crowds</a>.</p>\n<ul>\n<li><b>Brain-rot:</b> skibidi sigma ohio chat, fully cooked.</li>\n<li><b>Dynamic:</b> a real mixed crowd whose mood swings with the game.</li>\n<li><b>Cynical:</b> dry, unimpressed, has seen it all.</li>\n<li><b>Devotional:</b> a congregation that worships your every move.</li>\n<li><b>Wholesome:</b> the kindest chat on the internet.</li>\n<li><b>Sports-caster:</b> play-by-play commentary from the cheap seats.</li>\n<li><b>Backseat Pros:</b> sharp callouts, real reads, zero chill. High-level players reviewing your VOD live: callouts about what's on screen, grades for your calls (\"B+ rotate\") and credit as loud as the roasts.</li>\n<li><b>Study Hall:</b> a curious class taking notes on your every word. The one for tutorials: it takes notes out loud, asks you to clarify and says \"wait go back\". It never adds facts you didn't give.</li>\n</ul>\n<p>Which crowds are free: <a href=\"#crowds-vs-looks\">crowds and looks</a>. Each crowd also starts in its own room (next answer).</p>",
+   "show": "crowds"
+  },
+  {
+   "id": "chat-room",
+   "q": "Audience, regulars & humour: how do I set the room?",
+   "html": "<p>The room is how busy chat is and how well it knows you. It's the first part of step 2, Who's watching:</p>\n<ul>\n<li><b>Audience:</b> slide how many are watching, from a handful to 100,000, or press Tiny to Huge. Small rooms are calm and talk to you by name; huge ones are fast, short and loud.</li>\n<li><b>Regulars:</b> from Strangers (one-line drive-bys) to Tight community (names, memory, rivalries, inside jokes).</li>\n<li><b>Humour:</b> from Straight to All jokes.</li>\n</ul>\n<p>A cosy chat that talks to you: a small room with Regulars up. A wall of noise for a big clutch: a big room. Each crowd starts in its own room and <b>Reset</b> puts it back; <b>Pace</b> fine-tunes chat speed on top. What every setting does, in numbers: <a href=\"/help/#tech-chat-settings\">the technical setup</a>.</p>",
+   "show": "audience"
+  },
+  {
+   "id": "chat-advanced",
+   "q": "Can chat give real tips, write in my language or keep it clean?",
+   "html": "<p>Yes: open <b>Advanced</b> in step 2, Who's watching.</p>\n<ul>\n<li><b>Helpfulness:</b> from Just vibes to Real tips. Tips, reads and answers only come from what's on screen or what you said, so chat doesn't make things up. Backseat Pros and Study Hall start high.</li>\n<li><b>Language:</b> <b>Auto</b> writes in the language you speak in the video (English if there's none), or pick one. Languages written in the Latin alphabet work, such as Spanish, Portuguese, French, German, Polish, Turkish or Vietnamese; others fall back to English.</li>\n<li><b>Safety:</b> <b>Standard</b> lets some swearing through. <b>Strict</b>, for young audiences, also keeps out swearing, innuendo, drugs and drinking, and joke lines like \"kms\". Hate, sexual content, self-harm, harassment, threats, personal details and links never get through on either.</li>\n</ul>\n<p>In the technical setup: <a href=\"/help/#tech-chat-keys\">the full language list</a> and <a href=\"/help/#tech-chat-safety\">what each safety level blocks</a>.</p>",
+   "show": "more-2"
+  },
+  {
+   "id": "chat-moments",
+   "q": "What are chat moments, running jokes and storylines?",
+   "html": "<p>The things a real chat does besides reacting, all on to start with. Switch any of them off under <b>Advanced</b> in step 2, Who's watching, where each one has an example.</p>\n<ul>\n<li><b>Chat moments:</b> hellos and goodbyes, latecomers asking what they missed, polls that pay off later, answers when you ask chat something, \"clip that\", emote walls, side arguments, the mod calming the spam.</li>\n<li><b>Running jokes &amp; lore:</b> a joke gets set up, builds and pays off, and old moments come back (\"2:13 flashback\").</li>\n<li><b>Regulars with storylines:</b> a few regulars have a take, a rival and a bet that gets settled.</li>\n</ul>\n<p>Switch them off for a chat that just reacts. Every moment's setting name: <a href=\"/help/#tech-chat-events\">the technical setup</a>.</p>",
+   "show": "moments"
+  },
+  {
+   "id": "chat-listens",
+   "q": "Does chat hear me and see what's on screen?",
+   "html": "<ul>\n<li><b>It hears you.</b> Chat reacts to what you say, and when you ask chat something (\"chat, should I push?\") it answers, sometimes with a wave of yes and no votes.</li>\n<li><b>It reads the screen</b>, including text such as kill feeds and banners.</li>\n<li><b>It catches quick moments.</b> When the sound suddenly gets loud, Make takes a few extra snapshots there, so a fast play doesn't slip between them.</li>\n<li><b>It knows the whole story.</b> The AI sums up the whole video first, so chat can set up a joke early and pay it off later.</li>\n</ul>\n<p>What gets sent to make this, and what we keep: <a href=\"#video-upload\">does my video get uploaded?</a></p>"
+  },
+  {
+   "id": "change-chat-settings",
+   "q": "I changed a chat setting. Do I have to make the chat again?",
+   "html": "<p>Yes: the crowd and the step 2 settings apply to the next chat you make or restyle. On a video that's already analysed, press <b>Restyle</b>. It writes a new version from the saved analysis, without analysing again, and uses one of the video's included restyles, or extra minutes once those are used (refunded if it fails). How many are included: <a href=\"/pricing/#how-minutes\">How minutes work, on Pricing</a>.</p>\n<p>Changing the look or placement never needs a restyle.</p>",
+   "show": "crowds"
+  },
+  {
+   "id": "why-late",
+   "q": "Why is the chat late?",
+   "html": "<p>On purpose. A message lands at the moment it's about, plus about 1.4 seconds to react, plus typing at about 7 characters a second, so \"W\" comes first and the long ones later. You can add a stream delay on top (step 2).</p>",
+   "show": "pace"
+  }
+ ]
+}

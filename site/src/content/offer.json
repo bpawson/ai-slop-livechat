@@ -1,0 +1,38 @@
+{
+ "$comment": "The offer, written once. Every face that states it reads it from here (Home, Pricing, Help, Plugins, Crowds, the missing page; Make and the account faces too), so it can never drift. Free plus three packs, paid once, never expiring; no subscription. The packs are server/app/plans.py PACKS and what they unlock its PAYG_PLAN. In Help's words a {{key}} is filled from these keys by fill() in src/components/faces/offer.js. tests/unit/offer.test.js holds the packs, the free minutes, the longest videos, the real-comment and watch-page limits, the invite bonus (server/app/referrals.py) and the comparison's rows to the server. compare: each row's what, Free, with a pack, and how Pricing draws it (show: towers = the calculator's brick towers already show it, count = lit blocks of max, bar = a length of max, frame = the export size, yes = there or not, label = the AI label's size, chips = which ways in).",
+ "free": "10 minutes, once. No card.",
+ "inline": "10 minutes, once, no card",
+ "freeMinutes": 10,
+ "freeLongest": 10,
+ "packLongest": 45,
+ "freeReal": 10,
+ "packReal": 200,
+ "freePages": 1,
+ "packPages": 25,
+ "freeCrowds": "Brain-rot, Dynamic, Wholesome",
+ "site": "aisloplivechat.com",
+ "support": "support@aisloplivechat.com",
+ "inviterBonus": 30,
+ "inviteeBonus": 15,
+ "packs": [
+  { "id": "pack60", "name": "Small pack", "usd": 5, "minutes": 60 },
+  { "id": "pack150", "name": "Pack", "usd": 10, "minutes": 150 },
+  { "id": "pack450", "name": "Big pack", "usd": 25, "minutes": 450 }
+ ],
+ "packsSay": "$5 for 60 minutes, $10 for 150 and $25 for 450",
+ "lock": "with bought minutes",
+ "tag": "bought minutes",
+ "compare": [
+  { "what": "Minutes", "free": "10, once", "pack": "60, 150 or 450, never expire", "show": { "kind": "towers" } },
+  { "what": "Crowds", "free": "3: Brain-rot, Dynamic, Wholesome", "pack": "all 8", "show": { "kind": "count", "free": 3, "pack": 8, "max": 8, "unit": "crowd" } },
+  { "what": "Your own crowds", "free": "no", "pack": "up to 3", "show": { "kind": "count", "free": 0, "pack": 3, "max": 3, "unit": "crowd of your own" } },
+  { "what": "Longest video", "free": "10 minutes", "pack": "45 minutes", "show": { "kind": "bar", "free": 10, "pack": 45, "max": 45, "unit": "min" } },
+  { "what": "Video with the chat on", "free": "up to 720p, 30 fps", "pack": "up to 1080p, 60 fps", "show": { "kind": "frame", "free": "720p 30", "pack": "1080p 60" } },
+  { "what": "Just the chat, on green", "free": "no", "pack": "yes", "show": { "kind": "yes", "free": false, "pack": true } },
+  { "what": "The AI label on the chat", "free": "big, never off", "pack": "smaller, in your own colours (never off)", "show": { "kind": "label" } },
+  { "what": "Comments from viewers", "free": "drop page, paste or CSV, Premiere replay", "pack": "those, plus Discord, YouTube comments and the webhook", "show": { "kind": "chips", "free": ["Drop page", "Paste or CSV", "Premiere replay"], "pack": ["Discord", "YouTube", "Webhook"] } },
+  { "what": "Real comments in one chat", "free": "10", "pack": "200", "show": { "kind": "count", "free": 1, "pack": 20, "max": 20, "unit": "10 comments" } },
+  { "what": "Watch pages live at once", "free": "1", "pack": "25", "show": { "kind": "count", "free": 1, "pack": 25, "max": 25, "unit": "page" } },
+  { "what": "Chats writing at once", "free": "1", "pack": "2", "show": { "kind": "count", "free": 1, "pack": 2, "max": 2, "unit": "chat" } }
+ ]
+}

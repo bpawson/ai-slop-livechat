@@ -1,0 +1,21 @@
+{
+ "section": "Pricing",
+ "features": {
+  "Minutes explainer": "src/components/faces/Pricing.astro",
+  "Full comparison table": "src/components/pricing/Compare.astro",
+  "Refund policy link": "src/components/faces/Pricing.astro",
+  "Help link on minutes": "src/components/faces/Pricing.astro",
+  "Buy after sign-in (?buy=)": "src/components/faces/Pricing.astro",
+  "Checkout-cancelled notice": "src/components/faces/Pricing.astro",
+  "Compare on hash": "src/components/faces/Pricing.astro",
+  "Comparison table scroll region": ["src/components/pricing/Compare.astro", "src/components/block/block.css"],
+  "Most creators ribbon": "src/components/faces/Pricing.astro",
+  "Plan CTA: Get plan": "src/components/faces/Pricing.astro",
+  "Plan CTA: Start free / Open the app": "src/components/faces/Pricing.astro",
+  "Plan CTA: Switch to plan": "src/components/faces/Pricing.astro",
+  "Plan CTA: Your plan / manage": "src/components/faces/Pricing.astro",
+  "Price query (?price=)": "src/components/faces/Pricing.astro",
+  "Top-up locked badge": "src/components/faces/Pricing.astro",
+  "Top-up: Buy N min": "src/components/faces/Pricing.astro"
+ }
+}

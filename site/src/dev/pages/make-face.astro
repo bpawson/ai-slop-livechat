@@ -1,0 +1,9 @@
+---
+// Dev page: the Make face on its own block, the same as /make/, for building it (npm run dev, /dev/make-face/).
+// ?demo=1 runs it on the in-browser demo backend; without it, it talks to the API server behind this origin.
+import Block from '../../components/block/Block.astro';
+import MakeFace from '../../components/make/MakeFace.astro';
+---
+<Block face="make" title="Make face (dev) · AI Slop Livechat" description="The Make face, for building it.">
+  <MakeFace />
+</Block>

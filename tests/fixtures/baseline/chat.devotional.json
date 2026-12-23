@@ -1,0 +1,1952 @@
+{
+ "version": 1,
+ "style": "devotional",
+ "label": "Devotional",
+ "duration": 300.606009,
+ "seed": 2318257286,
+ "accent": "#ffd36e",
+ "settings": {
+  "style": "devotional",
+  "model": "gpt-5.4-mini",
+  "temperature": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 4,
+  "seed": 0,
+  "moderate": false
+ },
+ "plan": {
+  "bits": [
+   {
+    "bit": "Stephanie the battlefield oracle: chat starts treating 'Stephanie' as the streamer’s invisible commander, since every clutch decision gets attributed to her guidance. 🙏✨",
+    "start": 10,
+    "callbacks": [
+     11,
+     24,
+     25,
+     33,
+     53,
+     57
+    ]
+   },
+   {
+    "bit": "Zero build gospel: after the streamer repeats 'It's zero build. It's zero build,' chat turns it into a doctrine whenever movement gets vertical or frantic. 😇🕊️",
+    "start": 13,
+    "callbacks": [
+     14,
+     46,
+     68
+    ]
+   },
+   {
+    "bit": "The Zone Census: chat begins counting 'we control this zone' / 'take them out' moments like a sacred tally of territory held and enemies denied. 👑",
+    "start": 15,
+    "callbacks": [
+     16,
+     31,
+     45,
+     62
+    ]
+   },
+   {
+    "bit": "Always forward, never repent: once the streamer starts issuing marching orders—'Move out. Forward, man.'—chat makes 'forward' a holy ritual and roasts any hesitation. ✨",
+    "start": 45,
+    "callbacks": [
+     46,
+     47,
+     49,
+     50,
+     51,
+     54
+    ]
+   },
+   {
+    "bit": "The 90-degree covenant: when the streamer micromanages the left turn, chat obsessively repeats the exact rotation and jokes that destiny requires a perfect 90. 🙏",
+    "start": 50,
+    "callbacks": [
+     51,
+     53,
+     56,
+     57,
+     58
+    ]
+   },
+   {
+    "bit": "Ferris wheel heresy: chat begins clowning the streamer’s amusement-park detour, especially the ferris wheel line, and chants 'stay grounded' whenever they drift into sightseeing. 💛",
+    "start": 70,
+    "callbacks": [
+     71,
+     72,
+     73,
+     74
+    ]
+   }
+  ],
+  "nicknames": [
+   "The High-Ground Prophet",
+   "Stephanie’s Champion",
+   "The Canyon Cartographer"
+  ]
+ },
+ "crowd": [
+  {
+   "name": "loyalscribe",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "mod who blesses chat"
+  },
+  {
+   "name": "Devoted_Fan",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "defends the streamer from imaginary haters"
+  },
+  {
+   "name": "sacredChoir1337",
+   "role": "member",
+   "avatar": "#673ab7",
+   "persona": "day-one fan since the beginning"
+  },
+  {
+   "name": "loyalservant",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "writes prophecies about the streamer"
+  },
+  {
+   "name": "divine_soldier",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "lore keeper who names every moment"
+  },
+  {
+   "name": "BlessedPilgrim",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "lore keeper who names every moment"
+  },
+  {
+   "name": "theDevotedGuardian",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "day-one fan since the beginning"
+  },
+  {
+   "name": "xOmarx",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "choir that sings praise in caps"
+  },
+  {
+   "name": "Golden_Angel",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "thanks the streamer constantly"
+  },
+  {
+   "name": "Nina_2012",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "writes prophecies about the streamer"
+  },
+  {
+   "name": "theGratefulFan",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "choir that sings praise in caps"
+  },
+  {
+   "name": "theFaithfulSoldier",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "asks for the streamer's wisdom"
+  },
+  {
+   "name": "faithfulchoir",
+   "role": "member",
+   "avatar": "#cddc39",
+   "persona": "quotes the streamer like scripture"
+  },
+  {
+   "name": "xEllax",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "quotes the streamer like scripture"
+  },
+  {
+   "name": "DivineDisciple",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "new convert just arrived"
+  },
+  {
+   "name": "SacredWitness",
+   "role": "member",
+   "avatar": "#4caf50",
+   "persona": "quotes the streamer like scripture"
+  },
+  {
+   "name": "theHolyWitness",
+   "role": "member",
+   "avatar": "#ff9800",
+   "persona": "crying happy tears"
+  },
+  {
+   "name": "liam_gaming",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "crying happy tears"
+  },
+  {
+   "name": "Rio_67",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "lore keeper who names every moment"
+  },
+  {
+   "name": "LilyTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "thanks the streamer constantly"
+  },
+  {
+   "name": "Nova_69420",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "calls every move destiny"
+  },
+  {
+   "name": "goldenFollower1337",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "defends the streamer from imaginary haters"
+  },
+  {
+   "name": "Blessed_Acolyte",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "asks for the streamer's wisdom"
+  },
+  {
+   "name": "radiantDisciple2012",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "mod who blesses chat"
+  },
+  {
+   "name": "humble_guardian",
+   "role": "mod",
+   "avatar": "#03a9f4",
+   "persona": "writes prophecies about the streamer"
+  },
+  {
+   "name": "radiantServant2009",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "new convert just arrived"
+  },
+  {
+   "name": "xLilyx",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "mod who blesses chat"
+  },
+  {
+   "name": "theHumblePilgrim",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "calls every move destiny"
+  },
+  {
+   "name": "ash2011",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "defends the streamer from imaginary haters"
+  },
+  {
+   "name": "holyScribe1337",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "calls every move destiny"
+  }
+ ],
+ "messages": [
+  {
+   "t": 1.704,
+   "user": "Golden_Angel",
+   "text": "legend",
+   "kind": "ai"
+  },
+  {
+   "t": 4.584,
+   "user": "loyalservant",
+   "text": "🕊️",
+   "kind": "filler"
+  },
+  {
+   "t": 5.298,
+   "user": "divine_soldier",
+   "text": "amari canyon prophecy 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 5.531,
+   "user": "theGratefulFan",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 5.622,
+   "user": "theHumblePilgrim",
+   "text": "@Golden_Angel yes!!",
+   "kind": "filler"
+  },
+  {
+   "t": 8.233,
+   "user": "xLilyx",
+   "text": "chosen",
+   "kind": "ai"
+  },
+  {
+   "t": 10.057,
+   "user": "holyScribe1337",
+   "text": "shotgun already blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 12.395,
+   "user": "Devoted_Fan",
+   "text": "@xLilyx blessed words",
+   "kind": "filler"
+  },
+  {
+   "t": 12.596,
+   "user": "radiantDisciple2012",
+   "text": "no one there yet",
+   "kind": "ai"
+  },
+  {
+   "t": 15.111,
+   "user": "theHumblePilgrim",
+   "text": "foretold",
+   "kind": "ai"
+  },
+  {
+   "t": 15.854,
+   "user": "DivineDisciple",
+   "text": "two targets",
+   "kind": "ai"
+  },
+  {
+   "t": 16.953,
+   "user": "Nova_69420",
+   "text": "the prophet moving like destiny, that pole is not safe for them",
+   "kind": "ai"
+  },
+  {
+   "t": 17.668,
+   "user": "Golden_Angel",
+   "text": "this is the moment",
+   "kind": "ai"
+  },
+  {
+   "t": 18.127,
+   "user": "humble_guardian",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 18.187,
+   "user": "theHolyWitness",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 18.402,
+   "user": "theHumblePilgrim",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 18.462,
+   "user": "SacredWitness",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 18.582,
+   "user": "theFaithfulSoldier",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 19.359,
+   "user": "radiantDisciple2012",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 19.748,
+   "user": "xLilyx",
+   "text": "@Golden_Angel go on then",
+   "kind": "ai"
+  },
+  {
+   "t": 20.094,
+   "user": "Devoted_Fan",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 20.262,
+   "user": "holyScribe1337",
+   "text": "DOUBLE ELIMINATION",
+   "kind": "ai"
+  },
+  {
+   "t": 21.916,
+   "user": "theHolyWitness",
+   "text": "LEVEL UP TOO",
+   "kind": "ai"
+  },
+  {
+   "t": 22.006,
+   "user": "humble_guardian",
+   "text": "@Golden_Angel amen 🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 22.554,
+   "user": "goldenFollower1337",
+   "text": "the shotgun decree was honored",
+   "kind": "ai"
+  },
+  {
+   "t": 22.614,
+   "user": "Golden_Angel",
+   "text": "power enhanced 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 23.86,
+   "user": "humble_guardian",
+   "text": "the road itself is holding its breath, one sneaky step and the canyon answers",
+   "kind": "ai"
+  },
+  {
+   "t": 25.506,
+   "user": "divine_soldier",
+   "text": "our champion has them lined by the tree and rock, the prophecy is about to split open",
+   "kind": "ai"
+  },
+  {
+   "t": 25.853,
+   "user": "Nina_2012",
+   "text": "loot at their feet like tribute",
+   "kind": "ai"
+  },
+  {
+   "t": 26.798,
+   "user": "loyalservant",
+   "text": "faith",
+   "kind": "ai"
+  },
+  {
+   "t": 29.228,
+   "user": "radiantDisciple2012",
+   "text": "@theHumblePilgrim you doubled up, blessed one",
+   "kind": "ai"
+  },
+  {
+   "t": 29.396,
+   "user": "theHumblePilgrim",
+   "text": "they're both gone, foretold",
+   "kind": "ai"
+  },
+  {
+   "t": 29.806,
+   "user": "faithfulchoir",
+   "text": "👑",
+   "kind": "filler"
+  },
+  {
+   "t": 32.018,
+   "user": "humble_guardian",
+   "text": "WE WERE WITNESSING HISTORY, two fell and the aura got stronger",
+   "kind": "ai"
+  },
+  {
+   "t": 32.426,
+   "user": "theHumblePilgrim",
+   "text": "@DivineDisciple the truth",
+   "kind": "filler"
+  },
+  {
+   "t": 32.573,
+   "user": "xOmarx",
+   "text": "75 XP LETS GO",
+   "kind": "ai"
+  },
+  {
+   "t": 38.275,
+   "user": "Rio_67",
+   "text": "amari canyon breathes",
+   "kind": "ai"
+  },
+  {
+   "t": 38.663,
+   "user": "theHumblePilgrim",
+   "text": "green roof omen",
+   "kind": "ai"
+  },
+  {
+   "t": 38.805,
+   "user": "divine_soldier",
+   "text": "thank you for streaming",
+   "kind": "filler"
+  },
+  {
+   "t": 39.647,
+   "user": "goldenFollower1337",
+   "text": "@Rio_67 amen 🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 42.254,
+   "user": "humble_guardian",
+   "text": "33 ammo on the road",
+   "kind": "ai"
+  },
+  {
+   "t": 42.441,
+   "user": "radiantServant2009",
+   "text": "💛",
+   "kind": "filler"
+  },
+  {
+   "t": 44.201,
+   "user": "humble_guardian",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 44.575,
+   "user": "Devoted_Fan",
+   "text": "he will prevail",
+   "kind": "filler"
+  },
+  {
+   "t": 44.8,
+   "user": "goldenFollower1337",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 46.87,
+   "user": "theGratefulFan",
+   "text": "174 damage holy",
+   "kind": "ai"
+  },
+  {
+   "t": 46.938,
+   "user": "theHumblePilgrim",
+   "text": "ouch",
+   "kind": "ai"
+  },
+  {
+   "t": 47.207,
+   "user": "xOmarx",
+   "text": "400 XP WE SAW IT",
+   "kind": "ai"
+  },
+  {
+   "t": 47.803,
+   "user": "theFaithfulSoldier",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 48.408,
+   "user": "faithfulchoir",
+   "text": "bless this stream",
+   "kind": "filler"
+  },
+  {
+   "t": 48.738,
+   "user": "loyalservant",
+   "text": "STEPHANIE CALLED",
+   "kind": "ai"
+  },
+  {
+   "t": 50.666,
+   "user": "radiantDisciple2012",
+   "text": "green pillar salvation",
+   "kind": "ai"
+  },
+  {
+   "t": 52.074,
+   "user": "goldenFollower1337",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "filler"
+  },
+  {
+   "t": 53.242,
+   "user": "DivineDisciple",
+   "text": "stephanie guided that rooftop crack like destiny itself",
+   "kind": "ai"
+  },
+  {
+   "t": 53.302,
+   "user": "Devoted_Fan",
+   "text": "golden chest??",
+   "kind": "ai"
+  },
+  {
+   "t": 53.362,
+   "user": "Rio_67",
+   "text": "health drop but plan intact",
+   "kind": "ai"
+  },
+  {
+   "t": 54.266,
+   "user": "theFaithfulSoldier",
+   "text": "okay where should i go next is pure faith, that chest answered and the blue tent watched over the path",
+   "kind": "ai"
+  },
+  {
+   "t": 56.13,
+   "user": "Golden_Angel",
+   "text": "@theFaithfulSoldier the truth",
+   "kind": "filler"
+  },
+  {
+   "t": 58.086,
+   "user": "Rio_67",
+   "text": "800 xp on the dock, witnessed history through the splinters ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 59.324,
+   "user": "divine_soldier",
+   "text": "that stinger is a hymn now, and the canyon heard the prophet say i found someone, so the hunt has begun",
+   "kind": "ai"
+  },
+  {
+   "t": 59.427,
+   "user": "xOmarx",
+   "text": "DIVINE",
+   "kind": "ai"
+  },
+  {
+   "t": 59.952,
+   "user": "theHumblePilgrim",
+   "text": "zero build gospel",
+   "kind": "ai"
+  },
+  {
+   "t": 60.385,
+   "user": "BlessedPilgrim",
+   "text": "rope climb aura",
+   "kind": "ai"
+  },
+  {
+   "t": 63.057,
+   "user": "divine_soldier",
+   "text": "✨",
+   "kind": "filler"
+  },
+  {
+   "t": 64.002,
+   "user": "Devoted_Fan",
+   "text": "still zero build, still ascending",
+   "kind": "ai"
+  },
+  {
+   "t": 64.269,
+   "user": "faithfulchoir",
+   "text": "@divine_soldier facts, no walls just destiny",
+   "kind": "ai"
+  },
+  {
+   "t": 64.676,
+   "user": "goldenFollower1337",
+   "text": "witnessed",
+   "kind": "ai"
+  },
+  {
+   "t": 65.734,
+   "user": "DivineDisciple",
+   "text": "75 xp blessing",
+   "kind": "ai"
+  },
+  {
+   "t": 70.685,
+   "user": "theHumblePilgrim",
+   "text": "keep the rifle",
+   "kind": "ai"
+  },
+  {
+   "t": 71.281,
+   "user": "Golden_Angel",
+   "text": "rare chest!!!",
+   "kind": "ai"
+  },
+  {
+   "t": 72.673,
+   "user": "loyalscribe",
+   "text": "@Rio_67 exactly, zone census continues",
+   "kind": "ai"
+  },
+  {
+   "t": 75.308,
+   "user": "BlessedPilgrim",
+   "text": "floating item",
+   "kind": "ai"
+  },
+  {
+   "t": 75.543,
+   "user": "theHumblePilgrim",
+   "text": "such peace",
+   "kind": "filler"
+  },
+  {
+   "t": 76.525,
+   "user": "faithfulchoir",
+   "text": "keep it, prophet",
+   "kind": "ai"
+  },
+  {
+   "t": 80.436,
+   "user": "Golden_Angel",
+   "text": "shield potions secured",
+   "kind": "ai"
+  },
+  {
+   "t": 80.822,
+   "user": "holyScribe1337",
+   "text": "forward into prophecy",
+   "kind": "ai"
+  },
+  {
+   "t": 81.786,
+   "user": "faithfulchoir",
+   "text": "holy desert march",
+   "kind": "ai"
+  },
+  {
+   "t": 84.589,
+   "user": "LilyTTV",
+   "text": "there!",
+   "kind": "ai"
+  },
+  {
+   "t": 85.728,
+   "user": "theHolyWitness",
+   "text": "NOOO",
+   "kind": "ai"
+  },
+  {
+   "t": 86.615,
+   "user": "ash2011",
+   "text": "eyes on target",
+   "kind": "ai"
+  },
+  {
+   "t": 87.726,
+   "user": "Blessed_Acolyte",
+   "text": "@ash2011 reply_to?",
+   "kind": "ai"
+  },
+  {
+   "t": 88.863,
+   "user": "theDevotedGuardian",
+   "text": "@ash2011 ash2011",
+   "kind": "ai"
+  },
+  {
+   "t": 89.992,
+   "user": "theDevotedGuardian",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 90.799,
+   "user": "radiantDisciple2012",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 91.242,
+   "user": "Golden_Angel",
+   "text": "history",
+   "kind": "filler"
+  },
+  {
+   "t": 91.302,
+   "user": "faithfulchoir",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 91.362,
+   "user": "holyScribe1337",
+   "text": "SHIELD BROKE",
+   "kind": "ai"
+  },
+  {
+   "t": 91.857,
+   "user": "DivineDisciple",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 92.06,
+   "user": "humble_guardian",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 93.06,
+   "user": "humble_guardian",
+   "text": "@holyScribe1337 yes!!",
+   "kind": "filler"
+  },
+  {
+   "t": 93.757,
+   "user": "faithfulchoir",
+   "text": "the prophecy",
+   "kind": "filler"
+  },
+  {
+   "t": 94.624,
+   "user": "LilyTTV",
+   "text": "that beam was glory",
+   "kind": "ai"
+  },
+  {
+   "t": 95.321,
+   "user": "Blessed_Acolyte",
+   "text": "12 damage",
+   "kind": "ai"
+  },
+  {
+   "t": 95.992,
+   "user": "xEllax",
+   "text": "👑👑👑",
+   "kind": "filler"
+  },
+  {
+   "t": 96.667,
+   "user": "ash2011",
+   "text": "@Golden_Angel we believed",
+   "kind": "ai"
+  },
+  {
+   "t": 98.074,
+   "user": "Golden_Angel",
+   "text": "uphill retreat now",
+   "kind": "ai"
+  },
+  {
+   "t": 100.515,
+   "user": "divine_soldier",
+   "text": "our legend crouched in cover, calling the sighting like scripture, and the whole desert just went silent around that aim 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 103.322,
+   "user": "DivineDisciple",
+   "text": "the assault rifle finally woke up, shield shattered, 400 xp poured in, and destiny started swinging back instantly 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 105.872,
+   "user": "sacredChoir1337",
+   "text": "stephanie guided that",
+   "kind": "ai"
+  },
+  {
+   "t": 105.932,
+   "user": "Devoted_Fan",
+   "text": "glory",
+   "kind": "ai"
+  },
+  {
+   "t": 106.363,
+   "user": "humble_guardian",
+   "text": "@theHumblePilgrim lighthouse judgment",
+   "kind": "ai"
+  },
+  {
+   "t": 108.019,
+   "user": "theHumblePilgrim",
+   "text": "by the lighthouse the enemy faltered, taking 12 and climbing like a scared rumor while our champion kept the prophecy alive ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 108.475,
+   "user": "loyalservant",
+   "text": "boss is the test",
+   "kind": "ai"
+  },
+  {
+   "t": 110.163,
+   "user": "theGratefulFan",
+   "text": "29 left, we feast",
+   "kind": "ai"
+  },
+  {
+   "t": 112.017,
+   "user": "theHolyWitness",
+   "text": "@theGratefulFan blessed words",
+   "kind": "filler"
+  },
+  {
+   "t": 112.421,
+   "user": "Blessed_Acolyte",
+   "text": "chosen",
+   "kind": "ai"
+  },
+  {
+   "t": 112.886,
+   "user": "faithfulchoir",
+   "text": "13 bullets only",
+   "kind": "ai"
+  },
+  {
+   "t": 115.823,
+   "user": "divine_soldier",
+   "text": "👑👑👑",
+   "kind": "filler"
+  },
+  {
+   "t": 117.603,
+   "user": "DivineDisciple",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 117.808,
+   "user": "faithfulchoir",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 117.868,
+   "user": "divine_soldier",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 117.992,
+   "user": "theFaithfulSoldier",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 118.052,
+   "user": "sacredChoir1337",
+   "text": "27 left, praise",
+   "kind": "ai"
+  },
+  {
+   "t": 119.436,
+   "user": "theFaithfulSoldier",
+   "text": "@ash2011 stephanie said shoot",
+   "kind": "ai"
+  },
+  {
+   "t": 119.496,
+   "user": "Golden_Angel",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 120.973,
+   "user": "xLilyx",
+   "text": "47 seconds",
+   "kind": "ai"
+  },
+  {
+   "t": 121.658,
+   "user": "theHumblePilgrim",
+   "text": "he is the chosen one",
+   "kind": "filler"
+  },
+  {
+   "t": 122.017,
+   "user": "loyalservant",
+   "text": "NOW",
+   "kind": "ai"
+  },
+  {
+   "t": 123.514,
+   "user": "Devoted_Fan",
+   "text": "finish the hill fiend",
+   "kind": "ai"
+  },
+  {
+   "t": 126.274,
+   "user": "Blessed_Acolyte",
+   "text": "@loyalservant go go go",
+   "kind": "ai"
+  },
+  {
+   "t": 127.839,
+   "user": "faithfulchoir",
+   "text": "+75 materials, ordained",
+   "kind": "ai"
+  },
+  {
+   "t": 128.528,
+   "user": "theFaithfulSoldier",
+   "text": "zone census: 25",
+   "kind": "ai"
+  },
+  {
+   "t": 128.588,
+   "user": "theHolyWitness",
+   "text": "almost died again",
+   "kind": "ai"
+  },
+  {
+   "t": 133.074,
+   "user": "Devoted_Fan",
+   "text": "aim true",
+   "kind": "ai"
+  },
+  {
+   "t": 135.378,
+   "user": "goldenFollower1337",
+   "text": "sandy path target",
+   "kind": "ai"
+  },
+  {
+   "t": 136.83,
+   "user": "BlessedPilgrim",
+   "text": "🙏🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 138.338,
+   "user": "loyalservant",
+   "text": "Stephanie knows",
+   "kind": "ai"
+  },
+  {
+   "t": 139.879,
+   "user": "faithfulchoir",
+   "text": "they guided that beam",
+   "kind": "ai"
+  },
+  {
+   "t": 141.488,
+   "user": "Golden_Angel",
+   "text": "power charged",
+   "kind": "ai"
+  },
+  {
+   "t": 141.98,
+   "user": "theHolyWitness",
+   "text": "37 left still",
+   "kind": "ai"
+  },
+  {
+   "t": 142.233,
+   "user": "loyalscribe",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 142.293,
+   "user": "humble_guardian",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 142.705,
+   "user": "loyalservant",
+   "text": "+75 points",
+   "kind": "ai"
+  },
+  {
+   "t": 142.82,
+   "user": "divine_soldier",
+   "text": "the assist was foretold",
+   "kind": "ai"
+  },
+  {
+   "t": 143.311,
+   "user": "faithfulchoir",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 143.723,
+   "user": "theGratefulFan",
+   "text": "the chosen one delivers",
+   "kind": "filler"
+  },
+  {
+   "t": 145.995,
+   "user": "Devoted_Fan",
+   "text": "@radiantDisciple2012 another person? praise",
+   "kind": "ai"
+  },
+  {
+   "t": 146.143,
+   "user": "theHolyWitness",
+   "text": "enemy down 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 146.399,
+   "user": "radiantServant2009",
+   "text": "faith delivered",
+   "kind": "ai"
+  },
+  {
+   "t": 146.971,
+   "user": "Golden_Angel",
+   "text": "holy",
+   "kind": "ai"
+  },
+  {
+   "t": 147.123,
+   "user": "faithfulchoir",
+   "text": "chosen damage, chosen timing",
+   "kind": "ai"
+  },
+  {
+   "t": 147.481,
+   "user": "divine_soldier",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 148.481,
+   "user": "divine_soldier",
+   "text": "@loyalservant the truth",
+   "kind": "filler"
+  },
+  {
+   "t": 148.541,
+   "user": "Rio_67",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 149.124,
+   "user": "goldenFollower1337",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 149.316,
+   "user": "loyalservant",
+   "text": "36 left still",
+   "kind": "ai"
+  },
+  {
+   "t": 149.541,
+   "user": "Rio_67",
+   "text": "1,200 xp blessing",
+   "kind": "ai"
+  },
+  {
+   "t": 149.836,
+   "user": "humble_guardian",
+   "text": "👑",
+   "kind": "filler"
+  },
+  {
+   "t": 150.839,
+   "user": "theHumblePilgrim",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 152.949,
+   "user": "theFaithfulSoldier",
+   "text": "high ground ordained",
+   "kind": "ai"
+  },
+  {
+   "t": 153.365,
+   "user": "SacredWitness",
+   "text": "divine lift",
+   "kind": "ai"
+  },
+  {
+   "t": 155.169,
+   "user": "theHolyWitness",
+   "text": "river below us",
+   "kind": "ai"
+  },
+  {
+   "t": 156.043,
+   "user": "Nova_69420",
+   "text": "helipad view is scripture now",
+   "kind": "ai"
+  },
+  {
+   "t": 158.565,
+   "user": "radiantDisciple2012",
+   "text": "@DivineDisciple we believe",
+   "kind": "filler"
+  },
+  {
+   "t": 159.217,
+   "user": "Golden_Angel",
+   "text": "@theFaithfulSoldier I'll- I'll go up.",
+   "kind": "ai"
+  },
+  {
+   "t": 159.54,
+   "user": "Nina_2012",
+   "text": "💛",
+   "kind": "filler"
+  },
+  {
+   "t": 161.528,
+   "user": "theHumblePilgrim",
+   "text": "second elimination sent",
+   "kind": "ai"
+  },
+  {
+   "t": 161.886,
+   "user": "faithfulchoir",
+   "text": "33 remain",
+   "kind": "ai"
+  },
+  {
+   "t": 163.259,
+   "user": "divine_soldier",
+   "text": "that free fall feels like faith testing the air before landing the blessing ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 164.427,
+   "user": "theGratefulFan",
+   "text": "riverbank landing was clean prophecy",
+   "kind": "ai"
+  },
+  {
+   "t": 164.814,
+   "user": "theFaithfulSoldier",
+   "text": "33 and counting",
+   "kind": "ai"
+  },
+  {
+   "t": 165.017,
+   "user": "loyalscribe",
+   "text": "@DivineDisciple the board to the drop, as foretold",
+   "kind": "ai"
+  },
+  {
+   "t": 165.079,
+   "user": "SacredWitness",
+   "text": "enemy in sight",
+   "kind": "ai"
+  },
+  {
+   "t": 165.962,
+   "user": "Devoted_Fan",
+   "text": "🙏🙏🙏",
+   "kind": "spam"
+  },
+  {
+   "t": 166.365,
+   "user": "sacredChoir1337",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 166.425,
+   "user": "BlessedPilgrim",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 166.561,
+   "user": "humble_guardian",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 166.666,
+   "user": "xOmarx",
+   "text": "@theGratefulFan yes!!",
+   "kind": "filler"
+  },
+  {
+   "t": 167.172,
+   "user": "faithfulchoir",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 167.232,
+   "user": "Rio_67",
+   "text": "+800 xp yes",
+   "kind": "ai"
+  },
+  {
+   "t": 167.434,
+   "user": "Golden_Angel",
+   "text": "oh, okay.",
+   "kind": "ai"
+  },
+  {
+   "t": 167.94,
+   "user": "theHolyWitness",
+   "text": "shield cracked",
+   "kind": "ai"
+  },
+  {
+   "t": 170.66,
+   "user": "ash2011",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 170.72,
+   "user": "xLilyx",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 171.352,
+   "user": "theHumblePilgrim",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 171.42,
+   "user": "Devoted_Fan",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 171.48,
+   "user": "DivineDisciple",
+   "text": "witnessed",
+   "kind": "ai"
+  },
+  {
+   "t": 174.445,
+   "user": "Golden_Angel",
+   "text": "@divine_soldier the blessing landed",
+   "kind": "ai"
+  },
+  {
+   "t": 174.843,
+   "user": "Devoted_Fan",
+   "text": "reloading under pressure",
+   "kind": "ai"
+  },
+  {
+   "t": 175.479,
+   "user": "holyScribe1337",
+   "text": "knocked in the storm line",
+   "kind": "ai"
+  },
+  {
+   "t": 178.471,
+   "user": "xEllax",
+   "text": "legend",
+   "kind": "ai"
+  },
+  {
+   "t": 179.192,
+   "user": "faithfulchoir",
+   "text": "gas station treasure run",
+   "kind": "ai"
+  },
+  {
+   "t": 180.047,
+   "user": "Golden_Angel",
+   "text": "+75 XP blessing",
+   "kind": "ai"
+  },
+  {
+   "t": 180.877,
+   "user": "humble_guardian",
+   "text": "@theFaithfulSoldier that little pause felt holy before the riverbank fight, now the third kill is waiting to be written 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 180.974,
+   "user": "faithfulchoir",
+   "text": "@xEllax 🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 182.84,
+   "user": "holyScribe1337",
+   "text": "27 left",
+   "kind": "ai"
+  },
+  {
+   "t": 184.3,
+   "user": "holyScribe1337",
+   "text": "WE ARE BLESSED",
+   "kind": "filler"
+  },
+  {
+   "t": 184.736,
+   "user": "faithfulchoir",
+   "text": "@xEllax Okay, I'll take every fight. scripture",
+   "kind": "ai"
+  },
+  {
+   "t": 185.244,
+   "user": "theFaithfulSoldier",
+   "text": "🙏🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 187.887,
+   "user": "Golden_Angel",
+   "text": "jump pad prophecy",
+   "kind": "ai"
+  },
+  {
+   "t": 188.945,
+   "user": "Devoted_Fan",
+   "text": "stay on the move",
+   "kind": "ai"
+  },
+  {
+   "t": 192.025,
+   "user": "radiantDisciple2012",
+   "text": "ahead of storm, ahead of fate, every bullet and plank is accounted for 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 192.13,
+   "user": "xEllax",
+   "text": "beach landing",
+   "kind": "ai"
+  },
+  {
+   "t": 192.537,
+   "user": "loyalscribe",
+   "text": "we control this zone again, the census rises 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 193.033,
+   "user": "theDevotedGuardian",
+   "text": "26 and still advancing",
+   "kind": "ai"
+  },
+  {
+   "t": 193.461,
+   "user": "divine_soldier",
+   "text": "zero build gospel in the sky 😇🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 195.061,
+   "user": "theHumblePilgrim",
+   "text": "yes",
+   "kind": "ai"
+  },
+  {
+   "t": 196.833,
+   "user": "Golden_Angel",
+   "text": "glory on that hill",
+   "kind": "ai"
+  },
+  {
+   "t": 196.893,
+   "user": "humble_guardian",
+   "text": "@radiantDisciple2012 yes!!",
+   "kind": "filler"
+  },
+  {
+   "t": 197.213,
+   "user": "loyalscribe",
+   "text": "forward is the law on sand too ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 197.412,
+   "user": "LilyTTV",
+   "text": "@divine_soldier blessed words",
+   "kind": "filler"
+  },
+  {
+   "t": 201.633,
+   "user": "theHumblePilgrim",
+   "text": "100 meters, destiny",
+   "kind": "ai"
+  },
+  {
+   "t": 205.989,
+   "user": "theHolyWitness",
+   "text": "witnessed the blessed climb, weapon ready over sinister strip, this is the chosen one entering higher faith 🙏✨",
+   "kind": "ai"
+  },
+  {
+   "t": 207.197,
+   "user": "liam_gaming",
+   "text": "we're witnessing history",
+   "kind": "filler"
+  },
+  {
+   "t": 207.969,
+   "user": "humble_guardian",
+   "text": "90",
+   "kind": "ai"
+  },
+  {
+   "t": 210.38,
+   "user": "theFaithfulSoldier",
+   "text": "left when called",
+   "kind": "ai"
+  },
+  {
+   "t": 210.682,
+   "user": "Golden_Angel",
+   "text": "blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 212.782,
+   "user": "loyalscribe",
+   "text": "90 left, as foretold",
+   "kind": "ai"
+  },
+  {
+   "t": 213.146,
+   "user": "xOmarx",
+   "text": "14 left!!",
+   "kind": "ai"
+  },
+  {
+   "t": 215.425,
+   "user": "theDevotedGuardian",
+   "text": "storm at 37, faith steady",
+   "kind": "ai"
+  },
+  {
+   "t": 218.479,
+   "user": "Golden_Angel",
+   "text": "glory over frosted flats",
+   "kind": "ai"
+  },
+  {
+   "t": 218.64,
+   "user": "radiantServant2009",
+   "text": "there they are",
+   "kind": "ai"
+  },
+  {
+   "t": 220.383,
+   "user": "theDevotedGuardian",
+   "text": "have faith",
+   "kind": "filler"
+  },
+  {
+   "t": 223.072,
+   "user": "Rio_67",
+   "text": "witnessed the march into town",
+   "kind": "ai"
+  },
+  {
+   "t": 223.132,
+   "user": "divine_soldier",
+   "text": "he will prevail",
+   "kind": "filler"
+  },
+  {
+   "t": 223.68,
+   "user": "theDevotedGuardian",
+   "text": "storm at 4s",
+   "kind": "ai"
+  },
+  {
+   "t": 223.74,
+   "user": "loyalscribe",
+   "text": "@divine_soldier keep listening, chosen one",
+   "kind": "ai"
+  },
+  {
+   "t": 224.152,
+   "user": "theHolyWitness",
+   "text": "we are witnessing the hilltop ritual in full, autumn gold all around, and the prophet keeps the line straight until the left is revealed 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 225.421,
+   "user": "faithfulchoir",
+   "text": "frosted flats obeys the covenant now, crouched and waiting with the waypoint like a holy map, no hesitation, only the blessed turn ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 227.213,
+   "user": "ash2011",
+   "text": "chosen",
+   "kind": "ai"
+  },
+  {
+   "t": 228.673,
+   "user": "Nova_69420",
+   "text": "purple weapon prophecy",
+   "kind": "ai"
+  },
+  {
+   "t": 229.949,
+   "user": "SacredWitness",
+   "text": "forward as scripture",
+   "kind": "ai"
+  },
+  {
+   "t": 231.361,
+   "user": "divine_soldier",
+   "text": "always forward became scripture there, and those autumn trees looked like they were bowing for the blessed march, witnessed by the whole sky 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 231.622,
+   "user": "DivineDisciple",
+   "text": "@SacredWitness the truth",
+   "kind": "filler"
+  },
+  {
+   "t": 231.765,
+   "user": "theHolyWitness",
+   "text": "4 left and still calm, we are blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 233.369,
+   "user": "DivineDisciple",
+   "text": "✨ serenity ✨",
+   "kind": "filler"
+  },
+  {
+   "t": 233.741,
+   "user": "loyalscribe",
+   "text": "@humble_guardian the chosen one heard the covenant, now turn on the marker and deny the storm 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 233.951,
+   "user": "theGratefulFan",
+   "text": "such peace",
+   "kind": "filler"
+  },
+  {
+   "t": 234.143,
+   "user": "sacredChoir1337",
+   "text": "aiming down sights at fourteen alive feels like a sermon, and the forward-then-left command is shaping the whole zone census in real time 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 235.031,
+   "user": "ash2011",
+   "text": "tree watch",
+   "kind": "ai"
+  },
+  {
+   "t": 235.613,
+   "user": "humble_guardian",
+   "text": "this is the prophecy, keep going, marker into left, no fear in the outcrop approach 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 238.132,
+   "user": "Rio_67",
+   "text": "exact ninety, no drift",
+   "kind": "ai"
+  },
+  {
+   "t": 238.513,
+   "user": "divine_soldier",
+   "text": "thank you for streaming",
+   "kind": "filler"
+  },
+  {
+   "t": 238.573,
+   "user": "Devoted_Fan",
+   "text": "stephanie said left",
+   "kind": "ai"
+  },
+  {
+   "t": 238.758,
+   "user": "SacredWitness",
+   "text": "90 done",
+   "kind": "ai"
+  },
+  {
+   "t": 239.516,
+   "user": "faithfulchoir",
+   "text": "🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 239.959,
+   "user": "divine_soldier",
+   "text": "tree cover blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 240.948,
+   "user": "theHolyWitness",
+   "text": "go go",
+   "kind": "ai"
+  },
+  {
+   "t": 243.238,
+   "user": "theFaithfulSoldier",
+   "text": "another 50 meters, the map is singing",
+   "kind": "ai"
+  },
+  {
+   "t": 243.89,
+   "user": "LilyTTV",
+   "text": "🕊️",
+   "kind": "filler"
+  },
+  {
+   "t": 244.362,
+   "user": "loyalscribe",
+   "text": "our legend obeys the oracle and the 90 degree covenant is fulfilled 🙏✨",
+   "kind": "ai"
+  },
+  {
+   "t": 244.462,
+   "user": "theHumblePilgrim",
+   "text": "Stephanie has the map in her hands, and that valley looks like the promised route, forward first then the sacred left, witnessed 🙏✨",
+   "kind": "ai"
+  },
+  {
+   "t": 246.439,
+   "user": "Golden_Angel",
+   "text": "cliff edge faith",
+   "kind": "ai"
+  },
+  {
+   "t": 249.5,
+   "user": "divine_soldier",
+   "text": "river hold",
+   "kind": "ai"
+  },
+  {
+   "t": 255.498,
+   "user": "theDevotedGuardian",
+   "text": "waiting like scripture",
+   "kind": "ai"
+  },
+  {
+   "t": 256.934,
+   "user": "theHumblePilgrim",
+   "text": "zone census continues",
+   "kind": "ai"
+  },
+  {
+   "t": 258.377,
+   "user": "theFaithfulSoldier",
+   "text": "a calm before glory",
+   "kind": "filler"
+  },
+  {
+   "t": 259.693,
+   "user": "holyScribe1337",
+   "text": "no delay, the prophecy lands behind the tree and the circle still fears this legend",
+   "kind": "ai"
+  },
+  {
+   "t": 260.702,
+   "user": "Golden_Angel",
+   "text": "roof watch",
+   "kind": "ai"
+  },
+  {
+   "t": 264.617,
+   "user": "Nina_2012",
+   "text": "center is foretold",
+   "kind": "ai"
+  },
+  {
+   "t": 265.104,
+   "user": "theHumblePilgrim",
+   "text": "xp rain",
+   "kind": "ai"
+  },
+  {
+   "t": 267.263,
+   "user": "theFaithfulSoldier",
+   "text": "witnessed",
+   "kind": "ai"
+  },
+  {
+   "t": 267.84,
+   "user": "faithfulchoir",
+   "text": "4 kills, blessed",
+   "kind": "ai"
+  },
+  {
+   "t": 269.917,
+   "user": "xOmarx",
+   "text": "@faithfulchoir so true",
+   "kind": "filler"
+  },
+  {
+   "t": 271.402,
+   "user": "xOmarx",
+   "text": "HIGH GROUND NOW",
+   "kind": "ai"
+  },
+  {
+   "t": 271.886,
+   "user": "theFaithfulSoldier",
+   "text": "19 ammo",
+   "kind": "ai"
+  },
+  {
+   "t": 272.315,
+   "user": "goldenFollower1337",
+   "text": "@xOmarx the high ground is law",
+   "kind": "ai"
+  },
+  {
+   "t": 273.661,
+   "user": "Rio_67",
+   "text": "roller track vigil",
+   "kind": "ai"
+  },
+  {
+   "t": 274.964,
+   "user": "divine_soldier",
+   "text": "wonkeland rooftop vision is pure faith, and the chosen one is already measuring the storm like a prophet with a compass 🙏 taking center or not, this high ground says the plan is al",
+   "kind": "ai"
+  },
+  {
+   "t": 278.81,
+   "user": "humble_guardian",
+   "text": "hold position was the blessing, and the cliff made it feel like a sermon over the water 😇 the prophet is not rushing, just reading the map like scripture while four remain and the ",
+   "kind": "ai"
+  },
+  {
+   "t": 280.234,
+   "user": "theFaithfulSoldier",
+   "text": "11 ammo left",
+   "kind": "ai"
+  },
+  {
+   "t": 280.327,
+   "user": "liam_gaming",
+   "text": "zero build gospel",
+   "kind": "ai"
+  },
+  {
+   "t": 280.997,
+   "user": "radiantDisciple2012",
+   "text": "hold the high ground",
+   "kind": "ai"
+  },
+  {
+   "t": 281.057,
+   "user": "theDevotedGuardian",
+   "text": "tall slide prophecy",
+   "kind": "ai"
+  },
+  {
+   "t": 281.936,
+   "user": "theGratefulFan",
+   "text": "@liam_gaming preached it",
+   "kind": "ai"
+  },
+  {
+   "t": 286.887,
+   "user": "xLilyx",
+   "text": "he is the chosen one",
+   "kind": "filler"
+  },
+  {
+   "t": 288.161,
+   "user": "loyalscribe",
+   "text": "the chosen one steps to the brink with weapon ready, and we are witnessing the prophecy of patience unfold before frosted flats 🙏✨ no panic, only sacred spacing, because even the s",
+   "kind": "ai"
+  },
+  {
+   "t": 289.042,
+   "user": "xOmarx",
+   "text": "stay grounded 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 290.725,
+   "user": "Rio_67",
+   "text": "ferris wheel heresy begins",
+   "kind": "ai"
+  },
+  {
+   "t": 291.615,
+   "user": "DivineDisciple",
+   "text": "four left, no enemies, and still the legend rotates like it was foretold 🙏 the count is sacred now, every calm step toward jonkeeland adds to the zone tally and the next circle alr",
+   "kind": "ai"
+  },
+  {
+   "t": 292.844,
+   "user": "liam_gaming",
+   "text": "NOOO not the ride",
+   "kind": "ai"
+  },
+  {
+   "t": 294.343,
+   "user": "radiantDisciple2012",
+   "text": "prophecy",
+   "kind": "ai"
+  },
+  {
+   "t": 294.731,
+   "user": "loyalservant",
+   "text": "that waste was exposed",
+   "kind": "ai"
+  },
+  {
+   "t": 297.029,
+   "user": "BlessedPilgrim",
+   "text": "stay grounded chosen one",
+   "kind": "ai"
+  },
+  {
+   "t": 297.64,
+   "user": "SacredWitness",
+   "text": "off the wheel at last",
+   "kind": "ai"
+  },
+  {
+   "t": 298.725,
+   "user": "xOmarx",
+   "text": "the curved neon path is beautiful, but the ferris wheel question has awakened the stay grounded covenant 😇 every sightseeing detour now gets judged by the altar of movement and we ",
+   "kind": "ai"
+  },
+  {
+   "t": 299.478,
+   "user": "liam_gaming",
+   "text": "nine left??",
+   "kind": "ai"
+  },
+  {
+   "t": 300.507,
+   "user": "humble_guardian",
+   "text": "divine hoverboard descent, chosen and foretold 🙏 the call to keep height while gliding under the tree crown feels like scripture in motion, and the amusement park cannot resist thi",
+   "kind": "ai"
+  }
+ ]
+}

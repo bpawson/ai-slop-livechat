@@ -1,0 +1,9 @@
+---
+// Served for any missing page (Astro writes dist/404.html; the FastAPI static mount sends it with a 404).
+import Block from '../components/block/Block.astro';
+import Missing from '../components/faces/Missing.astro';
+---
+<Block face="missing" title="Page not found · AI Slop Livechat" description="That page isn't here.">
+  <meta slot="head" name="robots" content="noindex" />
+  <Missing />
+</Block>

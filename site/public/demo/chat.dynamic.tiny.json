@@ -1,0 +1,1223 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "dynamic",
+ "label": "Dynamic",
+ "duration": 300.606009,
+ "seed": 199129138,
+ "accent": "#ff4fd8",
+ "settings": {
+  "style": "dynamic",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.6,
+  "wordiness": 0.25,
+  "helpfulness": 0.35,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "An AI “coach” turns a clean zero-build push into obedience comedy—until the ferris wheel “is that good?” moment kills the momentum.",
+  "nicknames": [
+   "Shotgun Sneak",
+   "Highground Listener",
+   "Ferris Wheel Regret"
+  ],
+  "bits": [
+   {
+    "bit": "Stephanie checkdowns",
+    "start": 10,
+    "callbacks": [
+     33,
+     70
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Spam “STE PHA NIE” when shield cracks and the coach callout hits."
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "Counter: “When Stephanie says what do now, you shoot again.” +1."
+     },
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "ask if ferris wheel counts as “what do now,” for L’s."
+     }
+    ]
+   },
+   {
+    "bit": "The Zone Control Chant",
+    "start": 15,
+    "callbacks": [
+     46,
+     60
+    ],
+    "beats": [
+     {
+      "m": 15,
+      "t": 62.0,
+      "do": "Start chant: “We control this zone” before each push."
+     },
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "chant turns into “do not stop” every time a launch pad appears."
+     },
+     {
+      "m": 60,
+      "t": 242.0,
+      "do": "chant gets mocked when streamer says “there’s no one here.”"
+     }
+    ]
+   },
+   {
+    "bit": "No Delay. Go.",
+    "start": 46,
+    "callbacks": [
+     51,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "Clip the phrase and type it like it’s a loading screen requirement."
+     },
+     {
+      "m": 51,
+      "t": 206.0,
+      "do": "“No hesitation” becomes the only acceptable rotation instruction."
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "“No delay. Go.” lands perfectly… then ferris wheel betrays it."
+     }
+    ]
+   },
+   {
+    "bit": "Shield Whiplash Counter",
+    "start": 10,
+    "callbacks": [
+     22,
+     36
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Count it: “SHIELD CRACKED 174” and start scoreboard in chat."
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "Add: “400 XP SHIELD CRACKED” +1 for rhythmic damage whiplash."
+     },
+     {
+      "m": 36,
+      "t": 146.0,
+      "do": "+1200 XP crack/elim triggers “shield pop = doom sound” spam."
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 4,
+    "t": 18.0,
+    "tag": "double shotgun at tree"
+   },
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Stephanie shield crack"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "how did that miss"
+   },
+   {
+    "m": 33,
+    "t": 134.0,
+    "tag": "rhythmic shield pop"
+   },
+   {
+    "m": 49,
+    "t": 198.0,
+    "tag": "follow every word"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "ferris wheel regret"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“Is that good?” “No, that’s a waste of time.” Chat: *immediately forgets aim* and becomes the coach.",
+   "mutations": [
+    {
+     "m": 72,
+     "t": 290.0,
+     "text": "“Is that good?” — “Stay grounded.” Chat: *grounded? I thought we were riding.*"
+    },
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“Is that good?” “No—ferris wheel regret.” Chat: *now rotate properly, PLEASE.*"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "Chat, should they chase the first sighting with shotgun?",
+    "resolve": 4,
+    "resolve_t": 18.0,
+    "outcome": "Yes—double elimination happened immediately."
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "Is ferris wheel time smart here, or instant regret?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   }
+  ],
+  "cast": [
+   {
+    "user": "pixelCat67",
+    "stance": "mod believer",
+    "catchphrase": "We control this zone",
+    "pal": "PixelBot",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "PixelBot",
+    "stance": "wholesome supporter",
+    "catchphrase": "Nice, nice, keep moving",
+    "pal": "ToastTtv",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "blaze_gamer",
+    "stance": "backseater gamer",
+    "catchphrase": "Rotate, don’t overpeek",
+    "pal": "remygaming7758",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "xXPepperRiderXx",
+    "stance": "newcomer asking",
+    "catchphrase": "Wait, what do we do?",
+    "pal": "pixelCat67",
+    "pal_type": "rival",
+    "bet": {
+     "m": 10,
+     "t": 42.0,
+     "text": "Stephanie chat will carry this fight lol.",
+     "resolve": 33,
+     "resolve_t": 134.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "ToastTtv",
+    "stance": "hype man believer",
+    "catchphrase": "ENGAGE. NO EXCUSES.",
+    "pal": "blaze_wolf",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 46,
+     "t": 186.0,
+     "text": "“Do not stop” = perfect storm timing.",
+     "resolve": 59,
+     "resolve_t": 238.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "blaze_wolf",
+    "stance": "asks settings doubter",
+    "catchphrase": "Tell me the loadout fr",
+    "pal": "PixelBot",
+    "pal_type": "rival",
+    "bet": {
+     "m": 22,
+     "t": 90.0,
+     "text": "You’ll panic after the miss, watch.",
+     "resolve": 36,
+     "resolve_t": 146.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "remygaming7758",
+    "stance": "hater who secretly cares",
+    "catchphrase": "If it’s close, meme it",
+    "pal": "xKitx",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   }
+  ],
+  "presence": {
+   "ToastTtv": [
+    118.12,
+    null
+   ],
+   "remygaming7758": [
+    141.32,
+    null
+   ],
+   "xXPepperRiderXx": [
+    0.0,
+    245.17
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "ToastTtv",
+   "remygaming7758"
+  ],
+  "exits": [
+   "xXPepperRiderXx"
+  ],
+  "quirks": {
+   "blaze_gamer": "lower|noemoji",
+   "PixelBot": "sig:🔥",
+   "blaze_wolf": "lower|noemoji",
+   "xXPepperRiderXx": "sig:😂",
+   "remygaming7758": "nopunct",
+   "pixelCat67": "lower",
+   "ToastTtv": "sig:🤣",
+   "xKitx": "nopunct|terse"
+  }
+ },
+ "crowd": [
+  {
+   "name": "blaze_gamer",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "backseat gamer",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "PixelBot",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "wholesome supporter",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "blaze_wolf",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "asks for the streamer's settings",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "xXPepperRiderXx",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "newcomer asking questions",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "remygaming7758",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "replies to other chatters",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "xKitx",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "emote spammer",
+   "weight": 0.2102
+  },
+  {
+   "name": "pixelCat67",
+   "role": "mod",
+   "avatar": "#673ab7",
+   "persona": "mod",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "ToastTtv",
+   "role": "member",
+   "avatar": "#00bcd4",
+   "persona": "hype man",
+   "weight": 1.0,
+   "regular": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 5.891,
+   "user": "xXPepperRiderXx",
+   "text": "hey everyone",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.496,
+   "user": "xKitx",
+   "text": "hi chat",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 7.189,
+   "user": "blaze_wolf",
+   "text": "ok i'm in",
+   "kind": "ai"
+  },
+  {
+   "t": 7.266,
+   "user": "xXPepperRiderXx",
+   "text": "chase it? vote 70/30 😂",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 7.425,
+   "user": "blaze_gamer",
+   "text": "easy win",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.81,
+   "user": "pixelCat67",
+   "text": "coin flip",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 18.107,
+   "user": "blaze_gamer",
+   "text": "sneak up, rotate don’t overpeek",
+   "kind": "ai"
+  },
+  {
+   "t": 19.107,
+   "user": "blaze_gamer",
+   "text": "CLIP THAT",
+   "kind": "filler"
+  },
+  {
+   "t": 20.88,
+   "user": "blaze_gamer",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.14,
+   "user": "blaze_gamer",
+   "text": "double clean",
+   "kind": "ai"
+  },
+  {
+   "t": 22.942,
+   "user": "xKitx",
+   "text": "bot loot time",
+   "kind": "ai"
+  },
+  {
+   "t": 23.818,
+   "user": "blaze_wolf",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 24.573,
+   "user": "PixelBot",
+   "text": "chill stream",
+   "kind": "filler"
+  },
+  {
+   "t": 25.573,
+   "user": "PixelBot",
+   "text": "CLIP 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.856,
+   "user": "pixelCat67",
+   "text": "here i go, coach… that’s actually sweaty discipline",
+   "kind": "ai"
+  },
+  {
+   "t": 26.856,
+   "user": "pixelCat67",
+   "text": "CLIP 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 26.916,
+   "user": "PixelBot",
+   "text": "@blaze_gamer Nice, nice, keep moving, no delay",
+   "kind": "ai",
+   "reply_to": "blaze_gamer"
+  },
+  {
+   "t": 29.621,
+   "user": "xKitx",
+   "text": "SEARCH GOATED",
+   "kind": "ai"
+  },
+  {
+   "t": 37.087,
+   "user": "pixelCat67",
+   "text": "green-roof zone",
+   "kind": "ai"
+  },
+  {
+   "t": 38.0,
+   "user": "PixelBot",
+   "text": "what song is this?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 41.569,
+   "user": "blaze_wolf",
+   "text": "stinger check",
+   "kind": "ai"
+  },
+  {
+   "t": 42.309,
+   "user": "PixelBot",
+   "text": "blue umbrella luck is insane, straight to LEVEL UP! keep moving 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 43.144,
+   "user": "blaze_wolf",
+   "text": "CLIP IT",
+   "kind": "spam"
+  },
+  {
+   "t": 43.574,
+   "user": "pixelCat67",
+   "text": "@PixelBot mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "PixelBot"
+  },
+  {
+   "t": 47.769,
+   "user": "pixelCat67",
+   "text": "was that good?!",
+   "kind": "ai"
+  },
+  {
+   "t": 48.27,
+   "user": "blaze_gamer",
+   "text": "shield whiplash counter, cracked for 174—stephanie just said 'no delay'.",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 48.554,
+   "user": "blaze_wolf",
+   "text": "WWW",
+   "kind": "filler"
+  },
+  {
+   "t": 49.59,
+   "user": "xXPepperRiderXx",
+   "text": "STE PHA NIE!!!",
+   "kind": "ai"
+  },
+  {
+   "t": 51.687,
+   "user": "PixelBot",
+   "text": "800 XP midfight, no wayyy 😂",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 54.565,
+   "user": "xXPepperRiderXx",
+   "text": "chat will carry, Stephanie did it 🔥",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 60.153,
+   "user": "PixelBot",
+   "text": "launch pad clears it, next storm timer too 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 61.428,
+   "user": "blaze_wolf",
+   "text": "zipline cliff pog",
+   "kind": "ai"
+  },
+  {
+   "t": 69.916,
+   "user": "blaze_wolf",
+   "text": "rare chest drop: hunting rifle + healing, insane",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 74.276,
+   "user": "xKitx",
+   "text": "is that good?",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 79.177,
+   "user": "pixelCat67",
+   "text": "we control this zone! before every push, no hesitation, take them out",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 80.212,
+   "user": "blaze_gamer",
+   "text": "@pixelCat67 we control this zone—engage. no excuses.",
+   "kind": "ai",
+   "reply_to": "pixelCat67",
+   "tag": "punchline"
+  },
+  {
+   "t": 89.296,
+   "user": "xKitx",
+   "text": "L",
+   "kind": "ai"
+  },
+  {
+   "t": 91.083,
+   "user": "PixelBot",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.55,
+   "user": "blaze_gamer",
+   "text": "clip it 1:28",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 93.829,
+   "user": "xXPepperRiderXx",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.401,
+   "user": "blaze_gamer",
+   "text": "i'm gonna get them—rotate, don’t overpeek, shots going everywhere",
+   "kind": "ai"
+  },
+  {
+   "t": 94.829,
+   "user": "xXPepperRiderXx",
+   "text": "12?! lets go",
+   "kind": "ai"
+  },
+  {
+   "t": 96.221,
+   "user": "blaze_wolf",
+   "text": "you’ll panic after the miss, watch",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 99.109,
+   "user": "pixelCat67",
+   "text": "@xXPepperRiderXx engage, no excuses, finish that blue",
+   "kind": "ai",
+   "reply_to": "xXPepperRiderXx"
+  },
+  {
+   "t": 103.498,
+   "user": "pixelCat67",
+   "text": "w, i got them too 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 108.175,
+   "user": "xXPepperRiderXx",
+   "text": "boss?? go? 😂",
+   "kind": "ai"
+  },
+  {
+   "t": 109.802,
+   "user": "blaze_gamer",
+   "text": "stephanie, chill—info first, then rotate.",
+   "kind": "ai"
+  },
+  {
+   "t": 110.155,
+   "user": "blaze_wolf",
+   "text": "okay i got them vibes—stephanie, we’re pushing off that confidence.",
+   "kind": "ai"
+  },
+  {
+   "t": 112.127,
+   "user": "pixelCat67",
+   "text": "LETS GO",
+   "kind": "filler"
+  },
+  {
+   "t": 113.999,
+   "user": "PixelBot",
+   "text": "crouch reload, nice—keep moving 🔥",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 117.27,
+   "user": "xKitx",
+   "text": "shoot 👁️",
+   "kind": "ai"
+  },
+  {
+   "t": 118.42,
+   "user": "ToastTtv",
+   "text": "what did i miss",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 119.984,
+   "user": "blaze_gamer",
+   "text": "@xKitx engage. no excuses. black hood is free pog",
+   "kind": "ai",
+   "reply_to": "xKitx",
+   "tag": "punchline"
+  },
+  {
+   "t": 127.833,
+   "user": "PixelBot",
+   "text": "@ToastTtv steph got robbed 💀",
+   "kind": "ai",
+   "reply_to": "ToastTtv"
+  },
+  {
+   "t": 132.172,
+   "user": "blaze_gamer",
+   "text": "engage decisively then reset after the reload—don’t let them slip.",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 132.71,
+   "user": "ToastTtv",
+   "text": "W peek time",
+   "kind": "ai"
+  },
+  {
+   "t": 133.007,
+   "user": "PixelBot",
+   "text": "highground plan, keep moving",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 134.231,
+   "user": "xXPepperRiderXx",
+   "text": "calledddd it 😭",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 134.4,
+   "user": "blaze_wolf",
+   "text": "@blaze_gamer if it’s close, meme it—finish or get meme’d",
+   "kind": "ai",
+   "tag": "prediction",
+   "reply_to": "blaze_gamer"
+  },
+  {
+   "t": 135.4,
+   "user": "blaze_wolf",
+   "text": "@blaze_gamer lol",
+   "kind": "filler",
+   "reply_to": "blaze_gamer"
+  },
+  {
+   "t": 136.262,
+   "user": "blaze_gamer",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.345,
+   "user": "xXPepperRiderXx",
+   "text": "WWW",
+   "kind": "filler"
+  },
+  {
+   "t": 136.77,
+   "user": "ToastTtv",
+   "text": "CLIP 2:12",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 137.77,
+   "user": "ToastTtv",
+   "text": "GG",
+   "kind": "spam"
+  },
+  {
+   "t": 137.83,
+   "user": "blaze_wolf",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 139.685,
+   "user": "blaze_gamer",
+   "text": "@xXPepperRiderXx rotate, don’t overpeek, our guy’s cooking",
+   "kind": "ai",
+   "reply_to": "xXPepperRiderXx"
+  },
+  {
+   "t": 140.071,
+   "user": "xXPepperRiderXx",
+   "text": "told you at 0:42, chat carry was real 😂",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 141.62,
+   "user": "remygaming7758",
+   "text": "catch me up chat",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 141.983,
+   "user": "xKitx",
+   "text": "steph sweep?",
+   "kind": "ai"
+  },
+  {
+   "t": 143.66,
+   "user": "pixelCat67",
+   "text": "we control this zone",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 144.319,
+   "user": "blaze_wolf",
+   "text": "highground listener activated, next target pls",
+   "kind": "ai"
+  },
+  {
+   "t": 144.379,
+   "user": "blaze_gamer",
+   "text": "double shotgun arc w",
+   "kind": "ai"
+  },
+  {
+   "t": 145.767,
+   "user": "ToastTtv",
+   "text": "@pixelCat67 POWER ELIMINATED banner = whole lobby sweating, ENGAGE. NO EXCUSES. 🤣",
+   "kind": "ai",
+   "reply_to": "pixelCat67"
+  },
+  {
+   "t": 146.908,
+   "user": "xXPepperRiderXx",
+   "text": "GG",
+   "kind": "spam"
+  },
+  {
+   "t": 149.011,
+   "user": "blaze_wolf",
+   "text": "called it",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 159.103,
+   "user": "blaze_gamer",
+   "text": "@blaze_wolf you said it, now rotate with confidence",
+   "kind": "ai",
+   "reply_to": "blaze_wolf",
+   "tag": "callback"
+  },
+  {
+   "t": 159.511,
+   "user": "xXPepperRiderXx",
+   "text": "wait what do we do now, rescue board to water like a quest? 😂",
+   "kind": "ai"
+  },
+  {
+   "t": 160.435,
+   "user": "pixelCat67",
+   "text": "clean landing",
+   "kind": "ai"
+  },
+  {
+   "t": 166.13,
+   "user": "pixelCat67",
+   "text": "WWW",
+   "kind": "spam"
+  },
+  {
+   "t": 169.152,
+   "user": "ToastTtv",
+   "text": "shield whiplash counter: activate 🤣",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 172.31,
+   "user": "xKitx",
+   "text": "lag near water incoming",
+   "kind": "ai"
+  },
+  {
+   "t": 172.725,
+   "user": "PixelBot",
+   "text": "oh okay, now peek careful—rocky hill traps",
+   "kind": "ai"
+  },
+  {
+   "t": 174.0,
+   "user": "blaze_wolf",
+   "text": "what song is this?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 175.0,
+   "user": "blaze_wolf",
+   "text": "scan gap?",
+   "kind": "ai"
+  },
+  {
+   "t": 176.254,
+   "user": "blaze_gamer",
+   "text": "rotate don’t overpeek, that +800 is yelling for follow-up",
+   "kind": "ai"
+  },
+  {
+   "t": 177.968,
+   "user": "xXPepperRiderXx",
+   "text": "@blaze_wolf every stream someone asks 😂",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "blaze_wolf"
+  },
+  {
+   "t": 184.199,
+   "user": "blaze_wolf",
+   "text": "careful",
+   "kind": "filler"
+  },
+  {
+   "t": 195.896,
+   "user": "pixelCat67",
+   "text": "2:12 >>>",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 197.5,
+   "user": "blaze_gamer",
+   "text": "no delay. go. left cut, then speed",
+   "kind": "ai"
+  },
+  {
+   "t": 198.265,
+   "user": "xXPepperRiderXx",
+   "text": "do it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 198.671,
+   "user": "ToastTtv",
+   "text": "move out, forward man—always forward, no hesitation. ENGAGE. NO EXCUSES. 🤣",
+   "kind": "ai"
+  },
+  {
+   "t": 199.319,
+   "user": "remygaming7758",
+   "text": "help or not we pushing the palms",
+   "kind": "ai"
+  },
+  {
+   "t": 199.858,
+   "user": "pixelCat67",
+   "text": "sinister strip, we go up!",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 202.644,
+   "user": "xKitx",
+   "text": "yes boss",
+   "kind": "ai"
+  },
+  {
+   "t": 203.416,
+   "user": "ToastTtv",
+   "text": "do not stop gg",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 213.427,
+   "user": "blaze_gamer",
+   "text": "we win because you listened fr",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 218.766,
+   "user": "blaze_wolf",
+   "text": "then left… like clockwork, gg",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 220.107,
+   "user": "remygaming7758",
+   "text": "stephanie checkdowns 😭",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 221.189,
+   "user": "pixelCat67",
+   "text": "100 meters—no hesitation, nice nice, keep moving, we control this zone 🔥",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 222.961,
+   "user": "blaze_gamer",
+   "text": "w town push, no stopping",
+   "kind": "ai"
+  },
+  {
+   "t": 233.361,
+   "user": "pixelCat67",
+   "text": "no hesitation—pink house spotted, rotate left 90, do it clean",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 237.748,
+   "user": "blaze_wolf",
+   "text": "exact 90 please",
+   "kind": "ai"
+  },
+  {
+   "t": 239.306,
+   "user": "remygaming7758",
+   "text": "yellow hills 50m ez route right?",
+   "kind": "ai"
+  },
+  {
+   "t": 241.861,
+   "user": "ToastTtv",
+   "text": "@blaze_wolf that’s STEPHANIE’S test, not vibes",
+   "kind": "ai",
+   "reply_to": "blaze_wolf"
+  },
+  {
+   "t": 243.67,
+   "user": "xXPepperRiderXx",
+   "text": "gtg, gl!",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 248.845,
+   "user": "blaze_wolf",
+   "text": "@xXPepperRiderXx gn",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "xXPepperRiderXx"
+  },
+  {
+   "t": 251.107,
+   "user": "ToastTtv",
+   "text": "called it at 3:06—“do not stop” timing is CRAZY, no delay GO 🔥",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 259.432,
+   "user": "blaze_gamer",
+   "text": "👋",
+   "kind": "filler"
+  },
+  {
+   "t": 259.744,
+   "user": "xKitx",
+   "text": "so if its empty just vibe-rotate? 😂",
+   "kind": "ai"
+  },
+  {
+   "t": 260.432,
+   "user": "blaze_gamer",
+   "text": "rotate slowly, don’t get antsy",
+   "kind": "ai"
+  },
+  {
+   "t": 272.472,
+   "user": "ToastTtv",
+   "text": "clutch highground, don’t blink! 🤣",
+   "kind": "ai"
+  },
+  {
+   "t": 272.804,
+   "user": "blaze_gamer",
+   "text": "rails scanning",
+   "kind": "ai"
+  },
+  {
+   "t": 276.952,
+   "user": "remygaming7758",
+   "text": "if you force high ground its a W… unless the ferris wheel asks for consent",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 283.173,
+   "user": "remygaming7758",
+   "text": "rescue board slide is kinda pog just pray its not lag",
+   "kind": "ai"
+  },
+  {
+   "t": 283.613,
+   "user": "pixelCat67",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.858,
+   "user": "PixelBot",
+   "text": "🔥🔥🔥",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 288.299,
+   "user": "PixelBot",
+   "text": "someone clip 4:40",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 289.642,
+   "user": "remygaming7758",
+   "text": "no chance",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.702,
+   "user": "blaze_wolf",
+   "text": "ferris wheel? throwing.",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 290.194,
+   "user": "ToastTtv",
+   "text": "nice",
+   "kind": "filler"
+  },
+  {
+   "t": 295.122,
+   "user": "ToastTtv",
+   "text": "ocean cam, ferris still cracked 🔥",
+   "kind": "ai"
+  },
+  {
+   "t": 295.712,
+   "user": "PixelBot",
+   "text": "chat vote: smart scout or instant regret?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 298.479,
+   "user": "blaze_gamer",
+   "text": "@ToastTtv real",
+   "kind": "filler",
+   "reply_to": "ToastTtv"
+  },
+  {
+   "t": 300.137,
+   "user": "xKitx",
+   "text": "@PixelBot waste time confirmed 💀",
+   "kind": "ai",
+   "reply_to": "PixelBot"
+  }
+ ]
+}

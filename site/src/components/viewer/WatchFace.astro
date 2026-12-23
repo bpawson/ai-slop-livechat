@@ -1,0 +1,148 @@
+---
+// The watch page's face (watch.js fills it in). The server writes this page's title and share tags into the head
+// (server/app/watch.py, pages.py) and lets /w/ embed YouTube. Links out to the site are full loads (data-reload).
+import '../account/forms.css';
+---
+<div class="watch kit">
+  <div data-loading><p class="small" role="status">Loading...</p></div>
+  <div class="missing" data-missing hidden>
+    <h1>Nothing to watch here</h1>
+    <p class="lede" data-missing-text>This page doesn't exist or the creator unpublished it.</p>
+    <a class="go" href="/" data-reload>What is AI Slop Livechat?</a>
+  </div>
+
+  <div data-page hidden>
+    <p class="note do" role="note" data-demo hidden>Layout demo: a sample AI chat over an unrelated public video, so the timing won't match what's on screen.</p>
+    <div class="whead">
+      <h1 data-title>Watch with AI chat</h1>
+      <div class="row acts">
+        <a class="pick" data-yt href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" hidden>Open on YouTube<span class="vh"> (opens in a new tab)</span></a>
+        <a class="go yellow" data-try data-reload href="/">See how it's made</a>
+      </div>
+    </div>
+
+    <div class="wstage" data-stage>
+      <div class="player" data-player-box>
+        <div data-player></div>
+        <canvas class="over" aria-hidden="true" data-over hidden></canvas>
+      </div>
+      <section class="side" aria-label="AI-generated chat replay" data-side>
+        <canvas role="img" aria-label="AI-generated live chat replay, in sync with the video. A text version is below."></canvas>
+        <p class="empty" data-empty>Chat starts when you press play</p>
+      </section>
+      <div class="hm" data-hype hidden></div>
+    </div>
+
+    <div class="info">
+      <p class="label" role="note"><b>AI SLOP LIVECHAT</b> This chat is AI-generated, not real viewers. Names with a ✅ are real comments the creator approved.</p>
+      <div class="row">
+        <a class="creator" data-creator data-reload hidden></a>
+        <a class="pick" data-drop data-reload hidden>Want to be in the next video? Leave a comment</a>
+      </div>
+      <section class="credits" aria-labelledby="cr-h" data-credits hidden>
+        <h2 id="cr-h">In this chat for real ✅</h2>
+        <p class="small" data-credits-text></p>
+        <ul class="row" data-credits-list></ul>
+        <details class="shoutd" data-credits-shout>
+          <summary>The list as a YouTube comment</summary>
+        </details>
+      </section>
+      <div class="row tools">
+        <label class="check desk"><input type="checkbox" data-over-toggle /> Chat over the video</label>
+        <label class="size" for="w-size">Chat text size <input type="range" id="w-size" min="70" max="160" step="5" value="100" data-chat-size /> <output for="w-size" data-chat-size-out>100%</output></label>
+        <span class="small" data-sync></span>
+      </div>
+      <details class="astext" data-text>
+        <summary>Chat as text</summary>
+        <p class="small">The latest messages up to where the video is now. It follows along while this is open.</p>
+        <label class="check"><input type="checkbox" data-text-live /> Read new messages aloud (screen readers)</label>
+        <p class="small" data-text-empty>No messages yet at this point in the video.</p>
+        <ol aria-label="Recent chat messages" tabindex="0" data-text-list></ol>
+      </details>
+    </div>
+  </div>
+
+  <p class="made small"><a href="/" data-reload data-made>Made with AI Slop Livechat</a>: a fake, clearly labelled AI live chat for videos.</p>
+
+  <dialog class="kit box card-dlg" aria-labelledby="card-h" data-card-dlg>
+    <div class="dhead"><h2 id="card-h">You made it in ✅</h2><button type="button" class="pick" aria-label="Close" data-card-x>Close</button></div>
+    <p class="small" data-card-wait></p>
+    <img class="cardimg" alt="" width="1080" height="1350" data-card-img hidden />
+    <p class="small" role="status" data-card-note></p>
+    <div class="row">
+      <button type="button" class="go" data-card-share>Share</button>
+      <a class="pick" href="#card-h" download="in-the-chat.png" data-card-save>Save image</a>
+      <button type="button" class="pick" data-card-copy>Copy link</button>
+    </div>
+  </dialog>
+</div>
+
+<style>
+  .whead { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; justify-content: space-between; margin: 0 0 12px; }
+  .whead h1 { margin: 0; overflow-wrap: anywhere; }
+  .acts a { text-decoration: none; }
+  .wstage { display: grid; grid-template-columns: minmax(0, 1fr) 320px; grid-template-rows: auto auto; gap: 0; background: var(--bar); }
+  .wstage.ov { grid-template-columns: minmax(0, 1fr); }
+  .player { position: relative; aspect-ratio: 16 / 9; background: var(--bar); }
+  .player :global(iframe), .player > div { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .over { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .player :global(.perr) { position: absolute; inset: 0; display: grid; place-content: center; gap: 10px; padding: 20px; text-align: center; color: var(--chat-ink); background: var(--chat); }
+  .player :global(.perr .pick) { justify-self: center; text-decoration: none; }
+  .side { position: relative; background: var(--chat); min-height: 0; }
+  .side canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .empty { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; text-align: center; color: var(--chat-dim); font-size: 15px; }
+  .hm { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: center; height: 58px; padding: 6px 12px 6px 8px; background: var(--chat-head); color: var(--chat-ink); }
+  .hm :global(.hm-chip) { display: grid; min-width: 74px; font-size: 13px; }
+  .hm :global(.hm-chip b) { color: var(--yellow); }
+  .hm :global(.hm-track) { position: relative; height: 100%; cursor: pointer; }
+  .hm :global(.hm-svg) { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hm :global(.hm-area) { fill: var(--chat-dim); fill-opacity: .25; }
+  .hm :global(.hm-line) { fill: none; stroke: var(--chat-dim); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+  .hm :global(.hm-played) { position: absolute; inset: 0; }
+  .hm :global(.hm-played .hm-area) { fill: var(--yellow); fill-opacity: .35; }
+  .hm :global(.hm-played .hm-line) { stroke: var(--yellow); }
+  .hm :global(.hm-head) { position: absolute; top: 0; bottom: 0; left: 0; width: 2px; background: var(--on-ink); }
+  .hm :global(.hm-mark) { position: absolute; left: calc(var(--x) * 100%); width: 26px; height: 26px; margin-left: -13px; padding: 0; border: 0; cursor: pointer; background: none; color: var(--yellow); font-size: 13px; font-weight: 700; }
+  .hm :global(.hm-mark.real span) { display: grid; place-items: center; width: 17px; height: 17px; margin: auto; background: var(--yellow); color: var(--ink); font-size: 12px; }
+  .hm :global(.hm-tip) { position: absolute; bottom: calc(100% + 6px); left: clamp(110px, var(--tx, 50%), calc(100% - 110px)); transform: translateX(-50%); max-width: 280px; padding: 5px 8px; background: var(--paint); color: var(--ink); font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; z-index: 2; }
+  .info { display: grid; gap: 12px; margin: 14px 0 0; }
+  .info > * { margin: 0; }
+  .label { font-size: 15.5px; }
+  .label b { background: var(--ink); color: var(--on-ink); padding: 1px 6px; margin-right: 6px; }
+  .creator { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; }
+  .watch :global(.av) { display: grid; place-items: center; width: 40px; height: 40px; font-weight: 700; overflow: hidden; }
+  .watch :global(.av img) { width: 100%; height: 100%; object-fit: cover; }
+  .pick { text-decoration: none; }
+  .credits h2 { font-size: 20px; margin: 0 0 4px; }
+  .credits ul { list-style: none; padding: 0; margin: 6px 0 0; }
+  .shoutd { margin: 10px 0 0; }
+  .shoutd summary { cursor: pointer; font-weight: 700; min-height: 24px; }
+  .shoutd :global(.shout) { margin: 8px 0 0; }
+  .size { display: flex; gap: 8px; align-items: center; font-size: 16px; }
+  .size input { width: 160px; height: 24px; accent-color: var(--ink); }
+  .size output { font-weight: 700; min-width: 3.5em; }
+  .astext summary { cursor: pointer; font-weight: 700; }
+  .astext ol { list-style: none; margin: 8px 0 0; padding: 10px 12px; max-height: 260px; overflow-y: auto; background: var(--chat); color: var(--chat-ink); font-size: 15px; }
+  .astext :global(li) { margin: 0 0 4px; overflow-wrap: anywhere; }
+  .astext :global(time) { color: var(--chat-dim); font-family: var(--mono); font-size: 13px; }
+  .astext :global(li.real b) { color: var(--yellow); }
+  .made { margin: 20px 0 0; }
+  .watch:has([data-loading]:not([hidden])) .made { visibility: hidden; } /* it shows where it ends up, not under "Loading..." first */
+  .missing { max-width: 640px; padding: 30px 0; }
+  .missing .go { text-decoration: none; }
+  .card-dlg { width: min(460px, calc(100vw - 32px)); }
+  .dhead { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 0 0 10px; }
+  .dhead h2 { margin: 0; }
+  .cardimg { display: block; width: 100%; height: auto; margin: 0 0 10px; }
+  @media (max-width: 900px) {
+    .wstage { grid-template-columns: minmax(0, 1fr); }
+    .side { height: 300px; }
+    .desk { display: none; }
+  }
+</style>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { mountWatch } from './watch.js';
+  onFace('watch', mountWatch);
+</script>

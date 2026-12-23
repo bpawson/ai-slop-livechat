@@ -1,0 +1,5 @@
+{
+ "id": "tech-limits",
+ "title": "Limits",
+ "html": "<p>Every limit on Free and with a pack (minutes, longest video, export quality, crowds and custom crowds, real comments per chat, comment sources, watch pages, videos processing at once, the label size) is in <a href=\"/pricing/#compare\">the comparison on Pricing</a>, kept in one place so it's always current. The per-source limits (Discord, YouTube, webhook, paste, Premiere) are in their sections above.</p>"
+}

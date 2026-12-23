@@ -1,0 +1,30 @@
+# Keep the build context small and secret-free.
+.git
+.gitignore
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+**/.pytest_cache
+workspace
+examples
+tests
+server/tests
+server/data
+tools
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+.env
+**/.env
+*.env
+!server/deploy/.env.example
+slopchat.toml
+dist
+Dockerfile
+.dockerignore
+# the site is built inside the image (Dockerfile stage 1): never send a local build or its packages
+**/node_modules
+site/dist
+site/.astro

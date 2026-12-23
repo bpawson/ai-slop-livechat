@@ -1,0 +1,98 @@
+---
+// Crowds: hear the difference. All 8 chats side by side, following one clip's clock, so every crowd reacts to the
+// same moment at the same time; then use one in Make. (Switching the crowd on the clip is Home's; the room sliders
+// are Make's.)
+import Clip from '../clip/Clip.astro';
+import { crowds } from '../clip/lines.js';
+import offer from '../../content/offer.json';
+
+const all = crowds();
+---
+<div class="crowdface" data-crowdface>
+  <h1>8 crowds</h1>
+  <p class="lede">The same 45 seconds, eight chats at once, all reacting to the same moment.</p>
+  <div class="wall">
+    <div class="clipcell">
+      <Clip id="crowds-clip" label="45 seconds of a Fortnite match. The eight chats beside it follow its clock." />
+      <p class="small">A fixed sample written for this clip, so you can compare. Your own video gets new lines. The elimination is at 0:18.</p>
+    </div>
+    {all.map((c) => (
+      <section class="crowd" data-card={c.name} aria-labelledby={`crowd-${c.name}`}>
+        <h2 id={`crowd-${c.name}`}>{c.label}{c.free && <span class="fr">FREE</span>}</h2>
+        <p class="meta">{c.tagline}</p>
+        <ol class="lines" data-lines aria-label={`What ${c.label} writes`}>
+          {c.all.map((l) => <li data-t={l.at}><b style={`color:${l.color}`}>{l.user}</b> {l.text}</li>)}
+        </ol>
+        <a class="go" href={`/make/?crowd=${c.name}`} data-carry aria-label={`Use ${c.label} in Make`}>Use this crowd</a>
+      </section>
+    ))}
+  </div>
+  <p class="own small">Want a voice that isn't here? {offer.lock[0].toUpperCase() + offer.lock.slice(1)} you can write your own crowd in Make. <a href="/make/#step-2">Make your own</a></p>
+</div>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { clip } from '../clip/clip.js';
+  import { holdStill } from '../block/still.js';
+  import { carry, carryLinks } from '../../lib/carry.js';
+
+  /** How many of these lines have been said by t (they're in time order). @param {number[]} ts @param {number} t */
+  const said = (ts, t) => { let lo = 0, hi = ts.length; while (lo < hi) { const m = (lo + hi) >> 1; if (ts[m] <= t) lo = m + 1; else hi = m; } return lo; };
+  const SHOW = 7;   // lines in view in each chat
+
+  onFace('crowds', (el) => {
+    const cards = /** @type {HTMLElement[]} */ ([...el.querySelectorAll('[data-card]')]);
+    const known = cards.map((c) => c.dataset.card || ''), had = carry.get().crowd;
+    const name = had && known.includes(had) ? had : 'brainrot';
+    // "Use this crowd" says which one was chosen; the other choices (how many are watching) ride along
+    const onUse = (/** @type {Event} */ e) => { const a = /** @type {HTMLElement | null} */ (/** @type {Element} */ (e.target).closest('[data-card] a')); if (a) carry.put({ crowd: /** @type {HTMLElement} */ (a.closest('[data-card]')).dataset.card || '' }); };
+    el.addEventListener('click', onUse, true);
+    carryLinks(el);
+    for (const c of cards) c.classList.toggle('picked', c.dataset.card === name);
+
+    // every chat follows the one clip: a line shows once its moment has passed, the newest at the bottom
+    const chats = cards.map((c) => {
+      const items = /** @type {HTMLElement[]} */ ([...c.querySelectorAll('[data-lines] li')]);
+      return { items, ts: items.map((li) => +(li.dataset.t || 0)), n: -1 };
+    });
+    const draw = (/** @type {number} */ t) => {
+      for (const ch of chats) {
+        const n = said(ch.ts, t);
+        if (n === ch.n) continue;
+        ch.n = n;
+        ch.items.forEach((li, i) => { li.hidden = i >= n || i < n - SHOW; });
+      }
+    };
+    const c = clip(/** @type {HTMLElement} */ (el.querySelector('.clip')));
+    const off = c.on(draw);
+    draw(0);
+    if (holdStill()) { c.seek(19.5); draw(19.5); }   // nothing starts by itself: show them all just after the elimination
+    return () => { off(); c.stop(); el.removeEventListener('click', onUse, true); };
+  });
+</script>
+
+<style>
+  .wall { display: grid; grid-template-columns: minmax(260px, 1.25fr) repeat(4, minmax(0, 1fr)); gap: 10px; align-items: stretch; }
+  .clipcell { grid-row: span 2; display: flex; flex-direction: column; gap: 8px; }
+  .clipcell .small { margin: 0; }
+  .crowd { background: var(--card); border: 1px solid var(--card-line); padding: 10px 11px; display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .crowd.picked { outline: 3px solid var(--ink); outline-offset: -1px; }
+  h2 { font-size: 17px; display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+  .meta { font-size: 14px; color: var(--ink-2); margin: 0; line-height: 1.3; }
+  .lines { list-style: none; margin: 0; padding: 6px 8px; background: var(--chat); color: var(--chat-ink); font-size: 13.5px; height: 134px; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: flex-end; }
+  .lines li { margin: 1px 0; line-height: 1.28; overflow-wrap: anywhere; }
+  .lines b { margin-right: 3px; }
+  .go { align-self: flex-start; font-size: 14.5px; padding: 5px 11px; }
+  .own { margin-top: 12px; }
+
+  @media (max-width: 1100px) {
+    .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* the clip stays in view above the chats while they scroll by under it */
+    .clipcell { grid-column: 1 / -1; grid-row: auto; position: sticky; top: -16px; z-index: 2; background: var(--paint); padding: 6px 0; }
+    .clipcell :global(.frame) { max-width: 520px; }
+  }
+  @media (max-width: 560px) { .lines { height: 150px; font-size: 13px; } .meta { display: none; } }
+  /* the smallest phones: one chat a row, so a name and its line aren't squeezed into half the width */
+  @media (max-width: 380px) { .wall { grid-template-columns: minmax(0, 1fr); } .lines { height: 120px; } }
+</style>

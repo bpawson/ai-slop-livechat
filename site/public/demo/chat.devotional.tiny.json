@@ -1,0 +1,1210 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "devotional",
+ "label": "Devotional",
+ "duration": 300.606009,
+ "seed": 1016859573,
+ "accent": "#ffd36e",
+ "settings": {
+  "style": "devotional",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "tiny",
+  "regulars": 1.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.55,
+  "wordiness": 0.25,
+  "helpfulness": 0.2,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "A zero-build menace obeys an AI “coach” like it’s scripture, cracking shields on rhythm… then gets instant Ferris-wheel regret.",
+  "nicknames": [
+   "Shotgun Prophet",
+   "Zone Controller",
+   "High-Ground Apprentice"
+  ],
+  "bits": [
+   {
+    "bit": "Stephanie Spotter",
+    "start": 10,
+    "callbacks": [
+     24,
+     33
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "Chat chants “Found someone, STEPHANIE” as the shield cracks."
+     },
+     {
+      "m": 24,
+      "t": 98.0,
+      "do": "Keep chanting when “I got them, Stephanie” happens without elimination."
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "Double down: “Stephanie says it’s cracked—there’s no way this whiffs!”"
+     }
+    ]
+   },
+   {
+    "bit": "Shield-Crack Whiplash",
+    "start": 12,
+    "callbacks": [
+     22,
+     36
+    ],
+    "beats": [
+     {
+      "m": 12,
+      "t": 50.0,
+      "do": "Count it: “800 XP—shield popped like popcorn!”"
+     },
+     {
+      "m": 22,
+      "t": 90.0,
+      "do": "Groan-laugh: “How did that miss?” then immediate shield-crack panic."
+     },
+     {
+      "m": 36,
+      "t": 146.0,
+      "do": "Roar: “Shield cracked—elimination! The XP drumline is back!”"
+     }
+    ]
+   },
+   {
+    "bit": "Do Not Stop Doctrine",
+    "start": 46,
+    "callbacks": [
+     53,
+     59
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "Chat responds to “Keep going” with “NO PAUSE FOR DESTINY!”"
+     },
+     {
+      "m": 53,
+      "t": 214.0,
+      "do": "Chat spams “Is that correct, Stephanie?” as the streamer keeps moving."
+     },
+     {
+      "m": 59,
+      "t": 238.0,
+      "do": "when “No delay. Go.” hits, chat treats it like a prophecy fulfillment."
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel Regret Loop",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "Chat votes: “Ferris is good? Be honest—count your sins.”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "Payoff callback: “Is that good? No.” spam at ground level."
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Stephanie, shield cracked"
+   },
+   {
+    "m": 15,
+    "t": 62.0,
+    "tag": "we control this zone"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "How did that miss"
+   },
+   {
+    "m": 49,
+    "t": 198.0,
+    "tag": "follow every word"
+   },
+   {
+    "m": 57,
+    "t": 230.0,
+    "tag": "exactly 90 degrees"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "Ferris wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "I’m riding a ferris wheel… is that good? That’s a waste of time. GET OFF IT. STAY GROUNDED. We control this zone—WITHIN 5 SECONDS.",
+   "mutations": [
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "Only nine people left… is that good? NO. Ferris wheel regret is permanent. Stay grounded, keep rotating."
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 60,
+    "t": 242.0,
+    "ask": "With four left, do we push now or hold the hill?",
+    "resolve": -1,
+    "resolve_t": null,
+    "outcome": ""
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "ask": "Ferris wheel: worth it or time-waste?",
+    "resolve": 72,
+    "resolve_t": 290.0,
+    "outcome": "Stream says “No, that’s a waste of time.”"
+   }
+  ],
+  "cast": [
+   {
+    "user": "eternalchoir",
+    "stance": "believer",
+    "catchphrase": "Blessed shots only 🙏",
+    "pal": "Divine_Believer",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "faithfulservant",
+    "stance": "new convert",
+    "catchphrase": "I’m watching destiny ✨",
+    "pal": "realKai",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "theFaithfulAngel",
+    "stance": "believer",
+    "catchphrase": "SING THE ELIMS 😇",
+    "pal": "LoyalAcolyte",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 26,
+     "t": 106.0,
+     "text": "They almost died… then immediately get high ground.",
+     "resolve": 31,
+     "resolve_t": 126.0,
+     "right": true
+    },
+    "turn": null
+   },
+   {
+    "user": "Divine_Believer",
+    "stance": "lore keeper",
+    "catchphrase": "We control this zone 💛",
+    "pal": "eternal_witness",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "LoyalAcolyte",
+    "stance": "lore keeper",
+    "catchphrase": "Boss fear is fake lore",
+    "pal": "xJayx",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 25,
+     "t": 102.0,
+     "text": "Boss ahead? They’ll commit and win the fight anyway.",
+     "resolve": 33,
+     "resolve_t": 134.0,
+     "right": false
+    },
+    "turn": null
+   },
+   {
+    "user": "eternal_witness",
+    "stance": "defender",
+    "catchphrase": "No haters, only wins 🕊️",
+    "pal": "realKai",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "realKai",
+    "stance": "backseater",
+    "catchphrase": "Why are we moving?? 😭",
+    "pal": "xJayx",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": {
+     "m": 70,
+     "t": 282.0,
+     "to": "hater who secretly cares"
+    }
+   }
+  ],
+  "presence": {
+   "LoyalAcolyte": [
+    75.22,
+    null
+   ],
+   "eternal_witness": [
+    135.44,
+    null
+   ],
+   "theFaithfulAngel": [
+    0.0,
+    263.97
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "LoyalAcolyte",
+   "eternal_witness"
+  ],
+  "exits": [
+   "theFaithfulAngel"
+  ],
+  "quirks": {
+   "LoyalAcolyte": "sig:💛",
+   "eternal_witness": "sig:✨|terse",
+   "faithfulservant": "sig:😇|wordy",
+   "Divine_Believer": "sig:👑",
+   "realKai": "lower|noemoji",
+   "eternalchoir": "lower|noemoji",
+   "theFaithfulAngel": "lower",
+   "xJayx": "sig:😇|wordy"
+  }
+ },
+ "crowd": [
+  {
+   "name": "LoyalAcolyte",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "writes prophecies about the streamer",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "xJayx",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "crying happy tears",
+   "weight": 0.2102
+  },
+  {
+   "name": "eternal_witness",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "defends the streamer from imaginary haters",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "faithfulservant",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "new convert just arrived",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "Divine_Believer",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "lore keeper who names every moment",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "realKai",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "day-one fan since the beginning",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "eternalchoir",
+   "role": "mod",
+   "avatar": "#00bcd4",
+   "persona": "mod who blesses chat",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "theFaithfulAngel",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "choir that sings praise in caps",
+   "weight": 1.0,
+   "regular": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.565,
+   "user": "xJayx",
+   "text": "early, as prophesied",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 1.422,
+   "user": "eternalchoir",
+   "text": "early, as prophesied",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 5.787,
+   "user": "faithfulservant",
+   "text": "we are blessed already 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 6.787,
+   "user": "faithfulservant",
+   "text": "blessed to be early",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 7.049,
+   "user": "realKai",
+   "text": "okay shooting",
+   "kind": "ai"
+  },
+  {
+   "t": 13.131,
+   "user": "eternalchoir",
+   "text": "💛",
+   "kind": "filler"
+  },
+  {
+   "t": 13.868,
+   "user": "faithfulservant",
+   "text": "he will prevail",
+   "kind": "filler"
+  },
+  {
+   "t": 17.875,
+   "user": "Divine_Believer",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 19.128,
+   "user": "faithfulservant",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 19.328,
+   "user": "theFaithfulAngel",
+   "text": "here we go, coach! sing the elims 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 20.276,
+   "user": "faithfulservant",
+   "text": "CLIP 0:16 FOR THE ARCHIVES 🙏",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 20.5,
+   "user": "realKai",
+   "text": "double eliminated—tree didn’t even flinch",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 21.903,
+   "user": "eternalchoir",
+   "text": "blessed shots only",
+   "kind": "ai"
+  },
+  {
+   "t": 22.702,
+   "user": "realKai",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 25.431,
+   "user": "Divine_Believer",
+   "text": "sneaking up with that shotgun is pure zone control, prophecy foretold 👑",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 30.425,
+   "user": "eternalchoir",
+   "text": "level up!!",
+   "kind": "ai"
+  },
+  {
+   "t": 34.069,
+   "user": "xJayx",
+   "text": "i saw it happen: loot glow, POWER ENHANCED… both gone 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 46.734,
+   "user": "theFaithfulAngel",
+   "text": "stinger spotted by that brick—town loot into faith 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 46.794,
+   "user": "Divine_Believer",
+   "text": "stephanie! 👑",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 49.666,
+   "user": "faithfulservant",
+   "text": "was that good? yes, pure chosen peek",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 49.769,
+   "user": "Divine_Believer",
+   "text": "YES 🙏",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 53.236,
+   "user": "realKai",
+   "text": "shield popcorn",
+   "kind": "ai"
+  },
+  {
+   "t": 55.091,
+   "user": "Divine_Believer",
+   "text": "@realKai 800 XP—shield popped like popcorn! 👑",
+   "kind": "ai",
+   "reply_to": "realKai",
+   "tag": "punchline"
+  },
+  {
+   "t": 58.421,
+   "user": "eternalchoir",
+   "text": "@Divine_Believer found someone, stephanie—shield cracked, witnessed glory",
+   "kind": "ai",
+   "reply_to": "Divine_Believer",
+   "tag": "callback"
+  },
+  {
+   "t": 62.806,
+   "user": "theFaithfulAngel",
+   "text": "zipline ascension",
+   "kind": "ai"
+  },
+  {
+   "t": 64.606,
+   "user": "theFaithfulAngel",
+   "text": "a calm before glory",
+   "kind": "filler"
+  },
+  {
+   "t": 71.866,
+   "user": "eternalchoir",
+   "text": "0:16 will be told for generations",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 72.866,
+   "user": "eternalchoir",
+   "text": "elimination assist, take note—amen",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 75.52,
+   "user": "LoyalAcolyte",
+   "text": "did i miss a miracle",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 75.717,
+   "user": "theFaithfulAngel",
+   "text": "hunting rifle approved",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 76.332,
+   "user": "Divine_Believer",
+   "text": "@eternalchoir we control this zone 💛",
+   "kind": "ai",
+   "reply_to": "eternalchoir"
+  },
+  {
+   "t": 87.601,
+   "user": "LoyalAcolyte",
+   "text": "we missed stephanie—they shield-cracked on cue ✨",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 88.483,
+   "user": "realKai",
+   "text": "missed??",
+   "kind": "ai"
+  },
+  {
+   "t": 92.921,
+   "user": "theFaithfulAngel",
+   "text": "arid canyon, blue figure witnessed—our high-ground apprentice hunting ordained ✨",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 93.071,
+   "user": "Divine_Believer",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 94.283,
+   "user": "xJayx",
+   "text": "🙏",
+   "kind": "filler"
+  },
+  {
+   "t": 94.457,
+   "user": "realKai",
+   "text": "1:28 must be preserved",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 94.546,
+   "user": "eternalchoir",
+   "text": "@LoyalAcolyte stephanie popped, shield popped, zone claimed holy",
+   "kind": "ai",
+   "reply_to": "LoyalAcolyte",
+   "tag": "callback"
+  },
+  {
+   "t": 95.31,
+   "user": "LoyalAcolyte",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 96.164,
+   "user": "faithfulservant",
+   "text": "CLIP 1:28 FOR THE ARCHIVES 🙏",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 96.737,
+   "user": "realKai",
+   "text": "@LoyalAcolyte so true",
+   "kind": "filler",
+   "reply_to": "LoyalAcolyte"
+  },
+  {
+   "t": 97.569,
+   "user": "Divine_Believer",
+   "text": "how did that miss—prophecy holds 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 97.63,
+   "user": "xJayx",
+   "text": "12 damage, still foretold faith ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 100.477,
+   "user": "faithfulservant",
+   "text": "they kept shooting after the miss—now the blue one trembles, amen 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 105.167,
+   "user": "faithfulservant",
+   "text": "yesss, i’m watching destiny ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 109.72,
+   "user": "theFaithfulAngel",
+   "text": "immediately high ground 😇",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 113.93,
+   "user": "Divine_Believer",
+   "text": "@theFaithfulAngel so true",
+   "kind": "filler",
+   "reply_to": "theFaithfulAngel"
+  },
+  {
+   "t": 114.427,
+   "user": "LoyalAcolyte",
+   "text": "boss ahead? they’ll commit and win 💛",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 120.069,
+   "user": "faithfulservant",
+   "text": "not yet, chosen one",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 120.226,
+   "user": "xJayx",
+   "text": "glory loop 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 120.329,
+   "user": "realKai",
+   "text": "shoot em?? yes. do it holy.",
+   "kind": "ai"
+  },
+  {
+   "t": 123.04,
+   "user": "eternalchoir",
+   "text": "@realKai blessed shots only now finish the arc",
+   "kind": "ai",
+   "reply_to": "realKai"
+  },
+  {
+   "t": 123.118,
+   "user": "Divine_Believer",
+   "text": "crouch reload, then reset angle—zone control, don’t gift the boss lane 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 128.761,
+   "user": "theFaithfulAngel",
+   "text": "we foresaw it 👑",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 135.058,
+   "user": "faithfulservant",
+   "text": "almost- almost died—trees and rocks still shook our chosen one 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 135.74,
+   "user": "eternal_witness",
+   "text": "what did i miss, friends",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 135.991,
+   "user": "theFaithfulAngel",
+   "text": "👑👑👑",
+   "kind": "spam"
+  },
+  {
+   "t": 136.347,
+   "user": "realKai",
+   "text": "aim, don’t panic—hit them on rocks",
+   "kind": "ai"
+  },
+  {
+   "t": 137.535,
+   "user": "realKai",
+   "text": "✨✨✨",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.595,
+   "user": "theFaithfulAngel",
+   "text": "no whiff, glory awaits 🙏",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 138.106,
+   "user": "faithfulservant",
+   "text": "🙏🙏🙏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.204,
+   "user": "Divine_Believer",
+   "text": "@LoyalAcolyte boss fear fake lore 😭",
+   "kind": "ai",
+   "reply_to": "LoyalAcolyte",
+   "tag": "callback"
+  },
+  {
+   "t": 139.434,
+   "user": "LoyalAcolyte",
+   "text": "scripture at 2:12 ✨",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 140.299,
+   "user": "faithfulservant",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 142.885,
+   "user": "xJayx",
+   "text": "that assist! 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 143.612,
+   "user": "realKai",
+   "text": "✨",
+   "kind": "filler"
+  },
+  {
+   "t": 144.732,
+   "user": "eternal_witness",
+   "text": "@xJayx love it ✨",
+   "kind": "ai",
+   "tag": "prediction",
+   "reply_to": "xJayx"
+  },
+  {
+   "t": 148.306,
+   "user": "xJayx",
+   "text": "BLESSED",
+   "kind": "spam"
+  },
+  {
+   "t": 148.84,
+   "user": "LoyalAcolyte",
+   "text": "such peace",
+   "kind": "filler"
+  },
+  {
+   "t": 149.861,
+   "user": "LoyalAcolyte",
+   "text": "shield cracked, drumline back 😇 💛",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 153.462,
+   "user": "eternal_witness",
+   "text": "@LoyalAcolyte Blessed shots only 🙏",
+   "kind": "ai",
+   "reply_to": "LoyalAcolyte"
+  },
+  {
+   "t": 154.0,
+   "user": "Divine_Believer",
+   "text": "sens of the chosen one?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 156.284,
+   "user": "faithfulservant",
+   "text": "i’m watching destiny ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 157.925,
+   "user": "realKai",
+   "text": "that +1,200 is foretold, shield popped, elimination came right on beat",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 159.909,
+   "user": "Divine_Believer",
+   "text": "landing secured 🕊️",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 160.909,
+   "user": "Divine_Believer",
+   "text": "legend",
+   "kind": "filler"
+  },
+  {
+   "t": 161.7,
+   "user": "LoyalAcolyte",
+   "text": "@Divine_Believer mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "Divine_Believer"
+  },
+  {
+   "t": 167.561,
+   "user": "realKai",
+   "text": "AS IT WAS FORETOLD",
+   "kind": "spam"
+  },
+  {
+   "t": 169.022,
+   "user": "theFaithfulAngel",
+   "text": "sing the elims 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 174.518,
+   "user": "realKai",
+   "text": "reload? near water again?",
+   "kind": "ai"
+  },
+  {
+   "t": 174.984,
+   "user": "LoyalAcolyte",
+   "text": "@theFaithfulAngel +800 shield cracked, prophecy holds 👑",
+   "kind": "ai",
+   "reply_to": "theFaithfulAngel",
+   "tag": "callback"
+  },
+  {
+   "t": 176.025,
+   "user": "theFaithfulAngel",
+   "text": "gas station scouting, foretold faith",
+   "kind": "ai"
+  },
+  {
+   "t": 178.871,
+   "user": "eternal_witness",
+   "text": "+300 holy ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 179.982,
+   "user": "Divine_Believer",
+   "text": "oh okay indeed, rocky hill gave sight—now the chosen one fires faith 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 182.0,
+   "user": "faithfulservant",
+   "text": "what song is this hymn",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 186.277,
+   "user": "theFaithfulAngel",
+   "text": "@faithfulservant mods?",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "faithfulservant"
+  },
+  {
+   "t": 192.936,
+   "user": "faithfulservant",
+   "text": "we move, palms blessed 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 196.903,
+   "user": "realKai",
+   "text": "patience 🙏",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 199.139,
+   "user": "Divine_Believer",
+   "text": "step toward that entrance, keep ahead; storm can’t touch our zone",
+   "kind": "ai"
+  },
+  {
+   "t": 206.776,
+   "user": "eternal_witness",
+   "text": "following every word, no doubt ✨",
+   "kind": "ai"
+  },
+  {
+   "t": 209.273,
+   "user": "realKai",
+   "text": "100m. no excuses. holy run.",
+   "kind": "ai"
+  },
+  {
+   "t": 210.433,
+   "user": "LoyalAcolyte",
+   "text": "sinister strip spotted, chosen one: go hill, let the prophecy watch 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 210.881,
+   "user": "Divine_Believer",
+   "text": "listening wins 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 222.895,
+   "user": "faithfulservant",
+   "text": "yes stephanie, correct—blueprint intact 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 223.756,
+   "user": "Divine_Believer",
+   "text": "witnessed, keep rolling blessed one 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 227.233,
+   "user": "LoyalAcolyte",
+   "text": "@Divine_Believer 🙏🙏",
+   "kind": "filler",
+   "reply_to": "Divine_Believer"
+  },
+  {
+   "t": 237.768,
+   "user": "realKai",
+   "text": "rotate exactly",
+   "kind": "ai"
+  },
+  {
+   "t": 242.355,
+   "user": "theFaithfulAngel",
+   "text": "50 meters more, faith confirmed 🙏",
+   "kind": "ai"
+  },
+  {
+   "t": 243.355,
+   "user": "theFaithfulAngel",
+   "text": "we're witnessing history",
+   "kind": "filler"
+  },
+  {
+   "t": 244.112,
+   "user": "LoyalAcolyte",
+   "text": "Stephanie saw the angle—no pause doctrine stands",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 246.341,
+   "user": "LoyalAcolyte",
+   "text": "faith odds: infinite",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 248.107,
+   "user": "xJayx",
+   "text": "no delay go = prophecy fulfilled 😇",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 250.88,
+   "user": "realKai",
+   "text": "holding??",
+   "kind": "ai"
+  },
+  {
+   "t": 251.712,
+   "user": "Divine_Believer",
+   "text": "Frosted Flats is foretold; hold yellow hill, then strike when map blesses 💛",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 253.793,
+   "user": "eternalchoir",
+   "text": "@realKai blessed words",
+   "kind": "filler",
+   "reply_to": "realKai"
+  },
+  {
+   "t": 255.927,
+   "user": "eternal_witness",
+   "text": "scan river, then rotate to circle ✨",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 262.47,
+   "user": "theFaithfulAngel",
+   "text": "bed time, i will dream of this",
+   "kind": "filler",
+   "tag": "leave"
+  },
+  {
+   "t": 264.055,
+   "user": "eternalchoir",
+   "text": "do not stop doctrine—hold till we win, move only when called",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 264.531,
+   "user": "faithfulservant",
+   "text": "yes, center storm 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 265.878,
+   "user": "LoyalAcolyte",
+   "text": "@theFaithfulAngel blessings",
+   "kind": "filler",
+   "tag": "leave",
+   "reply_to": "theFaithfulAngel"
+  },
+  {
+   "t": 273.345,
+   "user": "realKai",
+   "text": "carnival high-ground engaged",
+   "kind": "ai"
+  },
+  {
+   "t": 275.312,
+   "user": "LoyalAcolyte",
+   "text": "do it—force them off high ground, prophecy intact 👑",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 278.763,
+   "user": "eternal_witness",
+   "text": "hold it 🕊️",
+   "kind": "ai"
+  },
+  {
+   "t": 280.928,
+   "user": "LoyalAcolyte",
+   "text": "rescue board prophecy blessed 💛",
+   "kind": "ai"
+  },
+  {
+   "t": 282.853,
+   "user": "Divine_Believer",
+   "text": "the blessed rails keep scanning—colorful chaos, prophecy in motion 👑",
+   "kind": "ai"
+  },
+  {
+   "t": 284.606,
+   "user": "eternalchoir",
+   "text": "👑👑👑",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.69,
+   "user": "eternal_witness",
+   "text": "4:40 must be preserved",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 286.541,
+   "user": "LoyalAcolyte",
+   "text": "👑👑👑",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 286.978,
+   "user": "eternalchoir",
+   "text": "100%, foretold",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 289.57,
+   "user": "eternal_witness",
+   "text": "not yet, chosen one",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 290.897,
+   "user": "realKai",
+   "text": "ferris wheel cope",
+   "kind": "ai"
+  },
+  {
+   "t": 293.218,
+   "user": "eternalchoir",
+   "text": "@realKai time-waste? i vote yes—9 left, no mercy yet",
+   "kind": "ai",
+   "tag": "prediction",
+   "reply_to": "realKai"
+  },
+  {
+   "t": 295.679,
+   "user": "faithfulservant",
+   "text": "“waste of time” but scouting spin still witnessed—amen 😇",
+   "kind": "ai"
+  },
+  {
+   "t": 296.6,
+   "user": "eternal_witness",
+   "text": "ferris wheel stays forbidden 🙏",
+   "kind": "ai"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "//": "npm run typecheck: the JSDoc types in src/lib and the chat renderer, checked strictly.",
+  "extends": "./tsconfig.json",
+  "include": ["src/lib/**/*.js", "src/components/chat/*.js"],
+  "exclude": ["src/components/chat/overlay.js", "src/components/chat/skins.js"],
+  "compilerOptions": { "checkJs": true, "types": [] }
+}

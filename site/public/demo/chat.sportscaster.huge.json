@@ -1,0 +1,4866 @@
+{
+ "version": 1,
+ "engine": 2,
+ "style": "sportscaster",
+ "label": "Sports-caster",
+ "duration": 300.606009,
+ "seed": 3536003844,
+ "accent": "#ff8a1f",
+ "settings": {
+  "style": "sportscaster",
+  "model": "gpt-5.4-nano",
+  "showrunner_model": "",
+  "temperature": 1.0,
+  "audience": "huge",
+  "regulars": 0.0,
+  "crowd_size": 30,
+  "density": 1.0,
+  "filler": 1.0,
+  "callbacks": true,
+  "arcs": true,
+  "events": "all",
+  "humor": 0.65,
+  "wordiness": 0.25,
+  "helpfulness": 0.4,
+  "language": "auto",
+  "spam_waves": true,
+  "reaction_delay": 1.4,
+  "stream_delay": 0.0,
+  "typing_cps": 7.0,
+  "streamer": "",
+  "pronouns": "",
+  "extra": "",
+  "chunk": 6,
+  "workers": 14,
+  "seed": 0,
+  "moderate": false,
+  "safety": "standard",
+  "names": "anyone"
+ },
+ "plan": {
+  "version": 2,
+  "language": "en",
+  "premise": "Chat watching a “zero-build coach” quest turn every rotation into drill-sergeant comedy—then regret a ferris-wheel detour like a playoff loss.",
+  "nicknames": [
+   "Shotgun Sentinel",
+   "Zone Captain",
+   "Stephanie Whisperer"
+  ],
+  "bits": [
+   {
+    "bit": "Zone Monopoly",
+    "start": 15,
+    "callbacks": [
+     33,
+     44
+    ],
+    "beats": [
+     {
+      "m": 15,
+      "t": 62.0,
+      "do": "yell “we control this zone” like a chant"
+     },
+     {
+      "m": 33,
+      "t": 134.0,
+      "do": "count each shield pop: “crack=points, crack=confidence!”"
+     },
+     {
+      "m": 44,
+      "t": 178.0,
+      "do": "spam “stay ahead of storm” while looting gets delayed"
+     }
+    ]
+   },
+   {
+    "bit": "Stephanie, Automaton",
+    "start": 10,
+    "callbacks": [
+     24
+    ],
+    "beats": [
+     {
+      "m": 10,
+      "t": 42.0,
+      "do": "type “STE- PHANIE” after every contact call"
+     },
+     {
+      "m": 24,
+      "t": 98.0,
+      "do": "respond “was that good?” with a ref-complaint emote"
+     }
+    ]
+   },
+   {
+    "bit": "No Hesitation Clause",
+    "start": 46,
+    "callbacks": [
+     57
+    ],
+    "beats": [
+     {
+      "m": 46,
+      "t": 186.0,
+      "do": "chant “move 50 meters” like it’s a rulebook"
+     },
+     {
+      "m": 57,
+      "t": 230.0,
+      "do": "trigger the 90-degree turn hype: “ROTATE EXACTLY!”"
+     }
+    ]
+   },
+   {
+    "bit": "Ferris Wheel Crime",
+    "start": 70,
+    "callbacks": [
+     74
+    ],
+    "beats": [
+     {
+      "m": 70,
+      "t": 282.0,
+      "do": "bet odds chat yells “that’s a waste of time”"
+     },
+     {
+      "m": 74,
+      "t": 298.0,
+      "do": "final countdown: “is this good? no.”"
+     }
+    ]
+   }
+  ],
+  "lore": [
+   {
+    "m": 10,
+    "t": 42.0,
+    "tag": "Stephanie shield crack"
+   },
+   {
+    "m": 22,
+    "t": 90.0,
+    "tag": "How did that miss"
+   },
+   {
+    "m": 29,
+    "t": 118.0,
+    "tag": "Engage decisively panic"
+   },
+   {
+    "m": 51,
+    "t": 206.0,
+    "tag": "We win because you listen"
+   },
+   {
+    "m": 60,
+    "t": 242.0,
+    "tag": "No one here hold"
+   },
+   {
+    "m": 70,
+    "t": 282.0,
+    "tag": "Ferris wheel time-waste"
+   }
+  ],
+  "copypasta": {
+   "m": 70,
+   "t": 282.0,
+   "text": "“I’m riding a ferris wheel. Is that good?” “No. That’s a waste of time.” *descends in shame like it’s overtime*",
+   "mutations": [
+    {
+     "m": 74,
+     "t": 298.0,
+     "text": "“There’s only nine people left.” “Is that good?” “No.” *chat files a complaint with the universe*"
+    }
+   ]
+  },
+  "polls": [
+   {
+    "m": 0,
+    "t": 2.0,
+    "ask": "Do we chase the first sighting right now?",
+    "resolve": 1,
+    "resolve_t": 6.0,
+    "outcome": "Streamer says “Okay, I’m going.”"
+   },
+   {
+    "m": 25,
+    "t": 102.0,
+    "ask": "Boss ahead—grab boss, or fight scouts first?",
+    "resolve": 29,
+    "resolve_t": 118.0,
+    "outcome": "Chases a close-range enemy instead."
+   }
+  ],
+  "cast": [
+   {
+    "user": "punditinsider",
+    "stance": "believer",
+    "catchphrase": "coach says—do it",
+    "pal": "booth_tv",
+    "pal_type": "bestie",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "varsitylegend",
+    "stance": "doubter",
+    "catchphrase": "why are we driving?",
+    "pal": "StatsFan39",
+    "pal_type": "rival",
+    "bet": null,
+    "turn": null
+   },
+   {
+    "user": "booth_tv",
+    "stance": "lore keeper",
+    "catchphrase": "zero build—zero fear",
+    "pal": "playoff_guy",
+    "pal_type": "bestie",
+    "bet": {
+     "m": 44,
+     "t": 178.0,
+     "text": "Launch pad rotation pays dividends",
+     "resolve": 49,
+     "resolve_t": 198.0,
+     "right": true
+    },
+    "turn": null
+   }
+  ],
+  "presence": {
+   "booth_tv": [
+    73.24,
+    null
+   ],
+   "varsitylegend": [
+    91.93,
+    null
+   ],
+   "max_irl": [
+    175.31,
+    null
+   ],
+   "itsQuinn": [
+    21.94,
+    null
+   ],
+   "itsRowan": [
+    76.71,
+    null
+   ],
+   "itsSam": [
+    151.02,
+    null
+   ],
+   "luca.zz": [
+    77.84,
+    null
+   ],
+   "remy.vibes": [
+    135.77,
+    null
+   ],
+   "benirl2015": [
+    35.79,
+    null
+   ],
+   "Ava_420": [
+    1.19,
+    null
+   ],
+   "cole_2k": [
+    9.16,
+    null
+   ],
+   "omar420": [
+    165.63,
+    null
+   ],
+   "xZoex": [
+    13.83,
+    null
+   ],
+   "realSky": [
+    21.99,
+    null
+   ],
+   "xQuinnx": [
+    15.69,
+    null
+   ],
+   "jake_fn": [
+    152.13,
+    null
+   ],
+   "lilyvibes95": [
+    137.78,
+    null
+   ],
+   "zoe45": [
+    66.05,
+    null
+   ],
+   "nina2k1337": [
+    130.92,
+    null
+   ],
+   "itsLuca": [
+    46.33,
+    null
+   ],
+   "overtimetv": [
+    16.03,
+    null
+   ]
+  },
+  "status": "ok",
+  "entrances": [
+   "booth_tv",
+   "varsitylegend"
+  ],
+  "exits": [],
+  "quirks": {
+   "punditinsider": "caps",
+   "varsitylegend": "lower",
+   "booth_tv": "lower|terse",
+   "playoff_guy": "nopunct|wordy",
+   "SidelineLegend67": "lower",
+   "refanalyst": "lower",
+   "playoffreport": "nopunct",
+   "thePunditReport": "sig:🚩|terse",
+   "overtimecaller": "sig:📉",
+   "rookieDad": "nopunct|noemoji|terse",
+   "StatsFan39": "sig:📣",
+   "halftime_talk": "nopunct",
+   "coachfan": "nopunct|terse",
+   "rookieInsider": "nopunct|terse",
+   "varsityCaller": "lower|noemoji|terse",
+   "benchguy": "lower|terse",
+   "BoothTalk420": "lower|noemoji",
+   "stats_desk": "lower",
+   "HalftimeZone2009": "lower",
+   "bench_desk": "lower|noemoji",
+   "theRefDad": "sig:😂|wordy",
+   "stats_zone": "nopunct|noemoji",
+   "refinsider": "lower|terse",
+   "fantasyTv": "nopunct",
+   "StatsReport2015": "lower",
+   "VeteranFan2015": "caps",
+   "theRookieDesk": "lower",
+   "refDesk": "lower|terse",
+   "theBenchDesk": "sig:📉",
+   "overtimetv": "caps",
+   "lilyvibes95": "sig:😬",
+   "realSky": "lower",
+   "omar420": "caps",
+   "cole_2k": "lower|terse",
+   "Ava_420": "lower",
+   "remy.vibes": "nopunct|wordy",
+   "luca.zz": "sig:🏆",
+   "itsSam": "caps"
+  }
+ },
+ "crowd": [
+  {
+   "name": "overtimeanalyst",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "sideline reporter",
+   "weight": 0.3578
+  },
+  {
+   "name": "refTalk",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "angry ref critic",
+   "weight": 0.2855
+  },
+  {
+   "name": "omar420",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "play-by-play commentator",
+   "weight": 0.2653
+  },
+  {
+   "name": "Ava_420",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "fantasy league manager",
+   "weight": 0.2618
+  },
+  {
+   "name": "itsRowan",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "old-school coach",
+   "weight": 0.2541
+  },
+  {
+   "name": "ref_tv",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "fantasy league manager",
+   "weight": 0.3138
+  },
+  {
+   "name": "halftime_talk",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "replay analyst",
+   "weight": 0.4323
+  },
+  {
+   "name": "xZoex",
+   "role": "member",
+   "avatar": "#673ab7",
+   "persona": "crowd chant leader",
+   "weight": 0.2671
+  },
+  {
+   "name": "coach_tv",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "betting odds guy",
+   "weight": 0.3522
+  },
+  {
+   "name": "theRookieDesk",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "colour commentator with stats",
+   "weight": 0.2957
+  },
+  {
+   "name": "varsitylegend",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "hot-take pundit",
+   "weight": 0.5946,
+   "regular": true
+  },
+  {
+   "name": "max_irl",
+   "role": "member",
+   "avatar": "#4caf50",
+   "persona": "rookie fan",
+   "weight": 0.2511
+  },
+  {
+   "name": "HalftimeZone2009",
+   "role": "member",
+   "avatar": "#673ab7",
+   "persona": "angry ref critic",
+   "weight": 0.3702
+  },
+  {
+   "name": "sidelineAnalyst",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "betting odds guy",
+   "weight": 0.3072
+  },
+  {
+   "name": "realSky",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "rookie fan",
+   "weight": 0.2689
+  },
+  {
+   "name": "thePunditReport",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "angry ref critic",
+   "weight": 0.4957
+  },
+  {
+   "name": "benchguy",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "rookie fan",
+   "weight": 0.3923
+  },
+  {
+   "name": "benirl2015",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "sideline reporter",
+   "weight": 0.2602
+  },
+  {
+   "name": "overtimecaller",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "fantasy league manager",
+   "weight": 0.4764
+  },
+  {
+   "name": "sidelineZone",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "fantasy league manager",
+   "weight": 0.3638
+  },
+  {
+   "name": "fantasyTv",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "angry ref critic",
+   "weight": 0.3173
+  },
+  {
+   "name": "itsSam",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "hot-take pundit",
+   "weight": 0.2555
+  },
+  {
+   "name": "StatsReport2015",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "sideline reporter",
+   "weight": 0.3104
+  },
+  {
+   "name": "nina2k1337",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "betting odds guy",
+   "weight": 0.2788
+  },
+  {
+   "name": "StatsFan39",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "betting odds guy",
+   "weight": 0.4452
+  },
+  {
+   "name": "remy.vibes",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "betting odds guy",
+   "weight": 0.2586
+  },
+  {
+   "name": "overtimetv",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "fantasy league manager",
+   "weight": 0.2832
+  },
+  {
+   "name": "cole_2k",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "angry ref critic",
+   "weight": 0.2634
+  },
+  {
+   "name": "coachfan",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "hot-take pundit",
+   "weight": 0.4208
+  },
+  {
+   "name": "refanalyst",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "crowd chant leader",
+   "weight": 0.5462
+  },
+  {
+   "name": "theRefDad",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "hot-take pundit",
+   "weight": 0.3421
+  },
+  {
+   "name": "playoff_guy",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "colour commentator with stats",
+   "weight": 0.6264
+  },
+  {
+   "name": "SidelineLegend67",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "rookie fan",
+   "weight": 0.5809
+  },
+  {
+   "name": "rookieDad",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "sideline reporter",
+   "weight": 0.4597
+  },
+  {
+   "name": "varsityCaller",
+   "role": "member",
+   "avatar": "#3f51b5",
+   "persona": "colour commentator with stats",
+   "weight": 0.4009
+  },
+  {
+   "name": "stats_zone",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "old-school coach",
+   "weight": 0.3374
+  },
+  {
+   "name": "BoothTalk420",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "crowd chant leader",
+   "weight": 0.3843
+  },
+  {
+   "name": "booth_tv",
+   "role": "member",
+   "avatar": "#795548",
+   "persona": "old-school coach",
+   "weight": 0.4387,
+   "regular": true
+  },
+  {
+   "name": "lilyvibes95",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "hot-take pundit",
+   "weight": 0.2746
+  },
+  {
+   "name": "jake_fn",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "old-school coach",
+   "weight": 0.2727
+  },
+  {
+   "name": "zoe45",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "replay analyst",
+   "weight": 0.2768
+  },
+  {
+   "name": "itsLuca",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "sideline reporter",
+   "weight": 0.2811
+  },
+  {
+   "name": "VeteranTv1262",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "rookie fan",
+   "weight": 0.3287
+  },
+  {
+   "name": "VeteranFan2015",
+   "role": "member",
+   "avatar": "#3f51b5",
+   "persona": "old-school coach",
+   "weight": 0.2983
+  },
+  {
+   "name": "punditinsider",
+   "role": "mod",
+   "avatar": "#f44336",
+   "persona": "mod running the broadcast",
+   "weight": 1.0,
+   "regular": true
+  },
+  {
+   "name": "itsQuinn",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "colour commentator with stats",
+   "weight": 0.2526
+  },
+  {
+   "name": "refinsider",
+   "role": "member",
+   "avatar": "#3f51b5",
+   "persona": "colour commentator with stats",
+   "weight": 0.3331
+  },
+  {
+   "name": "varsityDesk",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "crowd chant leader",
+   "weight": 0.3249
+  },
+  {
+   "name": "refDesk",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "rookie fan",
+   "weight": 0.2929
+  },
+  {
+   "name": "xQuinnx",
+   "role": "member",
+   "avatar": "#ff9800",
+   "persona": "colour commentator with stats",
+   "weight": 0.2707
+  },
+  {
+   "name": "stats_desk",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "play-by-play commentator",
+   "weight": 0.377
+  },
+  {
+   "name": "coach_talk",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "play-by-play commentator",
+   "weight": 0.3209
+  },
+  {
+   "name": "playoffreport",
+   "role": "member",
+   "avatar": "#03a9f4",
+   "persona": "play-by-play commentator",
+   "weight": 0.5186
+  },
+  {
+   "name": "theBenchDesk",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "crowd chant leader",
+   "weight": 0.2905
+  },
+  {
+   "name": "bench_desk",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "replay analyst",
+   "weight": 0.347
+  },
+  {
+   "name": "thePlayoffAnalyst",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "hot-take pundit",
+   "weight": 0.3012
+  },
+  {
+   "name": "sideline_fan",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "replay analyst",
+   "weight": 0.3041
+  },
+  {
+   "name": "rookieInsider",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "old-school coach",
+   "weight": 0.4104
+  },
+  {
+   "name": "luca.zz",
+   "role": "member",
+   "avatar": "#e91e63",
+   "persona": "replay analyst",
+   "weight": 0.2569
+  },
+  {
+   "name": "theOvertimeDad",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "play-by-play commentator",
+   "weight": 0.288
+  },
+  {
+   "name": "SidelineReport1337",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theSidelineFan",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "veteran_legend",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mason1337",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tess.gaming",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "punditGuy",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sideline_guy",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sidelineInsider",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "lilyplays1337",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theBenchTalk",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "AshTTV",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "leoofficial420",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BenchZone420",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsRemy",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theRefDesk",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "HalftimeTv2015",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "CoachDad69420",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theStatsTv",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BoothCaller1337",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "PunditReport2011",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "veteranDesk",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "saraofficial2012",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "RookieCaller69420",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "MiaTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "thePunditGuy",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "overtime_legend",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theFantasyTalk",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Theo_2015",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xJulesx",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "playoff_zone",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theOvertimeFan",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realIvy",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "nova1337",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "fantasydesk",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xRowanx",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "VeteranZone2011",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "maya2012",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "pundit_tv",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "playoffDad",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "halftime_dad",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mia.hd",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "playoffCaller",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "overtimedesk",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theBenchAnalyst",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xNovax",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "halftime_legend",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsDani",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "overtimeFan",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "veterancaller",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ColeTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "fantasy_dad",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "IvyTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "booth_fan",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Alex_2011",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "halftimeFan",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "varsityguy",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xLucax",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rookieAnalyst",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "thePunditDesk",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "stats_caller",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "NoahTTV",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "halftimeguy",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "KitTTV",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "TessTTV",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theVeteranDesk",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "OvertimeTalk2009",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realKai",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsMia",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mason.irl",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "tess.official",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xJadex",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "remy1337",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BenchCaller2015",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theRookieCaller",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "finn_zz",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "fantasy_talk",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theBoothDad",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "RefGuy69420",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kai67",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sky_irl",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theCoachReport",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bench_dad",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theStatsFan",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realDani",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "nova.2k",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "maya_gaming",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xKitx",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "playoffFan",
+   "role": "viewer",
+   "avatar": "#9c27b0",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "refCaller",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theHalftimeDad",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realEthan",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "xSamx",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ivy67",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BenchInsider2009",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "reflegend",
+   "role": "viewer",
+   "avatar": "#673ab7",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "quinn2009",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SkyTTV",
+   "role": "viewer",
+   "avatar": "#e91e63",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsZoe",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "fantasy_legend",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kaifn1337",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "mayazz2009",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "SidelineDesk67",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "JulesTTV",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "BoothZone2012",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "benchfan",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "PlayoffTv2009",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "luca_lol",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theVarsityDesk",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "StatsGuy69420",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "punditanalyst",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theCoachInsider",
+   "role": "viewer",
+   "avatar": "#8bc34a",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theHalftimeTalk",
+   "role": "viewer",
+   "avatar": "#ff5722",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "playoffinsider",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "EllaTTV",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "kit67",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "halftimeCaller",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "playoff_talk",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsAsh",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ZoeTTV",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "rookie_fan",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "ivyplays2009",
+   "role": "viewer",
+   "avatar": "#f44336",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "varsityzone",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theRookieZone",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "thePunditCaller",
+   "role": "viewer",
+   "avatar": "#00bcd4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "realNina",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsIvy",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "varsity_insider",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "thePlayoffDesk",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "itsNina",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jakevibes9716",
+   "role": "viewer",
+   "avatar": "#2196f3",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "coachanalyst",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "RookieZone2012",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "sam_yt",
+   "role": "viewer",
+   "avatar": "#3f51b5",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "bench_analyst",
+   "role": "viewer",
+   "avatar": "#009688",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jade_plays",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theVarsityTv",
+   "role": "viewer",
+   "avatar": "#ff9800",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "veteranInsider",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "jakeplays2015",
+   "role": "viewer",
+   "avatar": "#03a9f4",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "Tess_2012",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "KaiTTV",
+   "role": "viewer",
+   "avatar": "#795548",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theOvertimeZone",
+   "role": "viewer",
+   "avatar": "#607d8b",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "theVeteranGuy",
+   "role": "viewer",
+   "avatar": "#cddc39",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  },
+  {
+   "name": "varsityReport",
+   "role": "viewer",
+   "avatar": "#4caf50",
+   "persona": "drive-by viewer",
+   "weight": 0,
+   "drive_by": true
+  }
+ ],
+ "messages": [
+  {
+   "t": 0.701,
+   "user": "theRefDad",
+   "text": "early for kickoff",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 0.897,
+   "user": "playoff_guy",
+   "text": "early for kickoff",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 2.069,
+   "user": "sideline_fan",
+   "text": "pregame crew here",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 2.377,
+   "user": "benchguy",
+   "text": "chase?",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 4.744,
+   "user": "rookieDad",
+   "text": "crowd's on its feet",
+   "kind": "filler"
+  },
+  {
+   "t": 5.777,
+   "user": "StatsFan39",
+   "text": "first in the stadium",
+   "kind": "filler",
+   "tag": "first"
+  },
+  {
+   "t": 6.146,
+   "user": "bench_analyst",
+   "text": "even money",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 6.441,
+   "user": "veteranInsider",
+   "text": "-200",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 6.653,
+   "user": "stats_zone",
+   "text": "odds on yes 2-1 rookie risk it",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 6.947,
+   "user": "jade_plays",
+   "text": "+350 underdog",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 9.279,
+   "user": "punditinsider",
+   "text": "COACH SAYS—DO IT",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 10.073,
+   "user": "jakeplays2015",
+   "text": "+350 underdog",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 10.279,
+   "user": "bench_analyst",
+   "text": "50/50",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.048,
+   "user": "SidelineLegend67",
+   "text": "sneak time",
+   "kind": "ai"
+  },
+  {
+   "t": 12.157,
+   "user": "theVarsityTv",
+   "text": "lock of the week",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 12.792,
+   "user": "varsityDesk",
+   "text": "sneaking with shotgun is brave or dumb",
+   "kind": "ai"
+  },
+  {
+   "t": 13.912,
+   "user": "overtimecaller",
+   "text": "okay i'm up, my parlay just nodded 📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 14.413,
+   "user": "halftime_talk",
+   "text": "fourth quarter energy",
+   "kind": "filler"
+  },
+  {
+   "t": 14.633,
+   "user": "SidelineReport1337",
+   "text": "what a game",
+   "kind": "filler"
+  },
+  {
+   "t": 15.244,
+   "user": "playoffreport",
+   "text": "chat called it the first sighting gets hunted immediately no hesitation clause",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 15.552,
+   "user": "refanalyst",
+   "text": "here we go",
+   "kind": "ai"
+  },
+  {
+   "t": 16.839,
+   "user": "thePlayoffAnalyst",
+   "text": "thats the map moment",
+   "kind": "ai"
+  },
+  {
+   "t": 16.907,
+   "user": "theOvertimeFan",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 16.967,
+   "user": "SidelineReport1337",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 17.027,
+   "user": "realIvy",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 17.24,
+   "user": "RookieCaller69420",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 17.573,
+   "user": "MiaTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 17.754,
+   "user": "VeteranZone2011",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 17.814,
+   "user": "xJulesx",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 17.874,
+   "user": "fantasydesk",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 17.982,
+   "user": "xRowanx",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 18.086,
+   "user": "rookieDad",
+   "text": "@refanalyst two targets",
+   "kind": "ai",
+   "reply_to": "refanalyst"
+  },
+  {
+   "t": 18.164,
+   "user": "nova1337",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 18.224,
+   "user": "thePunditGuy",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 18.312,
+   "user": "stats_desk",
+   "text": "double",
+   "kind": "ai"
+  },
+  {
+   "t": 18.576,
+   "user": "halftime_talk",
+   "text": "road approach close angle keep that barrel low",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 18.636,
+   "user": "playoff_zone",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 18.696,
+   "user": "pundit_tv",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 18.763,
+   "user": "playoffDad",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 18.931,
+   "user": "overtime_legend",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 19.978,
+   "user": "Theo_2015",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 20.048,
+   "user": "benchfan",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 20.108,
+   "user": "maya2012",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 20.247,
+   "user": "benchguy",
+   "text": "pink truck got erased, gg",
+   "kind": "ai"
+  },
+  {
+   "t": 20.307,
+   "user": "coachfan",
+   "text": "@stats_desk MVP work",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "stats_desk"
+  },
+  {
+   "t": 20.398,
+   "user": "punditinsider",
+   "text": "coach says do it, rookie sent it",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 20.978,
+   "user": "Theo_2015",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 21.038,
+   "user": "theFantasyTalk",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 21.312,
+   "user": "thePunditReport",
+   "text": "flag? 🚩",
+   "kind": "ai"
+  },
+  {
+   "t": 21.653,
+   "user": "punditinsider",
+   "text": "booth asking for calm",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 21.848,
+   "user": "JulesTTV",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.189,
+   "user": "BoothZone2012",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.249,
+   "user": "stats_desk",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 22.584,
+   "user": "theSidelineFan",
+   "text": "solid positioning",
+   "kind": "filler"
+  },
+  {
+   "t": 22.659,
+   "user": "playoffreport",
+   "text": "send 0:16 to the booth",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 22.719,
+   "user": "veteran_legend",
+   "text": "defense!",
+   "kind": "filler"
+  },
+  {
+   "t": 22.882,
+   "user": "sidelineZone",
+   "text": "warmups",
+   "kind": "filler"
+  },
+  {
+   "t": 23.712,
+   "user": "varsityCaller",
+   "text": "clean crossfire at the tree",
+   "kind": "ai"
+  },
+  {
+   "t": 24.096,
+   "user": "BoothTalk420",
+   "text": "loot goblin",
+   "kind": "ai"
+  },
+  {
+   "t": 24.279,
+   "user": "playoff_guy",
+   "text": "CLIP 0:16",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 25.279,
+   "user": "playoff_guy",
+   "text": "two gone and the scoreboard is yelling MVP",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 25.339,
+   "user": "halftime_talk",
+   "text": "tree cover plus shotgun = textbook double elim",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 25.54,
+   "user": "theRefDad",
+   "text": "timeout on the field",
+   "kind": "filler"
+  },
+  {
+   "t": 26.737,
+   "user": "veteran_legend",
+   "text": "halftime vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 26.797,
+   "user": "overtimecaller",
+   "text": "my odds said 5-1 this is playoff math 📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 27.014,
+   "user": "stats_desk",
+   "text": "searching 👀",
+   "kind": "ai"
+  },
+  {
+   "t": 27.312,
+   "user": "mason1337",
+   "text": "replay that",
+   "kind": "filler"
+  },
+  {
+   "t": 27.47,
+   "user": "coachfan",
+   "text": "chest time",
+   "kind": "ai"
+  },
+  {
+   "t": 29.652,
+   "user": "stats_zone",
+   "text": "@stats_desk nah",
+   "kind": "filler",
+   "reply_to": "stats_desk"
+  },
+  {
+   "t": 30.395,
+   "user": "ref_tv",
+   "text": "@BoothTalk420 power enhanced and they just stare at loot",
+   "kind": "ai",
+   "reply_to": "BoothTalk420"
+  },
+  {
+   "t": 31.095,
+   "user": "benchguy",
+   "text": "building camping? no, looting speedrun",
+   "kind": "ai"
+  },
+  {
+   "t": 31.352,
+   "user": "BoothTalk420",
+   "text": "blue umbrella energy",
+   "kind": "ai"
+  },
+  {
+   "t": 32.451,
+   "user": "tess.gaming",
+   "text": "rookie viewer here",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 32.556,
+   "user": "overtimecaller",
+   "text": "LEVEL UP!! 📉",
+   "kind": "ai"
+  },
+  {
+   "t": 36.089,
+   "user": "benchguy",
+   "text": "building loot run hall of fame vibes",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 36.483,
+   "user": "stats_desk",
+   "text": "go upgrade, then send it to next poi",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 38.548,
+   "user": "punditinsider",
+   "text": "two of them gone, thats the comeback starter pack",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 38.815,
+   "user": "BoothTalk420",
+   "text": "this is the comeback route fr",
+   "kind": "ai"
+  },
+  {
+   "t": 39.004,
+   "user": "rookieDad",
+   "text": "loot secured",
+   "kind": "ai"
+  },
+  {
+   "t": 39.172,
+   "user": "playoffreport",
+   "text": "town lanes loading… green roofs watching",
+   "kind": "ai"
+  },
+  {
+   "t": 39.703,
+   "user": "playoff_guy",
+   "text": "why not sprint to edge and hunt streaks",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 39.763,
+   "user": "itsQuinn",
+   "text": "stinger!",
+   "kind": "ai"
+  },
+  {
+   "t": 40.111,
+   "user": "punditGuy",
+   "text": "AND HE DOES IT",
+   "kind": "filler"
+  },
+  {
+   "t": 42.479,
+   "user": "halftime_talk",
+   "text": "@playoffreport keep moving dont get boxed by the roof angles",
+   "kind": "ai",
+   "tag": "tip",
+   "reply_to": "playoffreport"
+  },
+  {
+   "t": 42.539,
+   "user": "refanalyst",
+   "text": "brick building + smg = dynasty setup",
+   "kind": "ai"
+  },
+  {
+   "t": 42.599,
+   "user": "sideline_guy",
+   "text": "and we're live",
+   "kind": "filler"
+  },
+  {
+   "t": 43.029,
+   "user": "overtimedesk",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 43.155,
+   "user": "itsDani",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 43.252,
+   "user": "playoffCaller",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 43.544,
+   "user": "sidelineInsider",
+   "text": "CALL THE PRESS",
+   "kind": "filler"
+  },
+  {
+   "t": 43.67,
+   "user": "halftime_dad",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 44.063,
+   "user": "mia.hd",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 44.123,
+   "user": "theBenchAnalyst",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 44.495,
+   "user": "tess.gaming",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 44.571,
+   "user": "halftime_legend",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 45.159,
+   "user": "stats_desk",
+   "text": "@halftime_talk replay it",
+   "kind": "filler",
+   "reply_to": "halftime_talk"
+  },
+  {
+   "t": 45.446,
+   "user": "overtimeFan",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 45.506,
+   "user": "xNovax",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 46.0,
+   "user": "sideline_fan",
+   "text": "settings?",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 46.111,
+   "user": "varsityCaller",
+   "text": "ste- phanie",
+   "kind": "ai"
+  },
+  {
+   "t": 47.467,
+   "user": "itsIvy",
+   "text": "take the shot",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 47.646,
+   "user": "playoff_guy",
+   "text": "174 shield cracked thats a momentum touchdown",
+   "kind": "ai"
+  },
+  {
+   "t": 48.055,
+   "user": "sidelineAnalyst",
+   "text": "but can they finish the fight though",
+   "kind": "ai"
+  },
+  {
+   "t": 48.498,
+   "user": "punditinsider",
+   "text": "coach says do it, crack then rotate",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 49.536,
+   "user": "lilyplays1337",
+   "text": "odds just shifted",
+   "kind": "filler"
+  },
+  {
+   "t": 50.162,
+   "user": "rookieInsider",
+   "text": "no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 50.222,
+   "user": "punditinsider",
+   "text": "@sideline_fan trade secret",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "sideline_fan"
+  },
+  {
+   "t": 50.282,
+   "user": "thePunditCaller",
+   "text": "go for it, coach",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 50.426,
+   "user": "realNina",
+   "text": "YES",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 50.868,
+   "user": "refanalyst",
+   "text": "shield crackeddd",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 51.724,
+   "user": "theBenchAnalyst",
+   "text": "YES",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 52.188,
+   "user": "varsityDesk",
+   "text": "Amari Canyon bridge shots looking hall of fame",
+   "kind": "ai"
+  },
+  {
+   "t": 52.91,
+   "user": "halftime_talk",
+   "text": "AND THE PLAYER DOES IT",
+   "kind": "ai"
+  },
+  {
+   "t": 53.796,
+   "user": "sideline_fan",
+   "text": "@StatsFan39 nah",
+   "kind": "filler",
+   "reply_to": "StatsFan39"
+  },
+  {
+   "t": 55.289,
+   "user": "playoffreport",
+   "text": "was that good? yes but hold the angle",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 55.929,
+   "user": "overtimecaller",
+   "text": "storm timer📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 56.131,
+   "user": "stats_desk",
+   "text": "wood platform, free points glitching",
+   "kind": "ai"
+  },
+  {
+   "t": 57.079,
+   "user": "HalftimeZone2009",
+   "text": "chest on repeat like the script",
+   "kind": "ai"
+  },
+  {
+   "t": 57.147,
+   "user": "rookieDad",
+   "text": "@overtimecaller facts",
+   "kind": "filler",
+   "reply_to": "overtimecaller"
+  },
+  {
+   "t": 60.31,
+   "user": "benchguy",
+   "text": "zipline flyby",
+   "kind": "ai"
+  },
+  {
+   "t": 60.599,
+   "user": "theBenchTalk",
+   "text": "🏟️",
+   "kind": "filler"
+  },
+  {
+   "t": 61.456,
+   "user": "refinsider",
+   "text": "kill feed popping while we ascend",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 61.582,
+   "user": "StatsReport2015",
+   "text": "zero build zero fear",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 62.161,
+   "user": "varsityDesk",
+   "text": "cliff angle hits different, wow",
+   "kind": "ai"
+  },
+  {
+   "t": 62.448,
+   "user": "refanalyst",
+   "text": "we got it",
+   "kind": "ai"
+  },
+  {
+   "t": 63.758,
+   "user": "theRefDad",
+   "text": "@benchguy hot take",
+   "kind": "filler",
+   "reply_to": "benchguy"
+  },
+  {
+   "t": 64.063,
+   "user": "coachfan",
+   "text": "rookie mistake? nope",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 64.247,
+   "user": "sidelineInsider",
+   "text": "here we go",
+   "kind": "filler"
+  },
+  {
+   "t": 64.846,
+   "user": "stats_desk",
+   "text": "elimination assist 75, hilltop tax paid",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 65.044,
+   "user": "punditinsider",
+   "text": "zero build—zero build, moving like a chess piece above the panic",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 65.104,
+   "user": "playoffreport",
+   "text": "launch pad over buildings clean read",
+   "kind": "ai"
+  },
+  {
+   "t": 66.778,
+   "user": "itsQuinn",
+   "text": "@stats_desk hot take",
+   "kind": "filler",
+   "reply_to": "stats_desk"
+  },
+  {
+   "t": 66.975,
+   "user": "playoff_guy",
+   "text": "Amari Canyon view shots fired zone claimed",
+   "kind": "ai"
+  },
+  {
+   "t": 67.984,
+   "user": "fantasyTv",
+   "text": "@playoff_guy we control this zone chant it now and the crowd goes wild",
+   "kind": "ai",
+   "reply_to": "playoff_guy",
+   "tag": "punchline"
+  },
+  {
+   "t": 68.263,
+   "user": "AshTTV",
+   "text": "📣",
+   "kind": "filler"
+  },
+  {
+   "t": 68.559,
+   "user": "benchguy",
+   "text": "hunting rifle unlocked, healing stocked",
+   "kind": "ai"
+  },
+  {
+   "t": 73.189,
+   "user": "coachfan",
+   "text": "keep it",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 73.54,
+   "user": "booth_tv",
+   "text": "just tuned in, what's the score",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 75.058,
+   "user": "stats_desk",
+   "text": "hunting rifle plus heals? that's a fourth-quarter loadout, no excuses",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 77.312,
+   "user": "halftime_talk",
+   "text": "yes keep it range wins fights",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 77.406,
+   "user": "punditinsider",
+   "text": "ZONE TAKEOVER!",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 77.734,
+   "user": "varsityDesk",
+   "text": "@booth_tv steph? shield?",
+   "kind": "ai",
+   "reply_to": "booth_tv"
+  },
+  {
+   "t": 78.089,
+   "user": "SidelineLegend67",
+   "text": "@coachfan disagree, ref",
+   "kind": "filler",
+   "reply_to": "coachfan"
+  },
+  {
+   "t": 78.437,
+   "user": "thePunditReport",
+   "text": "@halftime_talk give it away 🚩",
+   "kind": "ai",
+   "reply_to": "halftime_talk",
+   "tag": "punchline"
+  },
+  {
+   "t": 78.548,
+   "user": "rookieDad",
+   "text": "@stats_desk this is huge for the push",
+   "kind": "ai",
+   "reply_to": "stats_desk",
+   "tag": "answer"
+  },
+  {
+   "t": 79.218,
+   "user": "StatsFan39",
+   "text": "then looted up like a raid.",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 79.806,
+   "user": "leoofficial420",
+   "text": "stats don't lie",
+   "kind": "filler"
+  },
+  {
+   "t": 85.737,
+   "user": "halftime_talk",
+   "text": "spray tax",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 86.166,
+   "user": "leoofficial420",
+   "text": "edge of your seat",
+   "kind": "filler"
+  },
+  {
+   "t": 86.718,
+   "user": "rookieDad",
+   "text": "no tag",
+   "kind": "ai"
+  },
+  {
+   "t": 86.96,
+   "user": "sidelineZone",
+   "text": "demon sprite = confidence boost, easy mode movement",
+   "kind": "ai"
+  },
+  {
+   "t": 87.095,
+   "user": "playoffreport",
+   "text": "blue figure spotted near the canyon line",
+   "kind": "ai"
+  },
+  {
+   "t": 87.771,
+   "user": "thePunditReport",
+   "text": "missed again 🚩",
+   "kind": "ai"
+  },
+  {
+   "t": 89.009,
+   "user": "coach_talk",
+   "text": "okay, i’m going… aim higher this time",
+   "kind": "ai"
+  },
+  {
+   "t": 90.724,
+   "user": "coachfan",
+   "text": "400 xp",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 91.041,
+   "user": "luca_lol",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 91.101,
+   "user": "booth_fan",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 91.161,
+   "user": "IvyTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 91.339,
+   "user": "thePlayoffAnalyst",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 91.399,
+   "user": "halftimeFan",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 91.459,
+   "user": "fantasy_dad",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 91.519,
+   "user": "ColeTTV",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 91.589,
+   "user": "varsityguy",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 91.649,
+   "user": "stats_desk",
+   "text": "@playoffreport arid canyon call out, streamer lock-in time",
+   "kind": "ai",
+   "tag": "callback",
+   "reply_to": "playoffreport"
+  },
+  {
+   "t": 91.739,
+   "user": "AshTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 92.136,
+   "user": "xLucax",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 92.23,
+   "user": "varsitylegend",
+   "text": "just tuned in, what's the score",
+   "kind": "filler",
+   "tag": "latecomer"
+  },
+  {
+   "t": 92.411,
+   "user": "veterancaller",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 92.471,
+   "user": "Alex_2011",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 92.6,
+   "user": "stats_zone",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 92.855,
+   "user": "sidelineAnalyst",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 93.136,
+   "user": "xLucax",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 93.196,
+   "user": "VeteranFan2015",
+   "text": "i believe, but those shots hit the sand anthem",
+   "kind": "ai"
+  },
+  {
+   "t": 93.512,
+   "user": "PlayoffTv2009",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.65,
+   "user": "halftimeFan",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 93.759,
+   "user": "ColeTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 93.819,
+   "user": "rookieAnalyst",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 93.912,
+   "user": "stats_caller",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 94.221,
+   "user": "NoahTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 94.631,
+   "user": "StatsReport2015",
+   "text": "how’d it miss before, then bang 400??",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 94.691,
+   "user": "veterancaller",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 94.752,
+   "user": "SidelineLegend67",
+   "text": "great hustle",
+   "kind": "filler"
+  },
+  {
+   "t": 94.868,
+   "user": "thePunditDesk",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 95.16,
+   "user": "halftimeguy",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 95.715,
+   "user": "halftime_talk",
+   "text": "REPLAY 1:28",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 95.775,
+   "user": "fantasy_dad",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 95.835,
+   "user": "punditinsider",
+   "text": "security to the spam section",
+   "kind": "filler",
+   "tag": "mod"
+  },
+  {
+   "t": 96.835,
+   "user": "punditinsider",
+   "text": "shield cracked, that’s the momentum swing!",
+   "kind": "ai"
+  },
+  {
+   "t": 96.895,
+   "user": "overtimeanalyst",
+   "text": "@StatsFan39 how did that miss? i’m missing, i’m missing… then cracked anyway, MVP behavior",
+   "kind": "ai",
+   "reply_to": "StatsFan39",
+   "tag": "punchline"
+  },
+  {
+   "t": 96.955,
+   "user": "playoffreport",
+   "text": "keep firing",
+   "kind": "ai"
+  },
+  {
+   "t": 97.015,
+   "user": "BenchZone420",
+   "text": "🏟️",
+   "kind": "filler"
+  },
+  {
+   "t": 97.075,
+   "user": "theOvertimeDad",
+   "text": "replay me",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 97.135,
+   "user": "benchguy",
+   "text": "12 damage!",
+   "kind": "ai"
+  },
+  {
+   "t": 97.467,
+   "user": "StatsFan39",
+   "text": "@punditinsider facts",
+   "kind": "filler",
+   "reply_to": "punditinsider"
+  },
+  {
+   "t": 97.915,
+   "user": "varsityDesk",
+   "text": "@benchguy nah",
+   "kind": "filler",
+   "reply_to": "benchguy"
+  },
+  {
+   "t": 98.2,
+   "user": "varsitylegend",
+   "text": "go for the finish",
+   "kind": "ai"
+  },
+  {
+   "t": 99.505,
+   "user": "HalftimeZone2009",
+   "text": "was that good? 🚩",
+   "kind": "ai",
+   "tag": "punchline"
+  },
+  {
+   "t": 100.811,
+   "user": "refanalyst",
+   "text": "damage 12 again—highlight reel grinding activated!",
+   "kind": "ai"
+  },
+  {
+   "t": 103.808,
+   "user": "punditinsider",
+   "text": "@sideline_fan ref complaint already, that was PATENTED Stephanie,",
+   "kind": "ai",
+   "reply_to": "sideline_fan",
+   "tag": "punchline"
+  },
+  {
+   "t": 104.734,
+   "user": "HalftimeZone2009",
+   "text": "get it",
+   "kind": "ai"
+  },
+  {
+   "t": 106.609,
+   "user": "itsRemy",
+   "text": "clock is ticking",
+   "kind": "filler"
+  },
+  {
+   "t": 107.382,
+   "user": "rookie_fan",
+   "text": "the booth agrees",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 108.209,
+   "user": "benchguy",
+   "text": "stephanie?",
+   "kind": "ai"
+  },
+  {
+   "t": 108.614,
+   "user": "stats_desk",
+   "text": "storm’s lurking and the boss hates delays",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 110.809,
+   "user": "rookieDad",
+   "text": "50/50",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 111.326,
+   "user": "Tess_2012",
+   "text": "even money",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 111.386,
+   "user": "KaiTTV",
+   "text": "+350 underdog",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 111.729,
+   "user": "theVeteranGuy",
+   "text": "50/50",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 112.601,
+   "user": "theOvertimeZone",
+   "text": "-200",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 112.863,
+   "user": "itsQuinn",
+   "text": "scan left, then right—don’t tunnel reload",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 112.923,
+   "user": "theBenchDesk",
+   "text": "quiet steps, no hesitations in this canyon 📉",
+   "kind": "ai"
+  },
+  {
+   "t": 112.999,
+   "user": "varsityReport",
+   "text": "lock of the week",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 113.238,
+   "user": "VeteranTv1262",
+   "text": "📣",
+   "kind": "filler"
+  },
+  {
+   "t": 113.359,
+   "user": "theRefDesk",
+   "text": "first game watching this team",
+   "kind": "filler",
+   "tag": "newcomer"
+  },
+  {
+   "t": 114.11,
+   "user": "coachfan",
+   "text": "@halftime_talk boss first then we rinse scouts",
+   "kind": "ai",
+   "reply_to": "halftime_talk",
+   "tag": "answer"
+  },
+  {
+   "t": 114.447,
+   "user": "TessTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 114.6,
+   "user": "realSky",
+   "text": "shoot!",
+   "kind": "ai"
+  },
+  {
+   "t": 114.673,
+   "user": "KitTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 114.986,
+   "user": "StatsFan39",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 115.128,
+   "user": "realKai",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 115.252,
+   "user": "theVeteranDesk",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 115.894,
+   "user": "stats_caller",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 116.385,
+   "user": "punditinsider",
+   "text": "OKAY GOT IT",
+   "kind": "ai"
+  },
+  {
+   "t": 116.445,
+   "user": "itsMia",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 116.507,
+   "user": "OvertimeTalk2009",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 116.605,
+   "user": "cole_2k",
+   "text": "@booth_tv once you see them, commit",
+   "kind": "ai",
+   "reply_to": "booth_tv",
+   "tag": "answer"
+  },
+  {
+   "t": 117.95,
+   "user": "playoff_guy",
+   "text": "close range = disrespect the distance",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 118.612,
+   "user": "itsNina",
+   "text": "YES",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 118.672,
+   "user": "thePlayoffDesk",
+   "text": "bad call",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 119.55,
+   "user": "rookieInsider",
+   "text": "we chased",
+   "kind": "ai"
+  },
+  {
+   "t": 119.642,
+   "user": "thePunditReport",
+   "text": "turnover 🚩",
+   "kind": "ai"
+  },
+  {
+   "t": 120.389,
+   "user": "varsityDesk",
+   "text": "@coachfan nah fight scouts first, minimize storm surprises",
+   "kind": "ai",
+   "reply_to": "coachfan",
+   "tag": "answer"
+  },
+  {
+   "t": 121.52,
+   "user": "varsitylegend",
+   "text": "close range win condition, not boss",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 122.062,
+   "user": "varsity_insider",
+   "text": "no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 123.335,
+   "user": "StatsReport2015",
+   "text": "scouts were a decoy cover charge",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 124.359,
+   "user": "stats_desk",
+   "text": "ste- phanie moment incoming, stay on target",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 125.182,
+   "user": "benchguy",
+   "text": "almost cooked",
+   "kind": "ai"
+  },
+  {
+   "t": 125.375,
+   "user": "playoff_guy",
+   "text": "@stats_desk this is what a play looks like not a question mark",
+   "kind": "ai",
+   "reply_to": "stats_desk",
+   "tag": "punchline"
+  },
+  {
+   "t": 126.412,
+   "user": "ivyplays2009",
+   "text": "^",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 127.163,
+   "user": "punditinsider",
+   "text": "@varsitylegend they really chose the chase from 1:42… engage decisively and finish off, champ",
+   "kind": "ai",
+   "reply_to": "varsitylegend",
+   "tag": "callback"
+  },
+  {
+   "t": 127.548,
+   "user": "coachfan",
+   "text": "+75 bruh",
+   "kind": "ai"
+  },
+  {
+   "t": 127.608,
+   "user": "playoffreport",
+   "text": "@benchguy arid canyon path nearly griefed you again",
+   "kind": "ai",
+   "reply_to": "benchguy"
+  },
+  {
+   "t": 128.336,
+   "user": "halftime_talk",
+   "text": "coach says—do it run it",
+   "kind": "ai"
+  },
+  {
+   "t": 130.526,
+   "user": "refanalyst",
+   "text": "ding ding",
+   "kind": "ai"
+  },
+  {
+   "t": 132.774,
+   "user": "overtimecaller",
+   "text": "do it now, stop stalling📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 133.225,
+   "user": "realKai",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 133.538,
+   "user": "tess.official",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 133.87,
+   "user": "xJadex",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 134.086,
+   "user": "KitTTV",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 134.438,
+   "user": "itsMia",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 134.857,
+   "user": "stats_desk",
+   "text": "far shot",
+   "kind": "ai"
+  },
+  {
+   "t": 135.289,
+   "user": "theVeteranDesk",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 135.353,
+   "user": "mason.irl",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 135.413,
+   "user": "booth_tv",
+   "text": "zero fear, hold the angle",
+   "kind": "ai"
+  },
+  {
+   "t": 135.594,
+   "user": "varsitylegend",
+   "text": "@coachfan high ground talk, now press the advantage",
+   "kind": "ai",
+   "reply_to": "coachfan"
+  },
+  {
+   "t": 135.744,
+   "user": "TessTTV",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 135.804,
+   "user": "thePunditReport",
+   "text": "replay that🚩",
+   "kind": "ai"
+  },
+  {
+   "t": 136.103,
+   "user": "theVarsityDesk",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 136.505,
+   "user": "playoffinsider",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.156,
+   "user": "halftime_talk",
+   "text": "crack count",
+   "kind": "ai"
+  },
+  {
+   "t": 137.6,
+   "user": "theHalftimeTalk",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 137.741,
+   "user": "theCoachInsider",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.145,
+   "user": "SidelineLegend67",
+   "text": "power pop",
+   "kind": "ai"
+  },
+  {
+   "t": 138.225,
+   "user": "StatsGuy69420",
+   "text": "🏆🏆",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.285,
+   "user": "coachfan",
+   "text": "4th quarter",
+   "kind": "ai"
+  },
+  {
+   "t": 138.345,
+   "user": "punditanalyst",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.405,
+   "user": "benirl2015",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.465,
+   "user": "realSky",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 138.872,
+   "user": "tess.official",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.181,
+   "user": "luca.zz",
+   "text": "banner = domination 🏆",
+   "kind": "ai"
+  },
+  {
+   "t": 139.251,
+   "user": "rookieInsider",
+   "text": "flag on the play that was a gamble",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 139.311,
+   "user": "kai67",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.371,
+   "user": "ref_tv",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.431,
+   "user": "nova.2k",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.491,
+   "user": "realDani",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.551,
+   "user": "fantasy_talk",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 139.629,
+   "user": "theCoachReport",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.689,
+   "user": "bench_dad",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.749,
+   "user": "theStatsFan",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.809,
+   "user": "finn_zz",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 139.869,
+   "user": "theBenchDesk",
+   "text": "REPLAY 2:12",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 139.929,
+   "user": "playoff_guy",
+   "text": "youre locked in coach mode dont swing",
+   "kind": "ai"
+  },
+  {
+   "t": 139.989,
+   "user": "theRookieCaller",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 140.061,
+   "user": "BenchCaller2015",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 141.008,
+   "user": "sky_irl",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 141.068,
+   "user": "theBoothDad",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 141.271,
+   "user": "bench_desk",
+   "text": "let em cook",
+   "kind": "ai"
+  },
+  {
+   "t": 141.616,
+   "user": "playoffreport",
+   "text": "turn left reset aim dont get third-partied",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 141.676,
+   "user": "StatsFan39",
+   "text": "odds just shifted, power gone now📣",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 141.799,
+   "user": "refanalyst",
+   "text": "@rookieInsider crack=points, crack=confidence, zone monopoly stack them shield pops!",
+   "kind": "ai",
+   "reply_to": "rookieInsider",
+   "tag": "punchline"
+  },
+  {
+   "t": 141.924,
+   "user": "remy1337",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 142.281,
+   "user": "varsitylegend",
+   "text": "what should you do now? push, obviously",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 142.341,
+   "user": "BoothTalk420",
+   "text": "high ground supremacy",
+   "kind": "ai"
+  },
+  {
+   "t": 142.401,
+   "user": "booth_tv",
+   "text": "until you flex too long",
+   "kind": "ai"
+  },
+  {
+   "t": 143.217,
+   "user": "rookieDad",
+   "text": "75",
+   "kind": "ai"
+  },
+  {
+   "t": 143.411,
+   "user": "RefGuy69420",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 144.445,
+   "user": "overtimecaller",
+   "text": "+75 assist📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 144.505,
+   "user": "varsityzone",
+   "text": "great call",
+   "kind": "filler",
+   "tag": "agree"
+  },
+  {
+   "t": 145.031,
+   "user": "HalftimeTv2015",
+   "text": "📣",
+   "kind": "filler"
+  },
+  {
+   "t": 145.395,
+   "user": "itsLuca",
+   "text": "@varsitylegend disagree, ref",
+   "kind": "filler",
+   "reply_to": "varsitylegend"
+  },
+  {
+   "t": 145.624,
+   "user": "VeteranTv1262",
+   "text": "our competitor about to learn the hard way",
+   "kind": "ai"
+  },
+  {
+   "t": 145.727,
+   "user": "xSamx",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 145.824,
+   "user": "theHalftimeDad",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 145.961,
+   "user": "maya_gaming",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 146.072,
+   "user": "playoffFan",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 146.161,
+   "user": "reflegend",
+   "text": "📣📣📣",
+   "kind": "spam"
+  },
+  {
+   "t": 146.227,
+   "user": "varsityCaller",
+   "text": "then got deleted instantly",
+   "kind": "ai"
+  },
+  {
+   "t": 146.287,
+   "user": "StatsFan39",
+   "text": "odds just moved📣",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 146.347,
+   "user": "BenchCaller2015",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 146.417,
+   "user": "punditinsider",
+   "text": "coach says—do it: trade position, not panic",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 146.477,
+   "user": "BenchInsider2009",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 146.586,
+   "user": "xKitx",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 146.734,
+   "user": "ivy67",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 147.044,
+   "user": "refCaller",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 147.285,
+   "user": "realEthan",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 147.92,
+   "user": "CoachDad69420",
+   "text": "🏟️",
+   "kind": "filler"
+  },
+  {
+   "t": 147.98,
+   "user": "theRookieDesk",
+   "text": "zone monopoly, keep the crosshair steady",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 148.343,
+   "user": "refDesk",
+   "text": "shieldedddd",
+   "kind": "ai"
+  },
+  {
+   "t": 148.403,
+   "user": "sky_irl",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 148.545,
+   "user": "theBoothDad",
+   "text": "MVP MVP",
+   "kind": "spam"
+  },
+  {
+   "t": 149.367,
+   "user": "varsityDesk",
+   "text": "@StatsFan39 facts",
+   "kind": "filler",
+   "reply_to": "StatsFan39"
+  },
+  {
+   "t": 151.167,
+   "user": "theRefDad",
+   "text": "@refDesk replay it",
+   "kind": "filler",
+   "reply_to": "refDesk"
+  },
+  {
+   "t": 151.882,
+   "user": "punditinsider",
+   "text": "COACH SAYS—DO IT",
+   "kind": "ai"
+  },
+  {
+   "t": 151.942,
+   "user": "halftime_talk",
+   "text": "fourth quarter energy shield break into elimination",
+   "kind": "ai"
+  },
+  {
+   "t": 153.002,
+   "user": "varsitylegend",
+   "text": "cant miss now, but dont overpeek",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 153.895,
+   "user": "rookieDad",
+   "text": "ill go up i guess",
+   "kind": "ai"
+  },
+  {
+   "t": 155.263,
+   "user": "itsRowan",
+   "text": "that “okay” turned into a comeback drive—glide from height, chill rotation",
+   "kind": "ai"
+  },
+  {
+   "t": 155.596,
+   "user": "coach_talk",
+   "text": "crack points up 1200, that’s a knockout sequence",
+   "kind": "ai"
+  },
+  {
+   "t": 156.386,
+   "user": "booth_tv",
+   "text": "free fall mode",
+   "kind": "ai"
+  },
+  {
+   "t": 157.825,
+   "user": "fantasyTv",
+   "text": "@booth_tv MVP take",
+   "kind": "filler",
+   "reply_to": "booth_tv"
+  },
+  {
+   "t": 158.0,
+   "user": "thePunditReport",
+   "text": "what's the gear on this player",
+   "kind": "filler",
+   "tag": "settings"
+  },
+  {
+   "t": 162.12,
+   "user": "overtimecaller",
+   "text": "tense📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 163.52,
+   "user": "benchguy",
+   "text": "don’t blink now",
+   "kind": "ai"
+  },
+  {
+   "t": 164.022,
+   "user": "itsLuca",
+   "text": "surfing the board by the rock, then committing to the drop—no brakes",
+   "kind": "ai"
+  },
+  {
+   "t": 164.091,
+   "user": "stats_zone",
+   "text": "@thePunditReport classified, playbook stuff",
+   "kind": "filler",
+   "tag": "settings",
+   "reply_to": "thePunditReport"
+  },
+  {
+   "t": 165.479,
+   "user": "nina2k1337",
+   "text": "📣",
+   "kind": "filler"
+  },
+  {
+   "t": 166.923,
+   "user": "itsZoe",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 167.51,
+   "user": "SidelineDesk67",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 167.781,
+   "user": "quinn2009",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 167.888,
+   "user": "kaifn1337",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 167.948,
+   "user": "mayazz2009",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 168.114,
+   "user": "fantasy_legend",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 168.174,
+   "user": "varsityCaller",
+   "text": "aim locked before shot",
+   "kind": "ai"
+  },
+  {
+   "t": 168.446,
+   "user": "overtimecaller",
+   "text": "GOOOOAL",
+   "kind": "spam"
+  },
+  {
+   "t": 168.64,
+   "user": "SkyTTV",
+   "text": "WHAT A PLAY",
+   "kind": "spam"
+  },
+  {
+   "t": 169.49,
+   "user": "theStatsTv",
+   "text": "fourth quarter energy",
+   "kind": "filler"
+  },
+  {
+   "t": 169.55,
+   "user": "stats_desk",
+   "text": "+800 xp, that shot was clean",
+   "kind": "ai"
+  },
+  {
+   "t": 172.321,
+   "user": "lilyvibes95",
+   "text": "0:16 still on the highlight reel",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 173.321,
+   "user": "lilyvibes95",
+   "text": "replay shows it: pure instinct, no hesitation",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 173.49,
+   "user": "varsitylegend",
+   "text": "crowd sees it.",
+   "kind": "ai"
+  },
+  {
+   "t": 173.581,
+   "user": "stats_desk",
+   "text": "near water = danger",
+   "kind": "ai"
+  },
+  {
+   "t": 174.418,
+   "user": "itsRowan",
+   "text": "AND THE PLAYER DOES IT, fourth quarter swing",
+   "kind": "ai"
+  },
+  {
+   "t": 174.824,
+   "user": "playoffreport",
+   "text": "landed safe by rocky cliff still holding weapon",
+   "kind": "ai"
+  },
+  {
+   "t": 175.289,
+   "user": "benchguy",
+   "text": "scouting time",
+   "kind": "ai"
+  },
+  {
+   "t": 176.869,
+   "user": "BoothTalk420",
+   "text": "@lilyvibes95 disagree, ref",
+   "kind": "filler",
+   "reply_to": "lilyvibes95"
+  },
+  {
+   "t": 180.661,
+   "user": "booth_tv",
+   "text": "pay attention rook.",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 180.738,
+   "user": "varsitylegend",
+   "text": "that’s a betting slip disaster.",
+   "kind": "ai"
+  },
+  {
+   "t": 184.495,
+   "user": "HalftimeZone2009",
+   "text": "no hesitation clause activated, shooting through pressure and cashing the xp",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 186.446,
+   "user": "HalftimeZone2009",
+   "text": "@stats_desk the stats agree",
+   "kind": "filler",
+   "reply_to": "stats_desk"
+  },
+  {
+   "t": 187.345,
+   "user": "rookieDad",
+   "text": "move out",
+   "kind": "ai"
+  },
+  {
+   "t": 188.168,
+   "user": "refanalyst",
+   "text": "stay ahead of storm!!! loot fast then sprint",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 189.546,
+   "user": "sidelineAnalyst",
+   "text": "gas station entrance is the fork, so commit before the angle closes.",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 190.794,
+   "user": "realSky",
+   "text": "palm time",
+   "kind": "ai"
+  },
+  {
+   "t": 191.258,
+   "user": "benirl2015",
+   "text": "no stopping",
+   "kind": "ai"
+  },
+  {
+   "t": 193.132,
+   "user": "playoff_guy",
+   "text": "forward man always forward thats the script tonight",
+   "kind": "ai"
+  },
+  {
+   "t": 194.215,
+   "user": "varsitylegend",
+   "text": "hope it doesn’t cost health",
+   "kind": "ai"
+  },
+  {
+   "t": 196.459,
+   "user": "refanalyst",
+   "text": "hill check!!",
+   "kind": "ai"
+  },
+  {
+   "t": 197.459,
+   "user": "refanalyst",
+   "text": "2:12 still on the highlight reel",
+   "kind": "filler",
+   "tag": "callback"
+  },
+  {
+   "t": 197.519,
+   "user": "itsQuinn",
+   "text": "reply when help? rook timing is everything",
+   "kind": "ai"
+  },
+  {
+   "t": 197.579,
+   "user": "punditinsider",
+   "text": "move 50 meters chant time, do not stop!",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 197.639,
+   "user": "stats_desk",
+   "text": "@realSky beach landing, now push—waves don’t win gunfights",
+   "kind": "ai",
+   "reply_to": "realSky"
+  },
+  {
+   "t": 198.865,
+   "user": "sideline_fan",
+   "text": "go top, view wins fights",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 200.921,
+   "user": "varsitylegend",
+   "text": "nah, hill’s bait, stick midline",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 201.755,
+   "user": "playoff_guy",
+   "text": "zero build rotation is money now",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 202.821,
+   "user": "booth_tv",
+   "text": "called it",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 208.028,
+   "user": "coachfan",
+   "text": "100m",
+   "kind": "ai"
+  },
+  {
+   "t": 208.372,
+   "user": "nina2k1337",
+   "text": "MVP mode",
+   "kind": "ai"
+  },
+  {
+   "t": 208.876,
+   "user": "BoothCaller1337",
+   "text": "🏟️",
+   "kind": "filler"
+  },
+  {
+   "t": 211.333,
+   "user": "punditinsider",
+   "text": "2:58 launch pad rotation paid dividends, chat looking allergic to doubt",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 211.926,
+   "user": "stats_zone",
+   "text": "@nina2k1337 MVP take",
+   "kind": "filler",
+   "reply_to": "nina2k1337"
+  },
+  {
+   "t": 214.445,
+   "user": "playoff_guy",
+   "text": "thats the whole playbook",
+   "kind": "ai"
+  },
+  {
+   "t": 214.505,
+   "user": "PunditReport2011",
+   "text": "timeout on the field",
+   "kind": "filler"
+  },
+  {
+   "t": 215.693,
+   "user": "varsityCaller",
+   "text": "like chess",
+   "kind": "ai"
+  },
+  {
+   "t": 216.234,
+   "user": "stats_desk",
+   "text": "no excuses, move like it’s dynasty practice",
+   "kind": "ai"
+  },
+  {
+   "t": 218.114,
+   "user": "booth_tv",
+   "text": "then left, dynasty pace",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 218.547,
+   "user": "remy.vibes",
+   "text": "@varsityCaller great call",
+   "kind": "filler",
+   "reply_to": "varsityCaller"
+  },
+  {
+   "t": 219.012,
+   "user": "jakevibes9716",
+   "text": "punt it",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 219.286,
+   "user": "jake_fn",
+   "text": "@theRookieDesk disagree, ref",
+   "kind": "filler",
+   "reply_to": "theRookieDesk"
+  },
+  {
+   "t": 219.346,
+   "user": "RookieZone2012",
+   "text": "go for it, coach",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 219.406,
+   "user": "BoothTalk420",
+   "text": "keep walking!",
+   "kind": "ai"
+  },
+  {
+   "t": 219.986,
+   "user": "playoffreport",
+   "text": "steph? confirm?",
+   "kind": "ai"
+  },
+  {
+   "t": 220.298,
+   "user": "VeteranFan2015",
+   "text": "@stats_desk MVP take",
+   "kind": "filler",
+   "reply_to": "stats_desk"
+  },
+  {
+   "t": 220.889,
+   "user": "xZoex",
+   "text": "0:42 shield crack energy, yes",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 221.71,
+   "user": "coachanalyst",
+   "text": "YES",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 221.77,
+   "user": "halftime_talk",
+   "text": "is that correct Stephanie? looks clean run it",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 221.871,
+   "user": "theRefDad",
+   "text": "marker 😂",
+   "kind": "ai"
+  },
+  {
+   "t": 222.134,
+   "user": "sam_yt",
+   "text": "no",
+   "kind": "filler",
+   "tag": "vote"
+  },
+  {
+   "t": 224.553,
+   "user": "coach_tv",
+   "text": "@xZoex correct",
+   "kind": "filler",
+   "reply_to": "xZoex"
+  },
+  {
+   "t": 227.288,
+   "user": "refanalyst",
+   "text": "left now",
+   "kind": "ai"
+  },
+  {
+   "t": 227.355,
+   "user": "playoff_guy",
+   "text": "@BoothTalk420 color town visit weapon up no stall like script says",
+   "kind": "ai",
+   "reply_to": "BoothTalk420"
+  },
+  {
+   "t": 228.374,
+   "user": "theBenchDesk",
+   "text": "rock formation, hit the cue, cut the hesitation",
+   "kind": "ai"
+  },
+  {
+   "t": 228.729,
+   "user": "halftime_talk",
+   "text": "rotate clean",
+   "kind": "ai"
+  },
+  {
+   "t": 230.576,
+   "user": "PunditReport2011",
+   "text": "and we're live",
+   "kind": "filler"
+  },
+  {
+   "t": 234.336,
+   "user": "playoffreport",
+   "text": "@halftime_talk 90 degree turn threat dont blink commit immediately",
+   "kind": "ai",
+   "reply_to": "halftime_talk"
+  },
+  {
+   "t": 236.549,
+   "user": "rookieInsider",
+   "text": "ROTATE",
+   "kind": "ai"
+  },
+  {
+   "t": 237.068,
+   "user": "coachfan",
+   "text": "EXACTLY",
+   "kind": "ai"
+  },
+  {
+   "t": 237.823,
+   "user": "overtimecaller",
+   "text": "fantasy points about to skyrocket 📉",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 239.47,
+   "user": "varsitylegend",
+   "text": "so we obey again",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 242.849,
+   "user": "overtimecaller",
+   "text": "no delay",
+   "kind": "ai"
+  },
+  {
+   "t": 242.909,
+   "user": "veteranDesk",
+   "text": "warmups",
+   "kind": "filler"
+  },
+  {
+   "t": 243.063,
+   "user": "thePunditReport",
+   "text": "four left 🚩",
+   "kind": "ai"
+  },
+  {
+   "t": 243.909,
+   "user": "veteranDesk",
+   "text": "halftime vibes",
+   "kind": "filler"
+  },
+  {
+   "t": 245.008,
+   "user": "VeteranTv1262",
+   "text": "crouch locked, Frosted Flakes zone control",
+   "kind": "ai"
+  },
+  {
+   "t": 247.275,
+   "user": "benchguy",
+   "text": "scan king",
+   "kind": "ai"
+  },
+  {
+   "t": 248.646,
+   "user": "playoffreport",
+   "text": "hold your position we cooking no one spotted",
+   "kind": "ai"
+  },
+  {
+   "t": 248.934,
+   "user": "punditinsider",
+   "text": "that’s done done, streamer said go, and the replay hits like a comeback",
+   "kind": "ai"
+  },
+  {
+   "t": 251.739,
+   "user": "varsitylegend",
+   "text": "river radar",
+   "kind": "ai"
+  },
+  {
+   "t": 251.799,
+   "user": "coach_talk",
+   "text": "yellow hill chill is undefeated rn",
+   "kind": "ai"
+  },
+  {
+   "t": 260.172,
+   "user": "rookieInsider",
+   "text": "not early quits",
+   "kind": "ai"
+  },
+  {
+   "t": 260.984,
+   "user": "sideline_fan",
+   "text": "Wonkieland carnival looming, keep rotating if empty",
+   "kind": "ai"
+  },
+  {
+   "t": 262.057,
+   "user": "overtimecaller",
+   "text": "center?📉",
+   "kind": "ai",
+   "tag": "answer"
+  },
+  {
+   "t": 266.962,
+   "user": "varsitylegend",
+   "text": "@booth_tv nope, rotate wide, dont gift the circle",
+   "kind": "ai",
+   "reply_to": "booth_tv",
+   "tag": "answer"
+  },
+  {
+   "t": 267.022,
+   "user": "playoff_guy",
+   "text": "roof control then cram that mirror force em in",
+   "kind": "ai"
+  },
+  {
+   "t": 268.283,
+   "user": "nina2k1337",
+   "text": "mvp highground",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 268.44,
+   "user": "StatsFan39",
+   "text": "odds rising📣",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 269.109,
+   "user": "refinsider",
+   "text": "@playoff_guy great call",
+   "kind": "filler",
+   "reply_to": "playoff_guy"
+  },
+  {
+   "t": 270.141,
+   "user": "refanalyst",
+   "text": "no the player's hesitation hold that rail!",
+   "kind": "ai"
+  },
+  {
+   "t": 271.499,
+   "user": "playoffreport",
+   "text": "rails locked",
+   "kind": "ai"
+  },
+  {
+   "t": 271.804,
+   "user": "saraofficial2012",
+   "text": "edge of your seat",
+   "kind": "filler"
+  },
+  {
+   "t": 274.882,
+   "user": "thePunditReport",
+   "text": "too perfect 🚩",
+   "kind": "ai"
+  },
+  {
+   "t": 275.054,
+   "user": "booth_tv",
+   "text": "zero build—zero fear",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 276.812,
+   "user": "rookieInsider",
+   "text": "hold hold",
+   "kind": "ai"
+  },
+  {
+   "t": 280.392,
+   "user": "benchguy",
+   "text": "no baiting rotations",
+   "kind": "ai",
+   "tag": "tip"
+  },
+  {
+   "t": 282.126,
+   "user": "halftime_talk",
+   "text": "rescue board drop thats the out",
+   "kind": "ai"
+  },
+  {
+   "t": 282.928,
+   "user": "saraofficial2012",
+   "text": "great hustle",
+   "kind": "filler"
+  },
+  {
+   "t": 284.747,
+   "user": "coachfan",
+   "text": "ferris wheel crime incoming",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 284.812,
+   "user": "halftimeCaller",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 284.974,
+   "user": "StatsFan39",
+   "text": "four left and that rail angle feels free value, odds moving 🔥",
+   "kind": "ai",
+   "tag": "prediction"
+  },
+  {
+   "t": 285.034,
+   "user": "itsAsh",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.582,
+   "user": "playoff_talk",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 285.866,
+   "user": "ZoeTTV",
+   "text": "📣📣📣",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.34,
+   "user": "kit67",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.4,
+   "user": "itsSam",
+   "text": "CLIP 4:40",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 287.46,
+   "user": "EllaTTV",
+   "text": "👏👏👏",
+   "kind": "spam",
+   "tag": "emotes"
+  },
+  {
+   "t": 287.52,
+   "user": "varsitylegend",
+   "text": "@halftime_talk mvp unless they get naded down there",
+   "kind": "ai",
+   "reply_to": "halftime_talk",
+   "tag": "prediction"
+  },
+  {
+   "t": 290.484,
+   "user": "overtimecaller",
+   "text": "4:40 for the highlight reel",
+   "kind": "filler",
+   "tag": "clip"
+  },
+  {
+   "t": 290.85,
+   "user": "varsitylegend",
+   "text": "“I’m riding a ferris wheel. Is that good?” “No. That’s a waste of time.” *descends in shame like it’s overtime*",
+   "kind": "ai",
+   "tag": "copypasta"
+  },
+  {
+   "t": 291.729,
+   "user": "playoffreport",
+   "text": "no one hold",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 292.35,
+   "user": "thePunditReport",
+   "text": "“I’m riding a ferris wheel. Is that good?” “No. That’s a waste of time.” *descends in shame like it’s overtime*",
+   "kind": "spam",
+   "tag": "copypasta"
+  },
+  {
+   "t": 293.69,
+   "user": "punditinsider",
+   "text": "4:02 vibes, grounded now bestie",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 295.339,
+   "user": "rookieDad",
+   "text": "off",
+   "kind": "ai"
+  },
+  {
+   "t": 296.834,
+   "user": "playoff_guy",
+   "text": "at 1:58 engage decisively panic not carnival vibes",
+   "kind": "ai",
+   "tag": "callback"
+  },
+  {
+   "t": 299.274,
+   "user": "booth_tv",
+   "text": "zero build—zero fear down",
+   "kind": "ai"
+  }
+ ]
+}

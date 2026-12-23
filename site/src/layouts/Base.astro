@@ -1,0 +1,26 @@
+---
+// The document: head and body, once. The site's pages wrap it in the block (components/block/Block.astro);
+// the dev pages use it bare.
+import '../styles/base.css';
+import share from '../content/share.json';
+
+interface Props { title: string; description?: string }
+const { title, description = share.description } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#050505" /><!-- the bar's black (--bar) -->
+    <slot name="head" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

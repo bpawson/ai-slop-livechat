@@ -1,0 +1,36 @@
+{
+ "id": "troubleshooting",
+ "title": "Troubleshooting",
+ "articles": [
+  {
+   "id": "browsers",
+   "q": "Which browsers are supported?",
+   "html": "<p>Use a recent <b>Chrome or Edge on a desktop or laptop</b>. Everything works there, including export. Other browsers may analyse a video fine but can't always encode one. Make is built for a big screen; phones are fine for the drop page and your account, not for editing.</p>"
+  },
+  {
+   "id": "big-files",
+   "q": "My video file is huge. Is that a problem?",
+   "html": "<p>Usually not: we only send small snapshots and audio, under 1.5 MB per minute of video. Chrome and Edge read big files in pieces. In other browsers, files over about 700 MB can fail to load their audio; switch to Chrome/Edge or convert to an H.264 + AAC MP4. Very long videos also need bought minutes: Free takes up to {{freeLongest}} minutes, a pack up to {{packLongest}} (<a href=\"/pricing/#compare\">Pricing</a>).</p>"
+  },
+  {
+   "id": "wont-load",
+   "q": "My video won't load, or has no sound",
+   "html": "<ul>\n<li>Some codecs (for example HEVC/H.265 or unusual MKV audio) don't play in every browser. Convert to H.264 + AAC MP4 with HandBrake or your editor.</li>\n<li>No audio track? Chat can still react to what's on screen, but it won't hear you.</li>\n<li>Recording with several audio tracks (OBS)? Only the main (first) track is used, so put your mic and game audio on it.</li>\n</ul>"
+  },
+  {
+   "id": "vertical",
+   "q": "Does it work with vertical video (Shorts, TikTok, Reels)?",
+   "html": "<p>Yes. Load the 9:16 video, choose the <b>Vertical / Shorts</b> placement preset (wide panel, lower-middle, away from captions and buttons) and export with chat burned in.</p>"
+  },
+  {
+   "id": "stuck",
+   "q": "My job is stuck on \"queued\"",
+   "html": "<p>Jobs run in order. If it says \"paused (high demand)\", new processing is briefly on hold and resumes automatically, and your minutes are safe. Previews and exports keep working meanwhile. If it fails, the minutes come back on their own.</p>"
+  },
+  {
+   "id": "not-enough",
+   "q": "It says I don't have enough minutes",
+   "html": "<p>Each video needs as many minutes as it is long. Check your balance on your <a href=\"/account/\">account page</a>, export a shorter part, or get more on <a href=\"/pricing/\">pricing</a>.</p>"
+  }
+ ]
+}

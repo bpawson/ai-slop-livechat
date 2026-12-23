@@ -1,0 +1,128 @@
+---
+// Pricing: Free (10 minutes, once), then three minute packs, paid once through Stripe, never expiring. No
+// subscription. The packs are server/app/plans.py PACKS (offer.json says the same; tests/unit/offer.test.js holds
+// it), what a pack unlocks is its PAYG_PLAN. Buy: signed in, straight to Stripe's checkout; signed out, sign in
+// first and come back here to carry on.
+import offer from '../../content/offer.json';
+import Calc from '../pricing/Calc.astro';
+import Compare from '../pricing/Compare.astro';
+
+const PACKS = offer.packs;
+const cents = (p: { usd: number; minutes: number }) => (p.usd * 100 / p.minutes).toFixed(1).replace(/\.0$/, '');
+---
+<div data-pricing>
+  <h1>Pricing</h1>
+  <p class="lede">Try it free. Then buy minutes when you need them. No subscription.</p>
+
+  <ul class="prices">
+    <li class="price free">
+      <h2>Free</h2>
+      <p class="amt">$0</p>
+      <p class="mins">{offer.freeMinutes} minutes, once</p>
+      <ul><li>3 crowds: {offer.freeCrowds}</li><li>no card</li><li>the big label on the chat</li></ul>
+      <a class="go yellow" href="/make/">Try it free</a>
+    </li>
+    {PACKS.map((p) => (
+      <li class="price">
+        <h2>{p.name}</h2>
+        <p class="amt">${p.usd}</p>
+        <p class="mins">{p.minutes} minutes</p>
+        <ul><li>all 8 crowds</li><li>about {cents(p)}¢ a minute</li><li>never expire</li></ul>
+        <button type="button" class="go" data-buy={p.id} aria-label={`Buy the ${p.name}: ${p.minutes} minutes for $${p.usd}`}>Buy</button>
+      </li>
+    ))}
+  </ul>
+  <p class="notice" role="status" data-notice hidden></p>
+
+  <Calc />
+
+  <section class="facts" id="how-minutes" aria-labelledby="facts-h">
+    <h2 id="facts-h">How minutes work</h2>
+    <div><h3>How they count</h3><p>One minute of your video's length is one minute, measured once when the chat starts. That pays for
+      watching the video and for the first 2 crowds. A third crowd costs a quarter of the video's minutes, and so does a fourth.
+      A new crowd on a video already watched uses one of its two included crowds first.</p></div>
+    <div><h3>What never costs any</h3><p>Looks, placement, the label's text, fixes, saving again and every export. A chat that fails on
+      our side gives its minutes back by itself, and minutes held for a video you never started come back when you delete it, or
+      after 6 hours.</p></div>
+    <div><h3>When they run out</h3><p>Pack minutes never expire and are spent after any others you have, so the free 10 go first.
+      Free minutes don't expire either. Referral bonus minutes last 12 months.</p></div>
+    <div><h3>The free 10</h3><p>{offer.free} They come once per real inbox (a Gmail address with +tags or dots is the same inbox),
+      and to a limited number of new accounts per network each week.</p></div>
+    <div><h3>Paying</h3><p>A pack is paid once, through Stripe, and its minutes arrive a few seconds later. No subscription, nothing to
+      cancel. Your receipt comes by email.</p></div>
+    <div><h3>Money back</h3><p>Minutes you haven't used can be refunded within 30 days of buying. Minutes you've used can't. The
+      <a href="/legal/refunds/">refund policy</a> has the rest.</p></div>
+  </section>
+
+  <Compare />
+</div>
+
+<script>
+  import { onFace } from '../block/faces.js';
+  import { browserApi } from '../../lib/api.js';
+  import { getMe } from '../account/session.js';
+  import { busy, why } from '../account/ui.js';
+
+  // Buy: signed in -> Stripe's checkout; signed out -> sign in, then back here (?buy=<pack>) to carry on.
+  // Back from a cancelled checkout, the address says so.
+  onFace('pricing', (el) => {
+    const q = new URLSearchParams(location.search);
+    const notice = /** @type {HTMLElement} */ (el.querySelector('[data-notice]'));
+    const say = (/** @type {string} */ msg) => {
+      notice.textContent = msg; notice.hidden = !msg;
+      if (msg) notice.scrollIntoView({ block: 'nearest' }); // under the cards: on a phone, the pressed one may be far up
+    };
+    const buttons = /** @type {HTMLButtonElement[]} */ ([...el.querySelectorAll('[data-buy]')]);
+
+    /** @param {HTMLButtonElement} btn */
+    async function buy(btn) {
+      const { api, demo } = browserApi();
+      const pack = /** @type {string} */ (btn.dataset.buy);
+      if (demo) { say('Demo: this is where the secure Stripe checkout would open. Nothing is charged here.'); return; }
+      say('');
+      await busy(btn, 'Opening...', async () => {
+        try {
+          if (!(await getMe())) { location.assign(`/signin/?next=${encodeURIComponent(`/pricing/?buy=${pack}`)}`); return; }
+          location.assign((await api.checkout(pack)).url);
+        } catch (e) { say(why(e)); } // the server says it plainly: not set up, Stripe unreachable, nothing charged
+      });
+    }
+    const onClick = (/** @type {Event} */ e) => {
+      const btn = /** @type {HTMLElement} */ (e.target).closest('[data-buy]');
+      if (btn instanceof HTMLButtonElement) buy(btn);
+    };
+    el.addEventListener('click', onClick);
+
+    if (q.get('checkout') === 'cancelled') say('Checkout cancelled. Nothing was charged.');
+    const wanted = q.get('buy') || q.get('price'); // ?price= is v1's buy link
+    const back = buttons.find((b) => b.dataset.buy === wanted);
+    if (back) { // signed in on the way: carry on with the pack they pressed, once
+      history.replaceState(history.state, '', location.pathname + location.hash);
+      buy(back);
+    }
+    return () => el.removeEventListener('click', onClick);
+  });
+</script>
+
+<style>
+  .notice { background: var(--yellow); color: #000; font-weight: 700; padding: 8px 12px; border-left: 4px solid var(--ink); max-width: 62ch; margin: -6px 0 18px; }
+  .prices { list-style: none; padding: 0; display: grid; grid-template-columns: 1.25fr 1fr 1fr 1fr; gap: 14px; margin: 6px 0 18px; }
+  .price { background: var(--card); border: 1px solid var(--card-line); padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
+  .price.free { background: var(--ink); color: var(--on-ink); border-color: #000; }
+  .price h2 { font-size: 19px; }
+  .amt { font-size: 56px; font-weight: 700; line-height: 1; margin: 6px 0 0; letter-spacing: -1.5px; }
+  .mins { font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+  .price ul { margin: 0 0 10px; padding-left: 18px; font-size: 16px; }
+  .price .go { margin-top: auto; align-self: flex-start; font-size: 18px; padding: 11px 18px; }
+  .price .go:disabled { opacity: .7; cursor: progress; }
+
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 18px; align-content: start; scroll-margin-top: 10px; margin-bottom: 20px; }
+  .facts > h2 { grid-column: 1 / -1; font-size: 21px; } /* a section of the face: a step above its six parts' headings */
+  .facts h3 { font-size: 17px; }
+  .facts div { border-top: 3px solid var(--ink); padding-top: 8px; }
+  .facts p { margin: 0; font-size: 15.5px; }
+
+  @media (max-width: 1100px) { .prices { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .facts { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .prices { grid-template-columns: 1fr; } .amt { font-size: 46px; } }
+</style>

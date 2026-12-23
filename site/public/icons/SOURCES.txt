@@ -1,0 +1,24 @@
+Plugin icons (checked 2026-11-08)
+
+Our own icons (drawn by hand as SVG, we own them outright):
+  drop.svg paste.svg webhook.svg premiere.svg inchat.svg export.svg greenscreen.svg
+  chatjson.svg shorts.svg watch.svg cli.svg link.svg
+  All are 32x32, black 2px strokes, one flat fill each: they drop straight into an 88x31 button.
+
+Third-party services: PLAIN TEXT LABELS ONLY, no logos (nothing downloaded, nothing altered).
+  discord-text.svg  - the word "Discord" in a box. Guidelines: https://discord.com/branding
+                      Rule: official files only, unmodified, "works with Discord" wording, no implied
+                      endorsement. The official logo IS allowed on a works-with page, but using it means
+                      downloading Discord's kit, so it isn't used here.
+  youtube-text.svg  - the word "YouTube" in a box. Guidelines (binding for API clients):
+                      https://developers.google.com/youtube/terms/branding-guidelines  and  https://brand.youtube
+                      Rule: standard logo only, unmodified colours, links to YouTube content, never the
+                      biggest thing on the page, never joined to our name. Allowed with conditions, so
+                      it isn't used here.
+  OBS Studio, CapCut, Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, Zapier, Make, n8n:
+                      text names only ("works with ..."). Logos need written permission or are unclear.
+                      OBS: https://obsproject.com/forum/threads/forum-resource-and-ip-policy.178569/
+                      Adobe: https://www.adobe.com/legal/permissions/trademarks.html
+                      Apple: https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html
+                      Zapier: https://zapier.com/legal/trademark-notice
+                      n8n: https://guidelines.n8n.design/logo

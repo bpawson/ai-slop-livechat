@@ -1,0 +1,13 @@
+# AI Slop Livechat backend (Python 3.12+; developed on 3.14). System packages: ffmpeg (ffprobe).
+fastapi==0.142.2
+starlette==1.7.0
+pydantic==2.13.5
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+stripe==16.0.0
+httpx==0.28.1
+cryptography==50.0.2   # Ed25519 signatures on Discord interactions
+pillow==12.3.0      # also required by the slopchat engine
+
+# tests
+pytest==9.1.1

@@ -1,0 +1,103 @@
+---
+// Step 2, who's watching: the crowd, how many, the three dials that matter most, real viewers, and everything
+// else under More options. Ends with the one Write button. src/tool/crowd.js, crowd-more.js and real.js run it.
+import { DEMO_STYLES } from '../../lib/demo/fixtures.js';
+import { FREE_PRESETS } from '../../lib/plans.js';
+import { AUDIENCES, CROWD_ORDER, EVENT_GROUPS, LANGUAGES, LOCKED } from '../../tool/words.js';
+
+const crowds = CROWD_ORDER.map((n) => DEMO_STYLES.find((s) => s.name === n)!);
+---
+<section class="mk-step" id="step-2" data-step="2" aria-labelledby="mk-h2" hidden>
+  <h2 id="mk-h2" tabindex="-1"><b>2</b> Who's watching</h2>
+
+  <fieldset class="mk-crowds" aria-describedby="mk-crowd-tag" id="spot-crowds" data-spot="crowds">
+    <legend>The crowd</legend>
+    <div class="mk-crowd-grid">
+      {crowds.map((c) => (
+        <label class="mk-crowd" data-crowd={c.name}>
+          <input type="radio" name="mk-crowd" value={c.name} />
+          <span><b>{c.label}</b>{FREE_PRESETS.includes(c.name) && <em class="fr">FREE</em>}<i class="mk-lockt" hidden>{LOCKED}</i></span>
+        </label>
+      ))}
+    </div>
+    <p class="small" id="mk-crowd-tag" data-crowd-tag></p>
+    <p class="small"><a href="/crowds/">Hear all 8 side by side</a> on the same clip.</p>
+  </fieldset>
+
+  <div class="mk-own" data-own id="spot-own-crowd" data-spot="own-crowd">
+    <h3>Your own crowds</h3>
+    <ul class="mk-own-list" data-own-list></ul>
+    <p data-own-actions></p>
+  </div>
+
+  <div class="mk-aud" id="spot-audience" data-spot="audience">
+    <div data-aud-slider></div>
+    <p class="mk-row mk-quick"><span class="small">Start from</span>
+      {AUDIENCES.map((a) => <button type="button" class="pick mk-chip" data-aud-preset={a.id} aria-pressed="false">{a.name} <small>{a.viewers}</small></button>)}
+    </p>
+    <canvas class="mk-pile" data-room-pile role="img" aria-label="The room" id="spot-room" data-spot="room"></canvas>
+  </div>
+  <div class="mk-dials" data-dials id="spot-dials" data-spot="dials"></div>
+  <p class="mk-from" data-room-from></p>
+
+  <div class="mk-roomview" data-roomview></div>
+
+  <fieldset class="mk-real" aria-describedby="mk-real-n" id="spot-real" data-spot="real">
+    <legend>Real people too</legend>
+    <label class="mk-opt"><input type="radio" name="mk-real" value="unused" checked /> <span><b>Approved comments not used yet</b> <span data-real-count></span></span></label>
+    <label class="mk-opt"><input type="radio" name="mk-real" value="post" /> <span><b>From one of your posts</b></span></label>
+    <p class="mk-field" data-real-post hidden><label for="mk-post">Which post</label><select id="mk-post" data-post></select></p>
+    <label class="mk-opt"><input type="radio" name="mk-real" value="none" /> <span><b>None</b> pure AI chat</span></label>
+    <div class="mk-realpick" data-real-pick id="spot-real-pick" data-spot="real-pick"></div>
+    <p class="small" id="mk-real-n">Your viewers' comments, woven in with a ✅ when the chat is written. <span data-review></span></p>
+    <details class="mk-more" id="spot-premiere" data-spot="premiere">
+      <summary>Add a YouTube Premiere's chat</summary>
+      <p class="small">Premiered it on YouTube? Its live chat replay comes in as real viewers: the <code>.live_chat.json</code> file, up to 20 MB. <a href="/plugins/#premiere">How to get the file</a>.</p>
+      <p class="mk-field"><label for="mk-replay">Chat replay file</label><input type="file" id="mk-replay" accept=".json,application/json" data-replay /></p>
+      <p class="mk-field"><label for="mk-offset">Shift it by (seconds)</label><input type="number" id="mk-offset" step="0.5" value="0" data-replay-offset aria-describedby="mk-offset-n" /><span class="small" id="mk-offset-n">Minus the countdown, if your Premiere had one.</span></p>
+      <p data-replay-state class="small"></p>
+      <p><button type="button" class="mk-btn sm" data-replay-remove hidden>Remove the file</button></p>
+    </details>
+  </fieldset>
+
+  <details class="mk-more" data-more="2" id="spot-more-2" data-spot="more-2">
+    <summary>More options <span data-more2-sub>helpfulness, language, safety, names, chat moments, pace, about you</span></summary>
+    <div data-dials-more></div>
+    <p class="mk-field" id="spot-language" data-spot="language">
+      <label for="mk-lang">Language</label>
+      <select id="mk-lang" data-lang aria-describedby="mk-lang-eff">
+        <option value="auto">Auto: the video's language</option>
+        {LANGUAGES.map(([code, native, en]) => <option value={code} lang={code}>{en ? `${native} (${en})` : native}</option>)}
+      </select>
+      <span class="mk-eff" id="mk-lang-eff" data-lang-eff></span>
+    </p>
+    <div data-safety id="spot-safety" data-spot="safety"></div>
+    <div data-names id="spot-names" data-spot="names"></div>
+    <label class="mk-check"><input type="checkbox" data-toggle="callbacks" id="spot-jokes" data-spot="jokes" /> <span><b>Running jokes and lore</b> Bits set up early and paid off later, plus copypasta and "2:13" flashbacks.</span></label>
+    <label class="mk-check"><input type="checkbox" data-toggle="arcs" id="spot-storylines" data-spot="storylines" /> <span><b>Regulars with storylines</b> Stances, catchphrases, rivals and bets that pay off; doubters can turn believers.</span></label>
+    <fieldset class="mk-events" aria-describedby="mk-ev-eff" id="spot-moments" data-spot="moments">
+      <legend>Chat moments</legend>
+      <p><button type="button" class="mk-btn sm" data-ev-all="all">All on</button> <button type="button" class="mk-btn sm" data-ev-all="none">All off</button></p>
+      {EVENT_GROUPS.map(([g, items]) => (
+        <fieldset class="mk-evg"><legend>{g}</legend>
+          {(items as string[][]).map(([id, name, ex]) => <label class="mk-check"><input type="checkbox" data-ev={id} /> <span><b>{name}</b> {ex}</span></label>)}
+        </fieldset>
+      ))}
+      <p class="mk-eff" id="mk-ev-eff" data-ev-eff></p>
+    </fieldset>
+    <h3>Pace</h3>
+    <label class="mk-check"><input type="checkbox" data-spam /> <span><b>Spam waves</b> emote and W walls on the big moments</span></label>
+    <div data-pace id="spot-pace" data-spot="pace"></div>
+    <h3 id="spot-about-you" data-spot="about-you">About you</h3>
+    <p class="mk-field"><label for="mk-streamer">What chat calls you</label><input type="text" id="mk-streamer" maxlength="40" placeholder="bro" data-text="streamer" /></p>
+    <p class="mk-field"><label for="mk-pronouns">Your pronouns</label>
+      <select id="mk-pronouns" data-text="pronouns"><option value="">Not set (chat avoids gendered words)</option><option>he/him</option><option>she/her</option><option>they/them</option></select></p>
+    <p class="mk-field"><label for="mk-extra">Anything else chat should know</label><textarea id="mk-extra" maxlength="300" rows="2" data-text="extra" aria-describedby="mk-extra-n"></textarea><span class="small" id="mk-extra-n" data-extra-n>0/300</span></p>
+    <p><button type="button" class="mk-btn sm" data-room-reset id="spot-room-reset" data-spot="room-reset">Go back to the crowd's own settings</button></p>
+  </details>
+
+  <div class="mk-act" id="spot-write" data-spot="write">
+    <p class="small" data-cost></p>
+    <p><button type="button" class="go yellow" data-write>Write the chat</button> <span data-more-minutes></span></p>
+  </div>
+</section>

@@ -1,0 +1,75 @@
+/* Tokens and base type. Concrete grey, black, flat safety yellow. Arial. Everything else lives next to its component.
+   Every component uses these names: a colour that isn't here yet gets added here, not written into a component. */
+:root {
+  /* behind the block, and the bar */
+  --void: #161615;
+  --floor: rgba(0, 0, 0, .7);
+  --bar: #050505;
+  --bar-ink: #e2e0da;
+  --bar-dim: #cfcdc7;
+  --bar-line: #262624;
+  --bar-btn: #1d1d1c;
+  --bar-btn-line: #4a4a47;
+  --bar-btn-on: #d2d0ca;
+
+  /* the block: concrete, and the painted panel set into it */
+  --concrete: #8d8c88;
+  --concrete-tex: url("/memefx/concrete-face.webp");
+  --concrete-top: url("/memefx/concrete-top.webp");
+  --edge-lit: rgba(255, 255, 250, .28);
+  --edge-lit-2: rgba(255, 255, 250, .16);
+  --edge-dark: rgba(0, 0, 0, .42);
+  --edge-dark-2: rgba(0, 0, 0, .3);
+  --paint: #d8d6d0;
+  --paint-wash: rgba(217, 215, 209, .9);
+  --paint-line: rgba(0, 0, 0, .35);
+  --scroll: #6c6b67;
+  --dust: #b3b1aa;
+  --dust-dark: #8a8882;
+  --dust-puff: rgba(170, 168, 160, .5);
+  --under: #a9a7a1;
+  --under-link: #d2d0ca;
+
+  /* on the panel */
+  --ink: #141413;
+  --ink-2: #2c2c2a;
+  --ink-3: #3d3d3a;
+  --ink-hover: #33332f;
+  --on-ink: #f1efe9;
+  --card: rgba(255, 255, 255, .42);
+  --card-line: #8a8883;
+  --rule: rgba(0, 0, 0, .18);
+  --code: rgba(0, 0, 0, .08);
+  --btn: #ecebe6;
+  --btn-hover: #fff;
+  --btn-line: #77756f;
+  --slot-line: #5c5b57;
+  --field: #f6f5f1;      /* a text field painted into the panel */
+  --bad: #9e2a1d;        /* a problem: a rule or an edge, never a slab */
+
+  /* a chat on the panel */
+  --chat: #151514;
+  --chat-head: #232321;
+  --chat-ink: #eceae4;
+  --chat-dim: #9a9892;
+  --mod: #3c8a3c;
+
+  /* safety yellow: Try it free, the current menu item, FREE tags */
+  --yellow: #f5c400;
+  --yellow-d: #d9ad00;
+  --yellow-hi: #ffd21f;
+
+  --font: Arial, "Liberation Sans", Helvetica, sans-serif;
+  --mono: "Courier New", "Liberation Mono", monospace;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paint); color: var(--ink); font: 17px/1.45 var(--font); }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+img, video, canvas { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+[tabindex="-1"]:focus { outline: none; }
+code, pre, kbd { font-family: var(--mono); font-size: .94em; }
